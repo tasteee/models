@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "0ad295c6-a880-5cb3-8d96-58fc2724b8be",
+  "name": "Sofa · Traditional Camelback",
+  "slug": "sofa-traditional-camelback",
+  "description": "A raised wooden crest, rolled arms, one long seat, and traditional turned legs.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "sofas"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "sofa",
+    "couch",
+    "Traditional Camelback"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.102,
+    "height": 1.125,
+    "depth": 0.839,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.051,
+      0.0,
+      -0.4045
+    ],
+    "max": [
+      1.051,
+      1.125,
+      0.4345
+    ],
+    "center": [
+      0.0,
+      0.5625,
+      0.015
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "pink",
+    "dark-brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.102,
+      1.125,
+      0.839
+    ],
+    "offset": [
+      0.0,
+      0.5625,
+      0.015
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 3532,
+    "vertex_count": 3310,
+    "mesh_count": 5,
+    "primitive_count": 6,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 124776,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "sofa-traditional-camelback.glb",
+    "thumbnail": "sofa-traditional-camelback.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-left",
+      "type": "seat-surface",
+      "position": [
+        -0.653722,
+        0.532587,
+        0.165
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        0.0,
+        0.5355,
+        0.165
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-right",
+      "type": "seat-surface",
+      "position": [
+        0.653722,
+        0.532587,
+        0.165
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.005"
+    },
+    {
+      "id": "part-2",
+      "node": "Structural frame.007"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions.007"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware.007"
+    },
+    {
+      "id": "part-5",
+      "node": "Upholstered body.005"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame finish · Traditional Camelback",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Upholstery · Traditional Camelback",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Piping and accents · Traditional Camelback",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "sofas",
+      "design_id": "SF-08",
+      "shape": "camelback",
+      "seats": 3,
+      "static": true
+    }
+  }
+}

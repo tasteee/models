@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "474e3521-962d-59dd-bcc4-1af40f7f2f3d",
+  "name": "Sofa · Chesterfield",
+  "slug": "sofa-chesterfield",
+  "description": "Low rolled leather arms, sculpted diamond tufting, front nail heads, and turned legs.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "sofas"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "sofa",
+    "couch",
+    "Chesterfield"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.284,
+    "height": 0.919079,
+    "depth": 0.9338,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.142,
+      0.0,
+      -0.446
+    ],
+    "max": [
+      1.142,
+      0.919079,
+      0.4878
+    ],
+    "center": [
+      0.0,
+      0.459539,
+      0.0209
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "leather",
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "cognac-brown",
+    "dark-brown",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.284,
+      0.919079,
+      0.9338
+    ],
+    "offset": [
+      0.0,
+      0.459539,
+      0.0209
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 13996,
+    "vertex_count": 9021,
+    "mesh_count": 5,
+    "primitive_count": 6,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 328180,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "sofa-chesterfield.glb",
+    "thumbnail": "sofa-chesterfield.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-left",
+      "type": "seat-surface",
+      "position": [
+        -0.710324,
+        0.504078,
+        0.165
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        0.0,
+        0.5095,
+        0.165
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-right",
+      "type": "seat-surface",
+      "position": [
+        0.710324,
+        0.504078,
+        0.165
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.001"
+    },
+    {
+      "id": "part-2",
+      "node": "Structural frame.001"
+    },
+    {
+      "id": "part-3",
+      "node": "Upholstered body.001"
+    },
+    {
+      "id": "part-4",
+      "node": "Seat and back cushions.001"
+    },
+    {
+      "id": "part-5",
+      "node": "Trim and hardware.001"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame finish · Chesterfield",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Upholstery · Chesterfield",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Piping and accents · Chesterfield",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Brushed warm metal.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "sofas",
+      "design_id": "SF-02",
+      "shape": "chesterfield",
+      "seats": 3,
+      "static": true
+    }
+  }
+}

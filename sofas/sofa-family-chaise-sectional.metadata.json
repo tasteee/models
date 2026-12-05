@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "1726abe3-1033-57f7-81b2-774a4114e02e",
+  "name": "Sofa · Family Chaise Sectional",
+  "slug": "sofa-family-chaise-sectional",
+  "description": "Three individual seating modules, including one extended open chaise.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "sofas"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "sofa",
+    "couch",
+    "Family Chaise Sectional"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.644,
+    "height": 0.939447,
+    "depth": 1.667,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.325,
+      0.0,
+      -0.408
+    ],
+    "max": [
+      1.319,
+      0.939447,
+      1.259
+    ],
+    "center": [
+      -0.003,
+      0.469723,
+      0.4255
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "compound",
+    "is_solid": true,
+    "colliders": [
+      {
+        "type": "box",
+        "dimensions": [
+          2.644,
+          0.939447,
+          0.9
+        ],
+        "offset": [
+          0,
+          0.4697235,
+          0.05
+        ]
+      },
+      {
+        "type": "box",
+        "dimensions": [
+          0.81,
+          0.52,
+          0.83
+        ],
+        "offset": [
+          0.83,
+          0.26,
+          0.91
+        ]
+      }
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 7044,
+    "vertex_count": 9336,
+    "mesh_count": 5,
+    "primitive_count": 6,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 333320,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "sofa-family-chaise-sectional.glb",
+    "thumbnail": "sofa-family-chaise-sectional.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-left",
+      "type": "seat-surface",
+      "position": [
+        -0.822284,
+        0.524,
+        0.165
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        0.0,
+        0.524,
+        0.165
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-right",
+      "type": "seat-surface",
+      "position": [
+        0.822284,
+        0.524,
+        0.165
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Structural frame.003"
+    },
+    {
+      "id": "part-2",
+      "node": "Feet and supports.003"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions.003"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware.003"
+    },
+    {
+      "id": "part-5",
+      "node": "Upholstered body.002"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Upholstery · Family Chaise Sectional",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Frame finish · Family Chaise Sectional",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Piping and accents · Family Chaise Sectional",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "sofas",
+      "design_id": "SF-04",
+      "shape": "sectional",
+      "seats": 3,
+      "static": true
+    }
+  }
+}

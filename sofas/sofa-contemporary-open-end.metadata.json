@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "508c3f0b-50c0-583d-942e-a3378f5cb662",
+  "name": "Sofa · Contemporary Open-End",
+  "slug": "sofa-contemporary-open-end",
+  "description": "One elevated padded arm, one low open end, a long bench and an offset low back.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "sofas"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "sofa",
+    "couch",
+    "Contemporary Open-End"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.20971,
+    "height": 0.830213,
+    "depth": 0.888,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.10776,
+      0.0,
+      -0.4415
+    ],
+    "max": [
+      1.10195,
+      0.830213,
+      0.4465
+    ],
+    "center": [
+      -0.002905,
+      0.415106,
+      0.0025
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "tan",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.20971,
+      0.830213,
+      0.888
+    ],
+    "offset": [
+      -0.002905,
+      0.415106,
+      0.0025
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 3152,
+    "vertex_count": 2568,
+    "mesh_count": 5,
+    "primitive_count": 6,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 98072,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "sofa-contemporary-open-end.glb",
+    "thumbnail": "sofa-contemporary-open-end.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-left",
+      "type": "seat-surface",
+      "position": [
+        -0.68722,
+        0.553296,
+        0.165
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        0.0,
+        0.553423,
+        0.165
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-right",
+      "type": "seat-surface",
+      "position": [
+        0.68722,
+        0.553296,
+        0.165
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.006"
+    },
+    {
+      "id": "part-2",
+      "node": "Structural frame.009"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions.009"
+    },
+    {
+      "id": "part-4",
+      "node": "Upholstered body.006"
+    },
+    {
+      "id": "part-5",
+      "node": "Trim and hardware.009"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame finish · Contemporary Open-End",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Upholstery · Contemporary Open-End",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Piping and accents · Contemporary Open-End",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "sofas",
+      "design_id": "SF-10",
+      "shape": "open-end",
+      "seats": 3,
+      "static": true
+    }
+  }
+}

@@ -17,16 +17,16 @@
 
 ### Sofas
 
-- [ ] **SF-01 · Everyday three-seat.** Three loose seats and backs, soft track arms, low block feet, neutral woven fabric.
-- [ ] **SF-02 · Chesterfield.** Deep button tufting across rolled arms and low back, one long seat, turned feet and leather.
-- [ ] **SF-03 · Mid-century three-seat.** Low bench seat, timber platform, narrow angular arms, exposed tapered legs and tufted back.
-- [ ] **SF-04 · Family chaise sectional.** Open chaise at one end, three distinct seating modules, deep cushions and low broad arms.
-- [ ] **SF-05 · Low modular cloud.** Three low pillow-like blocks, armless center, deep relaxed seams and slightly rounded floor-length plinth.
-- [ ] **SF-06 · Rustic mission sofa.** Straight oak slats, heavy squared frame, wide slab arms and three removable leather cushions.
-- [ ] **SF-07 · Curved channel sofa.** Long asymmetric sweep, shallow blind channeling across the back, low recessed base.
-- [ ] **SF-08 · Traditional camelback.** Central raised back crest, seat apron, exposed carved feet, narrow rolled arms and patterned cloth.
-- [ ] **SF-09 · Futon sofa.** Exposed folding tube frame, single tufted rectangular mattress and slatted underside; sofa pose first.
-- [ ] **SF-10 · Contemporary open-end sofa.** Single long bench, high padded arm at one end, lowered open daybed-style end at the other.
+- [x] **SF-01 · Everyday three-seat.** Three loose seats and backs, soft track arms, low block feet, neutral woven fabric.
+- [x] **SF-02 · Chesterfield.** Deep button tufting across rolled arms and low back, one long seat, turned feet and leather.
+- [x] **SF-03 · Mid-century three-seat.** Low bench seat, timber platform, narrow angular arms, exposed tapered legs and tufted back.
+- [x] **SF-04 · Family chaise sectional.** Open chaise at one end, three distinct seating modules, deep cushions and low broad arms.
+- [x] **SF-05 · Low modular cloud.** Three low pillow-like blocks, armless center, deep relaxed seams and slightly rounded floor-length plinth.
+- [x] **SF-06 · Rustic mission sofa.** Straight oak slats, heavy squared frame, wide slab arms and three removable leather cushions.
+- [x] **SF-07 · Curved channel sofa.** Long asymmetric sweep, shallow blind channeling across the back, low recessed base.
+- [x] **SF-08 · Traditional camelback.** Central raised back crest, seat apron, exposed carved feet, narrow rolled arms and patterned cloth.
+- [x] **SF-09 · Futon sofa.** Exposed folding tube frame, single tufted rectangular mattress and slatted underside; sofa pose first.
+- [x] **SF-10 · Contemporary open-end sofa.** Single long bench, high padded arm at one end, lowered open daybed-style end at the other.
 
 ### Armchairs
 
