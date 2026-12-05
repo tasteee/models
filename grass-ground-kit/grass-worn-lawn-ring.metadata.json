@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "ed1f58e1-dc4d-5b38-bed1-190faa8c3e7c",
+  "slug": "grass-worn-lawn-ring",
+  "name": "Worn lawn edge patch",
+  "description": "Low grass distributed around a thinner open center, for path borders, informal foot traffic and worn field areas.",
+  "category": "vegetation",
+  "subcategories": [
+    "grass"
+  ],
+  "tags": [
+    "grass",
+    "ground-cover",
+    "terrain",
+    "outdoor"
+  ],
+  "aliases": [
+    "worn-lawn",
+    "tread",
+    "sparse-grass",
+    "footpath",
+    "grass-overlay"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.887422,
+    "height": 0.093956,
+    "depth": 0.719202,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.456274,
+      -0.016725,
+      -0.363793
+    ],
+    "max": [
+      0.431147,
+      0.077231,
+      0.35541
+    ],
+    "center": [
+      -0.012564,
+      0.030253,
+      -0.004192
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grade-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "green",
+    "olive"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 540,
+    "vertex_count": 1188,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 47208,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "grass-worn-lawn-ring.glb",
+    "thumbnail": "grass-worn-lawn-ring.webp"
+  },
+  "provenance": {
+    "creation_method": "Original geometry, developed in Blender and exported through CLI Anything."
+  },
+  "extensions": {
+    "grass_overlay": {
+      "pivot": "grade at nominal patch center",
+      "root_sink_m": 0.016725,
+      "max_height_above_grade_m": 0.077231,
+      "instance_friendly": true,
+      "contains_base_geometry": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

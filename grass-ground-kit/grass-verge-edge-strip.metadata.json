@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "7c191f5e-32cc-5e1e-aafb-03186ba3f6ea",
+  "slug": "grass-verge-edge-strip",
+  "name": "Grass verge edge strip",
+  "description": "Asymmetric roadside grass strip with a sparse curb-facing edge and uneven taller tufts toward the lawn.",
+  "category": "vegetation",
+  "subcategories": [
+    "grass"
+  ],
+  "tags": [
+    "grass",
+    "ground-cover",
+    "terrain",
+    "outdoor"
+  ],
+  "aliases": [
+    "verge",
+    "curb",
+    "road-edge",
+    "path-edge",
+    "grass-overlay"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.523574,
+    "height": 0.198485,
+    "depth": 1.954573,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.201774,
+      -0.016849,
+      -0.946668
+    ],
+    "max": [
+      0.3218,
+      0.181636,
+      1.007905
+    ],
+    "center": [
+      0.060013,
+      0.082393,
+      0.030619
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grade-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "green",
+    "olive"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 820,
+    "vertex_count": 1804,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 71064,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "grass-verge-edge-strip.glb",
+    "thumbnail": "grass-verge-edge-strip.webp"
+  },
+  "provenance": {
+    "creation_method": "Original geometry, developed in Blender and exported through CLI Anything."
+  },
+  "extensions": {
+    "grass_overlay": {
+      "pivot": "grade at nominal patch center",
+      "root_sink_m": 0.016849,
+      "max_height_above_grade_m": 0.181636,
+      "instance_friendly": true,
+      "contains_base_geometry": false,
+      "orientation": "Sparse toward local -X; strip runs along local Z."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "f74a0c4a-5de0-509d-8fd3-0e6dfacf3bc7",
+  "slug": "grass-mown-lawn-patch",
+  "name": "Short mown lawn grass patch",
+  "description": "Evenly clipped, varied low blades scattered over a two-meter lawn footprint, with a grade-level pivot. Blades only; use over turf.",
+  "category": "vegetation",
+  "subcategories": [
+    "grass"
+  ],
+  "tags": [
+    "grass",
+    "ground-cover",
+    "terrain",
+    "outdoor"
+  ],
+  "aliases": [
+    "short-grass",
+    "clean-cut",
+    "mown",
+    "grass-overlay",
+    "lawn"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.937233,
+    "height": 0.099761,
+    "depth": 1.894848,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.984225,
+      -0.016999,
+      -0.936897
+    ],
+    "max": [
+      0.953007,
+      0.082762,
+      0.95795
+    ],
+    "center": [
+      -0.015609,
+      0.032881,
+      0.010527
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grade-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "green",
+    "olive"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 3380,
+    "vertex_count": 7436,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 289176,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "grass-mown-lawn-patch.glb",
+    "thumbnail": "grass-mown-lawn-patch.webp"
+  },
+  "provenance": {
+    "creation_method": "Original geometry, developed in Blender and exported through CLI Anything."
+  },
+  "extensions": {
+    "grass_overlay": {
+      "pivot": "grade at nominal patch center",
+      "root_sink_m": 0.016999,
+      "max_height_above_grade_m": 0.082762,
+      "instance_friendly": true,
+      "contains_base_geometry": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

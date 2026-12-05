@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "70dbf9ae-c20b-5e1e-8621-9cedf4bd4ff2",
+  "slug": "grass-turf-tile-2m",
+  "name": "Seamless turf ground tile · 2 m",
+  "description": "Flat 2 × 2 meter procedural turf finish with a painted, repeating 512 px texture. Gives grass areas a non-flat green substrate before adding 3D patches.",
+  "category": "terrain",
+  "subcategories": [
+    "turf"
+  ],
+  "tags": [
+    "grass",
+    "ground-cover",
+    "terrain",
+    "outdoor"
+  ],
+  "aliases": [
+    "terrain-finish",
+    "seamless",
+    "ground-texture",
+    "turf-tile"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0,
+    "height": 0.002,
+    "depth": 2.0,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.0,
+      -0.002,
+      -1.0
+    ],
+    "max": [
+      1.0,
+      0.0,
+      1.0
+    ],
+    "center": [
+      0.0,
+      -0.001,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grade-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "soil",
+    "grass"
+  ],
+  "colors": [
+    "green",
+    "olive",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 10,
+    "vertex_count": 20,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 1,
+    "file_size_bytes": 333640,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "grass-turf-tile-2m.glb",
+    "thumbnail": "grass-turf-tile-2m.webp"
+  },
+  "provenance": {
+    "creation_method": "Original geometry, developed in Blender and exported through CLI Anything."
+  },
+  "extensions": {
+    "terrain_finish": {
+      "repeat_m": [
+        2,
+        2
+      ],
+      "overlay_top_y_m": 0,
+      "albedo": "grass-turf-albedo.png",
+      "embedded_albedo": true,
+      "collision": "uses existing terrain only"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

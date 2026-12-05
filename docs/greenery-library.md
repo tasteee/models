@@ -775,3 +775,7 @@ Check off each requirement once its models and variants are published. “Full c
 - Climate Gaps: 5 kinds, 37 models
 - Growth Extras: 4 kinds, 24 models
 - **All greenery: 116 kinds, 1232 models**
+
+## Grass and ground cover
+
+- [x] [Grass and ground cover checklist](grass-library.md) · Turf, clipped lawn, roadside and meadow grass, and thaw-edge tufts.
