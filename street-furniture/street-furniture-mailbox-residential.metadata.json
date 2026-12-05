@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "76617e67-c591-53f1-b745-0c45f8c8bf5b",
+  "name": "Residential Mailbox",
+  "slug": "street-furniture-mailbox-residential",
+  "description": "A silver curbside mailbox with a rounded top, front door and red flag, on a wooden post. Real-world size about 0.22 m wide, 1.36 m tall.",
+  "category": "furniture",
+  "subcategories": [
+    "street-furniture"
+  ],
+  "tags": [
+    "street-furniture",
+    "mailbox",
+    "outdoor"
+  ],
+  "aliases": [
+    "residential mailbox"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.22,
+    "height": 1.36,
+    "depth": 0.365
+  },
+  "bounds": {
+    "min": [
+      -0.11,
+      0.0,
+      -0.175
+    ],
+    "max": [
+      0.11,
+      1.36,
+      0.19
+    ],
+    "center": [
+      0.0,
+      0.68,
+      0.0075
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center"
+  },
+  "materials": [
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "silver",
+    "gray",
+    "brown",
+    "red"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.22,
+      1.36,
+      0.365
+    ],
+    "offset": [
+      0.0,
+      0.68,
+      0.0075
+    ]
+  },
+  "geometry": {
+    "triangle_count": 124,
+    "vertex_count": 178,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 10916,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "street-furniture-mailbox-residential.glb",
+    "thumbnail": "street-furniture-mailbox-residential.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.11,
+        -0.175
+      ],
+      [
+        0.11,
+        -0.175
+      ],
+      [
+        0.11,
+        0.19
+      ],
+      [
+        -0.11,
+        0.19
+      ]
+    ],
+    "area_m2": 0.0803
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "post",
+      "node": "Post",
+      "parent_part": null
+    },
+    {
+      "id": "box",
+      "node": "Box",
+      "parent_part": null
+    },
+    {
+      "id": "top",
+      "node": "Top",
+      "parent_part": null
+    },
+    {
+      "id": "door",
+      "node": "Door",
+      "parent_part": null
+    },
+    {
+      "id": "flag",
+      "node": "Flag",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "post",
+      "material": "WoodBrown",
+      "label": "Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "box",
+      "material": "MailboxSilver",
+      "label": "Mailbox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "flag",
+      "material": "HydrantRed",
+      "label": "Flag",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "134fd981-8496-5283-9074-584ec82e9b7c",
+    "collection_ids": [
+      "street-furniture"
+    ],
+    "variant_group_id": "134fd981-8496-5283-9074-584ec82e9b7c",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "83c30620-fa02-5d34-8f66-06b29842aaaf",
+      "a06e7f7c-9d05-5bf8-887d-0c6c26f0b5b1",
+      "c0e343bb-1abb-5392-a205-ec620b4f0cf7",
+      "6a4ea4e4-bb0f-544d-bd7c-8336dd62256b",
+      "d302ddd2-f14e-5751-8b18-c6f3e27e1d00",
+      "0174e703-0e33-5d91-bba4-fdb47f5f9fdb",
+      "b1b55d3f-7646-565c-80b9-ed9b2b25fdf3",
+      "eb58d44d-b103-5215-a3af-1693f2037ac3",
+      "d6b2ecf3-13f4-5ad2-86a0-3a02bb1518c6",
+      "2d1f5c28-91a5-57c8-b038-e5b8ef76c521",
+      "e2cba8f7-c87d-5c27-bfd0-2f1d3d1c0994"
+    ]
+  },
+  "variant_attributes": {
+    "kind": "mailbox-residential",
+    "category": "street-furniture"
+  },
+  "extensions": {
+    "street_furniture_collection": {
+      "kind": "mailbox-residential"
+    }
+  },
+  "lights": [],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "street",
+      "sidewalk",
+      "park",
+      "parking-lot",
+      "highway"
+    ],
+    "companion_categories": [
+      "infrastructure",
+      "lighting",
+      "signage"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 1.095,
+    "preferred_spacing_m": 2.92,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "street-furniture-mailbox-residential-lod1.glb",
+      "triangle_count": 62,
+      "screen_coverage_threshold": 0.15
+    },
+    {
+      "level": 2,
+      "file": "street-furniture-mailbox-residential-lod2.glb",
+      "triangle_count": 42,
+      "screen_coverage_threshold": 0.05
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed street furniture shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "docs/art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T12:00:00Z",
+    "updated_at": "2026-12-05T12:00:00Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "6e89fb969c5764d2538e352051afecfe1ec1ec1008b215791f1aa0a1f14b6c05"
+  }
+}
