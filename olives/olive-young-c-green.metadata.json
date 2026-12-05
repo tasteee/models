@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "193cefde-aae1-5ae6-9a67-bcb54a7f198c",
+  "name": "Olive Young C — Green",
+  "slug": "olive-young-c-green",
+  "description": "A young olive tree with a multi-stem form, in silvery evergreen leaf without fruit.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "evergreen",
+    "fruit-trees"
+  ],
+  "tags": [
+    "fruit-tree",
+    "olive",
+    "evergreen",
+    "broadleaf",
+    "mediterranean",
+    "orchard",
+    "young",
+    "silver-foliage",
+    "multi-stem"
+  ],
+  "aliases": [
+    "olive tree",
+    "Olea europaea"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 3.35802,
+    "height": 3.267091,
+    "depth": 3.152208
+  },
+  "bounds": {
+    "min": [
+      -1.70945,
+      0.0,
+      -1.646193
+    ],
+    "max": [
+      1.64857,
+      3.267091,
+      1.506015
+    ],
+    "center": [
+      -0.03044,
+      1.633546,
+      -0.070089
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "gray",
+    "dark-gray",
+    "gray-green",
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.192,
+      0.25,
+      0.192
+    ],
+    "offset": [
+      0,
+      0.125,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 158008,
+    "vertex_count": 150418,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 6247876,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "olive-young-c-green.glb",
+    "thumbnail": "olive-young-c-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "mediterranean"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "olive-leaf-dusky-green",
+      "material": "Olive leaf · dusky green",
+      "label": "Olive leaf · dusky green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "olive-leaf-gray-green",
+      "material": "Olive leaf · gray green",
+      "label": "Olive leaf · gray green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "olive-leaf-silver-green",
+      "material": "Olive leaf · silver green",
+      "label": "Olive leaf · silver green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "fruit-tree-olive",
+    "collection_ids": [
+      "olives",
+      "fruit-trees",
+      "greenery"
+    ],
+    "variant_group_id": "olive-young-c",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "ca2e6bf8-5b42-5385-a08b-2214726df2f9"
+    ]
+  },
+  "variant_attributes": {
+    "growth_stage": "young",
+    "shape": "C",
+    "shape_name": "Multi-stem",
+    "season_state": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "grove",
+      "orchard",
+      "courtyard",
+      "hillside",
+      "countryside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers"
+    ],
+    "minimum_spacing_m": 1.68,
+    "preferred_spacing_m": 3.53,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "olive-young-c-green-lod1.glb",
+      "triangle_count": 53490,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "olive-young-c-green-lod2.glb",
+      "triangle_count": 26026,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 813",
+      "tools/fruit_tree.py and tools/species.py (fruit tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
