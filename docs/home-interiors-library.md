@@ -173,16 +173,16 @@
 
 ### Book arrangements
 
-- [ ] **BK-01 · Tidy hardback stack.** Three closed books in descending sizes; slightly offset spines and distinct cover overhang.
-- [ ] **BK-02 · Tall shelf row.** Seven upright volumes, uneven heights, with one visibly leaning at the end.
-- [ ] **BK-03 · Open novel.** Soft raised center crease, curled page corners and visibly weighted cover.
-- [ ] **BK-04 · Oversized art book and magazine.** Wide thin stack, different spine thicknesses and one loose page edge.
-- [ ] **BK-05 · Boxed series.** Three matching-height books in an open slipcase, with one spine slightly pulled forward.
-- [ ] **BK-06 · Worn paperback pile.** Five uneven soft covers, bowed edges and splayed placement.
-- [ ] **BK-07 · Tied periodical bundle.** Narrow sewn pamphlets under a visible crossing tie.
-- [ ] **BK-08 · Upright display book.** Open cover supported by a separate low display stand, spread angled toward viewer.
-- [ ] **BK-09 · Bookended shelf grouping.** Two stepped stacks with small block-shaped end supports as separate parts.
-- [ ] **BK-10 · Journal with bookmark.** Single partly flexed binding, elastic loop and one ribbon hanging out.
+- [x] **BK-01 · Tidy hardback stack.** Three closed books in descending sizes; slightly offset spines and distinct cover overhang.
+- [x] **BK-02 · Tall shelf row.** Seven upright volumes, uneven heights, with one visibly leaning at the end.
+- [x] **BK-03 · Open novel.** Soft raised center crease, curled page corners and visibly weighted cover.
+- [x] **BK-04 · Oversized art book and magazine.** Wide thin stack, different spine thicknesses and one loose page edge.
+- [x] **BK-05 · Boxed series.** Three matching-height books in an open slipcase, with one spine slightly pulled forward.
+- [x] **BK-06 · Worn paperback pile.** Five uneven soft covers, bowed edges and splayed placement.
+- [x] **BK-07 · Tied periodical bundle.** Narrow sewn pamphlets under a visible crossing tie.
+- [x] **BK-08 · Upright display book.** Open cover supported by a separate low display stand, spread angled toward viewer.
+- [x] **BK-09 · Bookended shelf grouping.** Two stepped stacks with small block-shaped end supports as separate parts.
+- [x] **BK-10 · Journal with bookmark.** Single partly flexed binding, elastic loop and one ribbon hanging out.
 
 ### Framed wall pieces
 

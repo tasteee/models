@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "f4baba0b-3c60-524e-ae8c-1de832fcefba",
+  "name": "Tidy Hardback Stack",
+  "slug": "book-tidy-hardback-stack",
+  "description": "Three closed hardbacks with separate cover boards, offset spines and visible page blocks.",
+  "category": "office-supplies",
+  "subcategories": [
+    "books"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "books",
+    "book arrangement",
+    "Tidy Hardback Stack"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.218548,
+    "height": 0.106233,
+    "depth": 0.275,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.110048,
+      0.0,
+      -0.1375
+    ],
+    "max": [
+      0.1085,
+      0.106233,
+      0.1375
+    ],
+    "center": [
+      -0.000774,
+      0.053117,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper",
+    "fabric"
+  ],
+  "colors": [
+    "brown",
+    "green",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2004,
+    "vertex_count": 4032,
+    "mesh_count": 3,
+    "primitive_count": 12,
+    "material_count": 6,
+    "texture_count": 1,
+    "file_size_bytes": 367264,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "book-tidy-hardback-stack.glb",
+    "thumbnail": "book-tidy-hardback-stack.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Hardback 1"
+    },
+    {
+      "id": "part-2",
+      "node": "Hardback 2"
+    },
+    {
+      "id": "part-3",
+      "node": "Hardback 3"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cloth or paper binding 1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Original printed binding and page atlas",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Warm ivory paper",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Quiet shadow of individual leaves",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Cloth or paper binding 2",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Cloth or paper binding 3",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-built bindings, bent sheets, sculpted paper blocks and original fictional print atlases",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "book-arrangements",
+      "design_id": "BK-01",
+      "shape": "tidy-hardback-stack",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "books": {
+        "all_titles_original_and_fictional": true,
+        "individual_editable_parts": 3,
+        "art": "embedded-print-atlas",
+        "page_turning": "none"
+      }
+    }
+  }
+}

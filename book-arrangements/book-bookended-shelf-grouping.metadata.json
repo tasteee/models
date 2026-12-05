@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "ae54da7d-9f91-54d0-92ea-d4f2360cdd86",
+  "name": "Bookended Shelf Grouping",
+  "slug": "book-bookended-shelf-grouping",
+  "description": "Two stepped shelf stacks framed by separate small block bookends.",
+  "category": "office-supplies",
+  "subcategories": [
+    "books"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "books",
+    "book arrangement",
+    "Bookended Shelf Grouping"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.384,
+    "height": 0.084031,
+    "depth": 0.207,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.192,
+      0.0,
+      -0.1035
+    ],
+    "max": [
+      0.192,
+      0.084031,
+      0.1035
+    ],
+    "center": [
+      0.0,
+      0.042016,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper",
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "green",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 3836,
+    "vertex_count": 7744,
+    "mesh_count": 7,
+    "primitive_count": 22,
+    "material_count": 9,
+    "texture_count": 1,
+    "file_size_bytes": 503216,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "book-bookended-shelf-grouping.glb",
+    "thumbnail": "book-bookended-shelf-grouping.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Stack -1 volume 1"
+    },
+    {
+      "id": "part-2",
+      "node": "Stack -1 volume 2"
+    },
+    {
+      "id": "part-3",
+      "node": "Stack -1 volume 3"
+    },
+    {
+      "id": "part-4",
+      "node": "Bookend -1"
+    },
+    {
+      "id": "part-5",
+      "node": "Stack 1 volume 1"
+    },
+    {
+      "id": "part-6",
+      "node": "Stack 1 volume 2"
+    },
+    {
+      "id": "part-7",
+      "node": "Bookend 1"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cloth or paper binding 1.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Original printed binding and page atlas.008",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Warm ivory paper.008",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Quiet shadow of individual leaves.008",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Cloth or paper binding 2.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Cloth or paper binding 3.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Satin warm beech.008",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Cloth or paper binding 5.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Cloth or paper binding 6.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-built bindings, bent sheets, sculpted paper blocks and original fictional print atlases",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "book-arrangements",
+      "design_id": "BK-09",
+      "shape": "bookended-shelf-grouping",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "books": {
+        "all_titles_original_and_fictional": true,
+        "individual_editable_parts": 7,
+        "art": "embedded-print-atlas",
+        "page_turning": "none"
+      }
+    }
+  }
+}

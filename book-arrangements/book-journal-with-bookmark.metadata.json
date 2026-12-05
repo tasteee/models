@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "5c7f262d-234a-5dc2-967c-0848ec81ab5d",
+  "name": "Journal with Bookmark",
+  "slug": "book-journal-with-bookmark",
+  "description": "One partly flexed cloth journal, an overlaid elastic loop, and a hanging ribbon bookmark.",
+  "category": "office-supplies",
+  "subcategories": [
+    "books"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "books",
+    "book arrangement",
+    "Journal with Bookmark"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.150686,
+    "height": 0.041169,
+    "depth": 0.266545,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.075831,
+      0.0,
+      -0.109545
+    ],
+    "max": [
+      0.074855,
+      0.041169,
+      0.157
+    ],
+    "center": [
+      -0.000488,
+      0.020585,
+      0.023727
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper",
+    "fabric",
+    "rubber"
+  ],
+  "colors": [
+    "brown",
+    "cream",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 756,
+    "vertex_count": 1252,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 1,
+    "file_size_bytes": 236852,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "book-journal-with-bookmark.glb",
+    "thumbnail": "book-journal-with-bookmark.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Flexible cloth journal"
+    },
+    {
+      "id": "part-2",
+      "node": "Elastic and ribbon"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cloth or paper binding 1.007",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Original printed binding and page atlas.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Warm ivory paper.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Quiet shadow of individual leaves.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Graphite dark elastic.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Brick cloth bookmark.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-built bindings, bent sheets, sculpted paper blocks and original fictional print atlases",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "book-arrangements",
+      "design_id": "BK-10",
+      "shape": "journal-with-bookmark",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "books": {
+        "all_titles_original_and_fictional": true,
+        "individual_editable_parts": 2,
+        "art": "embedded-print-atlas",
+        "page_turning": "none"
+      }
+    }
+  }
+}

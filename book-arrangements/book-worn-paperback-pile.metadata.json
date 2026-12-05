@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "f3d6791a-ffdb-5c25-bc10-64275500108d",
+  "name": "Worn Paperback Pile",
+  "slug": "book-worn-paperback-pile",
+  "description": "Five worn softcover books with bowed covers, splayed poses, and individual modeled signature edges.",
+  "category": "office-supplies",
+  "subcategories": [
+    "books"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "books",
+    "book arrangement",
+    "Worn Paperback Pile"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.195015,
+    "height": 0.127853,
+    "depth": 0.237557,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.082318,
+      0.0,
+      -0.123115
+    ],
+    "max": [
+      0.112697,
+      0.127853,
+      0.114441
+    ],
+    "center": [
+      0.01519,
+      0.063927,
+      -0.004337
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper"
+  ],
+  "colors": [
+    "brown",
+    "cream",
+    "red",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 3138,
+    "vertex_count": 5626,
+    "mesh_count": 5,
+    "primitive_count": 20,
+    "material_count": 8,
+    "texture_count": 1,
+    "file_size_bytes": 415540,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "book-worn-paperback-pile.glb",
+    "thumbnail": "book-worn-paperback-pile.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Weathered softcover 1"
+    },
+    {
+      "id": "part-2",
+      "node": "Weathered softcover 2"
+    },
+    {
+      "id": "part-3",
+      "node": "Weathered softcover 3"
+    },
+    {
+      "id": "part-4",
+      "node": "Weathered softcover 4"
+    },
+    {
+      "id": "part-5",
+      "node": "Weathered softcover 5"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cloth or paper binding 1.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Original printed binding and page atlas.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Warm ivory paper.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Quiet shadow of individual leaves.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Cloth or paper binding 2.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Cloth or paper binding 3.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Cloth or paper binding 4.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Cloth or paper binding 5.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-built bindings, bent sheets, sculpted paper blocks and original fictional print atlases",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "book-arrangements",
+      "design_id": "BK-06",
+      "shape": "worn-paperback-pile",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "books": {
+        "all_titles_original_and_fictional": true,
+        "individual_editable_parts": 5,
+        "art": "embedded-print-atlas",
+        "page_turning": "none"
+      }
+    }
+  }
+}

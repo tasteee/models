@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "fefe9391-13e1-5c30-ab8a-afb5812c4faa",
+  "name": "Open Novel",
+  "slug": "book-open-novel",
+  "description": "Open novel with modeled weighted covers, a raised soft spine crease and gently curling outer pages.",
+  "category": "office-supplies",
+  "subcategories": [
+    "books"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "books",
+    "book arrangement",
+    "Open Novel"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.274,
+    "height": 0.04,
+    "depth": 0.204,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.137,
+      0.0,
+      -0.102
+    ],
+    "max": [
+      0.137,
+      0.04,
+      0.102
+    ],
+    "center": [
+      0.0,
+      0.02,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper",
+    "fabric"
+  ],
+  "colors": [
+    "cream",
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 7002,
+    "vertex_count": 4035,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 1,
+    "file_size_bytes": 389476,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "book-open-novel.glb",
+    "thumbnail": "book-open-novel.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Novel open spread"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Warm ivory paper.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Original printed binding and page atlas.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Archival cloth and card.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Quiet shadow of individual leaves.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-built bindings, bent sheets, sculpted paper blocks and original fictional print atlases",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "book-arrangements",
+      "design_id": "BK-03",
+      "shape": "open-novel",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "books": {
+        "all_titles_original_and_fictional": true,
+        "individual_editable_parts": 1,
+        "art": "embedded-print-atlas",
+        "page_turning": "none"
+      }
+    }
+  }
+}

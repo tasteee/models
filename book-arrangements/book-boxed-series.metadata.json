@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "180257d6-1be9-5327-bbbf-8918b337df30",
+  "name": "Boxed Series",
+  "slug": "book-boxed-series",
+  "description": "Open-front three-volume slipcase with one spine pulled forward.",
+  "category": "office-supplies",
+  "subcategories": [
+    "books"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "books",
+    "book arrangement",
+    "Boxed Series"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.158,
+    "height": 0.257,
+    "depth": 0.19262,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.079,
+      0.0,
+      -0.0875
+    ],
+    "max": [
+      0.079,
+      0.257,
+      0.10512
+    ],
+    "center": [
+      0.0,
+      0.1285,
+      0.00881
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper",
+    "fabric"
+  ],
+  "colors": [
+    "green",
+    "cream",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2956,
+    "vertex_count": 5976,
+    "mesh_count": 4,
+    "primitive_count": 13,
+    "material_count": 7,
+    "texture_count": 1,
+    "file_size_bytes": 401608,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "book-boxed-series.glb",
+    "thumbnail": "book-boxed-series.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Open cardboard slipcase"
+    },
+    {
+      "id": "part-2",
+      "node": "Series volume 1"
+    },
+    {
+      "id": "part-3",
+      "node": "Series volume 2"
+    },
+    {
+      "id": "part-4",
+      "node": "Series volume 3"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Archival cloth and card.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cloth or paper binding 1.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Original printed binding and page atlas.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Warm ivory paper.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Quiet shadow of individual leaves.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Cloth or paper binding 2.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Cloth or paper binding 3.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-built bindings, bent sheets, sculpted paper blocks and original fictional print atlases",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "book-arrangements",
+      "design_id": "BK-05",
+      "shape": "boxed-series",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "books": {
+        "all_titles_original_and_fictional": true,
+        "individual_editable_parts": 4,
+        "art": "embedded-print-atlas",
+        "page_turning": "none"
+      }
+    }
+  }
+}
