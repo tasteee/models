@@ -582,10 +582,10 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Ancient A, Ancient B
 
 ### Haunted Face Tree
-- [ ] Full collection published
-- [ ] Small: calm face, screaming face
-- [ ] Medium: calm face, screaming face, sleepy face
-- [ ] Large: calm face, screaming face, sleepy face
+- [x] Full collection published
+- [x] Small: calm face, screaming face
+- [x] Medium: calm face, screaming face, sleepy face
+- [x] Large: calm face, screaming face, sleepy face
 
 ### Hollow Tree
 - [ ] Full collection published
