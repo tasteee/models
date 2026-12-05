@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "1119e2c5-ccce-54c6-9c32-df99faae0127",
+  "name": "Wood Tripod",
+  "slug": "floor-lamp-wood-tripod",
+  "description": "Tapered hardwood tripod, linen drum and a separate visible cable with a short ground tail.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps",
+    "floor-lamps"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "floor lamp",
+    "standing lamp",
+    "Wood Tripod"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.700522,
+    "height": 1.744,
+    "depth": 0.602387,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.328538,
+      0.0,
+      -0.225387
+    ],
+    "max": [
+      0.371983,
+      1.744,
+      0.377
+    ],
+    "center": [
+      0.021723,
+      0.872,
+      0.075806
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric",
+    "glass",
+    "plastic"
+  ],
+  "colors": [
+    "brown",
+    "tan",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 7212,
+    "vertex_count": 4460,
+    "mesh_count": 7,
+    "primitive_count": 8,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 156916,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floor-lamp-wood-tripod.glb",
+    "thumbnail": "floor-lamp-wood-tripod.webp"
+  },
+  "lights": [
+    {
+      "id": "light-reference-1",
+      "position": [
+        0.0,
+        1.548,
+        0.0
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "type": "point",
+      "intensity": 0,
+      "intensity_unit": "candela",
+      "enabled": false,
+      "casts_shadow": false,
+      "emissive_material": "Tripod lamp warm diffuser"
+    }
+  ],
+  "surface_zones": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.001"
+    },
+    {
+      "id": "part-2",
+      "node": "Lamp structure.001"
+    },
+    {
+      "id": "part-3",
+      "node": "Shade.001"
+    },
+    {
+      "id": "part-4",
+      "node": "Lining.001"
+    },
+    {
+      "id": "part-5",
+      "node": "Trim and hardware.001"
+    },
+    {
+      "id": "part-6",
+      "node": "Cable"
+    },
+    {
+      "id": "part-7",
+      "node": "Diffusers.001"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Mount finish.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Primary finish.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Secondary finish.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Dark shade baffle.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Tripod lamp warm diffuser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender spun, swept, woven and cast floor lamp profiles",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "floor-lamps",
+      "design_id": "FL-02",
+      "shape": "wood-tripod",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "lighting": {
+        "mode": "emissive-mesh-and-disabled-reference-points",
+        "directions": [
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

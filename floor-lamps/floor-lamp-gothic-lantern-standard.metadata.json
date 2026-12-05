@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "59aec05d-ad97-529b-b1a8-309a2dadae3d",
+  "name": "Gothic Lantern Standard",
+  "slug": "floor-lamp-gothic-lantern-standard",
+  "description": "Gothic standard with a four-lobed foot and an open, suspended lantern cage.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps",
+    "floor-lamps"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "floor lamp",
+    "standing lamp",
+    "Gothic Lantern Standard"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.670749,
+    "height": 1.887975,
+    "depth": 0.444,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.222,
+      0.0,
+      -0.222
+    ],
+    "max": [
+      0.448749,
+      1.887975,
+      0.222
+    ],
+    "center": [
+      0.113375,
+      0.943988,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "dark-brown",
+    "gray",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2552,
+    "vertex_count": 2158,
+    "mesh_count": 5,
+    "primitive_count": 6,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 80808,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floor-lamp-gothic-lantern-standard.glb",
+    "thumbnail": "floor-lamp-gothic-lantern-standard.webp"
+  },
+  "lights": [
+    {
+      "id": "light-reference-1",
+      "position": [
+        0.304,
+        1.537,
+        0.037
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "type": "point",
+      "intensity": 0,
+      "intensity_unit": "candela",
+      "enabled": false,
+      "casts_shadow": false,
+      "emissive_material": "Gothic lantern honey flame"
+    }
+  ],
+  "surface_zones": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.007"
+    },
+    {
+      "id": "part-2",
+      "node": "Lamp structure.006"
+    },
+    {
+      "id": "part-3",
+      "node": "Mount hardware.003"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware.007"
+    },
+    {
+      "id": "part-5",
+      "node": "Diffusers.007"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Mount finish.007",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Primary finish.007",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Brass or dark metal detailing.007",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Gothic lantern honey flame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender spun, swept, woven and cast floor lamp profiles",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "floor-lamps",
+      "design_id": "FL-08",
+      "shape": "gothic-lantern-standard",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "lighting": {
+        "mode": "emissive-mesh-and-disabled-reference-points",
+        "directions": [
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

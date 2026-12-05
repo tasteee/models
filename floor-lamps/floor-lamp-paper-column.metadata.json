@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "b822c68b-d923-593b-a07d-0eb87ad24172",
+  "name": "Paper Column",
+  "slug": "floor-lamp-paper-column",
+  "description": "Open-bottom ribbed paper column over an internal frame with three tiny supporting feet.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps",
+    "floor-lamps"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "floor lamp",
+    "standing lamp",
+    "Paper Column"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.342889,
+    "height": 1.6408,
+    "depth": 0.341426,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.171445,
+      0.0,
+      -0.170713
+    ],
+    "max": [
+      0.171445,
+      1.6408,
+      0.170713
+    ],
+    "center": [
+      0.0,
+      0.8204,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper",
+    "wood",
+    "glass"
+  ],
+  "colors": [
+    "tan",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 13048,
+    "vertex_count": 6930,
+    "mesh_count": 5,
+    "primitive_count": 6,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 251816,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floor-lamp-paper-column.glb",
+    "thumbnail": "floor-lamp-paper-column.webp"
+  },
+  "lights": [
+    {
+      "id": "light-reference-1",
+      "position": [
+        0.0,
+        0.885,
+        0.0
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "type": "point",
+      "intensity": 0,
+      "intensity_unit": "candela",
+      "enabled": false,
+      "casts_shadow": false,
+      "emissive_material": "Warm thin paper shell"
+    }
+  ],
+  "surface_zones": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.004"
+    },
+    {
+      "id": "part-2",
+      "node": "Mount hardware"
+    },
+    {
+      "id": "part-3",
+      "node": "Shade.004"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware.004"
+    },
+    {
+      "id": "part-5",
+      "node": "Diffusers.004"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Mount finish.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Warm thin paper shell",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Primary finish.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Secondary finish.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender spun, swept, woven and cast floor lamp profiles",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "floor-lamps",
+      "design_id": "FL-05",
+      "shape": "paper-column",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "lighting": {
+        "mode": "emissive-mesh-and-disabled-reference-points",
+        "directions": [
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

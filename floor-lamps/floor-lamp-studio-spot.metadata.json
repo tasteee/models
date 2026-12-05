@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "61af98be-804f-5560-8725-239695f7c1fe",
+  "name": "Studio Spot",
+  "slug": "floor-lamp-studio-spot",
+  "description": "Wide fixed studio tripod, a recessed spotlight lens and separate barn-door blades.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps",
+    "floor-lamps"
+  ],
+  "tags": [
+    "indoor",
+    "industrial"
+  ],
+  "aliases": [
+    "floor lamp",
+    "standing lamp",
+    "Studio Spot"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.7475,
+    "height": 1.716784,
+    "depth": 0.657,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.37375,
+      0.0,
+      -0.231
+    ],
+    "max": [
+      0.37375,
+      1.716784,
+      0.426
+    ],
+    "center": [
+      0.0,
+      0.858392,
+      0.0975
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 3660,
+    "vertex_count": 2764,
+    "mesh_count": 7,
+    "primitive_count": 10,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 105688,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floor-lamp-studio-spot.glb",
+    "thumbnail": "floor-lamp-studio-spot.webp"
+  },
+  "lights": [
+    {
+      "id": "light-reference-1",
+      "position": [
+        0.0,
+        1.5329620838165283,
+        0.08793345093727112
+      ],
+      "rotation": [
+        -0.9885,
+        0,
+        0,
+        0.1512
+      ],
+      "type": "spot",
+      "intensity": 0,
+      "intensity_unit": "candela",
+      "enabled": false,
+      "casts_shadow": false,
+      "emissive_material": "Studio frosted spotlight lens"
+    }
+  ],
+  "surface_zones": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.006"
+    },
+    {
+      "id": "part-2",
+      "node": "Lamp structure.005"
+    },
+    {
+      "id": "part-3",
+      "node": "Trim and hardware.006"
+    },
+    {
+      "id": "part-4",
+      "node": "Mount hardware.002"
+    },
+    {
+      "id": "part-5",
+      "node": "Shade.006"
+    },
+    {
+      "id": "part-6",
+      "node": "Barn door blades"
+    },
+    {
+      "id": "part-7",
+      "node": "Diffusers.006"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Mount finish.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Primary finish.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Secondary finish.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Brass or dark metal detailing.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Studio frosted spotlight lens",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender spun, swept, woven and cast floor lamp profiles",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "floor-lamps",
+      "design_id": "FL-07",
+      "shape": "studio-spot",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "lighting": {
+        "mode": "emissive-mesh-and-disabled-reference-points",
+        "directions": [
+          [
+            0,
+            -0.299,
+            0.954
+          ]
+        ]
+      }
+    }
+  }
+}

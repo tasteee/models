@@ -108,16 +108,16 @@
 
 ### Floor lamps
 
-- [ ] **FL-01 · Arc lounge lamp.** Tall sweeping tube, overhanging domed shade and a weighted stone base.
-- [ ] **FL-02 · Wood tripod.** Tapered tripod legs, fabric drum shade, visible neat cable drop.
-- [ ] **FL-03 · Pharmacy reader.** Straight slim brass stem, offset adjustable-looking upper arm, small directional shade.
-- [ ] **FL-04 · Torchiere.** Vertical post, upward-facing glass bowl, circular metal base and subtle rim.
-- [ ] **FL-05 · Paper column.** Long ribbed paper cylinder over a skeletal frame, open bottom and three tiny support feet.
-- [ ] **FL-06 · Shelf tower.** Tall square open frame with two usable shelves and a fabric cube shade at the top.
-- [ ] **FL-07 · Studio spot.** Wide folding tripod with a barn-door spotlight head and restrained metal hardware.
-- [ ] **FL-08 · Gothic lantern standard.** Tall dark post, cage-like hanging lantern and low quatrefoil foot.
-- [ ] **FL-09 · Orb tree.** Three glowing globes along unequal side branches on a narrow central pole.
-- [ ] **FL-10 · Multi-head gooseneck.** Three flexible-looking curved stems at distinct heights with small directional shades.
+- [x] **FL-01 · Arc lounge lamp.** Tall sweeping tube, overhanging domed shade and a weighted stone base.
+- [x] **FL-02 · Wood tripod.** Tapered tripod legs, fabric drum shade, visible neat cable drop.
+- [x] **FL-03 · Pharmacy reader.** Straight slim brass stem, offset adjustable-looking upper arm, small directional shade.
+- [x] **FL-04 · Torchiere.** Vertical post, upward-facing glass bowl, circular metal base and subtle rim.
+- [x] **FL-05 · Paper column.** Long ribbed paper cylinder over a skeletal frame, open bottom and three tiny support feet.
+- [x] **FL-06 · Shelf tower.** Tall square open frame with two usable shelves and a fabric cube shade at the top.
+- [x] **FL-07 · Studio spot.** Wide folding tripod with a barn-door spotlight head and restrained metal hardware.
+- [x] **FL-08 · Gothic lantern standard.** Tall dark post, cage-like hanging lantern and low quatrefoil foot.
+- [x] **FL-09 · Orb tree.** Three glowing globes along unequal side branches on a narrow central pole.
+- [x] **FL-10 · Multi-head gooseneck.** Three flexible-looking curved stems at distinct heights with small directional shades.
 
 ### Table lamps
 

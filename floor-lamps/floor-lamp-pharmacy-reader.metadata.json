@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "972e1c3a-0572-55ef-a6b0-464a5c65e502",
+  "name": "Pharmacy Reader",
+  "slug": "floor-lamp-pharmacy-reader",
+  "description": "Slender brass reading post with offset fixed arm and a directional bell.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps",
+    "floor-lamps"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "floor lamp",
+    "standing lamp",
+    "Pharmacy Reader"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.549,
+    "height": 1.324,
+    "depth": 0.322,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.152,
+      0.0,
+      -0.152
+    ],
+    "max": [
+      0.397,
+      1.324,
+      0.17
+    ],
+    "center": [
+      0.1225,
+      0.662,
+      0.009
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "gold",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 3776,
+    "vertex_count": 2212,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 81428,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floor-lamp-pharmacy-reader.glb",
+    "thumbnail": "floor-lamp-pharmacy-reader.webp"
+  },
+  "lights": [
+    {
+      "id": "light-reference-1",
+      "position": [
+        0.31200000643730164,
+        1.1180000314712524,
+        0.08500000089406967
+      ],
+      "rotation": [
+        -0.70710678,
+        0,
+        0,
+        0.70710678
+      ],
+      "type": "spot",
+      "intensity": 0,
+      "intensity_unit": "candela",
+      "enabled": false,
+      "casts_shadow": false,
+      "emissive_material": "Pharmacy warm bulb"
+    }
+  ],
+  "surface_zones": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.002"
+    },
+    {
+      "id": "part-2",
+      "node": "Lamp structure.002"
+    },
+    {
+      "id": "part-3",
+      "node": "Trim and hardware.002"
+    },
+    {
+      "id": "part-4",
+      "node": "Shade.002"
+    },
+    {
+      "id": "part-5",
+      "node": "Lining.002"
+    },
+    {
+      "id": "part-6",
+      "node": "Diffusers.002"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Mount finish.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Primary finish.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Brass or dark metal detailing.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Secondary finish.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Pharmacy warm bulb",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender spun, swept, woven and cast floor lamp profiles",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "floor-lamps",
+      "design_id": "FL-03",
+      "shape": "pharmacy-reader",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "lighting": {
+        "mode": "emissive-mesh-and-disabled-reference-points",
+        "directions": [
+          [
+            0,
+            -1,
+            0
+          ]
+        ]
+      }
+    }
+  }
+}
