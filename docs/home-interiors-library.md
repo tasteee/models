@@ -199,13 +199,13 @@
 
 ### Trays and catchalls
 
-- [ ] **TR-01 · Walnut valet tray.** Rectangular routed top with low subtly curved rim.
-- [ ] **TR-02 · Round brass serving tray.** Shallow circular metal dish, rolled lip and fine brushed surface.
-- [ ] **TR-03 · Terrazzo kidney dish.** Asymmetric lobed bowl with low continuous edge.
-- [ ] **TR-04 · Woven handled tray.** Oval wicker body and two cut-in handle openings.
-- [ ] **TR-05 · Leather snap tray.** Square base with visibly folded upturned corners and small snaps.
-- [ ] **TR-06 · Long entryway key tray.** Narrow canoe-like carved profile, central trough and blunt tapered ends.
-- [ ] **TR-07 · Divided ceramic organizer.** Three unequal catchall wells separated by softly beveled ribs.
-- [ ] **TR-08 · Mirrored Deco tray.** Octagonal inset glass, fluted sides and short opposing handles.
-- [ ] **TR-09 · Ottoman bridge tray.** Wide tray with downturned rails intended to straddle a padded seat.
-- [ ] **TR-10 · Scalloped enamel dish.** Low petal-like outline, contrast rim and compact flat standing area.
+- [x] **TR-01 · Walnut valet tray.** Rectangular routed top with low subtly curved rim.
+- [x] **TR-02 · Round brass serving tray.** Shallow circular metal dish, rolled lip and fine brushed surface.
+- [x] **TR-03 · Terrazzo kidney dish.** Asymmetric lobed bowl with low continuous edge.
+- [x] **TR-04 · Woven handled tray.** Oval wicker body and two cut-in handle openings.
+- [x] **TR-05 · Leather snap tray.** Square base with visibly folded upturned corners and small snaps.
+- [x] **TR-06 · Long entryway key tray.** Narrow canoe-like carved profile, central trough and blunt tapered ends.
+- [x] **TR-07 · Divided ceramic organizer.** Three unequal catchall wells separated by softly beveled ribs.
+- [x] **TR-08 · Mirrored Deco tray.** Octagonal inset glass, fluted sides and short opposing handles.
+- [x] **TR-09 · Ottoman bridge tray.** Wide tray with downturned rails intended to straddle a padded seat.
+- [x] **TR-10 · Scalloped enamel dish.** Low petal-like outline, contrast rim and compact flat standing area.

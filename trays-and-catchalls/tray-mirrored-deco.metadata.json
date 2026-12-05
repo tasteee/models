@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "b237cc4a-c596-5e3a-8a02-42d43b0effa5",
+  "name": "Mirrored Deco Tray",
+  "slug": "tray-mirrored-deco",
+  "description": "Octagonal Art Deco tray with a smoked silver inset, fluted sides, and opposing handles.",
+  "category": "decoration",
+  "subcategories": [
+    "ornaments"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "tray",
+    "catchall",
+    "Mirrored Deco Tray"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.446999,
+    "height": 0.062752,
+    "depth": 0.259371,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2235,
+      0.0,
+      -0.129686
+    ],
+    "max": [
+      0.2235,
+      0.062752,
+      0.129686
+    ],
+    "center": [
+      0.0,
+      0.031376,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1136,
+    "vertex_count": 904,
+    "mesh_count": 4,
+    "primitive_count": 6,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 32752,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "tray-mirrored-deco.glb",
+    "thumbnail": "tray-mirrored-deco.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Tray body.007"
+    },
+    {
+      "id": "part-2",
+      "node": "Mirrored inset"
+    },
+    {
+      "id": "part-3",
+      "node": "Left Deco handle"
+    },
+    {
+      "id": "part-4",
+      "node": "Right Deco handle"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Mirrored Deco Tray main finish",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bright metal edge",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Brushed champagne trim",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Smoked silver glass",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Handcrafted shaped surfaces, finished hardware, and original embedded material artwork",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "trays-and-catchalls",
+      "design_id": "TR-08",
+      "shape": "mirrored-deco",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor"
+      },
+      "tray": {
+        "prop_anchors_m": [
+          [
+            0,
+            0.015,
+            0
+          ]
+        ],
+        "anchors_are_reference_only": true
+      }
+    }
+  }
+}

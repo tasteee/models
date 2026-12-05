@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "0a0c143c-3244-51a6-b42b-8dd44e977211",
+  "name": "Terrazzo Kidney Dish",
+  "slug": "tray-terrazzo-kidney",
+  "description": "Asymmetric terrazzo dish with original stone chips and a continuous lobed rim.",
+  "category": "kitchenware",
+  "subcategories": [
+    "bowls"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "tray",
+    "catchall",
+    "Terrazzo Kidney Dish"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.352,
+    "height": 0.05,
+    "depth": 0.232068,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.176,
+      0.0,
+      -0.100335
+    ],
+    "max": [
+      0.176,
+      0.05,
+      0.131733
+    ],
+    "center": [
+      0.0,
+      0.025,
+      0.015699
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "cream",
+    "tan",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1676,
+    "vertex_count": 1095,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 1,
+    "file_size_bytes": 163872,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "tray-terrazzo-kidney.glb",
+    "thumbnail": "tray-terrazzo-kidney.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Tray body.002"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Embedded terrazzo aggregate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Handcrafted shaped surfaces, finished hardware, and original embedded material artwork",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "trays-and-catchalls",
+      "design_id": "TR-03",
+      "shape": "terrazzo-kidney",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor"
+      },
+      "tray": {
+        "prop_anchors_m": [
+          [
+            0,
+            0.013,
+            0
+          ]
+        ],
+        "anchors_are_reference_only": true
+      }
+    }
+  }
+}

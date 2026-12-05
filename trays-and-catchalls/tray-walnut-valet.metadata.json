@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "0349a6eb-43d3-5822-a23b-4294c0731bc4",
+  "name": "Walnut Valet Tray",
+  "slug": "tray-walnut-valet",
+  "description": "Low rectangular walnut valet with rounded corners and a routed catchall bed.",
+  "category": "decoration",
+  "subcategories": [
+    "ornaments"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "tray",
+    "catchall",
+    "Walnut Valet Tray"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.375,
+    "height": 0.033,
+    "depth": 0.249,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1875,
+      0.0,
+      -0.1245
+    ],
+    "max": [
+      0.1875,
+      0.033,
+      0.1245
+    ],
+    "center": [
+      0.0,
+      0.0165,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 716,
+    "vertex_count": 432,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 1,
+    "file_size_bytes": 60900,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "tray-walnut-valet.glb",
+    "thumbnail": "tray-walnut-valet.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Tray body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Embedded modeled timber grain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Handcrafted shaped surfaces, finished hardware, and original embedded material artwork",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "trays-and-catchalls",
+      "design_id": "TR-01",
+      "shape": "walnut-valet",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor"
+      },
+      "tray": {
+        "prop_anchors_m": [
+          [
+            0,
+            0.011,
+            0
+          ]
+        ],
+        "anchors_are_reference_only": true
+      }
+    }
+  }
+}
