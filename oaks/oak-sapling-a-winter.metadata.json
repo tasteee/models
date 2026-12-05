@@ -1,0 +1,488 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c287b23f-30c2-4304-a6fd-63c8885494f8",
+  "name": "Oak Sapling A (Bare Winter)",
+  "slug": "oak-sapling-a-winter",
+  "description": "A bare oak sapling in winter, showing its full branch structure: a slender single-stem whip with short side shoots with fine twigs and furrowed bark.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "oak",
+    "broadleaf",
+    "sapling",
+    "winter",
+    "bare"
+  ],
+  "aliases": [
+    "oak",
+    "oak tree",
+    "broadleaf tree",
+    "deciduous tree",
+    "oak sapling",
+    "young oak",
+    "oak whip",
+    "bare oak",
+    "leafless oak",
+    "winter oak"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.9742,
+    "height": 2.6181,
+    "depth": 0.989
+  },
+  "bounds": {
+    "min": [
+      -0.4549,
+      -0.124,
+      -0.4977
+    ],
+    "max": [
+      0.5193,
+      2.4941,
+      0.4913
+    ],
+    "center": [
+      0.0322,
+      1.1851,
+      -0.0032
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "dark-brown",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "default_rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "min_scale": 0.8,
+    "max_scale": 1.25,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "free_floating": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "file": "collision.glb",
+    "dimensions": [
+      0.047,
+      0.9,
+      0.047
+    ],
+    "offset": [
+      0.0,
+      0.45,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "is_trigger": false,
+    "groups": [
+      "static-environment"
+    ]
+  },
+  "geometry": {
+    "triangle_count": 820,
+    "vertex_count": 886,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 2,
+    "file_size_bytes": 1029824,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "oak-sapling-a-winter.glb",
+    "thumbnail": "oak-sapling-a-winter.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-deciduous-forest",
+      "temperate-woodland",
+      "temperate-grassland"
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.037,
+        0.024
+      ],
+      [
+        -0.031,
+        -0.002
+      ],
+      [
+        -0.029,
+        -0.009
+      ],
+      [
+        -0.005,
+        -0.02
+      ],
+      [
+        0.02,
+        -0.009
+      ],
+      [
+        0.026,
+        0.018
+      ],
+      [
+        0.022,
+        0.024
+      ],
+      [
+        0.006,
+        0.044
+      ],
+      [
+        -0.021,
+        0.044
+      ]
+    ],
+    "area_m2": 0.003
+  },
+  "clearance_volumes": [
+    {
+      "id": "crown",
+      "type": "canopy-overhang",
+      "shape": "cylinder",
+      "position": [
+        0.032,
+        1.595,
+        -0.003
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "dimensions": [
+        0.989,
+        1.798,
+        0.989
+      ]
+    }
+  ],
+  "alternate_bounds": [
+    {
+      "id": "crown-visual",
+      "bounds": {
+        "min": [
+          -0.4549,
+          0.6963,
+          -0.4977
+        ],
+        "max": [
+          0.5193,
+          2.4941,
+          0.4913
+        ],
+        "center": [
+          0.0322,
+          1.5952,
+          -0.0032
+        ]
+      }
+    },
+    {
+      "id": "trunk-collision",
+      "bounds": {
+        "min": [
+          -0.0235,
+          0.0,
+          -0.0235
+        ],
+        "max": [
+          0.0235,
+          0.9,
+          0.0235
+        ],
+        "center": [
+          0.0,
+          0.45,
+          0.0
+        ]
+      }
+    }
+  ],
+  "snap_points": [],
+  "surface_zones": [],
+  "parts": [
+    {
+      "id": "branches",
+      "node": "Branches",
+      "parent_part": null,
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "joints": [],
+  "animations": [],
+  "states": [],
+  "material_slots": [
+    {
+      "id": "bark",
+      "material": "OakBark",
+      "label": "Bark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "oak",
+    "collection_ids": [
+      "greenery-broadleaf-trees"
+    ],
+    "variant_group_id": "oak-tree-sapling-a",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "fcb0f322-106d-41ad-ab8a-c364fd64852d",
+      "9f649232-e767-4864-820e-7ba113e81347"
+    ]
+  },
+  "variant_attributes": {
+    "species": "oak",
+    "growth_stage": "sapling",
+    "shape": "a",
+    "season": "winter"
+  },
+  "variants": [
+    {
+      "id": "summer",
+      "asset_id": "fcb0f322-106d-41ad-ab8a-c364fd64852d",
+      "attributes": {
+        "season": "summer"
+      }
+    },
+    {
+      "id": "autumn",
+      "asset_id": "9f649232-e767-4864-820e-7ba113e81347",
+      "attributes": {
+        "season": "autumn"
+      }
+    },
+    {
+      "id": "winter",
+      "asset_id": "c287b23f-30c2-4304-a6fd-63c8885494f8",
+      "attributes": {
+        "season": "winter"
+      }
+    }
+  ],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null,
+    "exclusion_volumes": [
+      {
+        "id": "trunk",
+        "shape": "cylinder",
+        "position": [
+          0.0,
+          0.45,
+          0.0
+        ],
+        "dimensions": [
+          0.047,
+          0.9,
+          0.047
+        ]
+      }
+    ]
+  },
+  "procedural": {
+    "typical_locations": [
+      "deciduous forest",
+      "woodland edge",
+      "park",
+      "meadow",
+      "countryside",
+      "large garden"
+    ],
+    "companion_categories": [
+      "vegetation",
+      "natural-objects"
+    ],
+    "minimum_spacing_m": 0.55,
+    "preferred_spacing_m": 0.84,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null,
+    "randomization": {
+      "rotation_axes": [
+        "y"
+      ],
+      "rotation_range_deg": [
+        0,
+        360
+      ],
+      "uniform_scale_range": [
+        0.8,
+        1.25
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "oak-sapling-a-winter-lod1.glb",
+      "triangle_count": 267,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "oak-sapling-a-winter-lod2.glb",
+      "triangle_count": 219,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender 5.0.1 (bpy) build script tools/oak/build_oak.py; textures painted procedurally by tools/oak/make_textures.py.",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "asset-production-standard.md",
+      "art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T11:50:33Z",
+    "updated_at": "2026-12-05T12:01:15Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial build."
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "a50c8833f0df1e85510e76cf28f9bc0718775080fd55d5c4dac004064db9b45e",
+    "collision.glb": "59ecab234e9d1aa1761ce67681c92dd20a9d7c98b3776a6e28ed7168c70d2154",
+    "thumbnail.webp": "a8e283f1b15f68ec6922da86abff9acc8667cbbc0b510720130dcb9c0a4c580f",
+    "source/model.blend": "46bd8af53e5e43a9a490d50b190fac91fd2db4ae5a27bb9651b88328c89754b2",
+    "lod/lod-1.glb": "6686037906137835cd2a9a46f4d157a37c79e7091d4e0e1f5df79cf97dcc0874",
+    "lod/lod-2.glb": "4a001e5ca97b6ea376f50f694cf6a3177d4be5ce42d800c7dfa0a7985fc9cf0e"
+  },
+  "extensions": {
+    "vegetation": {
+      "species": "oak (genus Quercus)",
+      "growth_stage": "sapling",
+      "shape_variant": "a",
+      "season": "winter",
+      "foliage_technique": "none (bare branches with fine twigs)",
+      "trunk_diameter_at_1_3m_m": 0.043,
+      "first_limb_height_m": 0.696,
+      "canopy_bounds": {
+        "min": [
+          -0.4549,
+          0.6963,
+          -0.4977
+        ],
+        "max": [
+          0.5193,
+          2.4941,
+          0.4913
+        ],
+        "center": [
+          0.0322,
+          1.5952,
+          -0.0032
+        ]
+      },
+      "wind_animation": "not supplied"
+    }
+  }
+}

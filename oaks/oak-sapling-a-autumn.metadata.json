@@ -1,0 +1,501 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "9f649232-e767-4864-820e-7ba113e81347",
+  "name": "Oak Sapling A (Autumn)",
+  "slug": "oak-sapling-a-autumn",
+  "description": "A oak sapling in autumn, with a slender single-stem whip with short side shoots and thinning russet, bronze and golden foliage over furrowed bark.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "oak",
+    "broadleaf",
+    "sapling",
+    "autumn",
+    "autumn-foliage"
+  ],
+  "aliases": [
+    "oak",
+    "oak tree",
+    "broadleaf tree",
+    "deciduous tree",
+    "oak sapling",
+    "young oak",
+    "oak whip",
+    "autumn oak",
+    "fall oak"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.0011,
+    "height": 3.0411,
+    "depth": 1.8334
+  },
+  "bounds": {
+    "min": [
+      -1.0641,
+      -0.124,
+      -0.946
+    ],
+    "max": [
+      0.937,
+      2.9171,
+      0.8874
+    ],
+    "center": [
+      -0.0635,
+      1.3966,
+      -0.0293
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "orange",
+    "brown",
+    "red",
+    "gold",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "default_rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "min_scale": 0.8,
+    "max_scale": 1.25,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "free_floating": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "file": "collision.glb",
+    "dimensions": [
+      0.047,
+      0.9,
+      0.047
+    ],
+    "offset": [
+      0.0,
+      0.45,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "is_trigger": false,
+    "groups": [
+      "static-environment"
+    ]
+  },
+  "geometry": {
+    "triangle_count": 856,
+    "vertex_count": 1100,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 3,
+    "file_size_bytes": 1601272,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "oak-sapling-a-autumn.glb",
+    "thumbnail": "oak-sapling-a-autumn.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-deciduous-forest",
+      "temperate-woodland",
+      "temperate-grassland"
+    ],
+    "seasons": [
+      "autumn"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.037,
+        0.024
+      ],
+      [
+        -0.031,
+        -0.002
+      ],
+      [
+        -0.029,
+        -0.009
+      ],
+      [
+        -0.005,
+        -0.02
+      ],
+      [
+        0.02,
+        -0.009
+      ],
+      [
+        0.026,
+        0.018
+      ],
+      [
+        0.022,
+        0.024
+      ],
+      [
+        0.006,
+        0.044
+      ],
+      [
+        -0.021,
+        0.044
+      ]
+    ],
+    "area_m2": 0.003
+  },
+  "clearance_volumes": [
+    {
+      "id": "crown",
+      "type": "canopy-overhang",
+      "shape": "cylinder",
+      "position": [
+        -0.064,
+        1.695,
+        -0.029
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "dimensions": [
+        2.001,
+        2.444,
+        2.001
+      ]
+    }
+  ],
+  "alternate_bounds": [
+    {
+      "id": "crown-visual",
+      "bounds": {
+        "min": [
+          -1.0641,
+          0.4735,
+          -0.946
+        ],
+        "max": [
+          0.937,
+          2.9171,
+          0.8874
+        ],
+        "center": [
+          -0.0635,
+          1.6953,
+          -0.0293
+        ]
+      }
+    },
+    {
+      "id": "trunk-collision",
+      "bounds": {
+        "min": [
+          -0.0235,
+          0.0,
+          -0.0235
+        ],
+        "max": [
+          0.0235,
+          0.9,
+          0.0235
+        ],
+        "center": [
+          0.0,
+          0.45,
+          0.0
+        ]
+      }
+    }
+  ],
+  "snap_points": [],
+  "surface_zones": [],
+  "parts": [
+    {
+      "id": "branches",
+      "node": "Branches",
+      "parent_part": null,
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "foliage",
+      "node": "Foliage",
+      "parent_part": "branches",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "joints": [],
+  "animations": [],
+  "states": [],
+  "material_slots": [
+    {
+      "id": "bark",
+      "material": "OakBark",
+      "label": "Bark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage",
+      "material": "OakLeavesAutumn",
+      "label": "Foliage",
+      "properties": [
+        "base-color"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "oak",
+    "collection_ids": [
+      "greenery-broadleaf-trees"
+    ],
+    "variant_group_id": "oak-tree-sapling-a",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "fcb0f322-106d-41ad-ab8a-c364fd64852d"
+    ]
+  },
+  "variant_attributes": {
+    "species": "oak",
+    "growth_stage": "sapling",
+    "shape": "a",
+    "season": "autumn"
+  },
+  "variants": [
+    {
+      "id": "summer",
+      "asset_id": "fcb0f322-106d-41ad-ab8a-c364fd64852d",
+      "attributes": {
+        "season": "summer"
+      }
+    },
+    {
+      "id": "autumn",
+      "asset_id": "9f649232-e767-4864-820e-7ba113e81347",
+      "attributes": {
+        "season": "autumn"
+      }
+    }
+  ],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null,
+    "exclusion_volumes": [
+      {
+        "id": "trunk",
+        "shape": "cylinder",
+        "position": [
+          0.0,
+          0.45,
+          0.0
+        ],
+        "dimensions": [
+          0.047,
+          0.9,
+          0.047
+        ]
+      }
+    ]
+  },
+  "procedural": {
+    "typical_locations": [
+      "deciduous forest",
+      "woodland edge",
+      "park",
+      "meadow",
+      "countryside",
+      "large garden"
+    ],
+    "companion_categories": [
+      "vegetation",
+      "natural-objects"
+    ],
+    "minimum_spacing_m": 0.55,
+    "preferred_spacing_m": 1.7,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null,
+    "randomization": {
+      "rotation_axes": [
+        "y"
+      ],
+      "rotation_range_deg": [
+        0,
+        360
+      ],
+      "uniform_scale_range": [
+        0.8,
+        1.25
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "oak-sapling-a-autumn-lod1.glb",
+      "triangle_count": 503,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "oak-sapling-a-autumn-lod2.glb",
+      "triangle_count": 315,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender 5.0.1 (bpy) build script tools/oak/build_oak.py; textures painted procedurally by tools/oak/make_textures.py.",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "asset-production-standard.md",
+      "art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T11:50:12Z",
+    "updated_at": "2026-12-05T11:50:12Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial build."
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "ee752ae799196d2447a75eeedf17a6a88febe7dc9dcde27c4d8963cb5b01b8cd",
+    "collision.glb": "59ecab234e9d1aa1761ce67681c92dd20a9d7c98b3776a6e28ed7168c70d2154",
+    "thumbnail.webp": "14a1c80ef766bd521f45547f23806897f010ec48aad17a59c9946443b51bd455",
+    "source/model.blend": "039816a24a9af31341ad0272152f19bab8bb075782b083472297ed421cf15e01",
+    "lod/lod-1.glb": "9cb841600e125663e4512cf842ad2ca42b87372e1d63f745a11a4507f3854505",
+    "lod/lod-2.glb": "17ac8993805728c951e707035028f0a2c278d4260ccc33804c0576bc77e53b46"
+  },
+  "extensions": {
+    "vegetation": {
+      "species": "oak (genus Quercus)",
+      "growth_stage": "sapling",
+      "shape_variant": "a",
+      "season": "autumn",
+      "foliage_technique": "alpha-mask leaf-spray cards (individually painted lobed oak leaves), bent along the spine, normals blended outward from clump and crown",
+      "trunk_diameter_at_1_3m_m": 0.043,
+      "first_limb_height_m": 0.696,
+      "canopy_bounds": {
+        "min": [
+          -1.0641,
+          0.4735,
+          -0.946
+        ],
+        "max": [
+          0.937,
+          2.9171,
+          0.8874
+        ],
+        "center": [
+          -0.0635,
+          1.6953,
+          -0.0293
+        ]
+      },
+      "wind_animation": "not supplied"
+    }
+  }
+}

@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c653dbf2-6dd0-48c4-a53f-407ca80f322d",
+  "name": "Young Oak Tree A (Summer)",
+  "slug": "oak-young-a-green",
+  "description": "A young oak tree in full summer leaf, with a upright, narrow oval crown on a straight central leader, lobed oak leaves and furrowed gray-brown bark.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "oak",
+    "broadleaf",
+    "young",
+    "summer",
+    "dense-foliage",
+    "oval-crown"
+  ],
+  "aliases": [
+    "oak",
+    "oak tree",
+    "broadleaf tree",
+    "deciduous tree",
+    "young oak"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 5.424,
+    "height": 8.3828,
+    "depth": 5.3881
+  },
+  "bounds": {
+    "min": [
+      -2.8346,
+      -0.133,
+      -2.6315
+    ],
+    "max": [
+      2.5894,
+      8.2497,
+      2.7566
+    ],
+    "center": [
+      -0.1226,
+      4.0583,
+      0.0625
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "dark-green",
+    "green",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "default_rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "min_scale": 0.8,
+    "max_scale": 1.25,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "free_floating": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "file": "collision.glb",
+    "dimensions": [
+      0.245,
+      2.0,
+      0.245
+    ],
+    "offset": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "is_trigger": false,
+    "groups": [
+      "static-environment"
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3942,
+    "vertex_count": 5103,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 3,
+    "file_size_bytes": 1756456,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "oak-young-a-green.glb",
+    "thumbnail": "oak-young-a-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-deciduous-forest",
+      "temperate-woodland",
+      "temperate-grassland"
+    ],
+    "seasons": [
+      "summer"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.149,
+        0.056
+      ],
+      [
+        -0.123,
+        -0.029
+      ],
+      [
+        -0.088,
+        -0.106
+      ],
+      [
+        -0.004,
+        -0.116
+      ],
+      [
+        0.086,
+        -0.113
+      ],
+      [
+        0.117,
+        -0.029
+      ],
+      [
+        0.136,
+        0.055
+      ],
+      [
+        0.07,
+        0.111
+      ],
+      [
+        -0.004,
+        0.16
+      ],
+      [
+        -0.079,
+        0.113
+      ]
+    ],
+    "area_m2": 0.055
+  },
+  "clearance_volumes": [
+    {
+      "id": "crown",
+      "type": "canopy-overhang",
+      "shape": "cylinder",
+      "position": [
+        -0.123,
+        5.234,
+        0.063
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "dimensions": [
+        5.424,
+        6.032,
+        5.424
+      ]
+    }
+  ],
+  "alternate_bounds": [
+    {
+      "id": "crown-visual",
+      "bounds": {
+        "min": [
+          -2.8346,
+          2.2178,
+          -2.6315
+        ],
+        "max": [
+          2.5894,
+          8.2497,
+          2.7566
+        ],
+        "center": [
+          -0.1226,
+          5.2338,
+          0.0625
+        ]
+      }
+    },
+    {
+      "id": "trunk-collision",
+      "bounds": {
+        "min": [
+          -0.1224,
+          0.0,
+          -0.1224
+        ],
+        "max": [
+          0.1224,
+          2.0,
+          0.1224
+        ],
+        "center": [
+          0.0,
+          1.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "snap_points": [],
+  "surface_zones": [],
+  "parts": [
+    {
+      "id": "branches",
+      "node": "Branches",
+      "parent_part": null,
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "foliage",
+      "node": "Foliage",
+      "parent_part": "branches",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "joints": [],
+  "animations": [],
+  "states": [],
+  "material_slots": [
+    {
+      "id": "bark",
+      "material": "OakBark",
+      "label": "Bark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage",
+      "material": "OakLeavesSummer",
+      "label": "Foliage",
+      "properties": [
+        "base-color"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "oak",
+    "collection_ids": [
+      "greenery-broadleaf-trees"
+    ],
+    "variant_group_id": "oak-tree-young-a",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "93b5ce2c-49ac-40be-9c24-999826fd2e63",
+      "8bbf3f67-171c-4afd-8c01-9f7a03e3f0ab"
+    ]
+  },
+  "variant_attributes": {
+    "species": "oak",
+    "growth_stage": "young",
+    "shape": "a",
+    "season": "summer"
+  },
+  "variants": [
+    {
+      "id": "summer",
+      "asset_id": "c653dbf2-6dd0-48c4-a53f-407ca80f322d",
+      "attributes": {
+        "season": "summer"
+      }
+    },
+    {
+      "id": "autumn",
+      "asset_id": "93b5ce2c-49ac-40be-9c24-999826fd2e63",
+      "attributes": {
+        "season": "autumn"
+      }
+    },
+    {
+      "id": "winter",
+      "asset_id": "8bbf3f67-171c-4afd-8c01-9f7a03e3f0ab",
+      "attributes": {
+        "season": "winter"
+      }
+    }
+  ],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null,
+    "exclusion_volumes": [
+      {
+        "id": "trunk",
+        "shape": "cylinder",
+        "position": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "dimensions": [
+          0.245,
+          2.0,
+          0.245
+        ]
+      }
+    ]
+  },
+  "procedural": {
+    "typical_locations": [
+      "deciduous forest",
+      "woodland edge",
+      "park",
+      "meadow",
+      "countryside",
+      "large garden"
+    ],
+    "companion_categories": [
+      "vegetation",
+      "natural-objects"
+    ],
+    "minimum_spacing_m": 0.74,
+    "preferred_spacing_m": 4.61,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null,
+    "randomization": {
+      "rotation_axes": [
+        "y"
+      ],
+      "rotation_range_deg": [
+        0,
+        360
+      ],
+      "uniform_scale_range": [
+        0.8,
+        1.25
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "oak-young-a-green-lod1.glb",
+      "triangle_count": 1702,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "oak-young-a-green-lod2.glb",
+      "triangle_count": 923,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender 5.0.1 (bpy) build script tools/oak/build_oak.py; textures painted procedurally by tools/oak/make_textures.py.",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "asset-production-standard.md",
+      "art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T11:32:05Z",
+    "updated_at": "2026-12-05T11:50:53Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial build."
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "f342ca78cd3fbbe26f2f9dba1221e359d8262523235100ea97992cf79356cbdf",
+    "collision.glb": "13ac6d4ea3349acbde8ac38f9aa220eb0a1ebac7fa2afc94cc51e52542580bbc",
+    "thumbnail.webp": "2fc120b7ade1cc4f166cc298c0f86c333fd0352dd259a99e87d0f62f66231fde",
+    "source/model.blend": "d8716542fe2350e8b8e7320085a144e360305d08d1cdc6ef20854417a4c7fc35",
+    "lod/lod-1.glb": "12459d19c22da00f17cd0c930de744ef7f41e9cad40436800ce517b40d4377f7",
+    "lod/lod-2.glb": "bbfa5bee8ac670988657b277cc84df0b0ef1ba54a892c6cf8b138dbdd6f12417"
+  },
+  "extensions": {
+    "vegetation": {
+      "species": "oak (genus Quercus)",
+      "growth_stage": "young",
+      "shape_variant": "a",
+      "season": "summer",
+      "foliage_technique": "alpha-mask leaf-spray cards (individually painted lobed oak leaves), bent along the spine, normals blended outward from clump and crown",
+      "trunk_diameter_at_1_3m_m": 0.223,
+      "first_limb_height_m": 1.915,
+      "canopy_bounds": {
+        "min": [
+          -2.8346,
+          2.2178,
+          -2.6315
+        ],
+        "max": [
+          2.5894,
+          8.2497,
+          2.7566
+        ],
+        "center": [
+          -0.1226,
+          5.2338,
+          0.0625
+        ]
+      },
+      "wind_animation": "not supplied"
+    }
+  }
+}

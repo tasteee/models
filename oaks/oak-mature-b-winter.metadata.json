@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "97e27d11-4c01-4cd6-aa92-dbfa6fed2e43",
+  "name": "Mature Oak Tree B (Bare Winter)",
+  "slug": "oak-mature-b-winter",
+  "description": "A bare mature oak tree in winter, showing its full branch structure: a taller, rounded oval crown with a clear central leader with fine twigs and furrowed bark.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "oak",
+    "broadleaf",
+    "mature",
+    "shade-tree",
+    "winter",
+    "bare",
+    "oval-crown"
+  ],
+  "aliases": [
+    "oak",
+    "oak tree",
+    "broadleaf tree",
+    "deciduous tree",
+    "shade tree",
+    "old oak",
+    "bare oak",
+    "leafless oak",
+    "winter oak"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 8.7868,
+    "height": 14.6191,
+    "depth": 9.3739
+  },
+  "bounds": {
+    "min": [
+      -4.5929,
+      -0.1419,
+      -4.441
+    ],
+    "max": [
+      4.194,
+      14.4772,
+      4.9329
+    ],
+    "center": [
+      -0.1995,
+      7.1677,
+      0.246
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "dark-brown",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "default_rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "min_scale": 0.8,
+    "max_scale": 1.25,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "free_floating": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "file": "collision.glb",
+    "dimensions": [
+      0.875,
+      3.051,
+      0.875
+    ],
+    "offset": [
+      0.0,
+      1.526,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "is_trigger": false,
+    "groups": [
+      "static-environment"
+    ]
+  },
+  "geometry": {
+    "triangle_count": 5404,
+    "vertex_count": 5658,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 2,
+    "file_size_bytes": 1286388,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "oak-mature-b-winter.glb",
+    "thumbnail": "oak-mature-b-winter.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-deciduous-forest",
+      "temperate-woodland",
+      "temperate-grassland"
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.625,
+        -0.142
+      ],
+      [
+        0.005,
+        -0.648
+      ],
+      [
+        0.486,
+        -0.382
+      ],
+      [
+        0.64,
+        -0.144
+      ],
+      [
+        0.519,
+        0.411
+      ],
+      [
+        -0.264,
+        0.561
+      ],
+      [
+        -0.408,
+        0.332
+      ],
+      [
+        -0.516,
+        0.121
+      ]
+    ],
+    "area_m2": 1.021
+  },
+  "clearance_volumes": [
+    {
+      "id": "crown",
+      "type": "canopy-overhang",
+      "shape": "cylinder",
+      "position": [
+        -0.199,
+        8.778,
+        0.246
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "dimensions": [
+        9.374,
+        11.399,
+        9.374
+      ]
+    }
+  ],
+  "alternate_bounds": [
+    {
+      "id": "crown-visual",
+      "bounds": {
+        "min": [
+          -4.5929,
+          3.0783,
+          -4.441
+        ],
+        "max": [
+          4.194,
+          14.4772,
+          4.9329
+        ],
+        "center": [
+          -0.1995,
+          8.7778,
+          0.246
+        ]
+      }
+    },
+    {
+      "id": "trunk-collision",
+      "bounds": {
+        "min": [
+          -0.4377,
+          0.0,
+          -0.4377
+        ],
+        "max": [
+          0.4377,
+          3.051,
+          0.4377
+        ],
+        "center": [
+          0.0,
+          1.5255,
+          0.0
+        ]
+      }
+    }
+  ],
+  "snap_points": [],
+  "surface_zones": [],
+  "parts": [
+    {
+      "id": "branches",
+      "node": "Branches",
+      "parent_part": null,
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "joints": [],
+  "animations": [],
+  "states": [],
+  "material_slots": [
+    {
+      "id": "bark",
+      "material": "OakBark",
+      "label": "Bark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "oak",
+    "collection_ids": [
+      "greenery-broadleaf-trees"
+    ],
+    "variant_group_id": "oak-tree-mature-b",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "d51897e8-e8c4-4cc5-95c7-79d919b0b042",
+      "f5cc1a3c-c72b-4354-a600-fe218010513f"
+    ]
+  },
+  "variant_attributes": {
+    "species": "oak",
+    "growth_stage": "mature",
+    "shape": "b",
+    "season": "winter"
+  },
+  "variants": [
+    {
+      "id": "summer",
+      "asset_id": "d51897e8-e8c4-4cc5-95c7-79d919b0b042",
+      "attributes": {
+        "season": "summer"
+      }
+    },
+    {
+      "id": "autumn",
+      "asset_id": "f5cc1a3c-c72b-4354-a600-fe218010513f",
+      "attributes": {
+        "season": "autumn"
+      }
+    },
+    {
+      "id": "winter",
+      "asset_id": "97e27d11-4c01-4cd6-aa92-dbfa6fed2e43",
+      "attributes": {
+        "season": "winter"
+      }
+    }
+  ],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null,
+    "exclusion_volumes": [
+      {
+        "id": "trunk",
+        "shape": "cylinder",
+        "position": [
+          0.0,
+          1.526,
+          0.0
+        ],
+        "dimensions": [
+          0.875,
+          3.051,
+          0.875
+        ]
+      }
+    ]
+  },
+  "procedural": {
+    "typical_locations": [
+      "deciduous forest",
+      "woodland edge",
+      "park",
+      "meadow",
+      "countryside",
+      "large garden"
+    ],
+    "companion_categories": [
+      "vegetation",
+      "natural-objects"
+    ],
+    "minimum_spacing_m": 1.38,
+    "preferred_spacing_m": 7.97,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null,
+    "randomization": {
+      "rotation_axes": [
+        "y"
+      ],
+      "rotation_range_deg": [
+        0,
+        360
+      ],
+      "uniform_scale_range": [
+        0.8,
+        1.25
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "oak-mature-b-winter-lod1.glb",
+      "triangle_count": 2126,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "oak-mature-b-winter-lod2.glb",
+      "triangle_count": 507,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender 5.0.1 (bpy) build script tools/oak/build_oak.py; textures painted procedurally by tools/oak/make_textures.py.",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "asset-production-standard.md",
+      "art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T11:50:47Z",
+    "updated_at": "2026-12-05T12:01:29Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial build."
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "ec621efbf096a3ed390c759f06daf108381c2693960e8026cf14380353e83ac0",
+    "collision.glb": "441250a05f5961121a80b08d56a3c3aafc33b3535d9e0d0ad2e4dcc047b05010",
+    "thumbnail.webp": "2605dd5b0af6a2155357f023d0a6781eded5247cff3c9a82ac3a0accd8b6f574",
+    "source/model.blend": "2b94777e503a83a6c1f7229e8c009f555e3888950d590025daf612d356143a03",
+    "lod/lod-1.glb": "54458f044f9b17411907c2c33b0b212ef350f654470da76f1a58cb8340cb7940",
+    "lod/lod-2.glb": "8fc48db42cbb47b32073f9ca36d54b5cbc50fc43e0b7f72b5eb7781fa9322ce3"
+  },
+  "extensions": {
+    "vegetation": {
+      "species": "oak (genus Quercus)",
+      "growth_stage": "mature",
+      "shape_variant": "b",
+      "season": "winter",
+      "foliage_technique": "none (bare branches with fine twigs)",
+      "trunk_diameter_at_1_3m_m": 0.796,
+      "first_limb_height_m": 3.051,
+      "canopy_bounds": {
+        "min": [
+          -4.5929,
+          3.0783,
+          -4.441
+        ],
+        "max": [
+          4.194,
+          14.4772,
+          4.9329
+        ],
+        "center": [
+          -0.1995,
+          8.7778,
+          0.246
+        ]
+      },
+      "wind_animation": "not supplied"
+    }
+  }
+}

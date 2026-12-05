@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f5cc1a3c-c72b-4354-a600-fe218010513f",
+  "name": "Mature Oak Tree B (Autumn)",
+  "slug": "oak-mature-b-autumn",
+  "description": "A mature oak tree in autumn, with a taller, rounded oval crown with a clear central leader and thinning russet, bronze and golden foliage over furrowed bark.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "oak",
+    "broadleaf",
+    "mature",
+    "shade-tree",
+    "autumn",
+    "autumn-foliage",
+    "oval-crown"
+  ],
+  "aliases": [
+    "oak",
+    "oak tree",
+    "broadleaf tree",
+    "deciduous tree",
+    "shade tree",
+    "old oak",
+    "autumn oak",
+    "fall oak"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 12.002,
+    "height": 15.669,
+    "depth": 12.094
+  },
+  "bounds": {
+    "min": [
+      -6.2519,
+      -0.1419,
+      -6.0253
+    ],
+    "max": [
+      5.75,
+      15.5271,
+      6.0687
+    ],
+    "center": [
+      -0.2509,
+      7.6926,
+      0.0217
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "orange",
+    "brown",
+    "red",
+    "gold",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "default_rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "min_scale": 0.8,
+    "max_scale": 1.25,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "free_floating": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "file": "collision.glb",
+    "dimensions": [
+      0.875,
+      3.051,
+      0.875
+    ],
+    "offset": [
+      0.0,
+      1.526,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "is_trigger": false,
+    "groups": [
+      "static-environment"
+    ]
+  },
+  "geometry": {
+    "triangle_count": 5498,
+    "vertex_count": 6744,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 3,
+    "file_size_bytes": 1900048,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "oak-mature-b-autumn.glb",
+    "thumbnail": "oak-mature-b-autumn.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-deciduous-forest",
+      "temperate-woodland",
+      "temperate-grassland"
+    ],
+    "seasons": [
+      "autumn"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.625,
+        -0.142
+      ],
+      [
+        0.005,
+        -0.648
+      ],
+      [
+        0.486,
+        -0.382
+      ],
+      [
+        0.64,
+        -0.144
+      ],
+      [
+        0.519,
+        0.411
+      ],
+      [
+        -0.264,
+        0.561
+      ],
+      [
+        -0.408,
+        0.332
+      ],
+      [
+        -0.516,
+        0.121
+      ]
+    ],
+    "area_m2": 1.021
+  },
+  "clearance_volumes": [
+    {
+      "id": "crown",
+      "type": "canopy-overhang",
+      "shape": "cylinder",
+      "position": [
+        -0.251,
+        9.423,
+        0.022
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "dimensions": [
+        12.094,
+        12.209,
+        12.094
+      ]
+    }
+  ],
+  "alternate_bounds": [
+    {
+      "id": "crown-visual",
+      "bounds": {
+        "min": [
+          -6.2519,
+          3.3181,
+          -6.0253
+        ],
+        "max": [
+          5.75,
+          15.5271,
+          6.0687
+        ],
+        "center": [
+          -0.2509,
+          9.4226,
+          0.0217
+        ]
+      }
+    },
+    {
+      "id": "trunk-collision",
+      "bounds": {
+        "min": [
+          -0.4377,
+          0.0,
+          -0.4377
+        ],
+        "max": [
+          0.4377,
+          3.051,
+          0.4377
+        ],
+        "center": [
+          0.0,
+          1.5255,
+          0.0
+        ]
+      }
+    }
+  ],
+  "snap_points": [],
+  "surface_zones": [],
+  "parts": [
+    {
+      "id": "branches",
+      "node": "Branches",
+      "parent_part": null,
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "foliage",
+      "node": "Foliage",
+      "parent_part": "branches",
+      "pivot": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "joints": [],
+  "animations": [],
+  "states": [],
+  "material_slots": [
+    {
+      "id": "bark",
+      "material": "OakBark",
+      "label": "Bark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage",
+      "material": "OakLeavesAutumn",
+      "label": "Foliage",
+      "properties": [
+        "base-color"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "oak",
+    "collection_ids": [
+      "greenery-broadleaf-trees"
+    ],
+    "variant_group_id": "oak-tree-mature-b",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "d51897e8-e8c4-4cc5-95c7-79d919b0b042"
+    ]
+  },
+  "variant_attributes": {
+    "species": "oak",
+    "growth_stage": "mature",
+    "shape": "b",
+    "season": "autumn"
+  },
+  "variants": [
+    {
+      "id": "summer",
+      "asset_id": "d51897e8-e8c4-4cc5-95c7-79d919b0b042",
+      "attributes": {
+        "season": "summer"
+      }
+    },
+    {
+      "id": "autumn",
+      "asset_id": "f5cc1a3c-c72b-4354-a600-fe218010513f",
+      "attributes": {
+        "season": "autumn"
+      }
+    }
+  ],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null,
+    "exclusion_volumes": [
+      {
+        "id": "trunk",
+        "shape": "cylinder",
+        "position": [
+          0.0,
+          1.526,
+          0.0
+        ],
+        "dimensions": [
+          0.875,
+          3.051,
+          0.875
+        ]
+      }
+    ]
+  },
+  "procedural": {
+    "typical_locations": [
+      "deciduous forest",
+      "woodland edge",
+      "park",
+      "meadow",
+      "countryside",
+      "large garden"
+    ],
+    "companion_categories": [
+      "vegetation",
+      "natural-objects"
+    ],
+    "minimum_spacing_m": 1.38,
+    "preferred_spacing_m": 10.28,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null,
+    "randomization": {
+      "rotation_axes": [
+        "y"
+      ],
+      "rotation_range_deg": [
+        0,
+        360
+      ],
+      "uniform_scale_range": [
+        0.8,
+        1.25
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "oak-mature-b-autumn-lod1.glb",
+      "triangle_count": 2502,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "oak-mature-b-autumn-lod2.glb",
+      "triangle_count": 1251,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender 5.0.1 (bpy) build script tools/oak/build_oak.py; textures painted procedurally by tools/oak/make_textures.py.",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "asset-production-standard.md",
+      "art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T11:50:26Z",
+    "updated_at": "2026-12-05T11:50:26Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial build."
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "ebd20657af12e4aa56986a3163ef9cc3c3efac725edfd53320fddfe5e732fe57",
+    "collision.glb": "441250a05f5961121a80b08d56a3c3aafc33b3535d9e0d0ad2e4dcc047b05010",
+    "thumbnail.webp": "715eb904a8483ed43dc5748d6b0e091b0223fbda6e33cbac4206b18008f247a8",
+    "source/model.blend": "210df18fbb417d8e2bff861db30e1edeb30751ce4fd481d7c12ba559ba5f3924",
+    "lod/lod-1.glb": "268db0cd0855051ce78587711fd3739c6c2e512c70b4bd217e8a35ab9d653b6a",
+    "lod/lod-2.glb": "46c48d2f0e341bfb8d4f20cd1ae12513b68f692addc1f3997deb93f456d1fbfe"
+  },
+  "extensions": {
+    "vegetation": {
+      "species": "oak (genus Quercus)",
+      "growth_stage": "mature",
+      "shape_variant": "b",
+      "season": "autumn",
+      "foliage_technique": "alpha-mask leaf-spray cards (individually painted lobed oak leaves), bent along the spine, normals blended outward from clump and crown",
+      "trunk_diameter_at_1_3m_m": 0.796,
+      "first_limb_height_m": 3.051,
+      "canopy_bounds": {
+        "min": [
+          -6.2519,
+          3.3181,
+          -6.0253
+        ],
+        "max": [
+          5.75,
+          15.5271,
+          6.0687
+        ],
+        "center": [
+          -0.2509,
+          9.4226,
+          0.0217
+        ]
+      },
+      "wind_animation": "not supplied"
+    }
+  }
+}
