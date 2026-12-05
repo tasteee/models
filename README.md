@@ -14,3 +14,8 @@ Svelte 5, Vite, the same Zest release as Roomie, and an on-demand GLB viewer. Th
 The scope is the Models view. Room importing, VOX deduplication and the Roomie sandbox are not included.
 
 To refresh the combined catalog after a collection changes, run `node scripts/build-catalog.mjs` and commit the generated root `catalog.json`. To add a new collection, append its folder name to `collections.json` before rebuilding. Per-collection catalogs remain available in their own folders.
+
+## Asset production references
+
+- [Complete Asset Agent Kit](docs/complete-asset-agent-kit.md): standards, schema, taxonomy, examples and validation scripts.
+- [Greenery Library checklist](docs/greenery-library.md): every planned collection and variant, with completed work checked off. Update it in the same commit that adds a verified collection to the viewer catalog.
