@@ -264,11 +264,11 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Spiral: small, medium, large
 
 ### Hydrangea
-- [ ] Full collection published
-- [ ] Small A, Small B
-- [ ] Medium A, Medium B
-- [ ] Large A, Large B
-- [ ] In-bloom version of every shape
+- [x] Full collection published
+- [x] Small A, Small B
+- [x] Medium A, Medium B
+- [x] Large A, Large B
+- [x] In-bloom version of every shape
 
 ### Rose Bush
 - [ ] Full collection published
