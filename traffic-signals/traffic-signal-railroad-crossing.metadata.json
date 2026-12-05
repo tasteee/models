@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "c86449fe-c968-588b-86a1-e2c6616b8bf4",
+  "name": "Railroad Crossing Signal",
+  "slug": "traffic-signal-railroad-crossing",
+  "description": "A post with a crossbuck, twin flashing red lights, and a bell. Real-world size about 0.96 m wide, 3.87 m tall.",
+  "category": "infrastructure",
+  "subcategories": [
+    "traffic-signals"
+  ],
+  "tags": [
+    "traffic-signal",
+    "railroad",
+    "crossing",
+    "flashing",
+    "outdoor"
+  ],
+  "aliases": [
+    "railroad crossing signal"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.9584,
+    "height": 3.8725,
+    "depth": 0.352
+  },
+  "bounds": {
+    "min": [
+      -0.4792,
+      0.0,
+      -0.176
+    ],
+    "max": [
+      0.4792,
+      3.8725,
+      0.176
+    ],
+    "center": [
+      0.0,
+      1.9362,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center"
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "silver",
+    "black",
+    "white",
+    "red"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.9584,
+      3.8725,
+      0.352
+    ],
+    "offset": [
+      0.0,
+      1.9363,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 268,
+    "vertex_count": 352,
+    "mesh_count": 9,
+    "primitive_count": 9,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 20264,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "traffic-signal-railroad-crossing.glb",
+    "thumbnail": "traffic-signal-railroad-crossing.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.4792,
+        -0.176
+      ],
+      [
+        0.4792,
+        -0.176
+      ],
+      [
+        0.4792,
+        0.176
+      ],
+      [
+        -0.4792,
+        0.176
+      ]
+    ],
+    "area_m2": 0.3374
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "pole",
+      "node": "Pole",
+      "parent_part": null
+    },
+    {
+      "id": "crossbuck-board0",
+      "node": "Crossbuck_board0",
+      "parent_part": null
+    },
+    {
+      "id": "crossbuck-board1",
+      "node": "Crossbuck_board1",
+      "parent_part": null
+    },
+    {
+      "id": "lightbar",
+      "node": "LightBar",
+      "parent_part": null
+    },
+    {
+      "id": "raillight0",
+      "node": "RailLight0",
+      "parent_part": null
+    },
+    {
+      "id": "raillight1",
+      "node": "RailLight1",
+      "parent_part": null
+    },
+    {
+      "id": "bell",
+      "node": "Bell",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "pole",
+      "material": "GalvanizedSteel",
+      "label": "Pole",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "housing",
+      "material": "SignalBlack",
+      "label": "Light bar and bell",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "crossbuck",
+      "material": "SignWhite",
+      "label": "Crossbuck",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lens-red",
+      "material": "LensRed",
+      "label": "Red lamps (flashing)",
+      "properties": [
+        "base-color",
+        "roughness",
+        "emission"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "94a77f87-6e9e-5c22-870a-11cdb1ede2a3",
+    "collection_ids": [
+      "traffic-signals"
+    ],
+    "variant_group_id": "94a77f87-6e9e-5c22-870a-11cdb1ede2a3",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "e53d3be8-af16-5514-b23f-dc532364a694",
+      "3f967a65-f9e4-5a36-8723-6e60a58e68b7",
+      "b6ac91a3-091c-547c-ab7a-8eb51db7a1b2",
+      "b81553d3-4f52-5bc9-afea-a847d2bb54e4",
+      "d61bb419-9b14-5246-8577-d1fc4f7c6e40",
+      "48b0ddc7-e904-5c95-bf09-177734a36252",
+      "186e3342-4dde-5001-aade-62822df6afe3",
+      "210bff8b-fde4-5e16-9e2a-b695a778d832",
+      "9e8bb171-f024-5b18-ab83-414a1bf838d4",
+      "d23817f8-4195-534a-a921-1d2da29fe433",
+      "d72a2b98-fe67-527f-b5dd-b0658efd75eb"
+    ]
+  },
+  "variant_attributes": {
+    "kind": "railroad-crossing",
+    "category": "traffic-signal"
+  },
+  "extensions": {
+    "traffic_signal_collection": {
+      "kind": "railroad-crossing",
+      "default_state": "flashing"
+    }
+  },
+  "lights": [
+    {
+      "id": "rail-0",
+      "type": "spot",
+      "position": [
+        -0.22,
+        2.85,
+        0.06
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "color": [
+        1.0,
+        0.1,
+        0.1
+      ],
+      "intensity": 600,
+      "intensity_unit": "candela",
+      "range_m": 25,
+      "inner_cone_rad": 0.3,
+      "outer_cone_rad": 0.5,
+      "enabled": true,
+      "casts_shadow": false,
+      "emissive_material": "LensRed"
+    },
+    {
+      "id": "rail-1",
+      "type": "spot",
+      "position": [
+        0.22,
+        2.85,
+        0.06
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "color": [
+        1.0,
+        0.1,
+        0.1
+      ],
+      "intensity": 600,
+      "intensity_unit": "candela",
+      "range_m": 25,
+      "inner_cone_rad": 0.3,
+      "outer_cone_rad": 0.5,
+      "enabled": true,
+      "casts_shadow": false,
+      "emissive_material": "LensRed"
+    }
+  ],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "intersection",
+      "street",
+      "sidewalk",
+      "railroad-crossing",
+      "school-zone"
+    ],
+    "companion_categories": [
+      "infrastructure",
+      "lighting"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 2.875,
+    "preferred_spacing_m": 7.667,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "traffic-signal-railroad-crossing-lod1.glb",
+      "triangle_count": 134,
+      "screen_coverage_threshold": 0.15
+    },
+    {
+      "level": 2,
+      "file": "traffic-signal-railroad-crossing-lod2.glb",
+      "triangle_count": 88,
+      "screen_coverage_threshold": 0.05
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed street furniture shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "docs/art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T12:00:00Z",
+    "updated_at": "2026-12-05T12:00:00Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "4174e168a14b56768517e29332f2aea5b79c2318a3ffcfde316ab06f44ccb6d4"
+  }
+}
