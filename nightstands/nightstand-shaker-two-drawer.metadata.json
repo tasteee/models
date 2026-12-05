@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "6c25d0de-eeca-5a7c-9514-2581de4f3531",
+  "name": "Shaker Two-Drawer Nightstand",
+  "slug": "nightstand-shaker-two-drawer",
+  "description": "Solid oak Shaker bedside table with two separate drawers, cabinet joinery and bronze handles.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "Shaker Two-Drawer Nightstand",
+    "bedroom",
+    "nightstands"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.475,
+    "height": 0.606,
+    "depth": 0.4362,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2375,
+      0.0,
+      -0.1985
+    ],
+    "max": [
+      0.2375,
+      0.606,
+      0.2377
+    ],
+    "center": [
+      0.0,
+      0.303,
+      0.0196
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 5416,
+    "vertex_count": 10832,
+    "mesh_count": 3,
+    "primitive_count": 12,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 388348,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Carcass"
+    },
+    {
+      "id": "part-2",
+      "node": "Drawer 1-1"
+    },
+    {
+      "id": "part-3",
+      "node": "Drawer 2-1"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Warm white oak",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Dark oak recessed joinery",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Soft amber endgrain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Golden oak grain tone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Aged bronze pulls",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "files": {
+    "model": "nightstand-shaker-two-drawer.glb",
+    "thumbnail": "nightstand-shaker-two-drawer.webp"
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-built joinery, shaped textile layers and verified attachment dimensions",
+    "references": [
+      "Bedroom checklist and supplied mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "nightstands",
+      "design_id": "NS-01",
+      "style": "shaker",
+      "static": true,
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "drawers": {
+        "node_names": [
+          "Drawer 1-1",
+          "Drawer 2-1"
+        ],
+        "travel_direction": [
+          0,
+          0,
+          1
+        ],
+        "runtime_animation": false
+      },
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.606,
+          0
+        ]
+      }
+    }
+  }
+}

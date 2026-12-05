@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "cd45727e-187f-586c-a8d0-7ffbc959bf86",
+  "name": "Shaker Queen Platform",
+  "slug": "bed-shaker-platform-queen",
+  "description": "Low Shaker queen platform with white oak rails, seven headboard slats and a separate 12-slat mattress deck. Fits the calibrated queen mattress at 0.345 m above the floor.",
+  "category": "furniture",
+  "subcategories": [
+    "beds"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "Shaker Queen Platform",
+    "bedroom",
+    "bed-frames"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.642,
+    "height": 1.05,
+    "depth": 2.2015,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.821,
+      0.0,
+      -1.109
+    ],
+    "max": [
+      0.821,
+      1.05,
+      1.0925
+    ],
+    "center": [
+      0.0,
+      0.525,
+      -0.00825
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 6392,
+    "vertex_count": 13056,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 461080,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Bed frame"
+    },
+    {
+      "id": "part-2",
+      "node": "Mattress deck"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Warm white oak",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Dark oak recessed joinery",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Golden oak grain tone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Soft amber endgrain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "files": {
+    "model": "bed-shaker-platform-queen.glb",
+    "thumbnail": "bed-shaker-platform-queen.webp"
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-built joinery, shaped textile layers and verified attachment dimensions",
+    "references": [
+      "Bedroom checklist and supplied mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "bed-frames",
+      "design_id": "BDF-01",
+      "style": "shaker",
+      "static": true,
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "mattress_interface": {
+        "kind": "queen",
+        "width_m": 1.524,
+        "length_m": 2.032,
+        "support_m": [
+          0,
+          0.345,
+          0
+        ],
+        "headboard_direction": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "placement_anchors_m": {
+        "mattress_deck": [
+          0,
+          0.345,
+          0
+        ]
+      }
+    }
+  }
+}

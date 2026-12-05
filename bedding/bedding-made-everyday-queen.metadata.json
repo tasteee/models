@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "bb9cfa81-5c33-5153-9792-a120745ee0ea",
+  "name": "Made Everyday Queen Duvet",
+  "slug": "bedding-made-everyday-queen",
+  "description": "Queen mattress with a fitted ivory sheet, two separable pillows and a shaped olive duvet with a sewn edge. Mattress, fitted sheet, duvet and pillow nodes are independently editable.",
+  "category": "textiles",
+  "subcategories": [
+    "bedding"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "Made Everyday Queen Duvet",
+    "bedroom",
+    "bedding"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.697217,
+    "height": 0.413,
+    "depth": 2.105662,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.848643,
+      0.0,
+      -1.017
+    ],
+    "max": [
+      0.848573,
+      0.413,
+      1.088663
+    ],
+    "center": [
+      -3.5e-05,
+      0.2065,
+      0.035831
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "deck-support-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "cream",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 14480,
+    "vertex_count": 8598,
+    "mesh_count": 5,
+    "primitive_count": 10,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 307744,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Mattress"
+    },
+    {
+      "id": "part-2",
+      "node": "Fitted sheet"
+    },
+    {
+      "id": "part-3",
+      "node": "Duvet"
+    },
+    {
+      "id": "part-4",
+      "node": "Left pillow"
+    },
+    {
+      "id": "part-5",
+      "node": "Right pillow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Ivory mattress ticking",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Ivory piped mattress seam",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Ivory fitted sheet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Washed olive linen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Light flax duvet underside",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Double sewn olive linen edge",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "files": {
+    "model": "bedding-made-everyday-queen.glb",
+    "thumbnail": "bedding-made-everyday-queen.webp"
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-built joinery, shaped textile layers and verified attachment dimensions",
+    "references": [
+      "Bedroom checklist and supplied mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "bedding",
+      "design_id": "BD-01",
+      "style": "shaker",
+      "static": true,
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "mattress_interface": {
+        "kind": "queen",
+        "width_m": 1.524,
+        "length_m": 2.032,
+        "support_m": [
+          0,
+          0,
+          0
+        ],
+        "target_anchor": "mattress_deck",
+        "headboard_direction": [
+          0,
+          0,
+          -1
+        ],
+        "layer_nodes": [
+          "Mattress",
+          "Fitted sheet",
+          "Duvet",
+          "Left pillow",
+          "Right pillow"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "1e41816a-f082-5127-bae1-8f3d2bda361e",
+  "name": "Shaker Six-Drawer Dresser",
+  "slug": "dresser-shaker-six-drawer",
+  "description": "Low wide Shaker dresser with six independent drawers, raised faces and bronze bow handles.",
+  "category": "furniture",
+  "subcategories": [
+    "dressers"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "Shaker Six-Drawer Dresser",
+    "bedroom",
+    "dressers"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.27,
+    "height": 0.856,
+    "depth": 0.5282,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.635,
+      0.0,
+      -0.2445
+    ],
+    "max": [
+      0.635,
+      0.856,
+      0.2837
+    ],
+    "center": [
+      0.0,
+      0.428,
+      0.0196
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 12112,
+    "vertex_count": 24048,
+    "mesh_count": 7,
+    "primitive_count": 28,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 857072,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Carcass.001"
+    },
+    {
+      "id": "part-2",
+      "node": "Drawer 1-1.001"
+    },
+    {
+      "id": "part-3",
+      "node": "Drawer 1-2"
+    },
+    {
+      "id": "part-4",
+      "node": "Drawer 2-1.001"
+    },
+    {
+      "id": "part-5",
+      "node": "Drawer 2-2"
+    },
+    {
+      "id": "part-6",
+      "node": "Drawer 3-1"
+    },
+    {
+      "id": "part-7",
+      "node": "Drawer 3-2"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Warm white oak",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Dark oak recessed joinery",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Soft amber endgrain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Golden oak grain tone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Aged bronze pulls",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "files": {
+    "model": "dresser-shaker-six-drawer.glb",
+    "thumbnail": "dresser-shaker-six-drawer.webp"
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-built joinery, shaped textile layers and verified attachment dimensions",
+    "references": [
+      "Bedroom checklist and supplied mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "dressers",
+      "design_id": "DR-01",
+      "style": "shaker",
+      "static": true,
+      "placement_origin_m": [
+        0,
+        0,
+        0
+      ],
+      "drawers": {
+        "node_names": [
+          "Drawer 1-1.001",
+          "Drawer 1-2",
+          "Drawer 2-1.001",
+          "Drawer 2-2",
+          "Drawer 3-1",
+          "Drawer 3-2"
+        ],
+        "travel_direction": [
+          0,
+          0,
+          1
+        ],
+        "runtime_animation": false
+      },
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.856,
+          0
+        ]
+      }
+    }
+  }
+}
