@@ -1,7 +1,7 @@
 // Rebuild the viewer index from the public collection catalogs.
 import { readFileSync, writeFileSync } from 'node:fs';
 const root = new URL('../', import.meta.url);
-const names = ['maples', 'birches'];
+const { collections: names } = JSON.parse(readFileSync(new URL('collections.json', root), 'utf8'));
 const assets = names.flatMap((collection) => {
   const data = JSON.parse(readFileSync(new URL(collection + '/catalog.json', root), 'utf8'));
   const prefix = (path) => collection + '/' + path;
