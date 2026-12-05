@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "4c1bbaea-79b3-5a25-aa97-c108a84797c2",
+  "slug": "fence-chain-yard-panel",
+  "name": "Residential chain link fence panel",
+  "description": "Galvanized wire with actual see-through diamond mesh and a top rail. Separate repeatable span; use matching posts.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences",
+    "fence-panel"
+  ],
+  "tags": [
+    "fence",
+    "outdoor",
+    "modular",
+    "barrier"
+  ],
+  "aliases": [
+    "chain yard",
+    "fence kit",
+    "fence-span"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4,
+    "height": 1.139514,
+    "depth": 0.048,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.076409,
+      -0.022
+    ],
+    "max": [
+      2.4,
+      1.215923,
+      0.026
+    ],
+    "center": [
+      1.2,
+      0.646166,
+      0.002
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "grey",
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2636,
+    "vertex_count": 5420,
+    "mesh_count": 17,
+    "primitive_count": 17,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 178600,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fence-chain-yard-panel.glb",
+    "thumbnail": "fence-chain-yard-panel.webp"
+  },
+  "relationships": {
+    "family_id": "chain-yard",
+    "related_asset_ids": [
+      "db90a3c4-52a9-5b00-9a90-9a25c9f0f8b2",
+      "82f02ae2-f7df-57b8-a7ee-1a57d296ff2d"
+    ]
+  },
+  "provenance": {
+    "creation_method": "Original mid-poly geometry, modeled in Blender and exported with CLI Anything."
+  },
+  "extensions": {
+    "fence_kit": {
+      "system": "chain-yard",
+      "role": "panel",
+      "reference_height_m": 1.22,
+      "alignment": "Panel plane X–Y, +Y up. Ground is Y=0. Connect nominal anchors, not AABBs.",
+      "nominal_span_m": 2.4,
+      "anchors": {
+        "snap_start": [
+          0,
+          0,
+          0
+        ],
+        "snap_end": [
+          2.4,
+          0,
+          0
+        ]
+      },
+      "includes_end_posts": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

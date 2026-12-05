@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "af9ad267-1939-51a9-8685-89d06c23a97c",
+  "slug": "fence-privacy-wood-panel",
+  "name": "Cedar privacy fence panel",
+  "description": "Close-set cedar dog-ear boards with tonal variation, backer rails, and visible fasteners. Separate repeatable span; use matching posts.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences",
+    "fence-panel"
+  ],
+  "tags": [
+    "fence",
+    "outdoor",
+    "modular",
+    "barrier"
+  ],
+  "aliases": [
+    "privacy wood",
+    "fence kit",
+    "fence-span"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4,
+    "height": 1.793428,
+    "depth": 0.1127,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.044728,
+      -0.063
+    ],
+    "max": [
+      2.4,
+      1.838156,
+      0.0497
+    ],
+    "center": [
+      1.2,
+      0.941442,
+      -0.00665
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 5404,
+    "vertex_count": 15292,
+    "mesh_count": 66,
+    "primitive_count": 70,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 540384,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fence-privacy-wood-panel.glb",
+    "thumbnail": "fence-privacy-wood-panel.webp"
+  },
+  "relationships": {
+    "family_id": "privacy-wood",
+    "related_asset_ids": [
+      "47dc0763-4383-50ab-a646-ca9c6850e735"
+    ]
+  },
+  "provenance": {
+    "creation_method": "Original mid-poly geometry, modeled in Blender and exported with CLI Anything."
+  },
+  "extensions": {
+    "fence_kit": {
+      "system": "privacy-wood",
+      "role": "panel",
+      "reference_height_m": 1.83,
+      "alignment": "Panel plane X–Y, +Y up. Ground is Y=0. Connect nominal anchors, not AABBs.",
+      "nominal_span_m": 2.4,
+      "anchors": {
+        "snap_start": [
+          0,
+          0,
+          0
+        ],
+        "snap_end": [
+          2.4,
+          0,
+          0
+        ]
+      },
+      "includes_end_posts": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "4fb7e769-6477-51d7-85a9-695e788564b3",
+  "slug": "fence-picket-white-panel",
+  "name": "White picket fence panel",
+  "description": "White pointed pickets with a slight dip in the top line. Separate repeatable span; use matching posts.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences",
+    "fence-panel"
+  ],
+  "tags": [
+    "fence",
+    "outdoor",
+    "modular",
+    "barrier"
+  ],
+  "aliases": [
+    "picket white",
+    "fence kit",
+    "fence-span"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4,
+    "height": 0.870343,
+    "depth": 0.1065,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.069,
+      -0.063
+    ],
+    "max": [
+      2.4,
+      0.939343,
+      0.0435
+    ],
+    "center": [
+      1.2,
+      0.504171,
+      -0.00975
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 624,
+    "vertex_count": 1146,
+    "mesh_count": 3,
+    "primitive_count": 7,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 38360,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fence-picket-white-panel.glb",
+    "thumbnail": "fence-picket-white-panel.webp"
+  },
+  "relationships": {
+    "family_id": "picket-white",
+    "related_asset_ids": [
+      "bc7e5fdd-84b3-5000-9e5a-eb43b3a09c7e"
+    ]
+  },
+  "provenance": {
+    "creation_method": "Original mid-poly geometry, modeled in Blender and exported with CLI Anything."
+  },
+  "extensions": {
+    "fence_kit": {
+      "system": "picket-white",
+      "role": "panel",
+      "reference_height_m": 0.95,
+      "alignment": "Panel plane X–Y, +Y up. Ground is Y=0. Connect nominal anchors, not AABBs.",
+      "nominal_span_m": 2.4,
+      "anchors": {
+        "snap_start": [
+          0,
+          0,
+          0
+        ],
+        "snap_end": [
+          2.4,
+          0,
+          0
+        ]
+      },
+      "includes_end_posts": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

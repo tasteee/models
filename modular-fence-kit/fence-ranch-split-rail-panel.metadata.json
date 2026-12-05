@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "ab49ad90-f00d-5987-a3d7-0626de1595e9",
+  "slug": "fence-ranch-split-rail-panel",
+  "name": "Ranch split-rail fence panel",
+  "description": "Two irregular hewn rails with trimmed ends and rustic timber posts. Separate repeatable span; use matching posts.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences",
+    "fence-panel"
+  ],
+  "tags": [
+    "fence",
+    "outdoor",
+    "modular",
+    "barrier"
+  ],
+  "aliases": [
+    "ranch split rail",
+    "fence kit",
+    "fence-span"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.70328,
+    "height": 0.541954,
+    "depth": 0.10355,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.001863,
+      0.274801,
+      -0.060111
+    ],
+    "max": [
+      2.701417,
+      0.816756,
+      0.043439
+    ],
+    "center": [
+      1.349777,
+      0.545779,
+      -0.008336
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 112,
+    "vertex_count": 216,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 12608,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fence-ranch-split-rail-panel.glb",
+    "thumbnail": "fence-ranch-split-rail-panel.webp"
+  },
+  "relationships": {
+    "family_id": "ranch-split-rail",
+    "related_asset_ids": [
+      "89f0c766-5bc1-5e90-b42a-85f3573a7332"
+    ]
+  },
+  "provenance": {
+    "creation_method": "Original mid-poly geometry, modeled in Blender and exported with CLI Anything."
+  },
+  "extensions": {
+    "fence_kit": {
+      "system": "ranch-split-rail",
+      "role": "panel",
+      "reference_height_m": 1.16,
+      "alignment": "Panel plane X–Y, +Y up. Ground is Y=0. Connect nominal anchors, not AABBs.",
+      "nominal_span_m": 2.7,
+      "anchors": {
+        "snap_start": [
+          0,
+          0,
+          0
+        ],
+        "snap_end": [
+          2.7,
+          0,
+          0
+        ]
+      },
+      "includes_end_posts": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

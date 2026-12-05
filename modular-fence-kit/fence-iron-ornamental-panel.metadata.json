@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "aaf2528d-55bd-528e-9fd4-e54d424db760",
+  "slug": "fence-iron-ornamental-panel",
+  "name": "Black ornamental iron fence panel",
+  "description": "Welded black iron with thin square balusters, square rails, and cast decorative tops. Separate repeatable span; use matching posts.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences",
+    "fence-panel"
+  ],
+  "tags": [
+    "fence",
+    "outdoor",
+    "modular",
+    "barrier"
+  ],
+  "aliases": [
+    "iron ornamental",
+    "fence kit",
+    "fence-span"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4,
+    "height": 1.42,
+    "depth": 0.045,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.135,
+      -0.0225
+    ],
+    "max": [
+      2.4,
+      1.555,
+      0.0225
+    ],
+    "center": [
+      1.2,
+      0.845,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2800,
+    "vertex_count": 5600,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 190736,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fence-iron-ornamental-panel.glb",
+    "thumbnail": "fence-iron-ornamental-panel.webp"
+  },
+  "relationships": {
+    "family_id": "iron-ornamental",
+    "related_asset_ids": [
+      "588eadd6-f267-5268-ad36-6ea4dc4965f0"
+    ]
+  },
+  "provenance": {
+    "creation_method": "Original mid-poly geometry, modeled in Blender and exported with CLI Anything."
+  },
+  "extensions": {
+    "fence_kit": {
+      "system": "iron-ornamental",
+      "role": "panel",
+      "reference_height_m": 1.54,
+      "alignment": "Panel plane X–Y, +Y up. Ground is Y=0. Connect nominal anchors, not AABBs.",
+      "nominal_span_m": 2.4,
+      "anchors": {
+        "snap_start": [
+          0,
+          0,
+          0
+        ],
+        "snap_end": [
+          2.4,
+          0,
+          0
+        ]
+      },
+      "includes_end_posts": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

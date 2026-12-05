@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "56628713-18f7-509a-8cff-917122e44dce",
+  "slug": "fence-chain-commercial-panel",
+  "name": "Commercial chain link fence panel",
+  "description": "Tall galvanized diamond mesh with a mid-height stiffener and heavier posts. Separate repeatable span; use matching posts.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences",
+    "fence-panel"
+  ],
+  "tags": [
+    "fence",
+    "outdoor",
+    "modular",
+    "barrier"
+  ],
+  "aliases": [
+    "chain commercial",
+    "fence kit",
+    "fence-span"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.0,
+    "height": 2.343221,
+    "depth": 0.056,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.098409,
+      -0.028
+    ],
+    "max": [
+      3.0,
+      2.44163,
+      0.028
+    ],
+    "center": [
+      1.5,
+      1.270019,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "grey",
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 3252,
+    "vertex_count": 6480,
+    "mesh_count": 18,
+    "primitive_count": 18,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 208336,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fence-chain-commercial-panel.glb",
+    "thumbnail": "fence-chain-commercial-panel.webp"
+  },
+  "relationships": {
+    "family_id": "chain-commercial",
+    "related_asset_ids": [
+      "bd1da995-3f4f-5f52-909a-202a9b72b89c",
+      "0a742ddb-6654-5347-97f7-9a0630f2d761",
+      "91a97b2f-2bf3-567e-9090-8dac946e7c0a"
+    ]
+  },
+  "provenance": {
+    "creation_method": "Original mid-poly geometry, modeled in Blender and exported with CLI Anything."
+  },
+  "extensions": {
+    "fence_kit": {
+      "system": "chain-commercial",
+      "role": "panel",
+      "reference_height_m": 2.44,
+      "alignment": "Panel plane X–Y, +Y up. Ground is Y=0. Connect nominal anchors, not AABBs.",
+      "nominal_span_m": 3,
+      "anchors": {
+        "snap_start": [
+          0,
+          0,
+          0
+        ],
+        "snap_end": [
+          3,
+          0,
+          0
+        ]
+      },
+      "includes_end_posts": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

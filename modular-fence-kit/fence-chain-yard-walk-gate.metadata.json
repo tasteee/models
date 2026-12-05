@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "82f02ae2-f7df-57b8-a7ee-1a57d296ff2d",
+  "slug": "fence-chain-yard-walk-gate",
+  "name": "Residential chain-link walk gate",
+  "description": "Pedestrian gate with a real hinge pivot and fixed posts. Clear width at 90° is approximately 1.07 m. Includes Open and Close clips.",
+  "category": "infrastructure",
+  "subcategories": [
+    "gates",
+    "fence-gate"
+  ],
+  "tags": [
+    "fence",
+    "outdoor",
+    "modular",
+    "barrier"
+  ],
+  "aliases": [
+    "chain yard",
+    "fence kit",
+    "swing-gate"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.29856,
+    "height": 1.477,
+    "depth": 0.104,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.04928,
+      -0.19,
+      -0.052
+    ],
+    "max": [
+      1.24928,
+      1.287,
+      0.052
+    ],
+    "center": [
+      0.6,
+      0.5485,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "grey",
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2372,
+    "vertex_count": 3514,
+    "mesh_count": 21,
+    "primitive_count": 21,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 120792,
+    "has_animations": true,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fence-chain-yard-walk-gate.glb",
+    "thumbnail": "fence-chain-yard-walk-gate.webp"
+  },
+  "relationships": {
+    "family_id": "chain-yard",
+    "related_asset_ids": [
+      "4c1bbaea-79b3-5a25-aa97-c108a84797c2",
+      "db90a3c4-52a9-5b00-9a90-9a25c9f0f8b2"
+    ]
+  },
+  "provenance": {
+    "creation_method": "Original mid-poly geometry, modeled in Blender and exported with CLI Anything."
+  },
+  "extensions": {
+    "fence_kit": {
+      "system": "chain-yard",
+      "role": "gate",
+      "reference_height_m": 1.22,
+      "alignment": "Panel plane X–Y, +Y up. Ground is Y=0. Connect nominal anchors, not AABBs.",
+      "nominal_span_m": 1.2,
+      "anchors": {
+        "snap_start": [
+          0,
+          0,
+          0
+        ],
+        "snap_end": [
+          1.2,
+          0,
+          0
+        ]
+      },
+      "includes_end_posts": true
+    },
+    "fence_gate": {
+      "animated_pivots": [
+        {
+          "node": "hinge_gate",
+          "closed_deg": 0,
+          "open_deg": 90,
+          "axis": "+Y"
+        }
+      ],
+      "animation_clips": {
+        "open": "Open",
+        "close": "Close",
+        "demo": "Open_Close_Demo"
+      },
+      "post_center_span_m": 1.2,
+      "fixed_post_face_to_face_m": 1.112,
+      "approx_clear_width_at_90_m": 1.067,
+      "swing_direction": "Toward -Z; maintain clear swept space.",
+      "runtime_handoff": "Keep an open/closed state per instance. Mount one kinematic box to each moving leaf and static colliders on the posts. Do not move static mesh colliders or make a single static collision wall across the opening.",
+      "suggested_leaf_boxes": [
+        {
+          "attach_to": "leaf_local_0",
+          "center_m": [
+            0.537,
+            0.6255,
+            0
+          ],
+          "size_m": [
+            1.114,
+            1.119,
+            0.052
+          ]
+        }
+      ],
+      "suggested_static_post_boxes": [
+        {
+          "center_m": [
+            0,
+            0.642,
+            0
+          ],
+          "size_m": [
+            0.088,
+            1.284,
+            0.088
+          ]
+        },
+        {
+          "center_m": [
+            1.2,
+            0.642,
+            0
+          ],
+          "size_m": [
+            0.088,
+            1.284,
+            0.088
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

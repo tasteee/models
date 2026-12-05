@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "91a97b2f-2bf3-567e-9090-8dac946e7c0a",
+  "slug": "fence-chain-commercial-vehicle-gate",
+  "name": "Tall double commercial vehicle gate",
+  "description": "Double-swing vehicle gate with independent leaf hinge nodes. Clear width at 90° is approximately 4.53 m. Includes Open and Close clips.",
+  "category": "infrastructure",
+  "subcategories": [
+    "gates",
+    "fence-gate"
+  ],
+  "tags": [
+    "fence",
+    "outdoor",
+    "modular",
+    "barrier"
+  ],
+  "aliases": [
+    "chain commercial",
+    "fence kit",
+    "swing-gate"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.97024,
+    "height": 2.697,
+    "depth": 0.17024,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.08512,
+      -0.19,
+      -0.08512
+    ],
+    "max": [
+      4.88512,
+      2.507,
+      0.08512
+    ],
+    "center": [
+      2.4,
+      1.1585,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "grey",
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 5600,
+    "vertex_count": 8700,
+    "mesh_count": 36,
+    "primitive_count": 36,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 263048,
+    "has_animations": true,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fence-chain-commercial-vehicle-gate.glb",
+    "thumbnail": "fence-chain-commercial-vehicle-gate.webp"
+  },
+  "relationships": {
+    "family_id": "chain-commercial",
+    "related_asset_ids": [
+      "56628713-18f7-509a-8cff-917122e44dce",
+      "bd1da995-3f4f-5f52-909a-202a9b72b89c",
+      "0a742ddb-6654-5347-97f7-9a0630f2d761"
+    ]
+  },
+  "provenance": {
+    "creation_method": "Original mid-poly geometry, modeled in Blender and exported with CLI Anything."
+  },
+  "extensions": {
+    "fence_kit": {
+      "system": "chain-commercial",
+      "role": "gate",
+      "reference_height_m": 2.44,
+      "alignment": "Panel plane X–Y, +Y up. Ground is Y=0. Connect nominal anchors, not AABBs.",
+      "nominal_span_m": 4.8,
+      "anchors": {
+        "snap_start": [
+          0,
+          0,
+          0
+        ],
+        "snap_end": [
+          4.8,
+          0,
+          0
+        ]
+      },
+      "includes_end_posts": true
+    },
+    "fence_gate": {
+      "animated_pivots": [
+        {
+          "node": "hinge_left",
+          "closed_deg": 0,
+          "open_deg": 90,
+          "axis": "+Y"
+        },
+        {
+          "node": "hinge_right",
+          "closed_deg": 0,
+          "open_deg": -90,
+          "axis": "+Y"
+        }
+      ],
+      "animation_clips": {
+        "open": "Open",
+        "close": "Close",
+        "demo": "Open_Close_Demo"
+      },
+      "post_center_span_m": 4.8,
+      "fixed_post_face_to_face_m": 4.648,
+      "approx_clear_width_at_90_m": 4.532,
+      "swing_direction": "Toward -Z; maintain clear swept space.",
+      "runtime_handoff": "Keep an open/closed state per instance. Mount one kinematic box to each moving leaf and static colliders on the posts. Do not move static mesh colliders or make a single static collision wall across the opening.",
+      "suggested_leaf_boxes": [
+        {
+          "attach_to": "leaf_local_0",
+          "center_m": [
+            1.14375,
+            1.25,
+            0
+          ],
+          "size_m": [
+            2.3475,
+            2.33,
+            0.078
+          ]
+        },
+        {
+          "attach_to": "leaf_local_1",
+          "center_m": [
+            1.14375,
+            1.25,
+            0
+          ],
+          "size_m": [
+            2.3475,
+            2.33,
+            0.078
+          ]
+        }
+      ],
+      "suggested_static_post_boxes": [
+        {
+          "center_m": [
+            0,
+            1.252,
+            0
+          ],
+          "size_m": [
+            0.152,
+            2.504,
+            0.152
+          ]
+        },
+        {
+          "center_m": [
+            4.8,
+            1.252,
+            0
+          ],
+          "size_m": [
+            0.152,
+            2.504,
+            0.152
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
