@@ -2,21 +2,6 @@
 
 ## Living Room
 
-### What counts as a design
-
-Each checked item is a standalone model with a recognizable shape or a different construction or use. Recoloring upholstery, changing a print, mirroring, or scaling the same mesh does **not** count toward ten. A related loveseat and sofa may share a design language, but need genuinely different cushion layouts and frame proportions, not a stretched copy. Make vintage, gothic, playful, rustic, and contemporary pieces coexist with ordinary, affordable, lived-in furniture. Use the [mid-poly reference gallery](https://github.com/tasteee/models/tree/main/docs/art-references) for materials, silhouettes, and detail density, not to copy a scene, brand, logo, or character.
-
-### Build and verify
-
-- Build at believable human scale in editable Blender source. Ship an independent meter-scale Y-up GLB, named WebP thumbnail, and full metadata sidecar per design. Use a stable ID and record actual exported dimensions. Numbering below is the planning ID; names and slugs should stay descriptive.
-- Choose a consistent placement origin: ground contact for floor furniture, contact plane for tabletop decor, and a mounting plane for wall/ceiling fixtures. Keep tabletop and shelf surfaces usable. Give seats, shelves, and display surfaces clear anchors where useful. Verify a person, a doorway, and a common TV blockout against the relevant pieces; compact and oversized pieces should be intentional.
-- Keep meaningful materials separate (upholstery, frame, legs, wood surfaces, metal, glass, shade). Keep swappable finishes separate from design numbers. Allow optional off/on appearance for fixtures where appropriate; do not bake scene illumination into the art or imply working switches without integration.
-- Functional scope: doors and drawers are static unless a brief explicitly adds articulation. Preserve seams and believable construction without modeling invisible hardware. Mirror-glass, emissive lights, and firelight are material/effect requirements, not baked environment reflections. Keep throw and cushion seating anchors tested against their intended support profiles. Wall- and ceiling-mounted fixtures are individually placeable decor, not structural building-kit components.
-- In each family, do a thumbnail lineup at matching orientation. If two items look interchangeable in a neutral material pass, adjust their geometry before approval. Then check exports, bounds, anchors, viewer previews, and corresponding metadata. Check off only after the independent model is approved and published. Keep early editable work and never overwrite unrelated assets.
-- **Production order:** Build a representative room kit first, then finish families to ten: start with sofa SF-01, loveseat LS-06, armchair AC-04, coffee table CT-02, side table ST-04, media console MC-06, bookcase BC-03, floor lamp FL-02, table lamp TL-02, rug RG-01 and a few props. Dress one ordinary lived-in room and one darker room to check scale and contrast. This pilot is a validation step, not a reduction in the catalog.
-
-## Seating
-
 ### Loveseats
 
 - [ ] **LS-01 · Everyday rolled-arm.** Two separate seat cushions, soft rounded arms, short wood feet, woven fabric skirt.
