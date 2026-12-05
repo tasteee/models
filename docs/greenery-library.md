@@ -416,10 +416,10 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Large A, Large B
 
 ### Echeveria
-- [ ] Full collection published
-- [ ] Single rosette A, Single rosette B
-- [ ] Cluster A, Cluster B
-- [ ] Potted A, Potted B
+- [x] Full collection published
+- [x] Single rosette A, Single rosette B
+- [x] Cluster A, Cluster B
+- [x] Potted A, Potted B
 
 ## Vines and Hanging
 

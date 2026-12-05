@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "43a2e044-3a85-5552-bb5f-47cabb125ec9",
+  "name": "Echeveria Single rosette A",
+  "slug": "echeveria-single-a-green",
+  "description": "A single rosette echeveria with a tight rosette form, a tight rosette of spoon-shaped powder blue leaves with blush pink tips.",
+  "category": "vegetation",
+  "subcategories": [
+    "succulents",
+    "houseplants"
+  ],
+  "tags": [
+    "succulent",
+    "echeveria",
+    "rosette",
+    "small",
+    "single"
+  ],
+  "aliases": [
+    "echeveria",
+    "hen and chicks",
+    "Mexican snowball"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.132629,
+    "height": 0.069243,
+    "depth": 0.145159
+  },
+  "bounds": {
+    "min": [
+      -0.068076,
+      -0.005682,
+      -0.071514
+    ],
+    "max": [
+      0.064553,
+      0.063561,
+      0.073645
+    ],
+    "center": [
+      -0.001761,
+      0.02894,
+      0.001066
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "clump-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage",
+    "ceramic",
+    "soil"
+  ],
+  "colors": [
+    "blue",
+    "green",
+    "pink"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.18,
+      0.069,
+      0.18
+    ],
+    "offset": [
+      0,
+      0.035,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4760,
+    "vertex_count": 2788,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 120024,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "echeveria-single-a-green.glb",
+    "thumbnail": "echeveria-single-a-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "arid",
+      "mediterranean"
+    ],
+    "seasons": [
+      "all-year"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "echeveria-leaf-powder-blue",
+      "material": "Echeveria leaf · powder blue",
+      "label": "Echeveria leaf · powder blue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "echeveria-blush-tip",
+      "material": "Echeveria · blush tip",
+      "label": "Echeveria · blush tip",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "succulent-echeveria",
+    "collection_ids": [
+      "echeverias",
+      "succulents",
+      "houseplants",
+      "greenery"
+    ],
+    "variant_group_id": "echeveria-single-a",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "growth_stage": "single",
+    "shape": "A",
+    "shape_name": "Tight rosette",
+    "variant": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "rock-garden",
+      "planter",
+      "windowsill",
+      "garden",
+      "courtyard"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.07,
+    "preferred_spacing_m": 0.15,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "echeveria-single-a-green-lod1.glb",
+      "triangle_count": 2100,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "echeveria-single-a-green-lod2.glb",
+      "triangle_count": 680,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 9301",
+      "tools/cactus.py and tools/cactus_species.py (cactus and succulent generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
