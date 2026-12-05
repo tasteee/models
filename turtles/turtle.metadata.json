@@ -1,0 +1,654 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "176301eb-7f75-5b05-8673-93a221922229",
+  "name": "Turtle",
+  "slug": "turtle",
+  "description": "A rigged, animated turtle with a domed shell (box turtle, slider or tortoise coats), stylized mid-poly with a skin-textured coat. Clips: eat, hide, idle, jump, run, walk. 6 coat presets (colors and patterns) on one model, plus coat masks for custom colors. Faces +Z, feet on the ground at y = 0. Measured at 0.163 m wide, 0.085 m tall and 0.235 m long.",
+  "category": "animals",
+  "subcategories": [
+    "reptiles"
+  ],
+  "tags": [
+    "turtle",
+    "reptile",
+    "pond",
+    "garden",
+    "rigged",
+    "animated"
+  ],
+  "aliases": [
+    "box turtle",
+    "slider",
+    "painted turtle",
+    "tortoise"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.162517,
+    "height": 0.084915,
+    "depth": 0.234833
+  },
+  "bounds": {
+    "min": [
+      -0.081272,
+      2.3e-05,
+      -0.105964
+    ],
+    "max": [
+      0.081245,
+      0.084938,
+      0.128869
+    ],
+    "center": [
+      -1.3e-05,
+      0.04248,
+      0.011453
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "skin",
+    "shell"
+  ],
+  "colors": [
+    "brown",
+    "yellow",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.2
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.162517,
+      0.084915,
+      0.234833
+    ],
+    "offset": [
+      -1.3e-05,
+      0.04248,
+      0.011453
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 13728,
+    "vertex_count": 8412,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 1,
+    "file_size_bytes": 1107152,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "turtle.glb",
+    "thumbnail": "turtle.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "animations": [
+    {
+      "id": "eat",
+      "clip_name": "eat",
+      "duration_seconds": 2,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "hide",
+      "clip_name": "hide",
+      "duration_seconds": 1.5,
+      "loop": false,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "idle",
+      "clip_name": "idle",
+      "duration_seconds": 3,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "jump",
+      "clip_name": "jump",
+      "duration_seconds": 1.2667,
+      "loop": false,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "run",
+      "clip_name": "run",
+      "duration_seconds": 0.9,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "walk",
+      "clip_name": "walk",
+      "duration_seconds": 1.6,
+      "loop": true,
+      "playback_speed": 1.0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "coat",
+      "material": "coat",
+      "label": "Coat (skin color and pattern)",
+      "properties": [
+        "base-color",
+        "base-color-texture"
+      ]
+    },
+    {
+      "id": "iris",
+      "material": "iris",
+      "label": "Eye color",
+      "properties": [
+        "base-color"
+      ]
+    },
+    {
+      "id": "nose",
+      "material": "nose",
+      "label": "Nose",
+      "properties": [
+        "base-color"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "turtles"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "coat": "Eastern box turtle"
+  },
+  "variants": [
+    {
+      "id": "box",
+      "attributes": {
+        "coat": "Eastern box turtle"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "turtle-coat-box.jpg"
+        },
+        "iris": {
+          "base_color": "#c4261f"
+        },
+        "nose": {
+          "base_color": "#221c18"
+        }
+      }
+    },
+    {
+      "id": "slider",
+      "attributes": {
+        "coat": "Red-eared slider"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "turtle-coat-slider.jpg"
+        },
+        "iris": {
+          "base_color": "#d4b030"
+        },
+        "nose": {
+          "base_color": "#221c18"
+        }
+      }
+    },
+    {
+      "id": "painted",
+      "attributes": {
+        "coat": "Painted turtle"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "turtle-coat-painted.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#221c18"
+        }
+      }
+    },
+    {
+      "id": "snapping",
+      "attributes": {
+        "coat": "Snapping turtle"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "turtle-coat-snapping.jpg"
+        },
+        "iris": {
+          "base_color": "#d4b030"
+        },
+        "nose": {
+          "base_color": "#221c18"
+        }
+      }
+    },
+    {
+      "id": "desert-tortoise",
+      "attributes": {
+        "coat": "Desert tortoise"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "turtle-coat-desert-tortoise.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#221c18"
+        }
+      }
+    },
+    {
+      "id": "star",
+      "attributes": {
+        "coat": "Star tortoise"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "turtle-coat-star.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#221c18"
+        }
+      }
+    }
+  ],
+  "lods": [
+    {
+      "level": 1,
+      "file": "turtle-lod1.glb",
+      "triangle_count": 7550,
+      "screen_coverage_threshold": 0.2
+    },
+    {
+      "level": 2,
+      "file": "turtle-lod2.glb",
+      "triangle_count": 3842,
+      "screen_coverage_threshold": 0.07
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": false
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural sculpt (signed-distance body) with an IK-baked rig in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "coat": {
+      "material": "coat",
+      "uv": "TEXCOORD_0",
+      "texture_size": 1024,
+      "masks": [
+        {
+          "file": "turtle-coat-mask-a.png",
+          "channels": {
+            "r": "shell",
+            "g": "scute-seams",
+            "b": "scute-centers"
+          }
+        },
+        {
+          "file": "turtle-coat-mask-b.png",
+          "channels": {
+            "r": "rim",
+            "g": "plastron",
+            "b": "skin-stripes"
+          }
+        },
+        {
+          "file": "turtle-coat-mask-c.png",
+          "channels": {
+            "r": "skin-spots",
+            "g": "ear-patch",
+            "b": "shade"
+          }
+        }
+      ],
+      "layers": {
+        "shell": "Carapace color; the base color is the skin.",
+        "scute-seams": "Dark seams between the shell scutes.",
+        "scute-centers": "Light blotch and rays in each scute (box turtle, star tortoise).",
+        "rim": "Marginal scutes around the shell edge (painted turtle red).",
+        "plastron": "Underside of the shell.",
+        "skin-stripes": "Stripes along the neck, head and legs.",
+        "skin-spots": "Small spots on the skin.",
+        "ear-patch": "Patch behind each eye (red-eared slider).",
+        "shade": "Fur grain; multiply the final color by it."
+      },
+      "compose": "color = base; for each preset layer in order: color = mix(color, layer.color, mask * layer.opacity); then color *= shade. All in sRGB.",
+      "fixed_materials": [
+        "iris",
+        "pupil",
+        "sclera",
+        "nose"
+      ],
+      "default_preset": "box",
+      "presets": {
+        "box": {
+          "label": "Eastern box turtle",
+          "base": "#3b3128",
+          "layers": [
+            {
+              "layer": "shell",
+              "color": "#5a3d22",
+              "opacity": 1.0
+            },
+            {
+              "layer": "scute-centers",
+              "color": "#d8a63a",
+              "opacity": 0.9
+            },
+            {
+              "layer": "scute-seams",
+              "color": "#2a1d12",
+              "opacity": 0.8
+            },
+            {
+              "layer": "skin-spots",
+              "color": "#d9822b",
+              "opacity": 0.9
+            },
+            {
+              "layer": "plastron",
+              "color": "#c9a35a",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#c4261f",
+          "nose": "#221c18",
+          "texture": "turtle-coat-box.jpg"
+        },
+        "slider": {
+          "label": "Red-eared slider",
+          "base": "#4f5f33",
+          "layers": [
+            {
+              "layer": "shell",
+              "color": "#4b5530",
+              "opacity": 1.0
+            },
+            {
+              "layer": "scute-centers",
+              "color": "#7a8040",
+              "opacity": 0.6
+            },
+            {
+              "layer": "scute-seams",
+              "color": "#2b2f1d",
+              "opacity": 0.8
+            },
+            {
+              "layer": "skin-stripes",
+              "color": "#d8c24a",
+              "opacity": 0.9
+            },
+            {
+              "layer": "ear-patch",
+              "color": "#c0392b",
+              "opacity": 1.0
+            },
+            {
+              "layer": "plastron",
+              "color": "#d9c867",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#d4b030",
+          "nose": "#221c18",
+          "texture": "turtle-coat-slider.jpg"
+        },
+        "painted": {
+          "label": "Painted turtle",
+          "base": "#26282a",
+          "layers": [
+            {
+              "layer": "shell",
+              "color": "#2f3328",
+              "opacity": 1.0
+            },
+            {
+              "layer": "scute-seams",
+              "color": "#c9b04a",
+              "opacity": 0.7
+            },
+            {
+              "layer": "rim",
+              "color": "#b5432a",
+              "opacity": 1.0
+            },
+            {
+              "layer": "skin-stripes",
+              "color": "#d4b23c",
+              "opacity": 0.9
+            },
+            {
+              "layer": "plastron",
+              "color": "#d6a33a",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#221c18",
+          "texture": "turtle-coat-painted.jpg"
+        },
+        "snapping": {
+          "label": "Snapping turtle",
+          "base": "#4f4a3c",
+          "layers": [
+            {
+              "layer": "shell",
+              "color": "#4a4232",
+              "opacity": 1.0
+            },
+            {
+              "layer": "scute-seams",
+              "color": "#2f2a20",
+              "opacity": 0.6
+            },
+            {
+              "layer": "scute-centers",
+              "color": "#5c5442",
+              "opacity": 0.5
+            },
+            {
+              "layer": "plastron",
+              "color": "#a79a76",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#d4b030",
+          "nose": "#221c18",
+          "texture": "turtle-coat-snapping.jpg"
+        },
+        "desert-tortoise": {
+          "label": "Desert tortoise",
+          "base": "#8a7a5e",
+          "layers": [
+            {
+              "layer": "shell",
+              "color": "#7a5a32",
+              "opacity": 1.0
+            },
+            {
+              "layer": "scute-centers",
+              "color": "#c9a46a",
+              "opacity": 0.8
+            },
+            {
+              "layer": "scute-seams",
+              "color": "#3e2c18",
+              "opacity": 0.9
+            },
+            {
+              "layer": "plastron",
+              "color": "#c4ad7c",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#221c18",
+          "texture": "turtle-coat-desert-tortoise.jpg"
+        },
+        "star": {
+          "label": "Star tortoise",
+          "base": "#3a2c1e",
+          "layers": [
+            {
+              "layer": "shell",
+              "color": "#2a2018",
+              "opacity": 1.0
+            },
+            {
+              "layer": "scute-centers",
+              "color": "#e0c050",
+              "opacity": 1.0
+            },
+            {
+              "layer": "rim",
+              "color": "#d0b048",
+              "opacity": 0.5
+            },
+            {
+              "layer": "plastron",
+              "color": "#d6b960",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#221c18",
+          "texture": "turtle-coat-star.jpg"
+        }
+      }
+    },
+    "rig": {
+      "bones": [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "tail0",
+        "tail1",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "upperarm.L",
+        "forearm.L",
+        "hand.L",
+        "ear.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "upperarm.R",
+        "forearm.R",
+        "hand.R",
+        "ear.R"
+      ],
+      "forward_axis": "+Z",
+      "feet_on": "y = 0 in the rest pose",
+      "clips_in_place": true,
+      "clip_notes": {
+        "idle": "standing, breathing, slow head turns",
+        "walk": "slow diagonal walk in place",
+        "run": "faster walk in place",
+        "jump": "small hop off a step or ledge (not looping)",
+        "hide": "pulls head, legs and tail into the shell, then holds (not looping; play reversed to come out)",
+        "eat": "head down, biting at the ground"
+      },
+      "fps": 30
+    }
+  }
+}

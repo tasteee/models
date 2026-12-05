@@ -1,0 +1,580 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "56ecb86b-f7c1-5264-b6bc-1e77b33b85c5",
+  "name": "Frog",
+  "slug": "frog",
+  "description": "A rigged, animated frog in a sitting pose with folded hind legs, stylized mid-poly with a skin-textured coat. Clips: eat, idle, jump, run, walk. 6 coat presets (colors and patterns) on one model, plus coat masks for custom colors. Faces +Z, feet on the ground at y = 0. Measured at 0.083 m wide, 0.048 m tall and 0.115 m long.",
+  "category": "animals",
+  "subcategories": [
+    "amphibians"
+  ],
+  "tags": [
+    "frog",
+    "amphibian",
+    "pond",
+    "garden",
+    "rigged",
+    "animated"
+  ],
+  "aliases": [
+    "toad",
+    "tree frog",
+    "bullfrog",
+    "leopard frog"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.083372,
+    "height": 0.047834,
+    "depth": 0.114926
+  },
+  "bounds": {
+    "min": [
+      -0.041684,
+      1.1e-05,
+      -0.042965
+    ],
+    "max": [
+      0.041688,
+      0.047845,
+      0.071961
+    ],
+    "center": [
+      2e-06,
+      0.023928,
+      0.014498
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "skin"
+  ],
+  "colors": [
+    "green",
+    "black",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.2
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.083372,
+      0.047834,
+      0.114926
+    ],
+    "offset": [
+      2e-06,
+      0.023928,
+      0.014498
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 11728,
+    "vertex_count": 7341,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 1,
+    "file_size_bytes": 857812,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "frog.glb",
+    "thumbnail": "frog.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "animations": [
+    {
+      "id": "eat",
+      "clip_name": "eat",
+      "duration_seconds": 2,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "idle",
+      "clip_name": "idle",
+      "duration_seconds": 3,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "jump",
+      "clip_name": "jump",
+      "duration_seconds": 1.2667,
+      "loop": false,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "run",
+      "clip_name": "run",
+      "duration_seconds": 0.4667,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "walk",
+      "clip_name": "walk",
+      "duration_seconds": 0.8,
+      "loop": true,
+      "playback_speed": 1.0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "coat",
+      "material": "coat",
+      "label": "Coat (skin color and pattern)",
+      "properties": [
+        "base-color",
+        "base-color-texture"
+      ]
+    },
+    {
+      "id": "iris",
+      "material": "iris",
+      "label": "Eye color",
+      "properties": [
+        "base-color"
+      ]
+    },
+    {
+      "id": "nose",
+      "material": "nose",
+      "label": "Nose",
+      "properties": [
+        "base-color"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "frogs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "coat": "Leopard frog"
+  },
+  "variants": [
+    {
+      "id": "leopard",
+      "attributes": {
+        "coat": "Leopard frog"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "frog-coat-leopard.jpg"
+        },
+        "iris": {
+          "base_color": "#d4b030"
+        },
+        "nose": {
+          "base_color": "#2a2a20"
+        }
+      }
+    },
+    {
+      "id": "green-tree",
+      "attributes": {
+        "coat": "Green tree frog"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "frog-coat-green-tree.jpg"
+        },
+        "iris": {
+          "base_color": "#d4b030"
+        },
+        "nose": {
+          "base_color": "#2a2a20"
+        }
+      }
+    },
+    {
+      "id": "bullfrog",
+      "attributes": {
+        "coat": "Bullfrog"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "frog-coat-bullfrog.jpg"
+        },
+        "iris": {
+          "base_color": "#d4b030"
+        },
+        "nose": {
+          "base_color": "#2a2a20"
+        }
+      }
+    },
+    {
+      "id": "red-eyed",
+      "attributes": {
+        "coat": "Red-eyed tree frog"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "frog-coat-red-eyed.jpg"
+        },
+        "iris": {
+          "base_color": "#c4261f"
+        },
+        "nose": {
+          "base_color": "#2a2a20"
+        }
+      }
+    },
+    {
+      "id": "poison-blue",
+      "attributes": {
+        "coat": "Blue poison dart frog"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "frog-coat-poison-blue.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#2a2a20"
+        }
+      }
+    },
+    {
+      "id": "toad",
+      "attributes": {
+        "coat": "Brown toad"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "frog-coat-toad.jpg"
+        },
+        "iris": {
+          "base_color": "#d4b030"
+        },
+        "nose": {
+          "base_color": "#2a2a20"
+        }
+      }
+    }
+  ],
+  "lods": [
+    {
+      "level": 1,
+      "file": "frog-lod1.glb",
+      "triangle_count": 6450,
+      "screen_coverage_threshold": 0.2
+    },
+    {
+      "level": 2,
+      "file": "frog-lod2.glb",
+      "triangle_count": 3282,
+      "screen_coverage_threshold": 0.07
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": false
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural sculpt (signed-distance body) with an IK-baked rig in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "coat": {
+      "material": "coat",
+      "uv": "TEXCOORD_0",
+      "texture_size": 1024,
+      "masks": [
+        {
+          "file": "frog-coat-mask-a.png",
+          "channels": {
+            "r": "belly-light",
+            "g": "side-stripe",
+            "b": "spots"
+          }
+        },
+        {
+          "file": "frog-coat-mask-b.png",
+          "channels": {
+            "r": "mottle",
+            "g": "leg-bands",
+            "b": "side-color"
+          }
+        },
+        {
+          "file": "frog-coat-mask-c.png",
+          "channels": {
+            "r": "shade"
+          }
+        }
+      ],
+      "layers": {
+        "belly-light": "Lighter belly, chest, throat and inner legs.",
+        "side-stripe": "Light line along each side.",
+        "spots": "Dalmatian spots and dark ears.",
+        "mottle": "Irregular darker mottling (bullfrog, toad).",
+        "leg-bands": "Dark bands across the hind legs.",
+        "side-color": "Flanks and inner thighs (red-eyed tree frog blue).",
+        "shade": "Fur grain; multiply the final color by it."
+      },
+      "compose": "color = base; for each preset layer in order: color = mix(color, layer.color, mask * layer.opacity); then color *= shade. All in sRGB.",
+      "fixed_materials": [
+        "iris",
+        "pupil",
+        "sclera",
+        "nose"
+      ],
+      "default_preset": "leopard",
+      "presets": {
+        "leopard": {
+          "label": "Leopard frog",
+          "base": "#6f8a3a",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#e9e4cc",
+              "opacity": 1.0
+            },
+            {
+              "layer": "spots",
+              "color": "#2c3a1c",
+              "opacity": 1.0
+            },
+            {
+              "layer": "side-stripe",
+              "color": "#d6cf9a",
+              "opacity": 0.9
+            },
+            {
+              "layer": "leg-bands",
+              "color": "#3b4a24",
+              "opacity": 0.7
+            }
+          ],
+          "iris": "#d4b030",
+          "nose": "#2a2a20",
+          "texture": "frog-coat-leopard.jpg"
+        },
+        "green-tree": {
+          "label": "Green tree frog",
+          "base": "#5fae3c",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#f0ecd8",
+              "opacity": 1.0
+            },
+            {
+              "layer": "side-stripe",
+              "color": "#f2f0e0",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#d4b030",
+          "nose": "#2a2a20",
+          "texture": "frog-coat-green-tree.jpg"
+        },
+        "bullfrog": {
+          "label": "Bullfrog",
+          "base": "#5d6b35",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#e6dfb6",
+              "opacity": 1.0
+            },
+            {
+              "layer": "mottle",
+              "color": "#3f4a22",
+              "opacity": 0.8
+            },
+            {
+              "layer": "leg-bands",
+              "color": "#3a4320",
+              "opacity": 0.6
+            }
+          ],
+          "iris": "#d4b030",
+          "nose": "#2a2a20",
+          "texture": "frog-coat-bullfrog.jpg"
+        },
+        "red-eyed": {
+          "label": "Red-eyed tree frog",
+          "base": "#3fae3a",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#f3efd6",
+              "opacity": 1.0
+            },
+            {
+              "layer": "side-color",
+              "color": "#2f5fae",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#c4261f",
+          "nose": "#2a2a20",
+          "texture": "frog-coat-red-eyed.jpg"
+        },
+        "poison-blue": {
+          "label": "Blue poison dart frog",
+          "base": "#2a63c8",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#1f4ea0",
+              "opacity": 0.6
+            },
+            {
+              "layer": "spots",
+              "color": "#101216",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#2a2a20",
+          "texture": "frog-coat-poison-blue.jpg"
+        },
+        "toad": {
+          "label": "Brown toad",
+          "base": "#7a6446",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#d8ccae",
+              "opacity": 1.0
+            },
+            {
+              "layer": "mottle",
+              "color": "#4e3e2a",
+              "opacity": 0.8
+            },
+            {
+              "layer": "spots",
+              "color": "#5a4630",
+              "opacity": 0.6
+            }
+          ],
+          "iris": "#d4b030",
+          "nose": "#2a2a20",
+          "texture": "frog-coat-toad.jpg"
+        }
+      }
+    },
+    "rig": {
+      "bones": [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "tail0",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "upperarm.L",
+        "forearm.L",
+        "hand.L",
+        "ear.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "upperarm.R",
+        "forearm.R",
+        "hand.R",
+        "ear.R"
+      ],
+      "forward_axis": "+Z",
+      "feet_on": "y = 0 in the rest pose",
+      "clips_in_place": true,
+      "clip_notes": {
+        "idle": "sitting, throat and body breathing, looking around",
+        "walk": "crawl in place",
+        "run": "quick hops in place",
+        "jump": "crouch, leap with hind legs stretched out, land (not looping)",
+        "eat": "head dips to snap at the ground"
+      },
+      "fps": 30
+    }
+  }
+}
