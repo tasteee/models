@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "258e532b-bb6e-54a7-a6d8-6cc49ece3420",
+  "name": "Bamboo Clump Small clump B",
+  "slug": "bamboo-small-b-green",
+  "description": "A small clump bamboo clump with a arching fountain form, with jointed green culms and fine leaf sprays.",
+  "category": "vegetation",
+  "subcategories": [
+    "grasses",
+    "tropical"
+  ],
+  "tags": [
+    "bamboo",
+    "tropical",
+    "clump",
+    "evergreen",
+    "grass",
+    "small",
+    "green-foliage"
+  ],
+  "aliases": [
+    "bamboo",
+    "bamboo grove",
+    "clumping bamboo"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.400646,
+    "height": 2.633009,
+    "depth": 2.364406
+  },
+  "bounds": {
+    "min": [
+      -1.221867,
+      -0.050403,
+      -1.097495
+    ],
+    "max": [
+      1.178779,
+      2.582606,
+      1.266911
+    ],
+    "center": [
+      -0.021544,
+      1.266101,
+      0.084708
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "clump-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "green",
+    "yellow",
+    "dark-green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.9,
+      2.4,
+      0.9
+    ],
+    "offset": [
+      0,
+      1.2,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 11552,
+    "vertex_count": 12234,
+    "mesh_count": 2,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 467848,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "bamboo-small-b-green.glb",
+    "thumbnail": "bamboo-small-b-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "tropical",
+      "subtropical",
+      "temperate"
+    ],
+    "seasons": [
+      "all-year"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "bamboo-leaf-fresh-green",
+      "material": "Bamboo leaf · fresh green",
+      "label": "Bamboo leaf · fresh green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "bamboo-leaf-yellow-green",
+      "material": "Bamboo leaf · yellow green",
+      "label": "Bamboo leaf · yellow green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "bamboo-leaf-deep-green",
+      "material": "Bamboo leaf · deep green",
+      "label": "Bamboo leaf · deep green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "tropical-bamboo",
+    "collection_ids": [
+      "bamboo-clumps",
+      "tropical",
+      "greenery"
+    ],
+    "variant_group_id": "bamboo-small-b",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "growth_stage": "small",
+    "shape": "B",
+    "shape_name": "Arching fountain",
+    "variant": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "jungle",
+      "garden",
+      "riverbank",
+      "temple",
+      "hillside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 1.2,
+    "preferred_spacing_m": 2.52,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "bamboo-small-b-green-lod1.glb",
+      "triangle_count": 5828,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "bamboo-small-b-green-lod2.glb",
+      "triangle_count": 1872,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 4102",
+      "tools/tropical.py and tools/tropical_species.py (tropical greenery generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

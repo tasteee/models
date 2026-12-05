@@ -208,10 +208,10 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Fruit bunch version of every mature shape
 
 ### Bamboo Clump
-- [ ] Full collection published
-- [ ] Small clump A, Small clump B, Small clump C
-- [ ] Medium clump A, Medium clump B, Medium clump C
-- [ ] Large grove A, Large grove B, Large grove C
+- [x] Full collection published
+- [x] Small clump A, Small clump B, Small clump C
+- [x] Medium clump A, Medium clump B, Medium clump C
+- [x] Large grove A, Large grove B, Large grove C
 
 ### Banyan
 - [ ] Full collection published
