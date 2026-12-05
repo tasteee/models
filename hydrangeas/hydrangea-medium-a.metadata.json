@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "f43b94dd-8c46-5a1c-bfbd-c94a966f1a2c",
+  "name": "Hydrangea Medium A",
+  "slug": "hydrangea-medium-a",
+  "description": "A rounded hydrangea mound with broad glossy leaves. Real-world size about 0.85 m wide, 0.65 m tall.",
+  "category": "vegetation",
+  "subcategories": [
+    "shrubs",
+    "deciduous"
+  ],
+  "tags": [
+    "hydrangea",
+    "flowering",
+    "shrub",
+    "garden",
+    "outdoor",
+    "rounded"
+  ],
+  "aliases": [
+    "hydrangea medium",
+    "hydrangea shrub a",
+    "medium hydrangea"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.8534,
+    "height": 0.6518,
+    "depth": 0.841
+  },
+  "bounds": {
+    "min": [
+      -0.4216,
+      -0.0037,
+      -0.423
+    ],
+    "max": [
+      0.4318,
+      0.6481,
+      0.418
+    ],
+    "center": [
+      0.0051,
+      0.3222,
+      -0.0025
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center"
+  },
+  "materials": [
+    "foliage",
+    "bark"
+  ],
+  "colors": [
+    "green",
+    "dark-green"
+  ],
+  "environment": [
+    "outdoor",
+    "sheltered-outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.6175,
+      0.506,
+      0.6175
+    ],
+    "offset": [
+      0,
+      0.3259,
+      0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1200,
+    "vertex_count": 873,
+    "mesh_count": 9,
+    "primitive_count": 9,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 97120,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "hydrangea-medium-a.glb",
+    "thumbnail": "hydrangea-medium-a.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.4216,
+        -0.423
+      ],
+      [
+        0.4318,
+        -0.423
+      ],
+      [
+        0.4318,
+        0.418
+      ],
+      [
+        -0.4216,
+        0.418
+      ]
+    ],
+    "area_m2": 0.7177
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "foliage",
+      "node": "FoliageCore",
+      "parent_part": null
+    },
+    {
+      "id": "stem-0",
+      "node": "Stem_0",
+      "parent_part": null
+    },
+    {
+      "id": "stem-1",
+      "node": "Stem_1",
+      "parent_part": null
+    },
+    {
+      "id": "stem-2",
+      "node": "Stem_2",
+      "parent_part": null
+    },
+    {
+      "id": "stem-3",
+      "node": "Stem_3",
+      "parent_part": null
+    },
+    {
+      "id": "stem-4",
+      "node": "Stem_4",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "foliage-mid",
+      "material": "HydrangeaFoliageMid",
+      "label": "Foliage (mid)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage-light",
+      "material": "HydrangeaFoliageLight",
+      "label": "Foliage (light)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage-dark",
+      "material": "HydrangeaFoliageDark",
+      "label": "Foliage (dark)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "stem",
+      "material": "HydrangeaStem",
+      "label": "Stems",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "53ed1661-91bb-5e33-80e1-2fd6d3dd0368",
+    "collection_ids": [
+      "hydrangeas"
+    ],
+    "variant_group_id": "f43b94dd-8c46-5a1c-bfbd-c94a966f1a2c",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "c9537053-5244-53f5-ae77-05f2ea056c89",
+      "d1ac36e7-5087-5c7b-9983-4b7ff9803d34",
+      "efa87ff9-174f-5a55-afbb-ac8240b8fbbc",
+      "f0b96f7c-7110-52fa-b079-be63f9d2cd51",
+      "3fd9f995-bd5c-52f7-afdd-51b59e2cbed4",
+      "dc53f0ea-4e11-570b-a692-25b7bd5f5709",
+      "1ee721b3-aa3a-5ff7-82d4-b5aada17e592",
+      "2202e95a-7163-5d9b-903b-a2344a95af68",
+      "d28ab7e7-b33c-5f52-b55e-a79552d2d33b",
+      "d01cf59e-95a7-533b-a47f-3681981cb8df",
+      "6a255006-5577-5b94-93f9-c918b195248f"
+    ]
+  },
+  "variant_attributes": {
+    "shape": "a",
+    "size": "medium",
+    "species": "hydrangea",
+    "bloom": false
+  },
+  "variants": [
+    {
+      "id": "bloom",
+      "asset_id": "3fd9f995-bd5c-52f7-afdd-51b59e2cbed4",
+      "attributes": {
+        "bloom": true
+      }
+    }
+  ],
+  "extensions": {
+    "hydrangea_collection": {
+      "shape": "a",
+      "size": "medium",
+      "species": "hydrangea",
+      "bloom": false
+    }
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "formal-garden",
+      "park",
+      "courtyard"
+    ],
+    "companion_categories": [
+      "vegetation",
+      "architecture"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 1.024,
+    "preferred_spacing_m": 1.707,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "hydrangea-medium-a-lod1.glb",
+      "triangle_count": 720,
+      "screen_coverage_threshold": 0.15
+    },
+    {
+      "level": 2,
+      "file": "hydrangea-medium-a-lod2.glb",
+      "triangle_count": 420,
+      "screen_coverage_threshold": 0.05
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shrub shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "docs/art-references/01-sunlit-garden-path.png",
+      "docs/art-references/05-pastel-bedroom.png",
+      "docs/art-references/03-neon-boutique.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T12:00:00Z",
+    "updated_at": "2026-12-05T12:00:00Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "cd7317545b59c2802951bb9e7ed81dfc60c387be4bc57d3928e2d6e70fc8e75f"
+  }
+}
