@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "320596bb-2b14-56c3-b1b9-b9f70af6892b",
+  "name": "Three-Sided Twin Daybed",
+  "slug": "bed-daybed-twin",
+  "description": "Twin daybed with raised rear and end rails, a curved spindle back, and an unobstructed long entry side.",
+  "category": "furniture",
+  "subcategories": [
+    "beds"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "Three-Sided Twin Daybed",
+    "twin",
+    "bedroom",
+    "bed frame"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.1165,
+    "height": 0.94,
+    "depth": 2.056,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5625,
+      0.0,
+      -1.028
+    ],
+    "max": [
+      0.554,
+      0.94,
+      1.028
+    ],
+    "center": [
+      -0.00425,
+      0.47,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 11504,
+    "vertex_count": 22284,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 785304,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "bed-daybed-twin.glb",
+    "thumbnail": "bed-daybed-twin.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Mattress deck"
+    },
+    {
+      "id": "part-2",
+      "node": "Frame"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Slat / engineered deck",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Frame finish 6",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Craft detail 6",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Handcrafted mid-poly joinery and curved furniture geometry, checked against the published bedroom fit contract",
+    "references": [
+      "Bedroom Library and supplied art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "bed-frames",
+      "design_id": "BDF-08",
+      "static": true,
+      "mattress_interface": {
+        "kind": "twin",
+        "width_m": 0.965,
+        "length_m": 1.905,
+        "support_m": [
+          0,
+          0.397,
+          0
+        ],
+        "headboard_direction": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "placement_anchors_m": {
+        "mattress_deck": [
+          0,
+          0.397,
+          0
+        ]
+      },
+      "support_mode": "slatted deck",
+      "daybed": {
+        "open_entry_direction": [
+          1,
+          0,
+          0
+        ],
+        "recommended_mattress_bedding": "low profile; check linens against side rails"
+      }
+    }
+  }
+}

@@ -18,15 +18,15 @@ The first released set is a Shaker queen platform, fitted queen bedding, a two-d
 
 ### Bed frames (10)
 - [x] BDF-01 · Low Shaker platform. Straight timber rails, visible headboard stiles, everyday queen.
-- [ ] BDF-02 · Upholstered wingback. Raised curved side wings and a fabric apron, queen.
-- [ ] BDF-03 · Brass spindle. Narrow metal tubes and arched head and foot, full.
-- [ ] BDF-04 · Captains' bed. Box plinth with independent side drawers, twin.
-- [ ] BDF-05 · Floating platform. Wide planar footprint with recessed plinth, king.
-- [ ] BDF-06 · Four-poster. Continuous upper rails and slender support posts, queen.
-- [ ] BDF-07 · Sleigh bed. Curved ends, raised footboard, dark traditional wood, queen.
-- [ ] BDF-08 · Daybed. Three-sided rails, narrow room fit, twin.
-- [ ] BDF-09 · Iron farmhouse. Open flat profile, simple bars and taller legs, full.
-- [ ] BDF-10 · Low rattan headboard. Fan-shaped weave, solid perimeter and timber frame, queen.
+- [x] BDF-02 · Upholstered wingback. Raised curved side wings and a fabric apron, queen.
+- [x] BDF-03 · Brass spindle. Narrow metal tubes and arched head and foot, full.
+- [x] BDF-04 · Captains' bed. Box plinth with independent side drawers, twin.
+- [x] BDF-05 · Floating platform. Wide planar footprint with recessed plinth, king.
+- [x] BDF-06 · Four-poster. Continuous upper rails and slender support posts, queen.
+- [x] BDF-07 · Sleigh bed. Curved ends, raised footboard, dark traditional wood, queen.
+- [x] BDF-08 · Daybed. Three-sided rails, narrow room fit, twin.
+- [x] BDF-09 · Iron farmhouse. Open flat profile, simple bars and taller legs, full.
+- [x] BDF-10 · Low rattan headboard. Fan-shaped weave, solid perimeter and timber frame, queen.
 
 ### Nightstands (10)
 - [x] NS-01 · Shaker two-drawer. Plain faces and conventional bedside height.
