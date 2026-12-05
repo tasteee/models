@@ -1,6 +1,6 @@
 # Clothing Library
 
-A production checklist for eight reference images. Every row below records a garment or visible accessory to make, not necessarily a new mesh. Reference IDs are stable and paired with the original images in the owner's private reference index. Use the original when making a piece; if you cannot open it, ask for it rather than reconstructing from this text alone. Match the garment, not the person, pose, brand, store SKU, or styling photo.
+A production checklist for 15 reference images. Rows record garments, visible accessories, and reference looks or detail studies to recreate, not necessarily new meshes. Reference IDs are stable and paired with the original images in the owner's private reference index. Use the original when making a piece; if you cannot open it, ask for it rather than reconstructing from this text alone. Match the garment, not the person, pose, brand, store SKU, or styling photo.
 
 ## What to model, and what to reuse
 
@@ -95,6 +95,112 @@ Accessories are tracked but not counted as garments. A front/back comparison is 
 - [ ] CL-08-A1 · Accessory: draped silver-tone chain waist belt with ring and star accents and a hanging chain tail; use separate wearing attachment.
 - [ ] CL-08-A2 · Accessory: silver-tone hoop earrings. Recolor existing hoop mesh if size and section match CL-05-A2.
 - [ ] CL-08-A3 · Accessory: stacked silver-tone bangles, both wrists. Shared ring/bangle trim can be instanced.
+
+## Reference batch two: shared cuts, finishes, and footwear
+
+The numbered looks follow image order (top to bottom; left to right within a row). A checklist row can be a look, a rear-pocket study, or a new construction. It is **not** automatically another garment mesh. Preserve the exact numbered source link in item metadata.
+
+### Base mesh and option decisions
+
+| Reference | Start with | Reuse without a new base | Geometry only where it changes the garment |
+| --- | --- | --- | --- |
+| CL-REF-09 | One lace-trim hipster/cheeky brief; rear coverage not shown | Cherries, mini hearts, script decals, and independent lace color | Waist and both leg lace strips follow the openings; scallops that affect silhouette get edge geometry |
+| CL-REF-10 | One short-inseam boxer-brief / boyshort-style base with a boxer-style center panel | Fabric tile, elastic band design, piping color, contrasting panel colors | Different rise or leg length only if fit tests distinguish it; do not reuse the lace brief |
+| CL-REF-11 | One straight-hem knit microshort block and one curved dolphin-hem variant, sharing waist/seat | Color blocks, script or original varsity art, soft cloth and color choices | Turned waistband, eyelets and ties, real side vents, and curved hem/piping; compatible options only |
+| CL-REF-12 | One fitted denim-short starter, with a second rise or inseam only if needed | Wash, twill, whiskers, fading, back-pocket artwork, flat wear | Turned cuffs expose reverse denim; actual edge tears, hanging threads, side lacing, bulky or functioning pockets and zipper pulls use geometry |
+| CL-REF-13 | One shared jeans block with a slim bootcut and wide flare fit; try a silhouette morph before splitting the mesh | Washes, embroidery, stud placement masks, pocket graphics, labels | Opening width, high-rise waist, fitted knee and exaggerated bell are shape changes; buckles and bulky pocket flaps are separate pieces |
+| CL-REF-14 | One molded smooth-cup bra block for compatible views; reuse brief/boyshort blocks only if front and back coverage agree | Cup prints, matching band prints and independent binding colors | Cup coverage, bridge, strap position, and actual boyshort/brief leg cut cannot be fixed in texture |
+| CL-REF-15 | Nine boot/heel designs with reusable toe blocks, soles, or shaft workflows where compatible | Leather/suede color, knit grain, fur textures, hardware finishes | Heel type and arch, sole and foot angle, shaft height/folds, laces and bulky cuffs dictate real geometry |
+
+### Shared pattern, finish and trim registry
+
+Use editable source tiles and placed decals as separate resources; use color palettes per look and preserve fabric-scale repeat along the grain. Names below are stable starting IDs, not a commitment to materialize all combinations.
+
+- **Repeat tiles:** `micro-cherries`, `micro-heart`, `scattered-lips`, `woodland-camo` (olive/blush and tonal blush palettes), `rose-spray`, `buffalo-check`, `mini-monogram`, `varsity-outline-large`, `varsity-outline-small`, `scattered-script`. Checks can accept a separate mini icon layer.
+- **Placed graphics:** `center-script`, `hem-collegiate-mark`, `large-varsity-panel`, `skull-accent`, `british-flag-panel`, `wing-pocket`, `cross-motif`, `scroll-embroidery`, and `waist-yoke-scroll`. Recreate the graphic treatment and placement with original lettering and motifs instead of tracing brand logos, trademarks, or product tags. Use original script for front slogans.
+- **Surface treatments:** Stretch jersey, microfiber, heather knit, floral lace, tonal elastic, washed denim, contrast thread, stonewashed creases, leather, suede, rib knit, and sheared plush. Denim wash, wear, weave and true openings are separate controls. Confirm that the wash follows real panels and fades at bends without masquerading as a silhouette change.
+- **Geometry options:** Lace strips by opening, boxed waist elastic, folded waist or cuff, drawstring/cord with matching eyelets, dolphin hem binding, pocket shell and flap, zipper tape/pull, a small number of fray strands, side lacing, belt with buckle, boot shaft cuff, toe, heel, sole unit, lace path, and hardware. Use one shared attachment contract; disable options that have no matching support or clip into neighboring layers. A flat art pocket and a pocket that should cast a shadow are not equivalent.
+
+### CL-REF-09 · Five lace-trim briefs (top to bottom)
+- [ ] CL-09-01 · Black base, scattered pink cherries, black scalloped lace. Tile: micro-cherries.
+- [ ] CL-09-02 · Black base, pale scattered hearts with small accent marks, blush lace. Tile: micro-heart; accent marks can be an original secondary tile.
+- [ ] CL-09-03 · Deep burgundy base, tonal lace, light center script. Use a placed original decal.
+- [ ] CL-09-04 · Pale pink base, red hearts and red lace. Same heart tile, new palette and binding.
+- [ ] CL-09-05 · Soft pink base and tonal pale lace with a red center script. Use a placed original decal.
+
+### CL-REF-10 · Seven boxer-brief / boyshort looks
+- [ ] CL-10-01 · White jersey with scattered red lips, red band and piping.
+- [ ] CL-10-02 · Blush/olive/charcoal camouflage and dark contrast trim.
+- [ ] CL-10-03 · Tonal blush camouflage, self-colored seams and broad pale band.
+- [ ] CL-10-04 · Aqua ground with red/pink roses, matching aqua band and trim.
+- [ ] CL-10-05 · Solid teal with white leg and center-panel piping; tonal elastic.
+- [ ] CL-10-06 · Black-white buffalo checks with small contrast silhouette marks and black piping.
+- [ ] CL-10-07 · Heather gray with tiny tonal symbols, pale band and white piping. Build an original repeat rather than tracing the monogram.
+
+### CL-REF-11 · Ten jersey lounge / athletic short looks
+- [ ] CL-11-01 · R1 left: gray body, cream wide waistband and pale tied cord, small placed collegiate graphic.
+- [ ] CL-11-02 · R1 right: black body, blush contrast waistband and cord, pink skull accent and small waistband icons.
+- [ ] CL-11-03 · R2 left: black straight leg, high folded waistband, fine cursive front artwork.
+- [ ] CL-11-04 · R2 right: off-white straight leg, gray contrast waistband with extended cord, faint top-corner art.
+- [ ] CL-11-05 · R3 left: pale gray body, broad light folded waistband, metallic-looking script.
+- [ ] CL-11-06 · R3 right: dark navy/black, long light tie, small side vents, small hem mark.
+- [ ] CL-11-07 · R4 left: brown rib/textured fabric, broad tonal waistband, ivory tie and vertical side lettering.
+- [ ] CL-11-08 · R4 right: black microshort with a narrow elastic top and large light varsity artwork at center.
+- [ ] CL-11-09 · R5 left: deep navy, a turned band with visible thickness, small front mark.
+- [ ] CL-11-10 · R5 right: heather gray runner short with a rounded dolphin hem, white wraparound piping and bow.
+
+### CL-REF-12 · Ten denim-short views
+- [ ] CL-12-01 · R1 left: faded dark indigo, ragged short hem, light front abrasions and five-pocket styling.
+- [ ] CL-12-02 · R1 right: pale/medium wash, broad rolled cuffs, contrast reverse denim and front wear patches.
+- [ ] CL-12-03 · R2 left: medium-blue distressed cutoff, asymmetric rip placement and hanging front fray.
+- [ ] CL-12-04 · R2 right: smoked dark denim, lean straight clean hem, exaggerated thigh whiskers and warm metal button.
+- [ ] CL-12-05 · R3 left: softened blue, narrow uneven cuff, visible abraded patches and short frayed edge.
+- [ ] CL-12-06 · R3 right: **rear study**, dark denim with bold British-flag rear pocket panels. Pair with a confirmed front if one is identified; don't invent a second cut from a rear-only view.
+- [ ] CL-12-07 · R4 left: dark brown/black, contrasting horizontal front zip-pocket accents, dark clean hem.
+- [ ] CL-12-08 · R4 right: dark-indigo cuffed short with large left-front British-flag panel, small rips and turned hem.
+- [ ] CL-12-09 · R5 left: black cuffed short with external metal eyelets and hanging side lacing, visible pocket contrast.
+- [ ] CL-12-10 · R5 right: faded indigo with uneven outward folds and exposed reverse cloth at the leg openings.
+
+### CL-REF-13 · Fifteen jean views (10 fronts, 5 rear-pocket studies)
+- [ ] CL-13-01 · R1C1: muted olive-indigo, broad bell with seam decoration and streaked vintage wash.
+- [ ] CL-13-02 · R1C2: light vintage blue, slimmer opening, visible front pocket stitching.
+- [ ] CL-13-03 · R1C3: black exaggerated flare with higher belted waist and two offset buckles.
+- [ ] CL-13-04 · R1C4: mid/dark indigo, wide flared hem, plain pockets and front wash.
+- [ ] CL-13-05 · R1C5: muted blue, straighter upper-to-lower-leg line, subtle front wear.
+- [ ] CL-13-06 · R2C1: gray/olive wash bell, long dotted seam trim and contrasting worn center leg.
+- [ ] CL-13-07 · R2C2: deep indigo fitted flare, decorative side seams, separate diagonal belt and oversized buckle.
+- [ ] CL-13-08 · R2C3: smoky charcoal fade, cross-like decoration above knees and stacked lower-leg creases.
+- [ ] CL-13-09 · R2C4: high-waisted charcoal flare with original curled embroidery/stud layouts at hips and hems.
+- [ ] CL-13-10 · R2C5: black/dark gray wide flare, strong outer seam lines and restrained thigh fading.
+- [ ] CL-13-11 · R3C1 rear: dark blue, pointed pocket flaps, bright hardware and decorated back waistband.
+- [ ] CL-13-12 · R3C2 rear: navy, small original wing-like contrast pocket art with strong yoke seam.
+- [ ] CL-13-13 · R3C3 rear: deep blue, warm-colored dense ornate pocket embroidery.
+- [ ] CL-13-14 · R3C4 rear: blue, bright scroll/cross pocket art and decorated back yoke.
+- [ ] CL-13-15 · R3C5 rear: charcoal, bright original ornamental pockets and decorated back waistband. Audit rear pairings before counting any as separate cut or product.
+
+### CL-REF-14 · Branded-reference molded bras and coordinating bottoms
+- [ ] CL-14-01 · Bra, upper left: black ground with multicolor repeated college lettering on the cup panels; dark straps.
+- [ ] CL-14-02 · Bra, top right: bright fuchsia with oversized dark outlined lettering; cup bridge partially obscured.
+- [ ] CL-14-03 · Bra, central: solid saturated hot-pink molded cups, minimal/no visible print.
+- [ ] CL-14-04 · Bra, left edge: heather gray with oversized black outlined blocks. Partially cropped; match existing molded cut only if confirmed.
+- [ ] CL-14-05 · Bra, lower center: pink, coral and gray gradient cups with pale outlined letters.
+- [ ] CL-14-06 · Bra, right center: black with large white outline lettering / black-white treatment. Overlap obscures straps and center details.
+- [ ] CL-14-07 · Bottom, lower left under cups: solid fuchsia with black binding and black elastic.
+- [ ] CL-14-08 · Bottom/variant study, partially obscured diagonal center: dark base and multicolor college-letter repeat. Garment type and boundaries provisional; don't invent additional pieces behind it.
+- [ ] CL-14-09 · Bottom, right: hot pink/white and cool-gray varsity print with black contrast piping and elastic.
+- [ ] CL-14-10 · Bottom, lower right: cool gray with black large lettering and fuchsia leg binding.
+- [ ] CL-14-11 · Bottom, foreground: black with multicolor script print and striped elastic waist. Front dip suggests a narrower coverage than the boxer briefs; confirm the cut. Pink dots in the photo background are not an additional item.
+
+### CL-REF-15 · Nine footwear designs (three rows)
+- [ ] CL-15-01 · R1C1: black tall slouched leather boots, broad buckle straps, shaped toe platform and thin high heel.
+- [ ] CL-15-02 · R1C2: tan tall front-laced platforms with ivory shearling-style edging and deep chunky sole/heel.
+- [ ] CL-15-03 · R1C3: tan suede-like multi-buckle slouch boots, taller shafts than the collage's “ankle boots” caption suggests, tapered heel and rounded toe.
+- [ ] CL-15-04 · R2C1: ivory moon-style snow boots, wide padded shaft/sole, ties and pom-style attachments. No brand mark.
+- [ ] CL-15-05 · R2C2: taupe fur-cuff ankle platform heel with buckle band, deep front platform and slender heel. No logo buckle.
+- [ ] CL-15-06 · R2C3: black short slouch-wrapped boot-heels, folded wrap, small metal accent and dark stiletto profile.
+- [ ] CL-15-07 · R3C1: ivory layered platform boots, long ribbed knit look, wide toe platform and block heel.
+- [ ] CL-15-08 · R3C2: white tall lace-up pointed stiletto boots; use individual eyelets and lacing with secure modeled endpoints.
+- [ ] CL-15-09 · R3C3: ivory tall plush wraps with soft buckled straps and sharp dark slender heels; respect cuff softness without merging it into the shoe body.
 
 ## Definition of done
 
