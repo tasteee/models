@@ -2,6 +2,16 @@
 
 **Status: production and implementation specification.** The viewer and game do not gain these controls from this document alone. New assets should expose the zones and options called for in their briefs. Existing models and saved placements stay valid; nothing requires a bulk retrofit.
 
+## Use established game-art techniques
+
+This is not a proposal for a custom rendering engine. Use the equivalents already available in the target renderer:
+
+- **Parameterized materials:** Expose tint and texture parameters on named slots. Use UVs and channel or region masks for localized color and livery. See [Unreal's instanced materials](https://dev.epicgames.com/documentation/unreal-engine/instanced-materials-in-unreal-engine?lang=en-US) and [Three.js standard materials](https://threejs.org/docs/pages/MeshStandardMaterial.html).
+- **Decals or authored overlays:** Use decals where the renderer and asset support them. On bending clothing, favor a UV-mapped graphic on the garment so it follows the deformation instead of projecting from world space.
+- **Mesh swaps and node visibility:** Author real shape changes as fitted pieces; make a lace band and a cotton band interchangeable at the designated seam, not procedurally re-meshed in the game.
+- **Media textures:** Use a normal display material fed by the existing image/video texture path, such as [Three.js VideoTexture](https://threejs.org/docs/pages/VideoTexture.html). It isn't a separate type of model.
+- **Small asset contract, not a new format:** Reuse glTF/GLB, the existing catalog and sidecar, and the target engine's native material and mesh features. The repo-specific work is naming the editable slots, defining allowed controls/defaults, exposing them in the UI, and saving per-instance choices. Add metadata only where needed to describe those controls. Don't build a universal runtime shader or new editor framework to prove the first asset.
+
 ## 1. Author separate controls for separate jobs
 
 | Control | What changes | What the artist supplies |
