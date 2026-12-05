@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "29c41133-c86d-55c3-9057-064b5083d2c1",
+  "name": "Wooden Utility Pole with Streetlight Arm",
+  "slug": "utility-pole-streetlight-arm",
+  "description": "A wooden pole with a crossarm and a cobra-head streetlight on an arm, lamp lit. Real-world size about 3.05 m wide, 9.00 m tall.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "utility-pole",
+    "telephone-pole",
+    "crossarm",
+    "streetlight",
+    "outdoor"
+  ],
+  "aliases": [
+    "wooden utility pole with streetlight arm"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 3.05,
+    "height": 9.0,
+    "depth": 0.28
+  },
+  "bounds": {
+    "min": [
+      -1.2,
+      0.0,
+      -0.14
+    ],
+    "max": [
+      1.85,
+      9.0,
+      0.14
+    ],
+    "center": [
+      0.325,
+      4.5,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center"
+  },
+  "materials": [
+    "wood",
+    "ceramic",
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "brown",
+    "dark-brown",
+    "white",
+    "gray",
+    "silver",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.05,
+      9.0,
+      0.28
+    ],
+    "offset": [
+      0.325,
+      4.5,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 264,
+    "vertex_count": 324,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 19452,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "utility-pole-streetlight-arm.glb",
+    "thumbnail": "utility-pole-streetlight-arm.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -1.2,
+        -0.14
+      ],
+      [
+        1.85,
+        -0.14
+      ],
+      [
+        1.85,
+        0.14
+      ],
+      [
+        -1.2,
+        0.14
+      ]
+    ],
+    "area_m2": 0.854
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "pole",
+      "node": "Pole",
+      "parent_part": null
+    },
+    {
+      "id": "crossarm",
+      "node": "Crossarm",
+      "parent_part": null
+    },
+    {
+      "id": "lightarm",
+      "node": "LightArm",
+      "parent_part": null
+    },
+    {
+      "id": "cobrahead",
+      "node": "CobraHead",
+      "parent_part": null
+    },
+    {
+      "id": "cobralens",
+      "node": "CobraLens",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "pole",
+      "material": "WoodBrown",
+      "label": "Pole",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "crossarm",
+      "material": "WoodDark",
+      "label": "Crossarm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "insulator",
+      "material": "CeramicWhite",
+      "label": "Insulators",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "arm",
+      "material": "GalvanizedSteel",
+      "label": "Light arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "housing",
+      "material": "SignalBlack",
+      "label": "Cobra head",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lens",
+      "material": "LensCoolWhite",
+      "label": "Lamp lens (lit)",
+      "properties": [
+        "base-color",
+        "roughness",
+        "emission"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "015171d0-b21e-502e-a6fc-cbcad8d05ea7",
+    "collection_ids": [
+      "utility-poles"
+    ],
+    "variant_group_id": "015171d0-b21e-502e-a6fc-cbcad8d05ea7",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "67e71ccd-113b-5206-a7d5-d97b862914cb",
+      "c7ece86d-3f4b-5654-b176-549d6d65c8f1",
+      "37f369dd-d24e-50cd-bcd3-0b9145a32bf9",
+      "5f841574-9df3-5ad9-9a53-51d228902870",
+      "13ff1dd8-1bb7-5957-bfae-ce88a9d75d7f",
+      "27892e3b-682a-5aa3-b914-e5297aa392ca",
+      "b22cb124-b37b-53a7-b707-9334bb880c48",
+      "f48dfb34-dded-53f1-9437-cee7ed3c67a7",
+      "68d32cac-a027-54cf-9bef-d3a2ba4e2173",
+      "c1c71bde-9060-5080-bbc7-978472b29b54",
+      "be3904d8-6af6-52e1-9a85-28e8293a0656"
+    ]
+  },
+  "variant_attributes": {
+    "kind": "streetlight-arm",
+    "category": "utility-pole"
+  },
+  "extensions": {
+    "utility_pole_collection": {
+      "kind": "streetlight-arm"
+    }
+  },
+  "lights": [
+    {
+      "id": "lamp",
+      "type": "spot",
+      "position": [
+        1.6,
+        7.98,
+        -0.0
+      ],
+      "rotation": [
+        0.707,
+        0,
+        0,
+        -0.707
+      ],
+      "color": [
+        0.85,
+        0.9,
+        1.0
+      ],
+      "intensity": 800,
+      "intensity_unit": "candela",
+      "range_m": 20,
+      "inner_cone_rad": 0.4,
+      "outer_cone_rad": 0.6,
+      "enabled": true,
+      "casts_shadow": false,
+      "emissive_material": "LensCoolWhite",
+      "temperature_k": 4000
+    }
+  ],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "street",
+      "sidewalk",
+      "alley",
+      "rural-road"
+    ],
+    "companion_categories": [
+      "infrastructure",
+      "lighting"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 9.15,
+    "preferred_spacing_m": 24.4,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "utility-pole-streetlight-arm-lod1.glb",
+      "triangle_count": 132,
+      "screen_coverage_threshold": 0.15
+    },
+    {
+      "level": 2,
+      "file": "utility-pole-streetlight-arm-lod2.glb",
+      "triangle_count": 86,
+      "screen_coverage_threshold": 0.05
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed street furniture shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "docs/art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T12:00:00Z",
+    "updated_at": "2026-12-05T12:00:00Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "5435f7c282c3660d45f167d98f280e2ba5125dfd7338ba3c2dcb0eddde27d29d"
+  }
+}

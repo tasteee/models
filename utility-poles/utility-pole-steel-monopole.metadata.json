@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "13ff1dd8-1bb7-5957-bfae-ce88a9d75d7f",
+  "name": "Steel Monopole",
+  "slug": "utility-pole-steel-monopole",
+  "description": "A tall galvanized steel pole with no crossarm, capped top and base plate. Real-world size about 0.70 m wide, 12.24 m tall.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "utility-pole",
+    "monopole",
+    "outdoor"
+  ],
+  "aliases": [
+    "steel monopole"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.7,
+    "height": 12.245,
+    "depth": 0.7
+  },
+  "bounds": {
+    "min": [
+      -0.35,
+      0.0,
+      -0.35
+    ],
+    "max": [
+      0.35,
+      12.245,
+      0.35
+    ],
+    "center": [
+      0.0,
+      6.1225,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center"
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.7,
+      12.245,
+      0.7
+    ],
+    "offset": [
+      0.0,
+      6.1225,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 132,
+    "vertex_count": 156,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 8100,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "utility-pole-steel-monopole.glb",
+    "thumbnail": "utility-pole-steel-monopole.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.35,
+        -0.35
+      ],
+      [
+        0.35,
+        -0.35
+      ],
+      [
+        0.35,
+        0.35
+      ],
+      [
+        -0.35,
+        0.35
+      ]
+    ],
+    "area_m2": 0.49
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "pole",
+      "node": "Pole",
+      "parent_part": null
+    },
+    {
+      "id": "cap",
+      "node": "Cap",
+      "parent_part": null
+    },
+    {
+      "id": "baseplate",
+      "node": "BasePlate",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "pole",
+      "material": "GalvanizedSteel",
+      "label": "Pole, cap and base plate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "015171d0-b21e-502e-a6fc-cbcad8d05ea7",
+    "collection_ids": [
+      "utility-poles"
+    ],
+    "variant_group_id": "015171d0-b21e-502e-a6fc-cbcad8d05ea7",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "67e71ccd-113b-5206-a7d5-d97b862914cb",
+      "c7ece86d-3f4b-5654-b176-549d6d65c8f1",
+      "37f369dd-d24e-50cd-bcd3-0b9145a32bf9",
+      "29c41133-c86d-55c3-9057-064b5083d2c1",
+      "5f841574-9df3-5ad9-9a53-51d228902870",
+      "27892e3b-682a-5aa3-b914-e5297aa392ca",
+      "b22cb124-b37b-53a7-b707-9334bb880c48",
+      "f48dfb34-dded-53f1-9437-cee7ed3c67a7",
+      "68d32cac-a027-54cf-9bef-d3a2ba4e2173",
+      "c1c71bde-9060-5080-bbc7-978472b29b54",
+      "be3904d8-6af6-52e1-9a85-28e8293a0656"
+    ]
+  },
+  "variant_attributes": {
+    "kind": "steel-monopole",
+    "category": "utility-pole"
+  },
+  "extensions": {
+    "utility_pole_collection": {
+      "kind": "steel-monopole"
+    }
+  },
+  "lights": [],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "street",
+      "sidewalk",
+      "alley",
+      "rural-road"
+    ],
+    "companion_categories": [
+      "infrastructure",
+      "lighting"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 2.1,
+    "preferred_spacing_m": 5.6,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "utility-pole-steel-monopole-lod1.glb",
+      "triangle_count": 66,
+      "screen_coverage_threshold": 0.15
+    },
+    {
+      "level": 2,
+      "file": "utility-pole-steel-monopole-lod2.glb",
+      "triangle_count": 44,
+      "screen_coverage_threshold": 0.05
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed street furniture shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "docs/art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T12:00:00Z",
+    "updated_at": "2026-12-05T12:00:00Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "cd08b55a9cc8f05fc409c502906d912274e726b89d003d2a8ace0da4170b153f"
+  }
+}
