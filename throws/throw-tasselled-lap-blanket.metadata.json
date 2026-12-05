@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "a20a7785-e601-5c78-a752-b1d4f1d40b9d",
+  "name": "Tasselled Lap Blanket",
+  "slug": "throw-tasselled-lap-blanket",
+  "description": "An offset folded corner, three separate tassel clusters and a low support base.",
+  "category": "textiles",
+  "subcategories": [
+    "blankets"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "throw",
+    "blanket",
+    "Tasselled Lap Blanket"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.585506,
+    "height": 0.094018,
+    "depth": 0.554336,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.292753,
+      0.0,
+      -0.233067
+    ],
+    "max": [
+      0.292753,
+      0.094018,
+      0.321269
+    ],
+    "center": [
+      -0.0,
+      0.047009,
+      0.044101
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "red",
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 11054,
+    "vertex_count": 6083,
+    "mesh_count": 3,
+    "primitive_count": 5,
+    "material_count": 3,
+    "texture_count": 1,
+    "file_size_bytes": 276216,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "throw-tasselled-lap-blanket.glb",
+    "thumbnail": "throw-tasselled-lap-blanket.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Main cloth.003"
+    },
+    {
+      "id": "part-2",
+      "node": "Hems and seams.003"
+    },
+    {
+      "id": "part-3",
+      "node": "Fringe"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Woven face · Tasselled Lap Blanket",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Hem and textile trim.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Reverse cloth.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-shaped fabric folds, sewn edge thickness and original textile swatches",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "throws",
+      "design_id": "TH-04",
+      "shape": "tasselled-lap-blanket",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "textile": {
+        "compression": "authored-static",
+        "intended_support": "horizontal surface",
+        "pattern": "embedded-original-color-map",
+        "basket_not_included": false
+      }
+    }
+  }
+}

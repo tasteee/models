@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "456f5e85-441b-5989-8763-da8f57f82967",
+  "name": "Basket-Stuffed Crochet",
+  "slug": "throw-basket-stuffed-crochet",
+  "description": "Compressed rounded crochet bundle with one overhanging corner, with no basket included.",
+  "category": "textiles",
+  "subcategories": [
+    "blankets"
+  ],
+  "tags": [
+    "indoor",
+    "rustic"
+  ],
+  "aliases": [
+    "throw",
+    "blanket",
+    "Basket-Stuffed Crochet"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.401394,
+    "height": 0.151372,
+    "depth": 0.448302,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.186598,
+      0.0,
+      -0.181253
+    ],
+    "max": [
+      0.214796,
+      0.151372,
+      0.267049
+    ],
+    "center": [
+      0.014099,
+      0.075686,
+      0.042898
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "tan",
+    "cream",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 12656,
+    "vertex_count": 6706,
+    "mesh_count": 3,
+    "primitive_count": 6,
+    "material_count": 3,
+    "texture_count": 1,
+    "file_size_bytes": 321272,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "throw-basket-stuffed-crochet.glb",
+    "thumbnail": "throw-basket-stuffed-crochet.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Main cloth.009"
+    },
+    {
+      "id": "part-2",
+      "node": "Pile relief.001"
+    },
+    {
+      "id": "part-3",
+      "node": "Hems and seams.009"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Woven face · Basket-Stuffed Crochet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Reverse cloth.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Hem and textile trim.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-shaped fabric folds, sewn edge thickness and original textile swatches",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "throws",
+      "design_id": "TH-10",
+      "shape": "basket-stuffed-crochet",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "textile": {
+        "compression": "authored-static",
+        "intended_support": "horizontal surface",
+        "pattern": "embedded-original-color-map",
+        "basket_not_included": true
+      }
+    }
+  }
+}

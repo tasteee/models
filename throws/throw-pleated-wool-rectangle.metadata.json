@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "14e9c39a-661b-5c83-8c79-5d3967bd4b55",
+  "name": "Pleated Wool Rectangle",
+  "slug": "throw-pleated-wool-rectangle",
+  "description": "Low continuous accordion-fold wool with dense neat ridges and a crisp exposed border.",
+  "category": "textiles",
+  "subcategories": [
+    "blankets"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "throw",
+    "blanket",
+    "Pleated Wool Rectangle"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.517263,
+    "height": 0.088776,
+    "depth": 0.360058,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.258631,
+      0.0,
+      -0.179988
+    ],
+    "max": [
+      0.258631,
+      0.088776,
+      0.18007
+    ],
+    "center": [
+      0.0,
+      0.044388,
+      4.1e-05
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "brown",
+    "red",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 12720,
+    "vertex_count": 6946,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 1,
+    "file_size_bytes": 307508,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "throw-pleated-wool-rectangle.glb",
+    "thumbnail": "throw-pleated-wool-rectangle.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Main cloth.008"
+    },
+    {
+      "id": "part-2",
+      "node": "Hems and seams.008"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Woven face · Pleated Wool Rectangle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Hem and textile trim.008",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-shaped fabric folds, sewn edge thickness and original textile swatches",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "throws",
+      "design_id": "TH-09",
+      "shape": "pleated-wool-rectangle",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "textile": {
+        "compression": "authored-static",
+        "intended_support": "horizontal surface",
+        "pattern": "embedded-original-color-map",
+        "basket_not_included": false
+      }
+    }
+  }
+}

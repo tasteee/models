@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "e324bfff-a3d5-5433-9ac6-81a34286b4b5",
+  "name": "Faux-Fur Bundle",
+  "slug": "throw-faux-fur-bundle",
+  "description": "Heavy folded faux-fur bundle with directional relief and a pale lining exposed at the edge.",
+  "category": "textiles",
+  "subcategories": [
+    "blankets"
+  ],
+  "tags": [
+    "indoor",
+    "rustic"
+  ],
+  "aliases": [
+    "throw",
+    "blanket",
+    "Faux-Fur Bundle"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.585574,
+    "height": 0.184115,
+    "depth": 0.525588,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.272218,
+      0.0,
+      -0.244665
+    ],
+    "max": [
+      0.313356,
+      0.184115,
+      0.280924
+    ],
+    "center": [
+      0.020569,
+      0.092058,
+      0.018129
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "brown",
+    "tan",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 9662,
+    "vertex_count": 5187,
+    "mesh_count": 3,
+    "primitive_count": 5,
+    "material_count": 4,
+    "texture_count": 1,
+    "file_size_bytes": 262560,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "throw-faux-fur-bundle.glb",
+    "thumbnail": "throw-faux-fur-bundle.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Main cloth.006"
+    },
+    {
+      "id": "part-2",
+      "node": "Pile relief"
+    },
+    {
+      "id": "part-3",
+      "node": "Hems and seams.006"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Woven face · Faux-Fur Bundle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Soft light lining",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Hem and textile trim.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Warm directional pile strokes",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-shaped fabric folds, sewn edge thickness and original textile swatches",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "throws",
+      "design_id": "TH-07",
+      "shape": "faux-fur-bundle",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "textile": {
+        "compression": "authored-static",
+        "intended_support": "horizontal surface",
+        "pattern": "embedded-original-color-map",
+        "basket_not_included": false
+      }
+    }
+  }
+}

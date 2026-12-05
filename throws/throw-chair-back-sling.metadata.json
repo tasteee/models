@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "5870f38a-a7d9-56f7-8ac1-929b5994985d",
+  "name": "Chair-Back Sling",
+  "slug": "throw-chair-back-sling",
+  "description": "A tapered front fall and longer rear fall shaped around the crown of a wingback chair.",
+  "category": "textiles",
+  "subcategories": [
+    "blankets"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "throw",
+    "blanket",
+    "Chair-Back Sling"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.384332,
+    "height": 0.510413,
+    "depth": 0.268831,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.192166,
+      -0.492907,
+      -0.145105
+    ],
+    "max": [
+      0.192166,
+      0.017506,
+      0.123727
+    ],
+    "center": [
+      0.0,
+      -0.237701,
+      -0.010689
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "furniture-profile-anchor",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "green",
+    "tan",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": false,
+    "rotation_axes": [],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 10272,
+    "vertex_count": 5550,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 1,
+    "file_size_bytes": 258192,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "throw-chair-back-sling.glb",
+    "thumbnail": "throw-chair-back-sling.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Main cloth.007"
+    },
+    {
+      "id": "part-2",
+      "node": "Hems and seams.007"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Woven face · Chair-Back Sling",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Hem and textile trim.007",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-shaped fabric folds, sewn edge thickness and original textile swatches",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "throws",
+      "design_id": "TH-08",
+      "shape": "chair-back-sling",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ],
+        "matching_furniture": {
+          "asset": "armchair-wingback",
+          "collection": "armchairs",
+          "position": [
+            0,
+            1.195,
+            -0.313
+          ],
+          "profile": "wingback crown sling"
+        },
+        "local_rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "textile": {
+        "compression": "authored-static",
+        "intended_support": "wingback crown sling",
+        "pattern": "embedded-original-color-map",
+        "basket_not_included": false
+      }
+    }
+  }
+}

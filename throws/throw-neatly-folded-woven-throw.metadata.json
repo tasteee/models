@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "5314784b-e2d3-5fe5-845d-137a52a4526d",
+  "name": "Neatly Folded Woven Throw",
+  "slug": "throw-neatly-folded-woven-throw",
+  "description": "One continuous woven blanket through three stacked folds with a visible border.",
+  "category": "textiles",
+  "subcategories": [
+    "blankets"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "throw",
+    "blanket",
+    "Neatly Folded Woven Throw"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.605986,
+    "height": 0.077785,
+    "depth": 0.461023,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.302993,
+      0.0,
+      -0.226977
+    ],
+    "max": [
+      0.302993,
+      0.077785,
+      0.234046
+    ],
+    "center": [
+      0.0,
+      0.038892,
+      0.003534
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "tan",
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 8688,
+    "vertex_count": 4702,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 1,
+    "file_size_bytes": 216944,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "throw-neatly-folded-woven-throw.glb",
+    "thumbnail": "throw-neatly-folded-woven-throw.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Main cloth"
+    },
+    {
+      "id": "part-2",
+      "node": "Hems and seams"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Woven face · Neatly Folded Woven Throw",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Hem and textile trim",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-shaped fabric folds, sewn edge thickness and original textile swatches",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "throws",
+      "design_id": "TH-01",
+      "shape": "neatly-folded-woven-throw",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "textile": {
+        "compression": "authored-static",
+        "intended_support": "horizontal surface",
+        "pattern": "embedded-original-color-map",
+        "basket_not_included": false
+      }
+    }
+  }
+}

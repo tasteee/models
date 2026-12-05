@@ -160,16 +160,16 @@
 
 ### Throws
 
-- [ ] **TH-01 · Neatly folded woven throw.** Three stacked folds with exposed border; lays on a shelf or sofa.
-- [ ] **TH-02 · Casual arm drape.** Narrow saddle-shaped fold with unequal hanging ends over a medium sofa arm.
-- [ ] **TH-03 · Chunky knit roll.** Loose thick roll with a visible end spiral, simplified stitch ridges.
-- [ ] **TH-04 · Tasselled lap blanket.** Offset folded corner, three tassel clusters and a flat usable backing.
-- [ ] **TH-05 · Seat-spill quilt.** Wide fabric over a cushion front, distinct layered weight and a few quilt seams.
-- [ ] **TH-06 · End-of-sofa cascade.** Long drape hanging from the seat edge almost to the floor, thin textured fabric.
-- [ ] **TH-07 · Faux-fur bundle.** Irregular heavy mound with an exposed lighter underside and directional loft.
-- [ ] **TH-08 · Chair-back sling.** Folded blanket hung over a high chair back, paired tapered falls.
-- [ ] **TH-09 · Pleated wool rectangle.** Accordion fold with neat ridges and distinct thickness versus a loose knit.
-- [ ] **TH-10 · Basket-stuffed crochet.** Compressed rounded cloth bundle with a single hanging corner; basket not baked in.
+- [x] **TH-01 · Neatly folded woven throw.** Three stacked folds with exposed border; lays on a shelf or sofa.
+- [x] **TH-02 · Casual arm drape.** Narrow saddle-shaped fold with unequal hanging ends over a medium sofa arm.
+- [x] **TH-03 · Chunky knit roll.** Loose thick roll with a visible end spiral, simplified stitch ridges.
+- [x] **TH-04 · Tasselled lap blanket.** Offset folded corner, three tassel clusters and a flat usable backing.
+- [x] **TH-05 · Seat-spill quilt.** Wide fabric over a cushion front, distinct layered weight and a few quilt seams.
+- [x] **TH-06 · End-of-sofa cascade.** Long drape hanging from the seat edge almost to the floor, thin textured fabric.
+- [x] **TH-07 · Faux-fur bundle.** Irregular heavy mound with an exposed lighter underside and directional loft.
+- [x] **TH-08 · Chair-back sling.** Folded blanket hung over a high chair back, paired tapered falls.
+- [x] **TH-09 · Pleated wool rectangle.** Accordion fold with neat ridges and distinct thickness versus a loose knit.
+- [x] **TH-10 · Basket-stuffed crochet.** Compressed rounded cloth bundle with a single hanging corner; basket not baked in.
 
 ### Book arrangements
 
