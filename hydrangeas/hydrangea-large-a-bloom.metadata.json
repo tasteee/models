@@ -1,0 +1,392 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "d1ac36e7-5087-5c7b-9983-4b7ff9803d34",
+  "name": "Hydrangea Large A \u2014 In Bloom",
+  "slug": "hydrangea-large-a-bloom",
+  "description": "A rounded hydrangea mound with broad glossy leaves. Mophead flower clusters in pink. Real-world size about 1.18 m wide, 0.99 m tall.",
+  "category": "vegetation",
+  "subcategories": [
+    "shrubs",
+    "deciduous"
+  ],
+  "tags": [
+    "hydrangea",
+    "flowering",
+    "shrub",
+    "garden",
+    "outdoor",
+    "rounded",
+    "bloom",
+    "pink"
+  ],
+  "aliases": [
+    "hydrangea large",
+    "hydrangea shrub a",
+    "large hydrangea"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.1826,
+    "height": 0.994,
+    "depth": 1.1658
+  },
+  "bounds": {
+    "min": [
+      -0.6293,
+      -0.0049,
+      -0.5697
+    ],
+    "max": [
+      0.5533,
+      0.9891,
+      0.5961
+    ],
+    "center": [
+      -0.038,
+      0.4921,
+      0.0132
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center"
+  },
+  "materials": [
+    "foliage",
+    "bark",
+    "flower"
+  ],
+  "colors": [
+    "green",
+    "dark-green",
+    "pink"
+  ],
+  "environment": [
+    "outdoor",
+    "sheltered-outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.855,
+      0.69,
+      0.855
+    ],
+    "offset": [
+      0,
+      0.497,
+      0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1210,
+    "vertex_count": 893,
+    "mesh_count": 10,
+    "primitive_count": 10,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 211352,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "hydrangea-large-a-bloom.glb",
+    "thumbnail": "hydrangea-large-a-bloom.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.6293,
+        -0.5697
+      ],
+      [
+        0.5533,
+        -0.5697
+      ],
+      [
+        0.5533,
+        0.5961
+      ],
+      [
+        -0.6293,
+        0.5961
+      ]
+    ],
+    "area_m2": 1.3787
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "foliage",
+      "node": "FoliageCore",
+      "parent_part": null
+    },
+    {
+      "id": "stem-0",
+      "node": "Stem_0",
+      "parent_part": null
+    },
+    {
+      "id": "stem-1",
+      "node": "Stem_1",
+      "parent_part": null
+    },
+    {
+      "id": "stem-2",
+      "node": "Stem_2",
+      "parent_part": null
+    },
+    {
+      "id": "stem-3",
+      "node": "Stem_3",
+      "parent_part": null
+    },
+    {
+      "id": "stem-4",
+      "node": "Stem_4",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "foliage-mid",
+      "material": "HydrangeaFoliageMid",
+      "label": "Foliage (mid)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage-light",
+      "material": "HydrangeaFoliageLight",
+      "label": "Foliage (light)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage-dark",
+      "material": "HydrangeaFoliageDark",
+      "label": "Foliage (dark)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "stem",
+      "material": "HydrangeaStem",
+      "label": "Stems",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "bloom",
+      "material": "HydrangeaBloom",
+      "label": "Flower heads",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "53ed1661-91bb-5e33-80e1-2fd6d3dd0368",
+    "collection_ids": [
+      "hydrangeas"
+    ],
+    "variant_group_id": "c9537053-5244-53f5-ae77-05f2ea056c89",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "c9537053-5244-53f5-ae77-05f2ea056c89",
+      "efa87ff9-174f-5a55-afbb-ac8240b8fbbc",
+      "f0b96f7c-7110-52fa-b079-be63f9d2cd51",
+      "f43b94dd-8c46-5a1c-bfbd-c94a966f1a2c",
+      "3fd9f995-bd5c-52f7-afdd-51b59e2cbed4",
+      "dc53f0ea-4e11-570b-a692-25b7bd5f5709",
+      "1ee721b3-aa3a-5ff7-82d4-b5aada17e592",
+      "2202e95a-7163-5d9b-903b-a2344a95af68",
+      "d28ab7e7-b33c-5f52-b55e-a79552d2d33b",
+      "d01cf59e-95a7-533b-a47f-3681981cb8df",
+      "6a255006-5577-5b94-93f9-c918b195248f"
+    ]
+  },
+  "variant_attributes": {
+    "shape": "a",
+    "size": "large",
+    "species": "hydrangea",
+    "bloom": true
+  },
+  "variants": [
+    {
+      "id": "foliage",
+      "asset_id": "c9537053-5244-53f5-ae77-05f2ea056c89",
+      "attributes": {
+        "bloom": false
+      }
+    }
+  ],
+  "extensions": {
+    "hydrangea_collection": {
+      "shape": "a",
+      "size": "large",
+      "species": "hydrangea",
+      "bloom": true
+    }
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "formal-garden",
+      "park",
+      "courtyard"
+    ],
+    "companion_categories": [
+      "vegetation",
+      "architecture"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 1.419,
+    "preferred_spacing_m": 2.365,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "hydrangea-large-a-bloom-lod1.glb",
+      "triangle_count": 730,
+      "screen_coverage_threshold": 0.15
+    },
+    {
+      "level": 2,
+      "file": "hydrangea-large-a-bloom-lod2.glb",
+      "triangle_count": 430,
+      "screen_coverage_threshold": 0.05
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shrub shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "docs/art-references/01-sunlit-garden-path.png",
+      "docs/art-references/05-pastel-bedroom.png",
+      "docs/art-references/03-neon-boutique.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T12:00:00Z",
+    "updated_at": "2026-12-05T12:00:00Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "e203a48236249c2ad562ea2e7dddb91eb18681415677edb262cf67889a4fd919"
+  }
+}
