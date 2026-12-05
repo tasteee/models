@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "de5121c3-267c-5e6c-ae71-9f65626945ca",
+  "name": "Magnolia Mature B — Autumn",
+  "slug": "magnolia-mature-b-autumn",
+  "description": "Tall ivory saucer form with gold and yellow magnolia foliage.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor",
+    "mature"
+  ],
+  "aliases": [
+    "mature magnolia B",
+    "autumn deciduous tree",
+    "saucer magnolia"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 6.98,
+    "height": 8.8,
+    "depth": 6.540806
+  },
+  "bounds": {
+    "min": [
+      -3.595923,
+      0.0,
+      -3.346172
+    ],
+    "max": [
+      3.384077,
+      8.8,
+      3.194633
+    ],
+    "center": [
+      -0.105923,
+      4.4,
+      -0.075769
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "dark-brown",
+    "yellow",
+    "gold",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.615,
+      3.344,
+      0.615
+    ],
+    "offset": [
+      0,
+      1.672,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 11954,
+    "vertex_count": 32870,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 869160,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "magnolia-mature-b-autumn.glb",
+    "thumbnail": "magnolia-mature-b-autumn.webp"
+  },
+  "variants": [
+    {
+      "id": "green",
+      "asset_id": "d13c879e-ea63-57ad-90e7-00b4b7321d4e",
+      "attributes": {
+        "season": "green"
+      }
+    },
+    {
+      "id": "winter",
+      "asset_id": "d73524e9-24d3-5918-8b3c-3d3a82a117be",
+      "attributes": {
+        "season": "winter"
+      }
+    },
+    {
+      "id": "blossom",
+      "asset_id": "151352ab-754d-5f26-bea8-d54cd5a7caef",
+      "attributes": {
+        "season": "blossom"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-branches",
+      "node": "Trunk and Branches.006"
+    },
+    {
+      "id": "foliage",
+      "node": "Foliage Autumn.006"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "palette-1",
+      "material": "Magnolia bark · silver gray",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "material": "Magnolia bark · pale streaks",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "material": "Magnolia bark · cool shade",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "material": "Magnolia bark · light twigs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-5",
+      "material": "Magnolia bark · shaded root",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-6",
+      "material": "Autumn · bronze",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-7",
+      "material": "Autumn · rust",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-8",
+      "material": "Autumn · orange",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-9",
+      "material": "Autumn · amber",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-10",
+      "material": "Autumn · gold",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shapes and seasonal palettes",
+    "references": [
+      "Supplied stylized mid-poly asset art direction",
+      "NC State Extension Plant Toolbox: saucer and star magnolia (deciduous mature scale and forms)",
+      "Morton Arboretum: saucer magnolia (mature canopy size)"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "magnolia_collection": {
+      "growth_stage": "mature",
+      "shape": "B",
+      "season": "autumn",
+      "season_group": "magnolia-mature-b",
+      "placement_anchor": "trunk base",
+      "separate_foliage": true,
+      "separate_blossoms": false
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "magnolia-mature-b-autumn-lod1.glb",
+      "triangle_count": 7122
+    },
+    {
+      "level": 2,
+      "file": "magnolia-mature-b-autumn-lod2.glb",
+      "triangle_count": 4384
+    }
+  ]
+}

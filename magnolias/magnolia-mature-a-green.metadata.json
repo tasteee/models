@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "ebedd372-2ad5-50ff-a186-5eca20fed2ea",
+  "name": "Magnolia Mature A — Green",
+  "slug": "magnolia-mature-a-green",
+  "description": "Broad pink saucer form with layered green magnolia foliage.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor",
+    "mature"
+  ],
+  "aliases": [
+    "mature magnolia A",
+    "green deciduous tree",
+    "saucer magnolia"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 6.951824,
+    "height": 7.75,
+    "depth": 7.18
+  },
+  "bounds": {
+    "min": [
+      -3.467899,
+      0.0,
+      -3.719
+    ],
+    "max": [
+      3.483926,
+      7.75,
+      3.461
+    ],
+    "center": [
+      0.008014,
+      3.875,
+      -0.129
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "dark-brown",
+    "green",
+    "dark-green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.571,
+      2.945,
+      0.571
+    ],
+    "offset": [
+      0,
+      1.4725,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 16120,
+    "vertex_count": 44240,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 1167044,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "magnolia-mature-a-green.glb",
+    "thumbnail": "magnolia-mature-a-green.webp"
+  },
+  "variants": [
+    {
+      "id": "autumn",
+      "asset_id": "49bdf915-5d7c-58a5-b80c-948d1a8f2c16",
+      "attributes": {
+        "season": "autumn"
+      }
+    },
+    {
+      "id": "winter",
+      "asset_id": "0f106dc7-8d3d-54f9-9422-51e41c4c7946",
+      "attributes": {
+        "season": "winter"
+      }
+    },
+    {
+      "id": "blossom",
+      "asset_id": "fa7a91c2-74cf-5363-8103-a5d74f98e765",
+      "attributes": {
+        "season": "blossom"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-branches",
+      "node": "Trunk and Branches.005"
+    },
+    {
+      "id": "foliage",
+      "node": "Foliage Green.005"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "palette-1",
+      "material": "Magnolia bark · silver gray",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "material": "Magnolia bark · pale streaks",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "material": "Magnolia bark · cool shade",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "material": "Magnolia bark · light twigs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-5",
+      "material": "Magnolia bark · shaded root",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-6",
+      "material": "Leaves · shadow",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-7",
+      "material": "Leaves · forest",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-8",
+      "material": "Leaves · olive",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-9",
+      "material": "Leaves · light olive",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-10",
+      "material": "Leaves · lime",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shapes and seasonal palettes",
+    "references": [
+      "Supplied stylized mid-poly asset art direction",
+      "NC State Extension Plant Toolbox: saucer and star magnolia (deciduous mature scale and forms)",
+      "Morton Arboretum: saucer magnolia (mature canopy size)"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "magnolia_collection": {
+      "growth_stage": "mature",
+      "shape": "A",
+      "season": "green",
+      "season_group": "magnolia-mature-a",
+      "placement_anchor": "trunk base",
+      "separate_foliage": true,
+      "separate_blossoms": false
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "magnolia-mature-a-green-lod1.glb",
+      "triangle_count": 9612
+    },
+    {
+      "level": 2,
+      "file": "magnolia-mature-a-green-lod2.glb",
+      "triangle_count": 5954
+    }
+  ]
+}

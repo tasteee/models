@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "d73524e9-24d3-5918-8b3c-3d3a82a117be",
+  "name": "Magnolia Mature B — Bare Winter",
+  "slug": "magnolia-mature-b-winter",
+  "description": "Tall ivory saucer form with an exposed leafless silhouette.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor",
+    "mature",
+    "winter"
+  ],
+  "aliases": [
+    "mature magnolia B",
+    "winter deciduous tree",
+    "saucer magnolia"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 5.563523,
+    "height": 8.437991,
+    "depth": 5.366483
+  },
+  "bounds": {
+    "min": [
+      -2.880685,
+      0.0,
+      -2.776882
+    ],
+    "max": [
+      2.682838,
+      8.437991,
+      2.589601
+    ],
+    "center": [
+      -0.098924,
+      4.218996,
+      -0.09364
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.615,
+      3.206,
+      0.615
+    ],
+    "offset": [
+      0,
+      1.603,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2854,
+    "vertex_count": 5570,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 155212,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "magnolia-mature-b-winter.glb",
+    "thumbnail": "magnolia-mature-b-winter.webp"
+  },
+  "variants": [
+    {
+      "id": "green",
+      "asset_id": "d13c879e-ea63-57ad-90e7-00b4b7321d4e",
+      "attributes": {
+        "season": "green"
+      }
+    },
+    {
+      "id": "autumn",
+      "asset_id": "de5121c3-267c-5e6c-ae71-9f65626945ca",
+      "attributes": {
+        "season": "autumn"
+      }
+    },
+    {
+      "id": "blossom",
+      "asset_id": "151352ab-754d-5f26-bea8-d54cd5a7caef",
+      "attributes": {
+        "season": "blossom"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-branches",
+      "node": "Trunk and Branches.006"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "palette-1",
+      "material": "Magnolia bark · silver gray",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "material": "Magnolia bark · pale streaks",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "material": "Magnolia bark · cool shade",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "material": "Magnolia bark · light twigs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-5",
+      "material": "Magnolia bark · shaded root",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shapes and seasonal palettes",
+    "references": [
+      "Supplied stylized mid-poly asset art direction",
+      "NC State Extension Plant Toolbox: saucer and star magnolia (deciduous mature scale and forms)",
+      "Morton Arboretum: saucer magnolia (mature canopy size)"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "magnolia_collection": {
+      "growth_stage": "mature",
+      "shape": "B",
+      "season": "winter",
+      "season_group": "magnolia-mature-b",
+      "placement_anchor": "trunk base",
+      "separate_foliage": false,
+      "separate_blossoms": false
+    }
+  }
+}

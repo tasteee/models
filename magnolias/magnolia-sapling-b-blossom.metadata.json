@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "47080c2f-fdf3-5538-8d0a-079341309b72",
+  "name": "Magnolia Sapling B — Spring Blossom",
+  "slug": "magnolia-sapling-b-blossom",
+  "description": "Low pink fork with modeled upright spring magnolia flowers.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor"
+  ],
+  "aliases": [
+    "sapling magnolia B",
+    "blossom deciduous tree",
+    "saucer magnolia"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.43434,
+    "height": 2.189954,
+    "depth": 1.657982
+  },
+  "bounds": {
+    "min": [
+      -0.714018,
+      0.0,
+      -0.742345
+    ],
+    "max": [
+      0.720323,
+      2.189954,
+      0.915637
+    ],
+    "center": [
+      0.003152,
+      1.094977,
+      0.086646
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "dark-brown",
+    "pink",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.088,
+      0.832,
+      0.088
+    ],
+    "offset": [
+      0,
+      0.416,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 4838,
+    "vertex_count": 12386,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 334908,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "magnolia-sapling-b-blossom.glb",
+    "thumbnail": "magnolia-sapling-b-blossom.webp"
+  },
+  "variants": [
+    {
+      "id": "green",
+      "asset_id": "fe0f0d47-1011-548f-b7a3-0215e442cf4b",
+      "attributes": {
+        "season": "green"
+      }
+    },
+    {
+      "id": "autumn",
+      "asset_id": "4355e999-a482-5eaf-958f-65647ca7bdcd",
+      "attributes": {
+        "season": "autumn"
+      }
+    },
+    {
+      "id": "winter",
+      "asset_id": "40c42d81-e782-5ef9-a4e6-c71e0ac3bda9",
+      "attributes": {
+        "season": "winter"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-branches",
+      "node": "Trunk and Branches.001"
+    },
+    {
+      "id": "blossoms",
+      "node": "Blossoms Spring.001"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "palette-1",
+      "material": "Magnolia bark · silver gray",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "material": "Magnolia bark · pale streaks",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "material": "Magnolia bark · cool shade",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "material": "Magnolia bark · light twigs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-5",
+      "material": "Magnolia bark · shaded root",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-6",
+      "material": "Blossom sapling-b · 1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-7",
+      "material": "Blossom sapling-b · 2",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-8",
+      "material": "Blossom sapling-b · 3",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-9",
+      "material": "Blossom sapling-b · 4",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-10",
+      "material": "Blossom sapling-b · 5",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shapes and seasonal palettes",
+    "references": [
+      "Supplied stylized mid-poly asset art direction",
+      "NC State Extension Plant Toolbox: saucer and star magnolia (deciduous mature scale and forms)",
+      "Morton Arboretum: saucer magnolia (mature canopy size)"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "magnolia_collection": {
+      "growth_stage": "sapling",
+      "shape": "B",
+      "season": "blossom",
+      "season_group": "magnolia-sapling-b",
+      "placement_anchor": "trunk base",
+      "separate_foliage": false,
+      "separate_blossoms": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "magnolia-sapling-b-blossom-lod1.glb",
+      "triangle_count": 3168
+    },
+    {
+      "level": 2,
+      "file": "magnolia-sapling-b-blossom-lod2.glb",
+      "triangle_count": 2353
+    }
+  ]
+}
