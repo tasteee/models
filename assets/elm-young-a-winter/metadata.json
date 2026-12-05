@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "e6681e45-c7da-50db-9d8c-a964039b0106",
+  "name": "Elm Young A — Bare Winter",
+  "slug": "elm-young-a-winter",
+  "description": "Upright young elm with an exposed leafless silhouette.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor",
+    "winter"
+  ],
+  "aliases": [
+    "young elm A",
+    "winter deciduous tree"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.756359,
+    "height": 6.755739,
+    "depth": 2.576334
+  },
+  "bounds": {
+    "min": [
+      -1.300042,
+      0.0,
+      -1.269208
+    ],
+    "max": [
+      1.456317,
+      6.755739,
+      1.307125
+    ],
+    "center": [
+      0.078138,
+      3.377869,
+      0.018959
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.291,
+      2.567,
+      0.291
+    ],
+    "offset": [
+      0,
+      1.2835,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2036,
+    "vertex_count": 3980,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 112112,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "model.glb",
+    "thumbnail": "thumbnail.webp"
+  },
+  "variants": [
+    {
+      "id": "green",
+      "asset_id": "d52db475-db6e-5b97-9464-d8550a488b38",
+      "attributes": {
+        "season": "green"
+      }
+    },
+    {
+      "id": "autumn",
+      "asset_id": "f6276f83-9220-5e7f-a89f-3345c7cf0b27",
+      "attributes": {
+        "season": "autumn"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-branches",
+      "node": "Trunk and Branches.002"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "palette-1",
+      "material": "Bark · ash gray brown",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "material": "Bark · weathered warm ridge",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "material": "Bark · dark elm grooves",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "material": "Bark · branch brown",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-5",
+      "material": "Bark · shaded root flare",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shapes and seasonal palettes",
+    "references": [
+      "Supplied stylized mid-poly asset art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "elm_collection": {
+      "growth_stage": "young",
+      "shape": "A",
+      "season": "winter",
+      "season_group": "elm-young-a",
+      "placement_anchor": "trunk base",
+      "separate_foliage": false
+    }
+  }
+}

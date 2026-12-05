@@ -1,5 +1,7 @@
 # Complete 3D Asset Production Agent Kit
 
+For this GitHub repo, follow the [model-set publishing checklist](publishing-model-sets.md) after producing and validating assets. It specifies which files to upload, how to keep each asset browsable, and when to mark a collection complete.
+
 ## Start here — instructions for the agent
 
 This document bundles all eight original text files. The only separate input is `art-direction.png`, the visual quality reference. Read this document and inspect that image before producing any asset. The user’s individual model request is the asset brief.

@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "4c5a875c-89d2-590c-9ecc-f4a843db1602",
+  "name": "Birch Sapling A — Bare Winter",
+  "slug": "birch-sapling-a-winter",
+  "description": "Slender whip with an exposed leafless silhouette.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor",
+    "winter"
+  ],
+  "aliases": [
+    "sapling birch A",
+    "winter deciduous tree"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.057003,
+    "height": 2.46583,
+    "depth": 1.117395
+  },
+  "bounds": {
+    "min": [
+      -0.481489,
+      0.0,
+      -0.551662
+    ],
+    "max": [
+      0.575514,
+      2.46583,
+      0.565733
+    ],
+    "center": [
+      0.047012,
+      1.232915,
+      0.007035
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "cream",
+    "brown",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.061,
+      0.937,
+      0.061
+    ],
+    "offset": [
+      0,
+      0.4685,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 3068,
+    "vertex_count": 5916,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 166388,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "model.glb",
+    "thumbnail": "thumbnail.webp"
+  },
+  "variants": [
+    {
+      "id": "green",
+      "asset_id": "ade33e80-c329-599f-9276-6c6a9fa7fbd1",
+      "attributes": {
+        "season": "green"
+      }
+    },
+    {
+      "id": "autumn",
+      "asset_id": "8bda93bc-a60d-5426-af28-9f5154ff2e7f",
+      "attributes": {
+        "season": "autumn"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-branches",
+      "node": "Trunk and Branches"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "palette-1",
+      "material": "Bark · ivory paper",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "material": "Bark · cool ivory",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "material": "Bark · pale underlayer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "material": "Bark · bronze twigs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-5",
+      "material": "Bark · rough umber base",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-6",
+      "material": "Bark · charcoal lenticels",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-7",
+      "material": "Bark · weathered ochre scars",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shapes and seasonal palettes",
+    "references": [
+      "Supplied stylized mid-poly asset art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "birch_collection": {
+      "growth_stage": "sapling",
+      "shape": "A",
+      "season": "winter",
+      "season_group": "birch-sapling-a",
+      "placement_anchor": "trunk base",
+      "separate_foliage": false
+    }
+  }
+}

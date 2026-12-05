@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "d879310f-16fa-5b53-b3a6-eccdf503bd74",
+  "name": "Maple Sapling A — Autumn",
+  "slug": "maple-sapling-a-autumn",
+  "description": "Straight leader with copper, vermilion and amber maple foliage.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor"
+  ],
+  "aliases": [
+    "sapling maple A",
+    "autumn deciduous tree"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.616742,
+    "height": 2.469484,
+    "depth": 1.536308
+  },
+  "bounds": {
+    "min": [
+      -0.693359,
+      0.0,
+      -0.70773
+    ],
+    "max": [
+      0.923382,
+      2.469484,
+      0.828578
+    ],
+    "center": [
+      0.115011,
+      1.234742,
+      0.060424
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "brown",
+    "dark-brown",
+    "red",
+    "orange",
+    "gold"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.063,
+      0.938,
+      0.063
+    ],
+    "offset": [
+      0,
+      0.469,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 6192,
+    "vertex_count": 16087,
+    "mesh_count": 2,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 430176,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "model.glb",
+    "thumbnail": "thumbnail.webp"
+  },
+  "variants": [
+    {
+      "id": "green",
+      "asset_id": "3c305c42-08f4-55ed-8b0c-d4b77d8f4f81",
+      "attributes": {
+        "season": "green"
+      }
+    },
+    {
+      "id": "winter",
+      "asset_id": "b819eb5d-ce56-5586-82c0-b0af2d77f188",
+      "attributes": {
+        "season": "winter"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-branches",
+      "node": "Trunk and Branches"
+    },
+    {
+      "id": "foliage",
+      "node": "Foliage Autumn"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "palette-1",
+      "material": "Bark · warm gray",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "material": "Bark · saddle brown",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "material": "Bark · deep grooves",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "material": "Autumn · wine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-5",
+      "material": "Autumn · vermilion",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-6",
+      "material": "Autumn · copper",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-7",
+      "material": "Autumn · persimmon",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-8",
+      "material": "Autumn · amber",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shapes and seasonal palettes",
+    "references": [
+      "Supplied stylized mid-poly asset art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "maple_collection": {
+      "growth_stage": "sapling",
+      "shape": "A",
+      "season": "autumn",
+      "season_group": "maple-sapling-a",
+      "placement_anchor": "trunk base",
+      "separate_foliage": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "lod/lod-1.glb",
+      "triangle_count": 3712
+    },
+    {
+      "level": 2,
+      "file": "lod/lod-2.glb",
+      "triangle_count": 1944
+    }
+  ]
+}
