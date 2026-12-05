@@ -10,3 +10,5 @@ Revision 2 narrows the brief and reshapes the balconette with fuller lower cups 
 These are high-detail static samples, not sized or fitted to a game avatar. No rig, cloth simulation or collision. Supplied reference photos are not included. See [the line-up](Undergarment-Starter.jpg) and [Clothing Library](../docs/clothing-library.md).
 
 Revision 3 changes only the bra: less projection, a rounded molded profile, and a neckline that blends into the cup. The brief and prior revisions remain unchanged; the brief rear is an authored cheeky cut because the reference shows the front only. See [the same-angle comparison and rear view](Rounded-Cups-and-Brief-Rear.jpg).
+
+Revision 4 rounds the cup farther along the marked side arc without moving the underwire or neckline perimeter. The brief is unchanged. See [the side comparison](Balconette-Cup-Profile-R4.jpg).
