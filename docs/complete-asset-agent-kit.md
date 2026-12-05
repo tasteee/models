@@ -4,7 +4,7 @@ For this GitHub repo, follow the [model-set publishing checklist](publishing-mod
 
 ## Start here — instructions for the agent
 
-This document bundles all eight original text files. The only separate input is `art-direction.png`, the visual quality reference. Read this document and inspect that image before producing any asset. The user’s individual model request is the asset brief.
+This document bundles all eight original text files. The only separate input is [`art-direction.png`](art-direction.png), the visual quality reference. Read this document and inspect that image before producing any asset. The user’s individual model request is the asset brief.
 
 If a writable workspace is available, reconstruct the eight files below side by side in the project root, using their exact filenames and the contents inside each outer fenced block (do not include the outer fence). Preserve inner Markdown fences. Copy the image alongside them and create `assets/` if missing. Do not overwrite an existing library or newer standards without reconciling them. Treat the original AGENTS.md setup instructions as applying to these reconstructed files, not to separate uploads. Install dependencies from requirements.txt if needed and permitted. Run the included validation and indexing scripts as instructed. If you cannot reconstruct files or run tools, still follow the standards where possible and explicitly report limitations; do not claim executable validation was performed.
 
