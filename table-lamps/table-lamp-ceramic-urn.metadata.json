@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "45e5d044-54dc-524b-908f-84887ceef2fb",
+  "name": "Ceramic Urn",
+  "slug": "table-lamp-ceramic-urn",
+  "description": "Bulbous glazed ceramic urn with a warm linen drum and small finial.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps",
+    "table-lamps"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "table lamp",
+    "desk lamp",
+    "Ceramic Urn"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.33624,
+    "height": 0.584,
+    "depth": 0.33624,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.16812,
+      0.0,
+      -0.16812
+    ],
+    "max": [
+      0.16812,
+      0.584,
+      0.16812
+    ],
+    "center": [
+      0.0,
+      0.292,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "tabletop-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic",
+    "fabric",
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "brown",
+    "beige",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 6752,
+    "vertex_count": 3700,
+    "mesh_count": 5,
+    "primitive_count": 7,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 142980,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "table-lamp-ceramic-urn.glb",
+    "thumbnail": "table-lamp-ceramic-urn.webp"
+  },
+  "lights": [
+    {
+      "id": "light-reference-1",
+      "position": [
+        0.0,
+        0.465,
+        0.0
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "type": "point",
+      "intensity": 0,
+      "intensity_unit": "candela",
+      "enabled": false,
+      "casts_shadow": false,
+      "emissive_material": "Urn lamp diffuse filament glow"
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.001"
+    },
+    {
+      "id": "part-2",
+      "node": "Lamp structure.001"
+    },
+    {
+      "id": "part-3",
+      "node": "Trim and hardware.001"
+    },
+    {
+      "id": "part-4",
+      "node": "Shade.001"
+    },
+    {
+      "id": "part-5",
+      "node": "Diffusers.001"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Mount finish.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Primary finish.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Brass or dark metal detailing.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Secondary finish.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Warm linen urn shade",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Urn lamp diffuse filament glow",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender pleated, cast, sprung and spun tabletop lamp profiles",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "table-lamps",
+      "design_id": "TL-02",
+      "shape": "ceramic-urn",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "lighting": {
+        "mode": "emissive-mesh-and-disabled-reference-points",
+        "directions": [
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

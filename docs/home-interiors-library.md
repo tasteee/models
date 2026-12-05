@@ -121,16 +121,16 @@
 
 ### Table lamps
 
-- [ ] **TL-01 · Pleated bedside.** Round squat timber foot, tapered pleated fabric shade and small pull detail.
-- [ ] **TL-02 · Ceramic urn.** Bulbous ceramic base, short finial and warm linen drum shade.
-- [ ] **TL-03 · Banker's desk.** Low brass pedestal, elongated curved glass shade and tiny pull chain.
-- [ ] **TL-04 · Anglepoise task lamp.** Two articulated-looking arms, visible spring shapes, pivot base and cone shade.
-- [ ] **TL-05 · Mushroom dome.** Short broad stem and oversized rounded metal cap; opaque shell and lit underside.
-- [ ] **TL-06 · Stacked stone.** Irregular pebble forms around a hidden stem topped with a slim straight-sided shade.
-- [ ] **TL-07 · Ceramic sculptural loop.** Hollow loop base with visible negative space, simple oval shade and back cable.
-- [ ] **TL-08 · Gothic stained-glass accent.** Pointed segmented shade, tapered dark stand and restrained colored glass panes.
-- [ ] **TL-09 · Ribbed paper globe.** Short wire cradle with round paper lantern, distinct rib arcs and a small footprint.
-- [ ] **TL-10 · Portable cordless puck.** Small conical base and floating flat disc cap, no external cable.
+- [x] **TL-01 · Pleated bedside.** Round squat timber foot, tapered pleated fabric shade and small pull detail.
+- [x] **TL-02 · Ceramic urn.** Bulbous ceramic base, short finial and warm linen drum shade.
+- [x] **TL-03 · Banker's desk.** Low brass pedestal, elongated curved glass shade and tiny pull chain.
+- [x] **TL-04 · Anglepoise task lamp.** Two articulated-looking arms, visible spring shapes, pivot base and cone shade.
+- [x] **TL-05 · Mushroom dome.** Short broad stem and oversized rounded metal cap; opaque shell and lit underside.
+- [x] **TL-06 · Stacked stone.** Irregular pebble forms around a hidden stem topped with a slim straight-sided shade.
+- [x] **TL-07 · Ceramic sculptural loop.** Hollow loop base with visible negative space, simple oval shade and back cable.
+- [x] **TL-08 · Gothic stained-glass accent.** Pointed segmented shade, tapered dark stand and restrained colored glass panes.
+- [x] **TL-09 · Ribbed paper globe.** Short wire cradle with round paper lantern, distinct rib arcs and a small footprint.
+- [x] **TL-10 · Portable cordless puck.** Small conical base and floating flat disc cap, no external cable.
 
 ### Rugs
 

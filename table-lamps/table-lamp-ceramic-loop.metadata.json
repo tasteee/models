@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "fd4f222f-5499-5dff-8de6-ce7815fda0ea",
+  "name": "Ceramic Sculptural Loop",
+  "slug": "table-lamp-ceramic-loop",
+  "description": "Real negative space inside a sculpted ceramic loop, an oval linen shade and a separate rear cable.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps",
+    "table-lamps"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "table lamp",
+    "desk lamp",
+    "Ceramic Sculptural Loop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.282157,
+    "height": 0.439,
+    "depth": 0.286307,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.141078,
+      0.0,
+      -0.173028
+    ],
+    "max": [
+      0.141078,
+      0.439,
+      0.113278
+    ],
+    "center": [
+      0.0,
+      0.2195,
+      -0.029875
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "tabletop-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic",
+    "fabric",
+    "plastic",
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "beige",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 5580,
+    "vertex_count": 2944,
+    "mesh_count": 6,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 120112,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "table-lamp-ceramic-loop.glb",
+    "thumbnail": "table-lamp-ceramic-loop.webp"
+  },
+  "lights": [
+    {
+      "id": "light-reference-1",
+      "position": [
+        0.0,
+        0.349,
+        0.0
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "type": "point",
+      "intensity": 0,
+      "intensity_unit": "candela",
+      "enabled": false,
+      "casts_shadow": false,
+      "emissive_material": "Ceramic loop warm bulb glow"
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.006"
+    },
+    {
+      "id": "part-2",
+      "node": "Lamp structure.006"
+    },
+    {
+      "id": "part-3",
+      "node": "Shade.006"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware.005"
+    },
+    {
+      "id": "part-5",
+      "node": "Cable"
+    },
+    {
+      "id": "part-6",
+      "node": "Diffusers.006"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Mount finish.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Primary finish.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Brass or dark metal detailing.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Oval linen sculptural shade",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Secondary finish.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Dark shade baffle.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Ceramic loop warm bulb glow",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender pleated, cast, sprung and spun tabletop lamp profiles",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "table-lamps",
+      "design_id": "TL-07",
+      "shape": "ceramic-loop",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "lighting": {
+        "mode": "emissive-mesh-and-disabled-reference-points",
+        "directions": [
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  }
+}
