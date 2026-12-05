@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "1a587ced-da17-5444-9247-ba29cdd6eade",
+  "name": "Fig Young A — Green",
+  "slug": "fig-young-a-green",
+  "description": "A young fig tree with a multi-stem bush form, in full summer leaf without fruit.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous",
+    "fruit-trees"
+  ],
+  "tags": [
+    "fruit-tree",
+    "fig",
+    "deciduous",
+    "broadleaf",
+    "mediterranean",
+    "young",
+    "summer",
+    "green-foliage",
+    "multi-stem"
+  ],
+  "aliases": [
+    "fig tree",
+    "common fig",
+    "Ficus carica"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 3.368008,
+    "height": 2.584976,
+    "depth": 3.205738
+  },
+  "bounds": {
+    "min": [
+      -1.676193,
+      0.0,
+      -1.578721
+    ],
+    "max": [
+      1.691815,
+      2.584976,
+      1.627017
+    ],
+    "center": [
+      0.007811,
+      1.292488,
+      0.024148
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "gray",
+    "light-gray",
+    "green",
+    "dark-green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.168,
+      0.3,
+      0.168
+    ],
+    "offset": [
+      0,
+      0.15,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 33512,
+    "vertex_count": 27918,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 1099668,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fig-young-a-green.glb",
+    "thumbnail": "fig-young-a-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "mediterranean",
+      "temperate"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "fig-leaf-shaded-green",
+      "material": "Fig leaf · shaded green",
+      "label": "Fig leaf · shaded green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "fig-leaf-deep-green",
+      "material": "Fig leaf · deep green",
+      "label": "Fig leaf · deep green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "fig-leaf-bright-green",
+      "material": "Fig leaf · bright green",
+      "label": "Fig leaf · bright green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "fruit-tree-fig",
+    "collection_ids": [
+      "figs",
+      "fruit-trees",
+      "greenery"
+    ],
+    "variant_group_id": "fig-young-a",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "e9f04182-2e10-507b-af09-fa2ef8845da1",
+      "fc7f3f0a-a4b7-5a42-abcb-5ff939188f7a"
+    ]
+  },
+  "variant_attributes": {
+    "growth_stage": "young",
+    "shape": "A",
+    "shape_name": "Multi-stem bush",
+    "season_state": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "courtyard",
+      "orchard",
+      "countryside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers"
+    ],
+    "minimum_spacing_m": 1.68,
+    "preferred_spacing_m": 3.54,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "fig-young-a-green-lod1.glb",
+      "triangle_count": 12582,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "fig-young-a-green-lod2.glb",
+      "triangle_count": 4608,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 511",
+      "tools/fruit_tree.py and tools/species.py (fruit tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

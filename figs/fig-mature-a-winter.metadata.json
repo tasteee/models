@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "df0a11b9-1a0c-5209-b7c1-9ed3dc6cc0f5",
+  "name": "Fig Mature A — Bare Winter",
+  "slug": "fig-mature-a-winter",
+  "description": "A mature fig tree with a rounded multi-stem form, bare for winter, showing its smooth gray limbs.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous",
+    "fruit-trees"
+  ],
+  "tags": [
+    "fruit-tree",
+    "fig",
+    "deciduous",
+    "broadleaf",
+    "mediterranean",
+    "mature",
+    "winter",
+    "bare",
+    "leafless",
+    "multi-stem",
+    "rounded-crown"
+  ],
+  "aliases": [
+    "fig tree",
+    "common fig",
+    "Ficus carica"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 5.816716,
+    "height": 4.775475,
+    "depth": 6.027087
+  },
+  "bounds": {
+    "min": [
+      -2.895735,
+      0.0,
+      -3.150264
+    ],
+    "max": [
+      2.920981,
+      4.775475,
+      2.876823
+    ],
+    "center": [
+      0.012623,
+      2.387738,
+      -0.136721
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "gray",
+    "light-gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.384,
+      0.35,
+      0.384
+    ],
+    "offset": [
+      0,
+      0.175,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 45310,
+    "vertex_count": 25929,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 1103828,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fig-mature-a-winter.glb",
+    "thumbnail": "fig-mature-a-winter.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "mediterranean",
+      "temperate"
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "fruit-tree-fig",
+    "collection_ids": [
+      "figs",
+      "fruit-trees",
+      "greenery"
+    ],
+    "variant_group_id": "fig-mature-a",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "98e65977-0b65-5867-9fb9-9794522945ba",
+      "a1a0855f-264c-5f2d-b928-15f3eb8e4da5"
+    ]
+  },
+  "variant_attributes": {
+    "growth_stage": "mature",
+    "shape": "A",
+    "shape_name": "Rounded multi-stem",
+    "season_state": "winter"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "courtyard",
+      "orchard",
+      "countryside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers"
+    ],
+    "minimum_spacing_m": 3.01,
+    "preferred_spacing_m": 6.33,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "fig-mature-a-winter-lod1.glb",
+      "triangle_count": 38188,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "fig-mature-a-winter-lod2.glb",
+      "triangle_count": 14516,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 521",
+      "tools/fruit_tree.py and tools/species.py (fruit tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

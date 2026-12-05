@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "b164ae90-0d07-5cb9-96b9-36e63fac6998",
+  "name": "Fig Sapling A — Green",
+  "slug": "fig-sapling-a-green",
+  "description": "A slender young fig tree with a single cane form, in full summer leaf without fruit.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous",
+    "fruit-trees"
+  ],
+  "tags": [
+    "fruit-tree",
+    "fig",
+    "deciduous",
+    "broadleaf",
+    "mediterranean",
+    "sapling",
+    "summer",
+    "green-foliage"
+  ],
+  "aliases": [
+    "fig tree",
+    "common fig",
+    "Ficus carica"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.694814,
+    "height": 1.461203,
+    "depth": 0.649641
+  },
+  "bounds": {
+    "min": [
+      -0.237873,
+      0.0,
+      -0.290989
+    ],
+    "max": [
+      0.456941,
+      1.461203,
+      0.358652
+    ],
+    "center": [
+      0.109534,
+      0.730602,
+      0.033832
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "gray",
+    "light-gray",
+    "green",
+    "dark-green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.058,
+      1.3,
+      0.058
+    ],
+    "offset": [
+      0,
+      0.65,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2452,
+    "vertex_count": 1999,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 83852,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fig-sapling-a-green.glb",
+    "thumbnail": "fig-sapling-a-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "mediterranean",
+      "temperate"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "fig-leaf-shaded-green",
+      "material": "Fig leaf · shaded green",
+      "label": "Fig leaf · shaded green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "fig-leaf-deep-green",
+      "material": "Fig leaf · deep green",
+      "label": "Fig leaf · deep green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "fig-leaf-bright-green",
+      "material": "Fig leaf · bright green",
+      "label": "Fig leaf · bright green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "fruit-tree-fig",
+    "collection_ids": [
+      "figs",
+      "fruit-trees",
+      "greenery"
+    ],
+    "variant_group_id": "fig-sapling-a",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "920833d0-93c6-537f-bd2d-edea0ffa1084"
+    ]
+  },
+  "variant_attributes": {
+    "growth_stage": "sapling",
+    "shape": "A",
+    "shape_name": "Single cane",
+    "season_state": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "courtyard",
+      "orchard",
+      "countryside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers"
+    ],
+    "minimum_spacing_m": 0.35,
+    "preferred_spacing_m": 0.73,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "fig-sapling-a-green-lod1.glb",
+      "triangle_count": 896,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "fig-sapling-a-green-lod2.glb",
+      "triangle_count": 370,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 501",
+      "tools/fruit_tree.py and tools/species.py (fruit tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
