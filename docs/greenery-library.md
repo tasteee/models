@@ -53,39 +53,39 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Bare winter version of every shape
 
 ### Cherry Blossom
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
-- [ ] Autumn version of every shape
-- [ ] Bare winter version of every shape
-- [ ] Spring blossom version of every shape
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
+- [x] Autumn version of every shape
+- [x] Bare winter version of every shape
+- [x] Spring blossom version of every shape
 
 ### Magnolia
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
-- [ ] Autumn version of every shape
-- [ ] Bare winter version of every shape
-- [ ] Spring blossom version of every shape
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
+- [x] Autumn version of every shape
+- [x] Bare winter version of every shape
+- [x] Spring blossom version of every shape
 
 ### Dogwood
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
-- [ ] Autumn version of every shape
-- [ ] Bare winter version of every shape
-- [ ] Spring blossom version of every shape
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
+- [x] Autumn version of every shape
+- [x] Bare winter version of every shape
+- [x] Spring blossom version of every shape
 
 ### Sycamore
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
-- [ ] Autumn version of every shape
-- [ ] Bare winter version of every shape
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
+- [x] Autumn version of every shape
+- [x] Bare winter version of every shape
 
 ## Evergreens
 
@@ -141,49 +141,49 @@ Check off each requirement once its models and variants are published. “Full c
 ## Fruit Trees
 
 ### Apple
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
-- [ ] Fruiting version of every young and mature shape
-- [ ] Bare winter version of every shape
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
+- [x] Fruiting version of every young and mature shape
+- [x] Bare winter version of every shape
 
 ### Peach
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
-- [ ] Fruiting version of every young and mature shape
-- [ ] Bare winter version of every shape
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
+- [x] Fruiting version of every young and mature shape
+- [x] Bare winter version of every shape
 
 ### Fig
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
-- [ ] Fruiting version of every young and mature shape
-- [ ] Bare winter version of every shape
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
+- [x] Fruiting version of every young and mature shape
+- [x] Bare winter version of every shape
 
 ### Orange
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
-- [ ] Fruiting version of every young and mature shape
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
+- [x] Fruiting version of every young and mature shape
 
 ### Lemon
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
-- [ ] Fruiting version of every young and mature shape
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
+- [x] Fruiting version of every young and mature shape
 
 ### Olive
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
-- [ ] Fruiting version of every young and mature shape
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
+- [x] Fruiting version of every young and mature shape
 
 ## Tropical
 
@@ -576,16 +576,16 @@ Check off each requirement once its models and variants are published. “Full c
 ## Spooky and Dead Trees
 
 ### Gnarled Dead Oak
-- [ ] Full collection published
-- [ ] Young A, Young B
-- [ ] Mature A, Mature B, Mature C
-- [ ] Ancient A, Ancient B
+- [x] Full collection published
+- [x] Young A, Young B
+- [x] Mature A, Mature B, Mature C
+- [x] Ancient A, Ancient B
 
 ### Haunted Face Tree
-- [ ] Full collection published
-- [ ] Small: calm face, screaming face
-- [ ] Medium: calm face, screaming face, sleepy face
-- [ ] Large: calm face, screaming face, sleepy face
+- [x] Full collection published
+- [x] Small: calm face, screaming face
+- [x] Medium: calm face, screaming face, sleepy face
+- [x] Large: calm face, screaming face, sleepy face
 
 ### Hollow Tree
 - [ ] Full collection published
