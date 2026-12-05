@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "e9044bcb-e75f-5445-8d19-558a7039325c",
+  "name": "Braided Oval",
+  "slug": "rug-braided-oval",
+  "description": "Braided oval with distinct raised concentric courses and a sewn visible braid end.",
+  "category": "textiles",
+  "subcategories": [
+    "rugs"
+  ],
+  "tags": [
+    "indoor",
+    "rustic"
+  ],
+  "aliases": [
+    "rug",
+    "area rug",
+    "Braided Oval"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.630789,
+    "height": 0.0218,
+    "depth": 2.23,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.815394,
+      0.0,
+      -1.115
+    ],
+    "max": [
+      0.815394,
+      0.0218,
+      1.115
+    ],
+    "center": [
+      0.0,
+      0.0109,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "brown",
+    "tan",
+    "dark-brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 17712,
+    "vertex_count": 12303,
+    "mesh_count": 3,
+    "primitive_count": 9,
+    "material_count": 6,
+    "texture_count": 1,
+    "file_size_bytes": 448140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rug-braided-oval.glb",
+    "thumbnail": "rug-braided-oval.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Rug body.002"
+    },
+    {
+      "id": "part-2",
+      "node": "Textile relief"
+    },
+    {
+      "id": "part-3",
+      "node": "Edge binding.002"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Original woven textile plan.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Woven edge binding.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Matte woven backing.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Woven relief threads.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Heathered cinnamon braid",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Tawny lighter woven braid",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed textile shapes, relief and original woven swatches",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "rugs",
+      "design_id": "RG-03",
+      "shape": "braided-oval",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "textile": {
+        "center_max_contact_gap_m": 0.0,
+        "floor_navigation": "inherits-underlying-floor",
+        "pattern": "embedded-original-color-map"
+      }
+    }
+  }
+}

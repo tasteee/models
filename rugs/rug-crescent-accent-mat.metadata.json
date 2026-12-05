@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "a15ef1ee-69a7-5195-8525-791f5cca432a",
+  "name": "Crescent Accent Mat",
+  "slug": "rug-crescent-accent-mat",
+  "description": "Real crescent silhouette with a deep concave mouth, slender tips and a dark bound lip.",
+  "category": "textiles",
+  "subcategories": [
+    "rugs"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "rug",
+    "area rug",
+    "Crescent Accent Mat"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.336536,
+    "height": 0.0164,
+    "depth": 0.676248,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.668268,
+      0.0,
+      -0.337433
+    ],
+    "max": [
+      0.668268,
+      0.0164,
+      0.338815
+    ],
+    "center": [
+      0.0,
+      0.0082,
+      0.000691
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "purple",
+    "gray",
+    "pink"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 5172,
+    "vertex_count": 2944,
+    "mesh_count": 2,
+    "primitive_count": 4,
+    "material_count": 3,
+    "texture_count": 1,
+    "file_size_bytes": 137280,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rug-crescent-accent-mat.glb",
+    "thumbnail": "rug-crescent-accent-mat.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Rug body.009"
+    },
+    {
+      "id": "part-2",
+      "node": "Edge binding.009"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Original woven textile plan.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Woven edge binding.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Matte woven backing.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed textile shapes, relief and original woven swatches",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "rugs",
+      "design_id": "RG-10",
+      "shape": "crescent-accent-mat",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "textile": {
+        "center_max_contact_gap_m": 0.0,
+        "floor_navigation": "inherits-underlying-floor",
+        "pattern": "embedded-original-color-map"
+      }
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "f33bd3e0-cf26-5684-89cf-a2752ffc961c",
+  "name": "Round Jute Mat",
+  "slug": "rug-round-jute-mat",
+  "description": "Circular jute mat with one continuous tight spiral, natural fiber rim and slightly uneven outline.",
+  "category": "textiles",
+  "subcategories": [
+    "rugs"
+  ],
+  "tags": [
+    "indoor",
+    "rustic"
+  ],
+  "aliases": [
+    "rug",
+    "area rug",
+    "Round Jute Mat"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.688012,
+    "height": 0.0187,
+    "depth": 1.681545,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.837876,
+      0.0,
+      -0.849743
+    ],
+    "max": [
+      0.850136,
+      0.0187,
+      0.831802
+    ],
+    "center": [
+      0.00613,
+      0.00935,
+      -0.00897
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "tan",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 15396,
+    "vertex_count": 10909,
+    "mesh_count": 3,
+    "primitive_count": 7,
+    "material_count": 4,
+    "texture_count": 1,
+    "file_size_bytes": 365320,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rug-round-jute-mat.glb",
+    "thumbnail": "rug-round-jute-mat.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Rug body.003"
+    },
+    {
+      "id": "part-2",
+      "node": "Textile relief.001"
+    },
+    {
+      "id": "part-3",
+      "node": "Edge binding.003"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Original woven textile plan.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Woven edge binding.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Matte woven backing.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Woven relief threads.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed textile shapes, relief and original woven swatches",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "rugs",
+      "design_id": "RG-04",
+      "shape": "round-jute-mat",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "textile": {
+        "center_max_contact_gap_m": 0.0,
+        "floor_navigation": "inherits-underlying-floor",
+        "pattern": "embedded-original-color-map"
+      }
+    }
+  }
+}

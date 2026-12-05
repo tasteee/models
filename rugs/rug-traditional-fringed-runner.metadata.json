@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "e572adc2-53fd-5e92-86c8-e34e99a49be3",
+  "name": "Traditional Fringed Runner",
+  "slug": "rug-traditional-fringed-runner",
+  "description": "Long knotted-look runner with repeating stepped diamond borders and grouped physical fringe.",
+  "category": "textiles",
+  "subcategories": [
+    "rugs"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "rug",
+    "area rug",
+    "Traditional Fringed Runner"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.77,
+    "height": 0.0129,
+    "depth": 2.735907,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.385,
+      0.0,
+      -1.368065
+    ],
+    "max": [
+      0.385,
+      0.0129,
+      1.367842
+    ],
+    "center": [
+      0.0,
+      0.00645,
+      -0.000112
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "brown",
+    "red",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 6468,
+    "vertex_count": 3724,
+    "mesh_count": 3,
+    "primitive_count": 7,
+    "material_count": 4,
+    "texture_count": 1,
+    "file_size_bytes": 235360,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rug-traditional-fringed-runner.glb",
+    "thumbnail": "rug-traditional-fringed-runner.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Rug body.001"
+    },
+    {
+      "id": "part-2",
+      "node": "Edge binding.001"
+    },
+    {
+      "id": "part-3",
+      "node": "Fringe clusters"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Original woven textile plan.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Woven edge binding.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Matte woven backing.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Woven relief threads.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed textile shapes, relief and original woven swatches",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "rugs",
+      "design_id": "RG-02",
+      "shape": "traditional-fringed-runner",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "textile": {
+        "center_max_contact_gap_m": 0.0,
+        "floor_navigation": "inherits-underlying-floor",
+        "pattern": "embedded-original-color-map"
+      }
+    }
+  }
+}

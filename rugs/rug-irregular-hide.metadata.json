@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "ddf175f9-d087-5e83-92ca-80418160ce4c",
+  "name": "Irregular Hide",
+  "slug": "rug-irregular-hide",
+  "description": "Asymmetric hide silhouette with low folds and an original dappled hide surface.",
+  "category": "textiles",
+  "subcategories": [
+    "rugs"
+  ],
+  "tags": [
+    "indoor",
+    "rustic"
+  ],
+  "aliases": [
+    "rug",
+    "area rug",
+    "Irregular Hide"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.276858,
+    "height": 0.012205,
+    "depth": 1.981112,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.126268,
+      0.0,
+      -0.828845
+    ],
+    "max": [
+      1.15059,
+      0.012205,
+      1.152268
+    ],
+    "center": [
+      0.012161,
+      0.006102,
+      0.161712
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "leather"
+  ],
+  "colors": [
+    "brown",
+    "cream",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 4076,
+    "vertex_count": 2280,
+    "mesh_count": 2,
+    "primitive_count": 4,
+    "material_count": 3,
+    "texture_count": 1,
+    "file_size_bytes": 123404,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rug-irregular-hide.glb",
+    "thumbnail": "rug-irregular-hide.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Rug body.005"
+    },
+    {
+      "id": "part-2",
+      "node": "Edge binding.005"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Original woven textile plan.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Woven edge binding.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Matte woven backing.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed textile shapes, relief and original woven swatches",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "rugs",
+      "design_id": "RG-06",
+      "shape": "irregular-hide",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "textile": {
+        "center_max_contact_gap_m": 0.000217,
+        "floor_navigation": "inherits-underlying-floor",
+        "pattern": "embedded-original-color-map"
+      }
+    }
+  }
+}

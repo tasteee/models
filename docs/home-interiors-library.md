@@ -134,16 +134,16 @@
 
 ### Rugs
 
-- [ ] **RG-01 · Everyday woven rectangle.** Large living-room footprint, bound edge, neutral woven field and tiny corner lift.
-- [ ] **RG-02 · Traditional fringed runner.** Long narrow footprint, low knotted surface, repeated border and separate fringe clusters.
-- [ ] **RG-03 · Braided oval.** Concentric braided strands simplified into readable shallow relief and bound end.
-- [ ] **RG-04 · Round jute mat.** Tight spiral construction, thick natural fiber edge and slightly irregular circular perimeter.
-- [ ] **RG-05 · Scalloped petal rug.** Soft lobed outline, low plush pile and slightly raised bound rim.
-- [ ] **RG-06 · Irregular hide.** Asymmetric hide silhouette, flat thin profile and softened low folds.
-- [ ] **RG-07 · High-pile shag.** Thick deep pile, visibly rounded edges and tufts simplified into clusters, not strands.
-- [ ] **RG-08 · Cut-arc Deco rug.** Arched top, straight sides and stepped bands distinct in surface height or stitching.
-- [ ] **RG-09 · Patchwork kilim.** Narrow overlapping woven panels with flat seamed construction and uneven square corners.
-- [ ] **RG-10 · Crescent accent mat.** Taper to two slender tips, rounded inner curve and dark bound lip.
+- [x] **RG-01 · Everyday woven rectangle.** Large living-room footprint, bound edge, neutral woven field and tiny corner lift.
+- [x] **RG-02 · Traditional fringed runner.** Long narrow footprint, low knotted surface, repeated border and separate fringe clusters.
+- [x] **RG-03 · Braided oval.** Concentric braided strands simplified into readable shallow relief and bound end.
+- [x] **RG-04 · Round jute mat.** Tight spiral construction, thick natural fiber edge and slightly irregular circular perimeter.
+- [x] **RG-05 · Scalloped petal rug.** Soft lobed outline, low plush pile and slightly raised bound rim.
+- [x] **RG-06 · Irregular hide.** Asymmetric hide silhouette, flat thin profile and softened low folds.
+- [x] **RG-07 · High-pile shag.** Thick deep pile, visibly rounded edges and tufts simplified into clusters, not strands.
+- [x] **RG-08 · Cut-arc Deco rug.** Arched top, straight sides and stepped bands distinct in surface height or stitching.
+- [x] **RG-09 · Patchwork kilim.** Narrow overlapping woven panels with flat seamed construction and uneven square corners.
+- [x] **RG-10 · Crescent accent mat.** Taper to two slender tips, rounded inner curve and dark bound lip.
 
 ### Cushions
 
