@@ -6,6 +6,8 @@ For this GitHub repo, follow the [model-set publishing checklist](publishing-mod
 
 This document bundles all eight original text files. The only separate input is [`art-direction.png`](art-direction.png), the visual quality reference. Read this document and inspect that image before producing any asset. The user’s individual model request is the asset brief.
 
+**One model per shape, not per finish.** When only color, paint, print, texture or surface finish changes, make one editable source and one primary GLB with stable named material slots and a sensible default. Add the other looks as material presets on that asset, not duplicate models. See §25 for authoring, metadata and validation.
+
 If a writable workspace is available, reconstruct the eight files below side by side in the project root, using their exact filenames and the contents inside each outer fenced block (do not include the outer fence). Preserve inner Markdown fences. Copy the image alongside them and create `assets/` if missing. Do not overwrite an existing library or newer standards without reconciling them. Treat the original AGENTS.md setup instructions as applying to these reconstructed files, not to separate uploads. Install dependencies from requirements.txt if needed and permitted. Run the included validation and indexing scripts as instructed. If you cannot reconstruct files or run tools, still follow the standards where possible and explicitly report limitations; do not claim executable validation was performed.
 
 The JSON Schema is the machine-readable metadata contract, the taxonomy is the classification registry, and the armchair metadata is illustrative only. Keep the existing asset catalog available to check library-wide uniqueness.
@@ -28,6 +30,8 @@ Before creating or revising any model, read:
 - `art-direction.png` — visual quality benchmark, not a mandatory palette.
 
 Treat the user's individual model request as the asset brief. Produce an actual editable 3D model and export a self-contained GLB using available modeling tools (such as Blender). A rendered image alone is not a model. If tools are unavailable, report the limitation rather than claiming delivery.
+
+**One model per shape, not per finish.** When only color, paint, print, texture or surface finish changes, make one editable source and one primary GLB with stable named material slots and a sensible default. Add the other looks as material presets on that asset, not duplicate models. See §25 for authoring, metadata and validation.
 
 Create `assets/<slug>/model.glb`, `metadata.json`, `thumbnail.webp`, and applicable source, collision, LOD and supporting files. Preserve existing IDs across revisions. Keep the existing library intact. Add optional metadata whenever applicable, especially spatial zones, pivots, attachments, functional parts and interaction points. Do not omit a known useful capability just because it is optional in the schema.
 
@@ -308,6 +312,15 @@ Each customizable slot may define an identifier, associated material name, label
 Support color, material, seasonal, condition, size and growth-stage variants, furniture collections, modular kits and product families.
 
 Metadata may include collection, family and variant group identifiers, parent asset, variant characteristics, related assets, shared materials and shared geometry references. Use material variants when only material changes. Use separate asset records when geometry, dimensions or capabilities differ meaningfully. Every independently cataloged asset must have a permanent UUID.
+
+### Reusable finishes are the default
+
+- **Tint** a named material for solid color changes. Red and blue paint can share the same maps; preserve metalness, roughness and clearcoat where appropriate. Do not make a texture just to change a flat color.
+- **Swap a material or texture** for a different surface or print (e.g. cotton vs. satin, stripes vs. polka dots). Use tileable patterns at a consistent physical scale and reuse them across compatible assets. Use UV-mapped artwork or a decal for a placed graphic or livery. Do not bake colors or prints into mesh geometry.
+- **Isolate what changes.** Use stable, descriptive material slot names (e.g. `body_paint` or `shirt_fabric`); keep glass, trim, tires, decals and other independent surfaces separate. Do not tint the entire scene by default. Include one finished default appearance that works without variant support.
+- **Use the existing metadata contract.** Give each preset a stable `variants[].id` under the base asset's UUID. Use `attributes` for descriptive information and `material_overrides` for named-slot settings understood by the target app. Register any referenced external textures as dependencies and publish them. For a small set of bundled looks, optional glTF `KHR_materials_variants` is supported by the format; use it only after checking the target importer and keep a fallback. Do not count the same named look twice if it is represented in both metadata and the GLB.
+- **Only change geometry when the form or fit changes.** A new car body, shirt cut, actual ripped opening, or a different worn/hung drape needs authored geometry, whether as a mesh option or a separate asset. A colorway, print, or surface wear without a change in shape does not. Preserve old models, IDs and URLs until an explicit migration is approved; verify that candidates really share geometry, UVs, and functional setup before treating them as duplicates.
+- **Verify exported behavior.** Re-open the GLB, verify the default and intended material targets, and check that all textures resolve. If the target app supports switching, test both tint and a texture swap (when applicable), default reset, and two instances with different looks without changing the mesh or recoloring each other. Report authoring/export checks separately from app support; publishing files alone does not enable a finish picker.
 
 ## 26. Procedural Generation Metadata
 
