@@ -53,13 +53,13 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Bare winter version of every shape
 
 ### Cherry Blossom
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
-- [ ] Autumn version of every shape
-- [ ] Bare winter version of every shape
-- [ ] Spring blossom version of every shape
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
+- [x] Autumn version of every shape
+- [x] Bare winter version of every shape
+- [x] Spring blossom version of every shape
 
 ### Magnolia
 - [ ] Full collection published

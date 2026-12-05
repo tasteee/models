@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "a62f32f0-c40d-5798-b417-e3035d396e86",
+  "name": "Flowering Cherry Young B — Bare Winter",
+  "slug": "cherry-blossom-young-b-winter",
+  "description": "Young rounded crown with an exposed leafless silhouette.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor",
+    "winter"
+  ],
+  "aliases": [
+    "young cherry-blossom B",
+    "winter deciduous tree"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 4.039231,
+    "height": 5.364643,
+    "depth": 3.041338
+  },
+  "bounds": {
+    "min": [
+      -2.131377,
+      0.0,
+      -1.477944
+    ],
+    "max": [
+      1.907854,
+      5.364643,
+      1.563394
+    ],
+    "center": [
+      -0.111762,
+      2.682322,
+      0.042725
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.186,
+      2.039,
+      0.186
+    ],
+    "offset": [
+      0,
+      1.0195,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2353,
+    "vertex_count": 4503,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 128252,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "cherry-blossom-young-b-winter.glb",
+    "thumbnail": "cherry-blossom-young-b-winter.webp"
+  },
+  "variants": [
+    {
+      "id": "green",
+      "asset_id": "08c2953e-6541-57f5-bee1-2ca0717535af",
+      "attributes": {
+        "season": "green"
+      }
+    },
+    {
+      "id": "autumn",
+      "asset_id": "5324f8bf-e773-5bc8-90c0-9e08c96c16e5",
+      "attributes": {
+        "season": "autumn"
+      }
+    },
+    {
+      "id": "blossom",
+      "asset_id": "e36c2a8f-1034-52f5-a5e9-404be26a3144",
+      "attributes": {
+        "season": "blossom"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-branches",
+      "node": "Trunk and Branches.003"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "palette-1",
+      "material": "Cherry bark · gray chestnut",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "material": "Cherry bark · bronze ridge",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "material": "Cherry bark · red shade",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "material": "Cherry bark · small twigs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-5",
+      "material": "Cherry bark · shaded root",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-6",
+      "material": "Cherry bark · dark lenticels",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-7",
+      "material": "Cherry bark · copper lenticels",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shapes and seasonal palettes",
+    "references": [
+      "Supplied stylized mid-poly asset art direction",
+      "NC State Extension Plant Toolbox: Yoshino cherry and Prunus Kanzan (mature scale and crown forms)",
+      "USDA National Arboretum, Beyond the Tidal Basin: weeping ornamental cherry scale"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "cherry-blossom_collection": {
+      "growth_stage": "young",
+      "shape": "B",
+      "season": "winter",
+      "season_group": "cherry-blossom-young-b",
+      "placement_anchor": "trunk base",
+      "separate_foliage": false,
+      "separate_blossoms": false
+    }
+  }
+}
