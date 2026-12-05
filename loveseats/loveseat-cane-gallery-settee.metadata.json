@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "e46bfd52-91ae-53e6-9f00-1dc26fe1a74e",
+  "name": "Loveseat · Cane Gallery Settee",
+  "slug": "loveseat-cane-gallery-settee",
+  "description": "Open diagonal canework, light timber, a tight bench seat, and paired back cushions.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "sofas"
+  ],
+  "tags": [
+    "indoor",
+    "upholstered"
+  ],
+  "aliases": [
+    "loveseat",
+    "two-seater",
+    "settee",
+    "Cane Gallery Settee"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.554,
+    "height": 0.859282,
+    "depth": 0.742785,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.777,
+      0.0,
+      -0.379285
+    ],
+    "max": [
+      0.777,
+      0.859282,
+      0.3635
+    ],
+    "center": [
+      0.0,
+      0.429641,
+      -0.007892
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood",
+    "wicker"
+  ],
+  "colors": [
+    "cream",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.554,
+      0.859282,
+      0.742785
+    ],
+    "offset": [
+      0.0,
+      0.429641,
+      -0.007892
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 4716,
+    "vertex_count": 5992,
+    "mesh_count": 4,
+    "primitive_count": 5,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 221064,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "loveseat-cane-gallery-settee.glb",
+    "thumbnail": "loveseat-cane-gallery-settee.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-left",
+      "type": "seat-surface",
+      "position": [
+        -0.332556,
+        0.484282,
+        0.16
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-right",
+      "type": "seat-surface",
+      "position": [
+        0.332556,
+        0.484282,
+        0.16
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.004"
+    },
+    {
+      "id": "part-2",
+      "node": "Structural frame.003"
+    },
+    {
+      "id": "part-3",
+      "node": "Trim and hardware.004"
+    },
+    {
+      "id": "part-4",
+      "node": "Seat and back cushions.004"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame finish · Cane Gallery Settee",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Natural woven cane.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Piping and accents · Cane Gallery Settee",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Upholstery · Cane Gallery Settee",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "loveseats",
+      "design_id": "LS-05",
+      "shape": "cane",
+      "seats": 2,
+      "static": true
+    }
+  }
+}

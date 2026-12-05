@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "c84bc7aa-a1c3-5381-a77e-683b59f7624f",
+  "name": "Loveseat · Slipcovered Cottage",
+  "slug": "loveseat-slipcovered-cottage",
+  "description": "High loose back cushions, low soft arms, and a gathered cloth slipcover.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "sofas"
+  ],
+  "tags": [
+    "indoor",
+    "upholstered"
+  ],
+  "aliases": [
+    "loveseat",
+    "two-seater",
+    "settee",
+    "Slipcovered Cottage"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.749,
+    "height": 0.992231,
+    "depth": 1.008681,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.8745,
+      0.0,
+      -0.494056
+    ],
+    "max": [
+      0.8745,
+      0.992231,
+      0.514625
+    ],
+    "center": [
+      0.0,
+      0.496116,
+      0.010285
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "cream",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.749,
+      0.992231,
+      1.008681
+    ],
+    "offset": [
+      0.0,
+      0.496116,
+      0.010285
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 6472,
+    "vertex_count": 4992,
+    "mesh_count": 4,
+    "primitive_count": 5,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 189952,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "loveseat-slipcovered-cottage.glb",
+    "thumbnail": "loveseat-slipcovered-cottage.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-left",
+      "type": "seat-surface",
+      "position": [
+        -0.374286,
+        0.5225,
+        0.16
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-right",
+      "type": "seat-surface",
+      "position": [
+        0.374286,
+        0.5225,
+        0.16
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.007"
+    },
+    {
+      "id": "part-2",
+      "node": "Upholstered body.005"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions.009"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware.009"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame finish · Slipcovered Cottage",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Upholstery · Slipcovered Cottage",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Piping and accents · Slipcovered Cottage",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "loveseats",
+      "design_id": "LS-10",
+      "shape": "cottage",
+      "seats": 2,
+      "static": true
+    }
+  }
+}

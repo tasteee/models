@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "421d3e9d-80f0-5961-be59-b3eac94090ca",
+  "name": "Loveseat · Mid-Century Wood Frame",
+  "slug": "loveseat-mid-century-wood-frame",
+  "description": "Exposed walnut-like rails, splayed feet, and gently reclined cushions.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "sofas"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "loveseat",
+    "two-seater",
+    "settee",
+    "Mid-Century Wood Frame"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.482,
+    "height": 0.85856,
+    "depth": 0.803179,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.741,
+      0.0,
+      -0.411179
+    ],
+    "max": [
+      0.741,
+      0.85856,
+      0.392
+    ],
+    "center": [
+      0.0,
+      0.42928,
+      -0.009589
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "tan",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.482,
+      0.85856,
+      0.803179
+    ],
+    "offset": [
+      0.0,
+      0.42928,
+      -0.009589
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 3864,
+    "vertex_count": 3328,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 123144,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "loveseat-mid-century-wood-frame.glb",
+    "thumbnail": "loveseat-mid-century-wood-frame.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-left",
+      "type": "seat-surface",
+      "position": [
+        -0.317148,
+        0.489977,
+        0.16
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-right",
+      "type": "seat-surface",
+      "position": [
+        0.317148,
+        0.489977,
+        0.16
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.001"
+    },
+    {
+      "id": "part-2",
+      "node": "Structural frame.001"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions.001"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware.001"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame finish · Mid-Century Wood Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Upholstery · Mid-Century Wood Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Piping and accents · Mid-Century Wood Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "loveseats",
+      "design_id": "LS-02",
+      "shape": "mid-century",
+      "seats": 2,
+      "static": true
+    }
+  }
+}

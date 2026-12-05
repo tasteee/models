@@ -4,16 +4,16 @@
 
 ### Loveseats
 
-- [ ] **LS-01 · Everyday rolled-arm.** Two separate seat cushions, soft rounded arms, short wood feet, woven fabric skirt.
-- [ ] **LS-02 · Mid-century wood frame.** Exposed walnut side rails, two rectangular cushions, tapered legs, gently reclined back.
-- [ ] **LS-03 · Overstuffed motion loveseat.** Two tall split backs, pillow arms, center console and cup wells; model in upright position.
-- [ ] **LS-04 · Gothic parlor settee.** Small carved crest, upright scalloped back, slim dark legs, one velvet bench cushion.
-- [ ] **LS-05 · Cane-front gallery settee.** Open cane arms, light timber frame, tight seat pad and two narrow back bolsters.
-- [ ] **LS-06 · Apartment tuxedo.** Compact depth, near-equal arm and back height, square piping, four low metal feet.
-- [ ] **LS-07 · Crescent bouclé.** Curved two-person seat, continuous wraparound back, inset upholstered pedestal and no visible legs.
-- [ ] **LS-08 · Rustic blanket bench.** Visible mortise-and-tenon timber frame, flat plank arms and two removable woven pads.
-- [ ] **LS-09 · Deco shell loveseat.** Fluted fan back, rounded side wings, short stepped plinth and contrast piping.
-- [ ] **LS-10 · Slipcovered cottage snuggler.** High loose back pillows, deep cushion, simple gathered slipcover with readable folds.
+- [x] **LS-01 · Everyday rolled-arm.** Two separate seat cushions, soft rounded arms, short wood feet, woven fabric skirt.
+- [x] **LS-02 · Mid-century wood frame.** Exposed walnut side rails, two rectangular cushions, tapered legs, gently reclined back.
+- [x] **LS-03 · Overstuffed motion loveseat.** Two tall split backs, pillow arms, center console and cup wells; model in upright position.
+- [x] **LS-04 · Gothic parlor settee.** Small carved crest, upright scalloped back, slim dark legs, one velvet bench cushion.
+- [x] **LS-05 · Cane-front gallery settee.** Open cane arms, light timber frame, tight seat pad and two narrow back bolsters.
+- [x] **LS-06 · Apartment tuxedo.** Compact depth, near-equal arm and back height, square piping, four low metal feet.
+- [x] **LS-07 · Crescent bouclé.** Curved two-person seat, continuous wraparound back, inset upholstered pedestal and no visible legs.
+- [x] **LS-08 · Rustic blanket bench.** Visible mortise-and-tenon timber frame, flat plank arms and two removable woven pads.
+- [x] **LS-09 · Deco shell loveseat.** Fluted fan back, rounded side wings, short stepped plinth and contrast piping.
+- [x] **LS-10 · Slipcovered cottage snuggler.** High loose back pillows, deep cushion, simple gathered slipcover with readable folds.
 
 ### Sofas
 
