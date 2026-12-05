@@ -594,10 +594,10 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Large: open hollow, walk-through hollow
 
 ### Lightning-Split Trunk
-- [ ] Full collection published
-- [ ] Fresh scorched A, B
-- [ ] Old weathered A, B
-- [ ] Still smoking A, B
+- [x] Full collection published
+- [x] Fresh scorched A, B
+- [x] Old weathered A, B
+- [x] Still smoking A, B
 
 ### Swamp Cypress
 - [ ] Full collection published

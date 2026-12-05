@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "e1905cc2-5dd9-5efe-90e0-4bfcdd30c67b",
+  "name": "Lightning-Split Trunk Still Smoking A · Smoldering torch",
+  "slug": "lightning-split-trunk-still-smoking-a",
+  "description": "Smoldering torch; standing split trunk with independently modeled torn heartwood faces. Static translucent smoke mesh, not a particle effect.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor",
+    "mature"
+  ],
+  "aliases": [
+    "lightning struck tree",
+    "split trunk",
+    "dead tree",
+    "snag",
+    "Still Smoking"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 5.6998,
+    "height": 9.59308,
+    "depth": 4.266131,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.805928,
+      0.0,
+      -2.505189
+    ],
+    "max": [
+      2.893872,
+      9.59308,
+      1.760943
+    ],
+    "center": [
+      0.043972,
+      4.79654,
+      -0.372123
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "wood"
+  ],
+  "colors": [
+    "black",
+    "dark-brown",
+    "brown",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      1.2,
+      4.104,
+      1.2
+    ],
+    "offset": [
+      0,
+      2.052,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 4876,
+    "vertex_count": 9286,
+    "mesh_count": 2,
+    "primitive_count": 12,
+    "material_count": 12,
+    "texture_count": 0,
+    "file_size_bytes": 252868,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "lightning-split-trunk-still-smoking-a.glb",
+    "thumbnail": "lightning-split-trunk-still-smoking-a.webp"
+  },
+  "variants": [
+    {
+      "id": "fresh-scorched-a",
+      "asset_id": "d69d6b78-3205-5fd8-aaf3-ff68421dd0cf",
+      "attributes": {
+        "condition": "Fresh Scorched",
+        "shape": "A"
+      }
+    },
+    {
+      "id": "fresh-scorched-b",
+      "asset_id": "e9933a0f-1724-5ef0-a582-3e1807d8a326",
+      "attributes": {
+        "condition": "Fresh Scorched",
+        "shape": "B"
+      }
+    },
+    {
+      "id": "old-weathered-a",
+      "asset_id": "cc5f7aa6-3e84-50e5-a19c-c9f188ab2f96",
+      "attributes": {
+        "condition": "Old Weathered",
+        "shape": "A"
+      }
+    },
+    {
+      "id": "old-weathered-b",
+      "asset_id": "a327f14e-1314-5c68-a200-13a43258b18f",
+      "attributes": {
+        "condition": "Old Weathered",
+        "shape": "B"
+      }
+    },
+    {
+      "id": "still-smoking-b",
+      "asset_id": "c9c50931-6d63-5ad6-848e-bf5d80252a80",
+      "attributes": {
+        "condition": "Still Smoking",
+        "shape": "B"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-roots",
+      "node": "Split Trunk and Roots.004"
+    },
+    {
+      "id": "smoke-plume",
+      "node": "Static Smoke Plume"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "wood-1",
+      "material": "Smoking bark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-2",
+      "material": "Smoking ridge",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-3",
+      "material": "Smoking broken bark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-4",
+      "material": "Smoking furrow",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-5",
+      "material": "Smoking shadow ridge",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-6",
+      "material": "Smoking dry relief",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-7",
+      "material": "Smoking exposed heartwood",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-8",
+      "material": "Smoking torn heartwood grain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-9",
+      "material": "Static smoke · 1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-10",
+      "material": "Static smoke · 2",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-11",
+      "material": "Static smoke · 3",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-12",
+      "material": "Static smoke · 4",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-shaped Blender profiles with deterministic procedural branching and bark detail",
+    "references": [
+      "Supplied stylized mid-poly asset art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "spooky_trees": {
+      "family": "lightning-split-trunk",
+      "growth_stage": "standing-dead",
+      "shape": "A",
+      "condition": "still-smoking",
+      "placement_anchor": "trunk base",
+      "visual_split_width_m": 1.2336,
+      "smoke_mode": "static-mesh-only"
+    }
+  },
+  "attachment_points": [
+    {
+      "id": "smoke-source",
+      "type": "optional-vfx-emitter-mount",
+      "position": [
+        0.2785,
+        6.188,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "smoke-vfx"
+      ]
+    }
+  ]
+}
