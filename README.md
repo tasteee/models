@@ -1,1 +1,14 @@
-# models
+# Tasteee Models
+
+A standalone version of the Roomie Models view. Global search first, then personal list filters and sorting, then one flat grid. Click a thumbnail to orbit, zoom, reset, and inspect the GLB. Lists and favorites are stored locally in the current browser; they do not change the GitHub collection.
+
+## Run
+```sh
+npm ci
+npm run dev
+npm run build
+```
+
+Svelte 5, Vite, the same Zest release as Roomie, and an on-demand GLB viewer. The app defaults to the public repository's `maples/catalog.json`; set `VITE_CATALOG_URL` to use another compatible catalog. Relative model and thumbnail paths are resolved against that catalog URL. No API token or back end is required. Use HTTPS for hosting; the Vite build can be hosted from any static subdirectory. Preview assets are lazy-loaded; full GLBs load only on open.
+
+The scope is the Models view. Room importing, VOX deduplication and the Roomie sandbox are not included.

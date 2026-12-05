@@ -1,0 +1,15 @@
+import { mount } from 'svelte';
+import '@tasteee/zest/ink.css';
+import '@tasteee/zest/fonts.css';
+import '@tasteee/zest/z-badge';
+import '@tasteee/zest/z-button';
+import '@tasteee/zest/z-card';
+import '@tasteee/zest/z-dialog';
+import '@tasteee/zest/z-empty-state';
+import '@tasteee/zest/z-input';
+import '@tasteee/zest/z-kbd';
+import '@tasteee/zest/z-select';
+import '@tasteee/zest/z-spinner';
+import './style.css';
+import App from './App.svelte';
+mount(App,{target:document.getElementById('app')});
