@@ -1,0 +1,704 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "43f154b7-2b93-5bf2-8fa4-2a64f59e5801",
+  "name": "Pigeon",
+  "slug": "pigeon",
+  "description": "A rigged, animated city pigeon (rock dove) with folding wings, stylized mid-poly with a feather-textured coat. Clips: eat, fly, idle, jump, run, walk. 7 coat presets (colors and patterns) on one model, plus coat masks for custom colors. Faces +Z, feet on the ground at y = 0. Measured at 0.118 m wide, 0.269 m tall and 0.367 m long.",
+  "category": "animals",
+  "subcategories": [
+    "birds"
+  ],
+  "tags": [
+    "pigeon",
+    "bird",
+    "city",
+    "park",
+    "rigged",
+    "animated"
+  ],
+  "aliases": [
+    "rock pigeon",
+    "rock dove",
+    "city pigeon",
+    "dove"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.118482,
+    "height": 0.268944,
+    "depth": 0.366945
+  },
+  "bounds": {
+    "min": [
+      -0.059235,
+      0.000916,
+      -0.224552
+    ],
+    "max": [
+      0.059247,
+      0.26986,
+      0.142393
+    ],
+    "center": [
+      6e-06,
+      0.135388,
+      -0.04108
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "feathers"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.2
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.118482,
+      0.268944,
+      0.366945
+    ],
+    "offset": [
+      6e-06,
+      0.135388,
+      -0.04108
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 13728,
+    "vertex_count": 8315,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 1,
+    "file_size_bytes": 840112,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "pigeon.glb",
+    "thumbnail": "pigeon.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "animations": [
+    {
+      "id": "eat",
+      "clip_name": "eat",
+      "duration_seconds": 2,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "fly",
+      "clip_name": "fly",
+      "duration_seconds": 0.4,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "idle",
+      "clip_name": "idle",
+      "duration_seconds": 3,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "jump",
+      "clip_name": "jump",
+      "duration_seconds": 1,
+      "loop": false,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "run",
+      "clip_name": "run",
+      "duration_seconds": 0.3,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "walk",
+      "clip_name": "walk",
+      "duration_seconds": 0.5,
+      "loop": true,
+      "playback_speed": 1.0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "coat",
+      "material": "coat",
+      "label": "Coat (fur color and pattern)",
+      "properties": [
+        "base-color",
+        "base-color-texture"
+      ]
+    },
+    {
+      "id": "iris",
+      "material": "iris",
+      "label": "Eye color",
+      "properties": [
+        "base-color"
+      ]
+    },
+    {
+      "id": "nose",
+      "material": "nose",
+      "label": "Cere (the pale bump above the beak)",
+      "properties": [
+        "base-color"
+      ]
+    },
+    {
+      "id": "beak",
+      "material": "beak",
+      "label": "Beak",
+      "properties": [
+        "base-color"
+      ]
+    },
+    {
+      "id": "feet",
+      "material": "feet",
+      "label": "Legs and feet",
+      "properties": [
+        "base-color"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "pigeons"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "coat": "Blue bar (wild rock pigeon)"
+  },
+  "variants": [
+    {
+      "id": "blue-bar",
+      "attributes": {
+        "coat": "Blue bar (wild rock pigeon)"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "pigeon-coat-blue-bar.jpg"
+        },
+        "iris": {
+          "base_color": "#e2782a"
+        },
+        "nose": {
+          "base_color": "#e2ddd6"
+        }
+      }
+    },
+    {
+      "id": "checker",
+      "attributes": {
+        "coat": "Blue checker"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "pigeon-coat-checker.jpg"
+        },
+        "iris": {
+          "base_color": "#e2782a"
+        },
+        "nose": {
+          "base_color": "#e2ddd6"
+        }
+      }
+    },
+    {
+      "id": "dark",
+      "attributes": {
+        "coat": "Dark checker"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "pigeon-coat-dark.jpg"
+        },
+        "iris": {
+          "base_color": "#e2782a"
+        },
+        "nose": {
+          "base_color": "#e2ddd6"
+        }
+      }
+    },
+    {
+      "id": "red-bar",
+      "attributes": {
+        "coat": "Ash red bar"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "pigeon-coat-red-bar.jpg"
+        },
+        "iris": {
+          "base_color": "#e2782a"
+        },
+        "nose": {
+          "base_color": "#e2ddd6"
+        }
+      }
+    },
+    {
+      "id": "brown",
+      "attributes": {
+        "coat": "Brown (dun)"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "pigeon-coat-brown.jpg"
+        },
+        "iris": {
+          "base_color": "#e2782a"
+        },
+        "nose": {
+          "base_color": "#e2ddd6"
+        }
+      }
+    },
+    {
+      "id": "pied",
+      "attributes": {
+        "coat": "Pied grey and white"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "pigeon-coat-pied.jpg"
+        },
+        "iris": {
+          "base_color": "#e2782a"
+        },
+        "nose": {
+          "base_color": "#e2ddd6"
+        }
+      }
+    },
+    {
+      "id": "white",
+      "attributes": {
+        "coat": "White"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "pigeon-coat-white.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#e2ddd6"
+        }
+      }
+    }
+  ],
+  "lods": [
+    {
+      "level": 1,
+      "file": "pigeon-lod1.glb",
+      "triangle_count": 7550,
+      "screen_coverage_threshold": 0.2
+    },
+    {
+      "level": 2,
+      "file": "pigeon-lod2.glb",
+      "triangle_count": 3842,
+      "screen_coverage_threshold": 0.07
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": false
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural sculpt (signed-distance body) with an IK-baked rig in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "coat": {
+      "material": "coat",
+      "uv": "TEXCOORD_0",
+      "texture_size": 1024,
+      "masks": [
+        {
+          "file": "pigeon-coat-mask-a.png",
+          "channels": {
+            "r": "wing-light",
+            "g": "head-dark",
+            "b": "neck-sheen"
+          }
+        },
+        {
+          "file": "pigeon-coat-mask-b.png",
+          "channels": {
+            "r": "rump-light",
+            "g": "wing-bars",
+            "b": "checker"
+          }
+        },
+        {
+          "file": "pigeon-coat-mask-c.png",
+          "channels": {
+            "r": "dark-tips",
+            "g": "pied",
+            "b": "shade"
+          }
+        }
+      ],
+      "layers": {
+        "wing-light": "Lighter wing shield.",
+        "head-dark": "Darker head and upper neck.",
+        "neck-sheen": "Iridescent band around the lower neck and upper chest.",
+        "rump-light": "Pale rump above the tail.",
+        "wing-bars": "Two dark bars across each folded wing.",
+        "checker": "Dark checks on the wing shield.",
+        "dark-tips": "Dark tail band and wing tips.",
+        "pied": "Large white patches (pied).",
+        "shade": "Fur grain; multiply the final color by it."
+      },
+      "compose": "color = base; for each preset layer in order: color = mix(color, layer.color, mask * layer.opacity); then color *= shade. All in sRGB.",
+      "fixed_materials": [
+        "iris",
+        "pupil",
+        "sclera",
+        "nose",
+        "beak",
+        "feet"
+      ],
+      "default_preset": "blue-bar",
+      "presets": {
+        "blue-bar": {
+          "label": "Blue bar (wild rock pigeon)",
+          "base": "#8f969f",
+          "layers": [
+            {
+              "layer": "wing-light",
+              "color": "#a9b0b8",
+              "opacity": 0.8
+            },
+            {
+              "layer": "head-dark",
+              "color": "#5f6670",
+              "opacity": 1.0
+            },
+            {
+              "layer": "neck-sheen",
+              "color": "#4e7d68",
+              "opacity": 0.75
+            },
+            {
+              "layer": "rump-light",
+              "color": "#c4c9cf",
+              "opacity": 0.8
+            },
+            {
+              "layer": "wing-bars",
+              "color": "#1d1e21",
+              "opacity": 1.0
+            },
+            {
+              "layer": "dark-tips",
+              "color": "#3b3e44",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#e2782a",
+          "nose": "#e2ddd6",
+          "texture": "pigeon-coat-blue-bar.jpg"
+        },
+        "checker": {
+          "label": "Blue checker",
+          "base": "#7d838c",
+          "layers": [
+            {
+              "layer": "head-dark",
+              "color": "#565c66",
+              "opacity": 1.0
+            },
+            {
+              "layer": "neck-sheen",
+              "color": "#527a6c",
+              "opacity": 0.75
+            },
+            {
+              "layer": "checker",
+              "color": "#33363c",
+              "opacity": 0.9
+            },
+            {
+              "layer": "wing-bars",
+              "color": "#1d1e21",
+              "opacity": 1.0
+            },
+            {
+              "layer": "dark-tips",
+              "color": "#33363b",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#e2782a",
+          "nose": "#e2ddd6",
+          "texture": "pigeon-coat-checker.jpg"
+        },
+        "dark": {
+          "label": "Dark checker",
+          "base": "#43464c",
+          "layers": [
+            {
+              "layer": "head-dark",
+              "color": "#2d3035",
+              "opacity": 1.0
+            },
+            {
+              "layer": "neck-sheen",
+              "color": "#3f6b58",
+              "opacity": 0.8
+            },
+            {
+              "layer": "checker",
+              "color": "#25272b",
+              "opacity": 0.8
+            },
+            {
+              "layer": "dark-tips",
+              "color": "#25272b",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#e2782a",
+          "nose": "#e2ddd6",
+          "texture": "pigeon-coat-dark.jpg"
+        },
+        "red-bar": {
+          "label": "Ash red bar",
+          "base": "#cdb9ae",
+          "layers": [
+            {
+              "layer": "wing-light",
+              "color": "#ddd0c8",
+              "opacity": 0.6
+            },
+            {
+              "layer": "head-dark",
+              "color": "#b59a8c",
+              "opacity": 1.0
+            },
+            {
+              "layer": "neck-sheen",
+              "color": "#9c6f86",
+              "opacity": 0.6
+            },
+            {
+              "layer": "wing-bars",
+              "color": "#8c4734",
+              "opacity": 1.0
+            },
+            {
+              "layer": "dark-tips",
+              "color": "#b7a093",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#e2782a",
+          "nose": "#e2ddd6",
+          "texture": "pigeon-coat-red-bar.jpg"
+        },
+        "brown": {
+          "label": "Brown (dun)",
+          "base": "#8a7a68",
+          "layers": [
+            {
+              "layer": "head-dark",
+              "color": "#6e604f",
+              "opacity": 1.0
+            },
+            {
+              "layer": "neck-sheen",
+              "color": "#7b7a52",
+              "opacity": 0.5
+            },
+            {
+              "layer": "wing-bars",
+              "color": "#4a3e33",
+              "opacity": 1.0
+            },
+            {
+              "layer": "dark-tips",
+              "color": "#5a4e42",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#e2782a",
+          "nose": "#e2ddd6",
+          "texture": "pigeon-coat-brown.jpg"
+        },
+        "pied": {
+          "label": "Pied grey and white",
+          "base": "#8f969f",
+          "layers": [
+            {
+              "layer": "head-dark",
+              "color": "#5f6670",
+              "opacity": 1.0
+            },
+            {
+              "layer": "neck-sheen",
+              "color": "#4e7d68",
+              "opacity": 0.7
+            },
+            {
+              "layer": "wing-bars",
+              "color": "#1d1e21",
+              "opacity": 1.0
+            },
+            {
+              "layer": "dark-tips",
+              "color": "#3b3e44",
+              "opacity": 1.0
+            },
+            {
+              "layer": "pied",
+              "color": "#efebe6",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#e2782a",
+          "nose": "#e2ddd6",
+          "texture": "pigeon-coat-pied.jpg"
+        },
+        "white": {
+          "label": "White",
+          "base": "#efebe6",
+          "layers": [
+            {
+              "layer": "wing-light",
+              "color": "#f6f3ef",
+              "opacity": 0.5
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#e2ddd6",
+          "texture": "pigeon-coat-white.jpg"
+        }
+      }
+    },
+    "rig": {
+      "bones": [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "tail0",
+        "tail1",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "wing1.L",
+        "wing2.L",
+        "wing3.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "wing1.R",
+        "wing2.R",
+        "wing3.R"
+      ],
+      "forward_axis": "+Z",
+      "feet_on": "y = 0 in the rest pose",
+      "clips_in_place": true,
+      "clip_notes": {
+        "idle": "standing, breathing, quick head turns, tail flick",
+        "walk": "walk in place with the pigeon head bob",
+        "run": "quick trot with wings slightly out",
+        "jump": "crouch, hop with two wing beats, land (not looping)",
+        "fly": "wing beats with legs tucked, in place; raise the root for flight",
+        "eat": "leaning forward and pecking the ground"
+      },
+      "fps": 30
+    }
+  }
+}
