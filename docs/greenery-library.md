@@ -373,10 +373,10 @@ Check off each requirement once its models and variants are published. “Full c
 ## Cactus and Succulents
 
 ### Saguaro
-- [ ] Full collection published
-- [ ] Young: no arms, one arm, two arms
-- [ ] Mature: two arms, three arms, many arms
-- [ ] Old: twisted, drooping, many arms
+- [x] Full collection published
+- [x] Young: no arms, one arm, two arms
+- [x] Mature: two arms, three arms, many arms
+- [x] Old: twisted, drooping, many arms
 
 ### Prickly Pear
 - [ ] Full collection published

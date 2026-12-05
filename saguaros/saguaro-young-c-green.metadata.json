@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "ab38eab3-ddea-5ac7-a92c-b96b6dc38e3c",
+  "name": "Saguaro Young C",
+  "slug": "saguaro-young-c-green",
+  "description": "A young saguaro cactus with a two arms form, with a ribbed green column, grey spines and upturned arms.",
+  "category": "vegetation",
+  "subcategories": [
+    "cacti",
+    "succulents"
+  ],
+  "tags": [
+    "cactus",
+    "saguaro",
+    "desert",
+    "columnar",
+    "spiny",
+    "young"
+  ],
+  "aliases": [
+    "saguaro",
+    "saguaro cactus",
+    "Carnegiea gigantea"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.369973,
+    "height": 3.51566,
+    "depth": 0.759264
+  },
+  "bounds": {
+    "min": [
+      -0.530385,
+      -0.078723,
+      -0.43621
+    ],
+    "max": [
+      0.839588,
+      3.436937,
+      0.323054
+    ],
+    "center": [
+      0.154602,
+      1.679107,
+      -0.056578
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage",
+    "spines"
+  ],
+  "colors": [
+    "green",
+    "dark-green",
+    "grey",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.48,
+      3.4,
+      0.48
+    ],
+    "offset": [
+      0,
+      1.7,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 20156,
+    "vertex_count": 20147,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 767916,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "saguaro-young-c-green.glb",
+    "thumbnail": "saguaro-young-c-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "desert",
+      "arid"
+    ],
+    "seasons": [
+      "all-year"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "saguaro-skin-desert-green",
+      "material": "Saguaro skin · desert green",
+      "label": "Saguaro skin · desert green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "saguaro-spines-grey-tan",
+      "material": "Saguaro spines · grey tan",
+      "label": "Saguaro spines · grey tan",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "cactus-saguaro",
+    "collection_ids": [
+      "saguaros",
+      "cacti",
+      "succulents",
+      "greenery"
+    ],
+    "variant_group_id": "saguaro-young-c",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "growth_stage": "young",
+    "shape": "C",
+    "shape_name": "Two arms",
+    "variant": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "desert",
+      "canyon",
+      "mesa",
+      "rock-garden",
+      "roadside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.68,
+    "preferred_spacing_m": 1.44,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "saguaro-young-c-green-lod1.glb",
+      "triangle_count": 5628,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "saguaro-young-c-green-lod2.glb",
+      "triangle_count": 860,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 7103",
+      "tools/cactus.py and tools/cactus_species.py (cactus and succulent generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
