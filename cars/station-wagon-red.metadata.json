@@ -113,12 +113,12 @@
   },
   "geometry": {
     "triangle_count": 55296,
-    "vertex_count": 43176,
+    "vertex_count": 43180,
     "mesh_count": 8,
     "primitive_count": 30,
     "material_count": 16,
     "texture_count": 0,
-    "file_size_bytes": 1688908,
+    "file_size_bytes": 1689036,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -212,7 +212,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "001cc022-876c-5cf0-88bf-5775fc61b528",
@@ -264,5 +264,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "station-wagon-red-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 7.107,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.80478,
+          0.7215,
+          0.19522
+        ],
+        "right": [
+          0.0,
+          0.60112,
+          0.7215,
+          0.19522
+        ],
+        "top": [
+          0.0,
+          0.33106,
+          0.7215,
+          0.26162
+        ],
+        "bottom": [
+          0.0,
+          0.061,
+          0.7215,
+          0.26162
+        ],
+        "front": [
+          0.72994,
+          0.80478,
+          0.26162,
+          0.19522
+        ],
+        "back": [
+          0.72994,
+          0.60112,
+          0.26162,
+          0.19522
+        ],
+        "wheels": [
+          0.72994,
+          0.061,
+          0.26162,
+          0.53168
+        ]
+      }
+    }
   }
 }

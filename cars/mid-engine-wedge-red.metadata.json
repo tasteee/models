@@ -117,12 +117,12 @@
   },
   "geometry": {
     "triangle_count": 39845,
-    "vertex_count": 33292,
+    "vertex_count": 33290,
     "mesh_count": 8,
     "primitive_count": 36,
     "material_count": 16,
     "texture_count": 0,
-    "file_size_bytes": 1290084,
+    "file_size_bytes": 1290020,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -216,7 +216,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "a35bc474-69f5-5d26-9910-f256114133cc",
@@ -268,5 +268,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "mid-engine-wedge-red-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 6.215,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.8376,
+          0.6959,
+          0.1624
+        ],
+        "right": [
+          0.0,
+          0.66554,
+          0.6959,
+          0.1624
+        ],
+        "top": [
+          0.0,
+          0.3711,
+          0.6959,
+          0.28479
+        ],
+        "bottom": [
+          0.0,
+          0.07666,
+          0.6959,
+          0.28479
+        ],
+        "front": [
+          0.70556,
+          0.8376,
+          0.28479,
+          0.1624
+        ],
+        "back": [
+          0.70556,
+          0.66554,
+          0.28479,
+          0.1624
+        ],
+        "wheels": [
+          0.70556,
+          0.07666,
+          0.28479,
+          0.57923
+        ]
+      }
+    }
   }
 }

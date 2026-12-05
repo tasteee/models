@@ -115,12 +115,12 @@
   },
   "geometry": {
     "triangle_count": 46532,
-    "vertex_count": 38149,
+    "vertex_count": 38131,
     "mesh_count": 9,
     "primitive_count": 32,
     "material_count": 17,
     "texture_count": 0,
-    "file_size_bytes": 1506296,
+    "file_size_bytes": 1505720,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -229,7 +229,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "173d5e8e-456e-5d24-8e8b-2da0e13c1b2c",
@@ -281,5 +281,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "muscle-car-blue-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 7.269,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.81686,
+          0.71807,
+          0.18314
+        ],
+        "right": [
+          0.0,
+          0.62547,
+          0.71807,
+          0.18314
+        ],
+        "top": [
+          0.0,
+          0.3518,
+          0.71807,
+          0.26542
+        ],
+        "bottom": [
+          0.0,
+          0.07813,
+          0.71807,
+          0.26542
+        ],
+        "front": [
+          0.72633,
+          0.81686,
+          0.26542,
+          0.18314
+        ],
+        "back": [
+          0.72633,
+          0.62547,
+          0.26542,
+          0.18314
+        ],
+        "wheels": [
+          0.72633,
+          0.07813,
+          0.26542,
+          0.53909
+        ]
+      }
+    }
   }
 }

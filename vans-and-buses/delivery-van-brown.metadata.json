@@ -114,12 +114,12 @@
   },
   "geometry": {
     "triangle_count": 49328,
-    "vertex_count": 39366,
+    "vertex_count": 39326,
     "mesh_count": 8,
     "primitive_count": 35,
     "material_count": 17,
     "texture_count": 0,
-    "file_size_bytes": 1562264,
+    "file_size_bytes": 1560324,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -223,7 +223,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "0ef06134-0808-5d88-ba82-6592e81a27e7",
@@ -245,7 +245,7 @@
     {
       "level": 1,
       "file": "delivery-van-brown-lod1.glb",
-      "triangle_count": 19728,
+      "triangle_count": 19729,
       "screen_coverage_threshold": 0.25
     },
     {
@@ -275,5 +275,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "delivery-van-brown-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 9.332,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.75568,
+          0.67745,
+          0.24432
+        ],
+        "right": [
+          0.0,
+          0.50493,
+          0.67745,
+          0.24432
+        ],
+        "top": [
+          0.0,
+          0.25568,
+          0.67745,
+          0.24282
+        ],
+        "bottom": [
+          0.0,
+          0.00643,
+          0.67745,
+          0.24282
+        ],
+        "front": [
+          0.68388,
+          0.75568,
+          0.24282,
+          0.24432
+        ],
+        "back": [
+          0.68388,
+          0.50493,
+          0.24282,
+          0.24432
+        ],
+        "wheels": [
+          0.68388,
+          0.00643,
+          0.24282,
+          0.49207
+        ]
+      }
+    }
   }
 }

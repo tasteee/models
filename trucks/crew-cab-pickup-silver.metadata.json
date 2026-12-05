@@ -115,12 +115,12 @@
   },
   "geometry": {
     "triangle_count": 57536,
-    "vertex_count": 49494,
+    "vertex_count": 49461,
     "mesh_count": 9,
     "primitive_count": 40,
     "material_count": 19,
     "texture_count": 0,
-    "file_size_bytes": 1954476,
+    "file_size_bytes": 1933572,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -219,7 +219,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "729c3fb4-cc4e-5984-932e-789d77822074",
@@ -241,7 +241,7 @@
     {
       "level": 1,
       "file": "crew-cab-pickup-silver-lod1.glb",
-      "triangle_count": 23007,
+      "triangle_count": 23008,
       "screen_coverage_threshold": 0.25
     },
     {
@@ -271,5 +271,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "crew-cab-pickup-silver-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 9.553,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.74975,
+          0.65788,
+          0.25025
+        ],
+        "right": [
+          0.0,
+          0.49323,
+          0.65788,
+          0.25025
+        ],
+        "top": [
+          0.0,
+          0.24975,
+          0.65788,
+          0.23719
+        ],
+        "bottom": [
+          0.0,
+          0.00628,
+          0.65788,
+          0.23719
+        ],
+        "front": [
+          0.66416,
+          0.74975,
+          0.23719,
+          0.25025
+        ],
+        "back": [
+          0.66416,
+          0.49323,
+          0.23719,
+          0.25025
+        ],
+        "wheels": [
+          0.66416,
+          0.00628,
+          0.23719,
+          0.48066
+        ]
+      }
+    }
   }
 }

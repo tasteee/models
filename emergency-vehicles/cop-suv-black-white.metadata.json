@@ -118,12 +118,12 @@
   },
   "geometry": {
     "triangle_count": 68484,
-    "vertex_count": 53054,
+    "vertex_count": 53068,
     "mesh_count": 9,
     "primitive_count": 40,
     "material_count": 21,
     "texture_count": 0,
-    "file_size_bytes": 2095444,
+    "file_size_bytes": 2095892,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -222,7 +222,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "85eea80c-109a-5b49-86ec-94475fe10886",
@@ -274,5 +274,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "cop-suv-black-white-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 8.54,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.76228,
+          0.64633,
+          0.23772
+        ],
+        "right": [
+          0.0,
+          0.51753,
+          0.64633,
+          0.23772
+        ],
+        "top": [
+          0.0,
+          0.26228,
+          0.64633,
+          0.24823
+        ],
+        "bottom": [
+          0.0,
+          0.00703,
+          0.64633,
+          0.24823
+        ],
+        "front": [
+          0.65336,
+          0.76228,
+          0.24823,
+          0.23772
+        ],
+        "back": [
+          0.65336,
+          0.51753,
+          0.24823,
+          0.23772
+        ],
+        "wheels": [
+          0.65336,
+          0.00703,
+          0.24823,
+          0.50348
+        ]
+      }
+    }
   }
 }

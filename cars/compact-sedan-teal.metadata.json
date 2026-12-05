@@ -116,12 +116,12 @@
   },
   "geometry": {
     "triangle_count": 47570,
-    "vertex_count": 39079,
+    "vertex_count": 39081,
     "mesh_count": 8,
     "primitive_count": 35,
     "material_count": 16,
     "texture_count": 0,
-    "file_size_bytes": 1564384,
+    "file_size_bytes": 1539980,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -215,7 +215,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "a4d6233c-3b52-59ef-9653-af7d30364520",
@@ -267,5 +267,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "compact-sedan-teal-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 6.81,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.81498,
+          0.71667,
+          0.18502
+        ],
+        "right": [
+          0.0,
+          0.62115,
+          0.71667,
+          0.18502
+        ],
+        "top": [
+          0.0,
+          0.34663,
+          0.71667,
+          0.2657
+        ],
+        "bottom": [
+          0.0,
+          0.07212,
+          0.71667,
+          0.2657
+        ],
+        "front": [
+          0.72548,
+          0.81498,
+          0.2657,
+          0.18502
+        ],
+        "back": [
+          0.72548,
+          0.62115,
+          0.2657,
+          0.18502
+        ],
+        "wheels": [
+          0.72548,
+          0.07212,
+          0.2657,
+          0.54022
+        ]
+      }
+    }
   }
 }

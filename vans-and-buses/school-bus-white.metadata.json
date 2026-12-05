@@ -113,12 +113,12 @@
   },
   "geometry": {
     "triangle_count": 111993,
-    "vertex_count": 89100,
+    "vertex_count": 88923,
     "mesh_count": 11,
     "primitive_count": 49,
     "material_count": 25,
     "texture_count": 0,
-    "file_size_bytes": 3566964,
+    "file_size_bytes": 3560236,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -247,7 +247,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "c6b0dde0-1bc3-5e95-adff-74103d5f1528",
@@ -268,7 +268,7 @@
     {
       "level": 1,
       "file": "school-bus-white-lod1.glb",
-      "triangle_count": 44918,
+      "triangle_count": 44917,
       "screen_coverage_threshold": 0.25
     },
     {
@@ -298,5 +298,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "school-bus-white-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 14.816,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.8127,
+          0.79184,
+          0.1873
+        ],
+        "right": [
+          0.0,
+          0.62135,
+          0.79184,
+          0.1873
+        ],
+        "top": [
+          0.0,
+          0.41724,
+          0.79184,
+          0.20006
+        ],
+        "bottom": [
+          0.0,
+          0.21313,
+          0.79184,
+          0.20006
+        ],
+        "front": [
+          0.79589,
+          0.8127,
+          0.20006,
+          0.1873
+        ],
+        "back": [
+          0.79589,
+          0.62135,
+          0.20006,
+          0.1873
+        ],
+        "wheels": [
+          0.79589,
+          0.21313,
+          0.20006,
+          0.40417
+        ]
+      }
+    }
   }
 }

@@ -116,12 +116,12 @@
   },
   "geometry": {
     "triangle_count": 47140,
-    "vertex_count": 38641,
+    "vertex_count": 38607,
     "mesh_count": 8,
     "primitive_count": 37,
     "material_count": 17,
     "texture_count": 0,
-    "file_size_bytes": 1529720,
+    "file_size_bytes": 1546520,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -215,7 +215,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "7ac9182d-a196-5404-8d4a-aa2a6fb85dbe",
@@ -267,5 +267,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "pony-car-gray-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 7.05,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.83405,
+          0.70932,
+          0.16595
+        ],
+        "right": [
+          0.0,
+          0.6596,
+          0.70932,
+          0.16595
+        ],
+        "top": [
+          0.0,
+          0.37742,
+          0.70932,
+          0.27366
+        ],
+        "bottom": [
+          0.0,
+          0.09525,
+          0.70932,
+          0.27366
+        ],
+        "front": [
+          0.71783,
+          0.83405,
+          0.27366,
+          0.16595
+        ],
+        "back": [
+          0.71783,
+          0.6596,
+          0.27366,
+          0.16595
+        ],
+        "wheels": [
+          0.71783,
+          0.09525,
+          0.27366,
+          0.55584
+        ]
+      }
+    }
   }
 }

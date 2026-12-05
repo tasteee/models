@@ -115,12 +115,12 @@
   },
   "geometry": {
     "triangle_count": 64032,
-    "vertex_count": 52635,
+    "vertex_count": 52632,
     "mesh_count": 9,
     "primitive_count": 38,
     "material_count": 21,
     "texture_count": 0,
-    "file_size_bytes": 2102620,
+    "file_size_bytes": 2080476,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -219,7 +219,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "745aa8ac-a33a-594a-a744-e12c60b18ff5",
@@ -271,5 +271,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "dually-pickup-silver-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 9.72,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.77565,
+          0.7284,
+          0.22435
+        ],
+        "right": [
+          0.0,
+          0.54512,
+          0.7284,
+          0.22435
+        ],
+        "top": [
+          0.0,
+          0.27969,
+          0.7284,
+          0.25926
+        ],
+        "bottom": [
+          0.0,
+          0.01426,
+          0.7284,
+          0.25926
+        ],
+        "front": [
+          0.73457,
+          0.77565,
+          0.25926,
+          0.22435
+        ],
+        "back": [
+          0.73457,
+          0.54512,
+          0.25926,
+          0.22435
+        ],
+        "wheels": [
+          0.73457,
+          0.01426,
+          0.25926,
+          0.52469
+        ]
+      }
+    }
   }
 }

@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "0832eaf4-f826-59ea-a1be-e821eeb12aff",
+  "name": "Luxury Sedan — Champagne",
+  "slug": "luxury-sedan-champagne",
+  "description": "A long luxury sedan with an upright chrome grille, chrome trim and fog lamps, in champagne paint. Measured at 5.5 m long, 1.9 m wide and 1.5 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars"
+  ],
+  "tags": [
+    "vehicle",
+    "car",
+    "sedan",
+    "luxury",
+    "road"
+  ],
+  "aliases": [
+    "limo sedan",
+    "executive car"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.942682,
+    "height": 1.49863,
+    "depth": 5.452055
+  },
+  "bounds": {
+    "min": [
+      -0.971339,
+      0.00137,
+      -2.722968
+    ],
+    "max": [
+      0.971343,
+      1.5,
+      2.729087
+    ],
+    "center": [
+      2e-06,
+      0.750685,
+      0.003059
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "beige",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.942682,
+      1.49863,
+      5.452055
+    ],
+    "offset": [
+      2e-06,
+      0.750685,
+      0.003059
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 50682,
+    "vertex_count": 41276,
+    "mesh_count": 8,
+    "primitive_count": 35,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 1627888,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "luxury-sedan-champagne.glb",
+    "thumbnail": "luxury-sedan-champagne.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.81,
+        0.36,
+        1.62
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.81,
+        0.36,
+        1.62
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.81,
+        0.36,
+        -1.55
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.81,
+        0.36,
+        -1.55
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "399eb02f-ab74-5a8d-beb6-69311748eee4",
+    "collection_ids": [
+      "cars"
+    ],
+    "variant_group_id": "399eb02f-ab74-5a8d-beb6-69311748eee4",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "f001bd22-348a-5195-a709-6dd28b08349d",
+      "c8134cd8-aad1-5eee-a271-736511dd2561"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Luxury Sedan",
+    "paint": "Champagne"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "luxury-sedan-champagne-lod1.glb",
+      "triangle_count": 20266,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "luxury-sedan-champagne-lod2.glb",
+      "triangle_count": 6084,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "luxury-sedan-champagne-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 7.515,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.82568,
+          0.72552,
+          0.17432
+        ],
+        "right": [
+          0.0,
+          0.64337,
+          0.72552,
+          0.17432
+        ],
+        "top": [
+          0.0,
+          0.37687,
+          0.72552,
+          0.25852
+        ],
+        "bottom": [
+          0.0,
+          0.11037,
+          0.72552,
+          0.25852
+        ],
+        "front": [
+          0.7335,
+          0.82568,
+          0.25852,
+          0.17432
+        ],
+        "back": [
+          0.7335,
+          0.64337,
+          0.25852,
+          0.17432
+        ],
+        "wheels": [
+          0.7335,
+          0.11037,
+          0.25852,
+          0.52502
+        ]
+      }
+    }
+  }
+}

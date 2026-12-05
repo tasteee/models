@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "a1a265bd-1ec7-5f82-81cb-4a172cdbe2b6",
+  "name": "Grand Tourer Coupe — Silver",
+  "slug": "grand-tourer-silver",
+  "description": "A long-hood grand tourer coupe with twin round lamps, a mesh grille and fender vents, in silver paint. Measured at 5.1 m long, 2.0 m wide and 1.4 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars"
+  ],
+  "tags": [
+    "vehicle",
+    "car",
+    "coupe",
+    "luxury",
+    "sports-car",
+    "road"
+  ],
+  "aliases": [
+    "gt car",
+    "grand tourer"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.96946,
+    "height": 1.378592,
+    "depth": 5.083915
+  },
+  "bounds": {
+    "min": [
+      -0.98473,
+      0.001408,
+      -2.537001
+    ],
+    "max": [
+      0.98473,
+      1.38,
+      2.546914
+    ],
+    "center": [
+      0.0,
+      0.690704,
+      0.004957
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "silver",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.96946,
+      1.378592,
+      5.083915
+    ],
+    "offset": [
+      0.0,
+      0.690704,
+      0.004957
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 46654,
+    "vertex_count": 38333,
+    "mesh_count": 8,
+    "primitive_count": 36,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 1516004,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "grand-tourer-silver.glb",
+    "thumbnail": "grand-tourer-silver.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.82,
+        0.37,
+        1.5
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.82,
+        0.37,
+        1.5
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.82,
+        0.37,
+        -1.4
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.82,
+        0.37,
+        -1.4
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "23d737e0-1d95-58ba-91e4-3a8d905dae7a",
+    "collection_ids": [
+      "cars"
+    ],
+    "variant_group_id": "23d737e0-1d95-58ba-91e4-3a8d905dae7a",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "b6d1e2cc-be56-53a5-b179-d80d6cc72b93",
+      "79726206-d82e-576d-9c34-09dbcb32a2dd"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Grand Tourer Coupe",
+    "paint": "Silver"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "grand-tourer-silver-lod1.glb",
+      "triangle_count": 18656,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "grand-tourer-silver-lod2.glb",
+      "triangle_count": 5553,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "grand-tourer-silver-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 7.173,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.80762,
+          0.70872,
+          0.19238
+        ],
+        "right": [
+          0.0,
+          0.60688,
+          0.70872,
+          0.19238
+        ],
+        "top": [
+          0.0,
+          0.32396,
+          0.70872,
+          0.27455
+        ],
+        "bottom": [
+          0.0,
+          0.04105,
+          0.70872,
+          0.27455
+        ],
+        "front": [
+          0.71708,
+          0.80762,
+          0.27455,
+          0.19238
+        ],
+        "back": [
+          0.71708,
+          0.60688,
+          0.27455,
+          0.19238
+        ],
+        "wheels": [
+          0.71708,
+          0.04105,
+          0.27455,
+          0.55747
+        ]
+      }
+    }
+  }
+}

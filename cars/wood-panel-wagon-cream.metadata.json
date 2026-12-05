@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "8f798970-c41f-55d3-a9b6-ea7e9c9d0312",
+  "name": "Wood Panel Wagon — Cream",
+  "slug": "wood-panel-wagon-cream",
+  "description": "A long classic station wagon with wood-look side panels and a roof rack, in cream paint. Measured at 5.9 m long, 2.0 m wide and 1.6 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars"
+  ],
+  "tags": [
+    "vehicle",
+    "car",
+    "wagon",
+    "classic",
+    "road"
+  ],
+  "aliases": [
+    "woodie wagon",
+    "family wagon"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.04,
+    "height": 1.56613,
+    "depth": 5.89
+  },
+  "bounds": {
+    "min": [
+      -1.02,
+      0.00137,
+      -2.94
+    ],
+    "max": [
+      1.02,
+      1.5675,
+      2.95
+    ],
+    "center": [
+      0.0,
+      0.784435,
+      0.005
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic",
+    "wood"
+  ],
+  "colors": [
+    "cream",
+    "brown",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.04,
+      1.56613,
+      5.89
+    ],
+    "offset": [
+      0.0,
+      0.784435,
+      0.005
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 68630,
+    "vertex_count": 53925,
+    "mesh_count": 9,
+    "primitive_count": 31,
+    "material_count": 18,
+    "texture_count": 0,
+    "file_size_bytes": 2164780,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "wood-panel-wagon-cream.glb",
+    "thumbnail": "wood-panel-wagon-cream.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "livery",
+      "node": "livery",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.855,
+        0.36,
+        1.78
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.855,
+        0.36,
+        1.78
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.855,
+        0.36,
+        -1.4
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.855,
+        0.36,
+        -1.4
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "a53ae5f1-fc92-583b-8b4e-0ae646b1fc82",
+    "collection_ids": [
+      "cars"
+    ],
+    "variant_group_id": "a53ae5f1-fc92-583b-8b4e-0ae646b1fc82",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "bb77fc34-f948-5b9a-aec4-b9316403d31c",
+      "b5fbc3eb-5796-5053-bf21-2d0d3a363ac8"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Wood Panel Wagon",
+    "paint": "Cream"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "wood-panel-wagon-cream-lod1.glb",
+      "triangle_count": 27440,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "wood-panel-wagon-cream-lod2.glb",
+      "triangle_count": 7695,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "wood-panel-wagon-cream-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 8.05,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.83261,
+          0.73168,
+          0.16739
+        ],
+        "right": [
+          0.0,
+          0.65776,
+          0.73168,
+          0.16739
+        ],
+        "top": [
+          0.0,
+          0.39689,
+          0.73168,
+          0.25342
+        ],
+        "bottom": [
+          0.0,
+          0.13602,
+          0.73168,
+          0.25342
+        ],
+        "front": [
+          0.73913,
+          0.83261,
+          0.25342,
+          0.16739
+        ],
+        "back": [
+          0.73913,
+          0.65776,
+          0.25342,
+          0.16739
+        ],
+        "wheels": [
+          0.73913,
+          0.13602,
+          0.25342,
+          0.51429
+        ]
+      }
+    }
+  }
+}

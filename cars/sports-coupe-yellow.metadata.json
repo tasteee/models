@@ -114,12 +114,12 @@
   },
   "geometry": {
     "triangle_count": 45136,
-    "vertex_count": 38501,
+    "vertex_count": 38535,
     "mesh_count": 8,
     "primitive_count": 40,
     "material_count": 17,
     "texture_count": 0,
-    "file_size_bytes": 1484208,
+    "file_size_bytes": 1485296,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -213,7 +213,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "5ae12e6d-6abd-5ad7-8ab0-8ec5418017b0",
@@ -265,5 +265,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "sports-coupe-yellow-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 6.866,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.84124,
+          0.69567,
+          0.15876
+        ],
+        "right": [
+          0.0,
+          0.67375,
+          0.69567,
+          0.15876
+        ],
+        "top": [
+          0.0,
+          0.37816,
+          0.69567,
+          0.28685
+        ],
+        "bottom": [
+          0.0,
+          0.08258,
+          0.69567,
+          0.28685
+        ],
+        "front": [
+          0.70441,
+          0.84124,
+          0.28685,
+          0.15876
+        ],
+        "back": [
+          0.70441,
+          0.67375,
+          0.28685,
+          0.15876
+        ],
+        "wheels": [
+          0.70441,
+          0.08258,
+          0.28685,
+          0.58243
+        ]
+      }
+    }
   }
 }

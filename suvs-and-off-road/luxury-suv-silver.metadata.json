@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "f70b45b4-51e4-5365-94d4-90b1eb0a38b1",
+  "name": "Luxury SUV — Silver",
+  "slug": "luxury-suv-silver",
+  "description": "A large luxury SUV with a tall chrome grille, chrome running boards and roof rails, in silver paint. Measured at 5.6 m long, 2.2 m wide and 2.0 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "suvs"
+  ],
+  "tags": [
+    "vehicle",
+    "suv",
+    "luxury",
+    "road"
+  ],
+  "aliases": [
+    "full-size suv",
+    "executive suv"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.24,
+    "height": 2.039422,
+    "depth": 5.602004
+  },
+  "bounds": {
+    "min": [
+      -1.12,
+      0.001636,
+      -2.8
+    ],
+    "max": [
+      1.12,
+      2.041058,
+      2.802004
+    ],
+    "center": [
+      0.0,
+      1.021347,
+      0.001002
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "silver",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.24,
+      2.039422,
+      5.602004
+    ],
+    "offset": [
+      0.0,
+      1.021347,
+      0.001002
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 65811,
+    "vertex_count": 53835,
+    "mesh_count": 8,
+    "primitive_count": 35,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 2144608,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "luxury-suv-silver.glb",
+    "thumbnail": "luxury-suv-silver.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.86,
+        0.43,
+        1.72
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.86,
+        0.43,
+        1.72
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.86,
+        0.43,
+        -1.5
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.86,
+        0.43,
+        -1.5
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "c8c4a227-38a4-5ded-9124-799bac4c88d8",
+    "collection_ids": [
+      "suvs-and-off-road"
+    ],
+    "variant_group_id": "c8c4a227-38a4-5ded-9124-799bac4c88d8",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "2ef0bbde-aec8-541a-9f02-e57a0190312b",
+      "4437bb94-1eca-5d9c-a494-4e069099938c"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Luxury SUV",
+    "paint": "Silver"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "luxury-suv-silver-lod1.glb",
+      "triangle_count": 26316,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "luxury-suv-silver-lod2.glb",
+      "triangle_count": 7880,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "luxury-suv-silver-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 8.162,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.78914,
+          0.68634,
+          0.21086
+        ],
+        "right": [
+          0.0,
+          0.57093,
+          0.68634,
+          0.21086
+        ],
+        "top": [
+          0.0,
+          0.28914,
+          0.68634,
+          0.27444
+        ],
+        "bottom": [
+          0.0,
+          0.00735,
+          0.68634,
+          0.27444
+        ],
+        "front": [
+          0.69369,
+          0.78914,
+          0.27444,
+          0.21086
+        ],
+        "back": [
+          0.69369,
+          0.57093,
+          0.27444,
+          0.21086
+        ],
+        "wheels": [
+          0.69369,
+          0.00735,
+          0.27444,
+          0.55623
+        ]
+      }
+    }
+  }
+}

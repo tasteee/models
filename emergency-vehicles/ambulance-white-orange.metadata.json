@@ -117,12 +117,12 @@
   },
   "geometry": {
     "triangle_count": 65648,
-    "vertex_count": 54130,
+    "vertex_count": 54093,
     "mesh_count": 9,
     "primitive_count": 43,
     "material_count": 23,
     "texture_count": 0,
-    "file_size_bytes": 2164672,
+    "file_size_bytes": 2162824,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -231,7 +231,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "901c937a-91ae-57cf-b9cd-9c151028df86",
@@ -283,5 +283,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "ambulance-white-orange-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 11.35,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.73084,
+          0.60855,
+          0.26916
+        ],
+        "right": [
+          0.0,
+          0.45639,
+          0.60855,
+          0.26916
+        ],
+        "top": [
+          0.0,
+          0.23084,
+          0.60855,
+          0.22026
+        ],
+        "bottom": [
+          0.0,
+          0.00529,
+          0.60855,
+          0.22026
+        ],
+        "front": [
+          0.61383,
+          0.73084,
+          0.22026,
+          0.26916
+        ],
+        "back": [
+          0.61383,
+          0.45639,
+          0.22026,
+          0.26916
+        ],
+        "wheels": [
+          0.61383,
+          0.00529,
+          0.22026,
+          0.44581
+        ]
+      }
+    }
   }
 }

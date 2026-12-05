@@ -1,0 +1,325 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "6ead8ae8-dc69-558d-81c0-8ee240cf6338",
+  "name": "Convertible Roadster — Green",
+  "slug": "convertible-roadster-green",
+  "description": "A two-seat convertible roadster with an open cockpit, roll hoops and a folded top, in green paint. Measured at 4.2 m long, 1.8 m wide and 1.2 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars"
+  ],
+  "tags": [
+    "vehicle",
+    "car",
+    "convertible",
+    "sports-car",
+    "road"
+  ],
+  "aliases": [
+    "roadster",
+    "drop top",
+    "cabriolet"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.8,
+    "height": 1.167597,
+    "depth": 4.238131
+  },
+  "bounds": {
+    "min": [
+      -0.9,
+      0.00118,
+      -2.108124
+    ],
+    "max": [
+      0.9,
+      1.168777,
+      2.130007
+    ],
+    "center": [
+      0.0,
+      0.584978,
+      0.010941
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "dark-green",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.8,
+      1.167597,
+      4.238131
+    ],
+    "offset": [
+      0.0,
+      0.584978,
+      0.010941
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 28676,
+    "vertex_count": 24538,
+    "mesh_count": 7,
+    "primitive_count": 37,
+    "material_count": 19,
+    "texture_count": 0,
+    "file_size_bytes": 984380,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "convertible-roadster-green.glb",
+    "thumbnail": "convertible-roadster-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.7375,
+        0.31,
+        1.2
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.7375,
+        0.31,
+        1.2
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.7375,
+        0.31,
+        -1.15
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.7375,
+        0.31,
+        -1.15
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "f19bd3d1-969c-5fd1-9229-1b9b139e2d74",
+    "collection_ids": [
+      "cars"
+    ],
+    "variant_group_id": "f19bd3d1-969c-5fd1-9229-1b9b139e2d74",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "81e92bdd-d4d2-577b-8559-fe2e3381d10c",
+      "3f6bc8d4-ff11-5567-bb9f-4d0698f006b9"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Convertible Roadster",
+    "paint": "Green"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "convertible-roadster-green-lod1.glb",
+      "triangle_count": 11465,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "convertible-roadster-green-lod2.glb",
+      "triangle_count": 3602,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "convertible-roadster-green-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 6.158,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.83456,
+          0.68822,
+          0.16544
+        ],
+        "right": [
+          0.0,
+          0.65938,
+          0.68822,
+          0.16544
+        ],
+        "top": [
+          0.0,
+          0.35734,
+          0.68822,
+          0.2923
+        ],
+        "bottom": [
+          0.0,
+          0.05531,
+          0.68822,
+          0.2923
+        ],
+        "front": [
+          0.69796,
+          0.83456,
+          0.2923,
+          0.16544
+        ],
+        "back": [
+          0.69796,
+          0.65938,
+          0.2923,
+          0.16544
+        ],
+        "wheels": [
+          0.69796,
+          0.05531,
+          0.2923,
+          0.59434
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "d55f6bd0-61e1-545c-8b34-25ec51c3a8a2",
+  "name": "Military-Style Wide SUV — Black",
+  "slug": "military-wide-suv-black",
+  "description": "A wide military-style SUV with big off-road tires, a snorkel, brush guard and rear spare, in black paint. Measured at 5.5 m long, 2.4 m wide and 3.0 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "suvs"
+  ],
+  "tags": [
+    "vehicle",
+    "suv",
+    "off-road",
+    "4x4",
+    "military-style"
+  ],
+  "aliases": [
+    "wide 4x4",
+    "army-style truck"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.406,
+    "height": 3.000223,
+    "depth": 5.453631
+  },
+  "bounds": {
+    "min": [
+      -1.203,
+      0.0,
+      -2.804
+    ],
+    "max": [
+      1.203,
+      3.000223,
+      2.649631
+    ],
+    "center": [
+      0.0,
+      1.500112,
+      -0.077184
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.406,
+      3.000223,
+      5.453631
+    ],
+    "offset": [
+      0.0,
+      1.500112,
+      -0.077184
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 60188,
+    "vertex_count": 50874,
+    "mesh_count": 8,
+    "primitive_count": 36,
+    "material_count": 18,
+    "texture_count": 0,
+    "file_size_bytes": 1966128,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "military-wide-suv-black.glb",
+    "thumbnail": "military-wide-suv-black.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.95,
+        0.5,
+        1.62
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.95,
+        0.5,
+        1.62
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.95,
+        0.5,
+        -1.62
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.95,
+        0.5,
+        -1.62
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "acd24ab5-8697-5e78-9966-4b64aa21532e",
+    "collection_ids": [
+      "suvs-and-off-road"
+    ],
+    "variant_group_id": "acd24ab5-8697-5e78-9966-4b64aa21532e",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "8f9a1542-84a2-549f-9e2f-c9aa067c71d8",
+      "91c93d45-196c-5951-a2f7-103eeaf5859c"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Military-Style Wide SUV",
+    "paint": "Black"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "military-wide-suv-black-lod1.glb",
+      "triangle_count": 24066,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "military-wide-suv-black-lod2.glb",
+      "triangle_count": 9375,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "military-wide-suv-black-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 11.052,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.72855,
+          0.49343,
+          0.27145
+        ],
+        "right": [
+          0.0,
+          0.45166,
+          0.49343,
+          0.27145
+        ],
+        "top": [
+          0.0,
+          0.22855,
+          0.49343,
+          0.21769
+        ],
+        "bottom": [
+          0.0,
+          0.00543,
+          0.49343,
+          0.21769
+        ],
+        "front": [
+          0.49886,
+          0.72855,
+          0.21769,
+          0.27145
+        ],
+        "back": [
+          0.49886,
+          0.45166,
+          0.21769,
+          0.27145
+        ],
+        "wheels": [
+          0.49886,
+          0.00543,
+          0.21769,
+          0.44081
+        ]
+      }
+    }
+  }
+}

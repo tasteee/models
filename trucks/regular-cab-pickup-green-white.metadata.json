@@ -116,12 +116,12 @@
   },
   "geometry": {
     "triangle_count": 51314,
-    "vertex_count": 41376,
+    "vertex_count": 41374,
     "mesh_count": 10,
     "primitive_count": 45,
     "material_count": 20,
     "texture_count": 0,
-    "file_size_bytes": 1646772,
+    "file_size_bytes": 1645380,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -235,7 +235,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "8cfb2ba9-ee35-5967-be2b-138b2f1f9788",
@@ -287,5 +287,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "regular-cab-pickup-green-white-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 8.816,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.76966,
+          0.73162,
+          0.23034
+        ],
+        "right": [
+          0.0,
+          0.5325,
+          0.73162,
+          0.23034
+        ],
+        "top": [
+          0.0,
+          0.27094,
+          0.73162,
+          0.25476
+        ],
+        "bottom": [
+          0.0,
+          0.00937,
+          0.73162,
+          0.25476
+        ],
+        "front": [
+          0.73843,
+          0.76966,
+          0.25476,
+          0.23034
+        ],
+        "back": [
+          0.73843,
+          0.5325,
+          0.25476,
+          0.23034
+        ],
+        "wheels": [
+          0.73843,
+          0.00937,
+          0.25476,
+          0.51633
+        ]
+      }
+    }
   }
 }

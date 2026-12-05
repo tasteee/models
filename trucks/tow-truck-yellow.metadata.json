@@ -115,12 +115,12 @@
   },
   "geometry": {
     "triangle_count": 62958,
-    "vertex_count": 51572,
+    "vertex_count": 51478,
     "mesh_count": 10,
     "primitive_count": 36,
     "material_count": 19,
     "texture_count": 0,
-    "file_size_bytes": 2060324,
+    "file_size_bytes": 2056252,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -239,7 +239,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "7cb8311b-79c5-58c2-a510-466d2c18e9f2",
@@ -291,5 +291,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "tow-truck-yellow-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 11.854,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.76264,
+          0.75671,
+          0.23736
+        ],
+        "right": [
+          0.0,
+          0.52021,
+          0.75671,
+          0.23736
+        ],
+        "top": [
+          0.0,
+          0.28198,
+          0.75671,
+          0.23317
+        ],
+        "bottom": [
+          0.0,
+          0.04375,
+          0.75671,
+          0.23317
+        ],
+        "front": [
+          0.76177,
+          0.76264,
+          0.23317,
+          0.23736
+        ],
+        "back": [
+          0.76177,
+          0.52021,
+          0.23317,
+          0.23736
+        ],
+        "wheels": [
+          0.76177,
+          0.04375,
+          0.23317,
+          0.4714
+        ]
+      }
+    }
   }
 }

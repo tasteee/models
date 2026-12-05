@@ -116,12 +116,12 @@
   },
   "geometry": {
     "triangle_count": 58628,
-    "vertex_count": 46189,
+    "vertex_count": 46197,
     "mesh_count": 9,
     "primitive_count": 32,
     "material_count": 18,
     "texture_count": 0,
-    "file_size_bytes": 1834400,
+    "file_size_bytes": 1833992,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -235,7 +235,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "d17f6bc3-9f3f-5cfc-9e1a-90fb469c633b",
@@ -287,5 +287,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "camper-van-orange-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 9.039,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.7633,
+          0.54851,
+          0.2367
+        ],
+        "right": [
+          0.0,
+          0.51997,
+          0.54851,
+          0.2367
+        ],
+        "top": [
+          0.0,
+          0.2633,
+          0.54851,
+          0.25003
+        ],
+        "bottom": [
+          0.0,
+          0.00664,
+          0.54851,
+          0.25003
+        ],
+        "front": [
+          0.55515,
+          0.7633,
+          0.25003,
+          0.2367
+        ],
+        "back": [
+          0.55515,
+          0.51997,
+          0.25003,
+          0.2367
+        ],
+        "wheels": [
+          0.55515,
+          0.00664,
+          0.25003,
+          0.5067
+        ]
+      }
+    }
   }
 }

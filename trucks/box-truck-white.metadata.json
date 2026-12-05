@@ -114,12 +114,12 @@
   },
   "geometry": {
     "triangle_count": 68576,
-    "vertex_count": 56418,
+    "vertex_count": 56327,
     "mesh_count": 10,
     "primitive_count": 32,
     "material_count": 19,
     "texture_count": 0,
-    "file_size_bytes": 2246048,
+    "file_size_bytes": 2242472,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -233,7 +233,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "635df0b3-9100-5465-8166-595353f28f56",
@@ -285,5 +285,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "box-truck-white-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 12.432,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.73198,
+          0.74847,
+          0.26802
+        ],
+        "right": [
+          0.0,
+          0.45914,
+          0.74847,
+          0.26802
+        ],
+        "top": [
+          0.0,
+          0.23198,
+          0.74847,
+          0.22233
+        ],
+        "bottom": [
+          0.0,
+          0.00483,
+          0.74847,
+          0.22233
+        ],
+        "front": [
+          0.7533,
+          0.73198,
+          0.22233,
+          0.26802
+        ],
+        "back": [
+          0.7533,
+          0.45914,
+          0.22233,
+          0.26802
+        ],
+        "wheels": [
+          0.7533,
+          0.00483,
+          0.22233,
+          0.44949
+        ]
+      }
+    }
   }
 }

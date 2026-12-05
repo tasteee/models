@@ -118,12 +118,12 @@
   },
   "geometry": {
     "triangle_count": 55996,
-    "vertex_count": 44238,
+    "vertex_count": 44248,
     "mesh_count": 9,
     "primitive_count": 40,
     "material_count": 21,
     "texture_count": 0,
-    "file_size_bytes": 1738384,
+    "file_size_bytes": 1738704,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -222,7 +222,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "40ef4b58-c19a-5555-9b7a-a3d3326f5d1d",
@@ -274,5 +274,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "cop-sedan-black-white-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 7.779,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.77116,
+          0.72346,
+          0.22884
+        ],
+        "right": [
+          0.0,
+          0.53461,
+          0.72346,
+          0.22884
+        ],
+        "top": [
+          0.0,
+          0.27116,
+          0.72346,
+          0.25574
+        ],
+        "bottom": [
+          0.0,
+          0.00771,
+          0.72346,
+          0.25574
+        ],
+        "front": [
+          0.73118,
+          0.77116,
+          0.25574,
+          0.22884
+        ],
+        "back": [
+          0.73118,
+          0.53461,
+          0.25574,
+          0.22884
+        ],
+        "wheels": [
+          0.73118,
+          0.00771,
+          0.25574,
+          0.51918
+        ]
+      }
+    }
   }
 }

@@ -213,7 +213,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "5263a942-1eba-5a65-954d-3fbfdab9e26c",
@@ -265,5 +265,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "hatchback-sky-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 6.608,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.78593,
+          0.65808,
+          0.21407
+        ],
+        "right": [
+          0.0,
+          0.56278,
+          0.65808,
+          0.21407
+        ],
+        "top": [
+          0.0,
+          0.28593,
+          0.65808,
+          0.26777
+        ],
+        "bottom": [
+          0.0,
+          0.00908,
+          0.65808,
+          0.26777
+        ],
+        "front": [
+          0.66716,
+          0.78593,
+          0.26777,
+          0.21407
+        ],
+        "back": [
+          0.66716,
+          0.56278,
+          0.26777,
+          0.21407
+        ],
+        "wheels": [
+          0.66716,
+          0.00908,
+          0.26777,
+          0.54462
+        ]
+      }
+    }
   }
 }

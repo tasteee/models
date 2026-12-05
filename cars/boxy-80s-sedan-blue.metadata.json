@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "ce6902d6-95d2-521b-981f-0383a7833889",
+  "name": "Boxy 80s Sedan — Blue",
+  "slug": "boxy-80s-sedan-blue",
+  "description": "A square-edged 1980s sedan with rubber bumpers and egg-crate grille, in blue paint. Measured at 5.1 m long, 1.8 m wide and 1.6 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars"
+  ],
+  "tags": [
+    "vehicle",
+    "car",
+    "sedan",
+    "retro",
+    "road"
+  ],
+  "aliases": [
+    "80s sedan",
+    "box sedan"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.78,
+    "height": 1.649087,
+    "depth": 5.08
+  },
+  "bounds": {
+    "min": [
+      -0.89,
+      0.001218,
+      -2.54
+    ],
+    "max": [
+      0.89,
+      1.650305,
+      2.54
+    ],
+    "center": [
+      0.0,
+      0.825761,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "blue",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.78,
+      1.649087,
+      5.08
+    ],
+    "offset": [
+      0.0,
+      0.825761,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 49712,
+    "vertex_count": 39744,
+    "mesh_count": 8,
+    "primitive_count": 35,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 1551764,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "boxy-80s-sedan-blue.glb",
+    "thumbnail": "boxy-80s-sedan-blue.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.735,
+        0.32,
+        1.38
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.735,
+        0.32,
+        1.38
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.735,
+        0.32,
+        -1.33
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.735,
+        0.32,
+        -1.33
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "bc2d6221-4886-5f2f-8912-4d934dfdde97",
+    "collection_ids": [
+      "cars"
+    ],
+    "variant_group_id": "bc2d6221-4886-5f2f-8912-4d934dfdde97",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "d97b1f37-741b-5ad7-9904-dec2ff935cc7",
+      "a752a050-f371-546e-b0a1-1cca00e591a9"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Boxy 80s Sedan",
+    "paint": "Blue"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "boxy-80s-sedan-blue-lod1.glb",
+      "triangle_count": 19881,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "boxy-80s-sedan-blue-lod2.glb",
+      "triangle_count": 7584,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "boxy-80s-sedan-blue-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 6.98,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.79509,
+          0.72779,
+          0.20491
+        ],
+        "right": [
+          0.0,
+          0.58157,
+          0.72779,
+          0.20491
+        ],
+        "top": [
+          0.0,
+          0.31796,
+          0.72779,
+          0.25501
+        ],
+        "bottom": [
+          0.0,
+          0.05435,
+          0.72779,
+          0.25501
+        ],
+        "front": [
+          0.73639,
+          0.79509,
+          0.25501,
+          0.20491
+        ],
+        "back": [
+          0.73639,
+          0.58157,
+          0.25501,
+          0.20491
+        ],
+        "wheels": [
+          0.73639,
+          0.05435,
+          0.25501,
+          0.51862
+        ]
+      }
+    }
+  }
+}

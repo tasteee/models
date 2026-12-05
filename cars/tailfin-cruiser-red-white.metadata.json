@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "0f31b85e-75dd-50dd-ad31-2cd85e491361",
+  "name": "Tailfin Cruiser — Red and White",
+  "slug": "tailfin-cruiser-red-white",
+  "description": "A 1950s-style tailfin cruiser with bullet tail lamps, chrome spears and whitewall tires, in red and white paint. Measured at 6.2 m long, 2.1 m wide and 1.4 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars"
+  ],
+  "tags": [
+    "vehicle",
+    "car",
+    "classic",
+    "cruiser",
+    "road"
+  ],
+  "aliases": [
+    "fifties car",
+    "fin car",
+    "land yacht"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.09,
+    "height": 1.402238,
+    "depth": 6.19
+  },
+  "bounds": {
+    "min": [
+      -1.045,
+      0.00137,
+      -3.02
+    ],
+    "max": [
+      1.045,
+      1.403608,
+      3.17
+    ],
+    "center": [
+      0.0,
+      0.702489,
+      0.075
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "red",
+    "white",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.09,
+      1.402238,
+      6.19
+    ],
+    "offset": [
+      0.0,
+      0.702489,
+      0.075
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 58356,
+    "vertex_count": 45688,
+    "mesh_count": 9,
+    "primitive_count": 35,
+    "material_count": 18,
+    "texture_count": 0,
+    "file_size_bytes": 1818180,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "tailfin-cruiser-red-white.glb",
+    "thumbnail": "tailfin-cruiser-red-white.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "livery",
+      "node": "livery",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.875,
+        0.36,
+        1.82
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.875,
+        0.36,
+        1.82
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.875,
+        0.36,
+        -1.48
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.875,
+        0.36,
+        -1.48
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "paint2",
+      "material": "paint2",
+      "label": "Accent paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "b64fef46-cb5e-5283-83c3-f8b307220389",
+    "collection_ids": [
+      "cars"
+    ],
+    "variant_group_id": "b64fef46-cb5e-5283-83c3-f8b307220389",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "08913976-42cb-5ba2-a58a-c3ec12efd508",
+      "4f0b4c77-40d6-5866-9b8a-62d1ec8020dc"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Tailfin Cruiser",
+    "paint": "Red and White"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "tailfin-cruiser-red-white-lod1.glb",
+      "triangle_count": 23333,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "tailfin-cruiser-red-white-lod2.glb",
+      "triangle_count": 6699,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "tailfin-cruiser-red-white-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 8.4,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.85671,
+          0.7369,
+          0.14329
+        ],
+        "right": [
+          0.0,
+          0.70628,
+          0.7369,
+          0.14329
+        ],
+        "top": [
+          0.0,
+          0.45033,
+          0.7369,
+          0.24881
+        ],
+        "bottom": [
+          0.0,
+          0.19438,
+          0.7369,
+          0.24881
+        ],
+        "front": [
+          0.74405,
+          0.85671,
+          0.24881,
+          0.14329
+        ],
+        "back": [
+          0.74405,
+          0.70628,
+          0.24881,
+          0.14329
+        ],
+        "wheels": [
+          0.74405,
+          0.19438,
+          0.24881,
+          0.50476
+        ]
+      }
+    }
+  }
+}

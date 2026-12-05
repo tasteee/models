@@ -113,12 +113,12 @@
   },
   "geometry": {
     "triangle_count": 47288,
-    "vertex_count": 38119,
+    "vertex_count": 38129,
     "mesh_count": 8,
     "primitive_count": 34,
     "material_count": 16,
     "texture_count": 0,
-    "file_size_bytes": 1487792,
+    "file_size_bytes": 1488112,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -212,7 +212,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "8b54de6a-0246-5620-8080-344b41a83406",
@@ -264,5 +264,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "family-sedan-silver-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 7.066,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.81886,
+          0.71988,
+          0.18114
+        ],
+        "right": [
+          0.0,
+          0.62923,
+          0.71988,
+          0.18114
+        ],
+        "top": [
+          0.0,
+          0.3576,
+          0.71988,
+          0.26314
+        ],
+        "bottom": [
+          0.0,
+          0.08597,
+          0.71988,
+          0.26314
+        ],
+        "front": [
+          0.72837,
+          0.81886,
+          0.26314,
+          0.18114
+        ],
+        "back": [
+          0.72837,
+          0.62923,
+          0.26314,
+          0.18114
+        ],
+        "wheels": [
+          0.72837,
+          0.08597,
+          0.26314,
+          0.53477
+        ]
+      }
+    }
   }
 }

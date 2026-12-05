@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "66f0f0be-6d01-5a90-99f3-22d32c2b46de",
+  "name": "Bubble Beetle Car — Yellow",
+  "slug": "bubble-beetle-yellow",
+  "description": "A round classic bubble car with pontoon fenders, running boards and blade bumpers, in yellow paint. Measured at 4.3 m long, 1.6 m wide and 1.5 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars"
+  ],
+  "tags": [
+    "vehicle",
+    "car",
+    "classic",
+    "compact",
+    "road"
+  ],
+  "aliases": [
+    "bug car",
+    "beetle",
+    "classic compact"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.64,
+    "height": 1.478706,
+    "depth": 4.285
+  },
+  "bounds": {
+    "min": [
+      -0.82,
+      0.001294,
+      -2.17
+    ],
+    "max": [
+      0.82,
+      1.48,
+      2.115
+    ],
+    "center": [
+      0.0,
+      0.740647,
+      -0.0275
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "yellow",
+    "white",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.64,
+      1.478706,
+      4.285
+    ],
+    "offset": [
+      0.0,
+      0.740647,
+      -0.0275
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 38162,
+    "vertex_count": 30574,
+    "mesh_count": 7,
+    "primitive_count": 26,
+    "material_count": 14,
+    "texture_count": 0,
+    "file_size_bytes": 1230828,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "bubble-beetle-yellow.glb",
+    "thumbnail": "bubble-beetle-yellow.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.66,
+        0.34,
+        1.22
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.66,
+        0.34,
+        1.22
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.66,
+        0.34,
+        -1.18
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.66,
+        0.34,
+        -1.18
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "e36ffdcd-8a1e-5b45-9049-ea135157c62a",
+    "collection_ids": [
+      "cars"
+    ],
+    "variant_group_id": "e36ffdcd-8a1e-5b45-9049-ea135157c62a",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "ed6014a3-812c-5b74-9b74-31dc99ba4990",
+      "369147e5-357f-59f9-95b8-269e030e7444"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Bubble Beetle Car",
+    "paint": "Yellow"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "bubble-beetle-yellow-lod1.glb",
+      "triangle_count": 15256,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "bubble-beetle-yellow-lod2.glb",
+      "triangle_count": 4339,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "bubble-beetle-yellow-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 6.08,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.7895,
+          0.70482,
+          0.2105
+        ],
+        "right": [
+          0.0,
+          0.56912,
+          0.70482,
+          0.2105
+        ],
+        "top": [
+          0.0,
+          0.2895,
+          0.70482,
+          0.26976
+        ],
+        "bottom": [
+          0.0,
+          0.00987,
+          0.70482,
+          0.26976
+        ],
+        "front": [
+          0.71469,
+          0.7895,
+          0.26976,
+          0.2105
+        ],
+        "back": [
+          0.71469,
+          0.56912,
+          0.26976,
+          0.2105
+        ],
+        "wheels": [
+          0.71469,
+          0.00987,
+          0.26976,
+          0.54939
+        ]
+      }
+    }
+  }
+}

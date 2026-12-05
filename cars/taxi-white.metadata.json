@@ -114,12 +114,12 @@
   },
   "geometry": {
     "triangle_count": 49760,
-    "vertex_count": 41287,
+    "vertex_count": 41281,
     "mesh_count": 8,
     "primitive_count": 39,
     "material_count": 19,
     "texture_count": 0,
-    "file_size_bytes": 1608384,
+    "file_size_bytes": 1608192,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -213,7 +213,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "84d94f16-3174-5491-bc4c-5085b5dfbb22",
@@ -265,5 +265,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "taxi-white-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 7.066,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.78348,
+          0.71988,
+          0.21652
+        ],
+        "right": [
+          0.0,
+          0.55848,
+          0.71988,
+          0.21652
+        ],
+        "top": [
+          0.0,
+          0.28685,
+          0.71988,
+          0.26314
+        ],
+        "bottom": [
+          0.0,
+          0.01522,
+          0.71988,
+          0.26314
+        ],
+        "front": [
+          0.72837,
+          0.78348,
+          0.26314,
+          0.21652
+        ],
+        "back": [
+          0.72837,
+          0.55848,
+          0.26314,
+          0.21652
+        ],
+        "wheels": [
+          0.72837,
+          0.01522,
+          0.26314,
+          0.53477
+        ]
+      }
+    }
   }
 }

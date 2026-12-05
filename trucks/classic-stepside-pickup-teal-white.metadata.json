@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "2ec95460-7eed-574d-baeb-ff5e2eb52d46",
+  "name": "Classic Step-Side Pickup — Teal and White",
+  "slug": "classic-stepside-pickup-teal-white",
+  "description": "A classic step-side pickup with arched fenders, running boards and a wood bed floor, in teal and white paint. Measured at 5.4 m long, 2.1 m wide and 2.0 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "trucks"
+  ],
+  "tags": [
+    "vehicle",
+    "truck",
+    "pickup",
+    "classic",
+    "road"
+  ],
+  "aliases": [
+    "stepside",
+    "vintage pickup",
+    "old truck"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.14,
+    "height": 1.978478,
+    "depth": 5.402
+  },
+  "bounds": {
+    "min": [
+      -1.07,
+      0.001522,
+      -2.67
+    ],
+    "max": [
+      1.07,
+      1.98,
+      2.732
+    ],
+    "center": [
+      0.0,
+      0.990761,
+      0.031
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "teal",
+    "white",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.14,
+      1.978478,
+      5.402
+    ],
+    "offset": [
+      0.0,
+      0.990761,
+      0.031
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 46370,
+    "vertex_count": 36057,
+    "mesh_count": 9,
+    "primitive_count": 32,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 1419108,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "classic-stepside-pickup-teal-white.glb",
+    "thumbnail": "classic-stepside-pickup-teal-white.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "bed",
+      "node": "bed",
+      "parent_part": null
+    },
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.74,
+        0.4,
+        1.9
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.74,
+        0.4,
+        1.9
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.74,
+        0.4,
+        -1.62
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.74,
+        0.4,
+        -1.62
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "paint2",
+      "material": "paint2",
+      "label": "Accent paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": "de1c39cc-245e-53f4-b7db-1d32c6792d24",
+    "collection_ids": [
+      "trucks"
+    ],
+    "variant_group_id": "de1c39cc-245e-53f4-b7db-1d32c6792d24",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "52c4595c-ed98-51d4-a3da-2c0742776258",
+      "3773ea2c-528f-5be7-a56f-24e5f8b18fb6"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Classic Step-Side Pickup",
+    "paint": "Teal and White"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "classic-stepside-pickup-teal-white-lod1.glb",
+      "triangle_count": 18540,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "classic-stepside-pickup-teal-white-lod2.glb",
+      "triangle_count": 5443,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "classic-stepside-pickup-teal-white-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 8.17,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.77661,
+          0.66118,
+          0.22339
+        ],
+        "right": [
+          0.0,
+          0.54588,
+          0.66118,
+          0.22339
+        ],
+        "top": [
+          0.0,
+          0.27661,
+          0.66118,
+          0.26193
+        ],
+        "bottom": [
+          0.0,
+          0.00734,
+          0.66118,
+          0.26193
+        ],
+        "front": [
+          0.66852,
+          0.77661,
+          0.26193,
+          0.22339
+        ],
+        "back": [
+          0.66852,
+          0.54588,
+          0.26193,
+          0.22339
+        ],
+        "wheels": [
+          0.66852,
+          0.00734,
+          0.26193,
+          0.5312
+        ]
+      }
+    }
+  }
+}

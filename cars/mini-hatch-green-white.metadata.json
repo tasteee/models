@@ -116,12 +116,12 @@
   },
   "geometry": {
     "triangle_count": 49466,
-    "vertex_count": 39996,
+    "vertex_count": 40032,
     "mesh_count": 9,
     "primitive_count": 32,
     "material_count": 16,
     "texture_count": 0,
-    "file_size_bytes": 1559144,
+    "file_size_bytes": 1560296,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -230,7 +230,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "d1c8d6e0-0ddb-53b9-9bde-a9ffcce46a31",
@@ -282,5 +282,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "mini-hatch-green-white-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 6.297,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.80086,
+          0.64967,
+          0.19914
+        ],
+        "right": [
+          0.0,
+          0.59219,
+          0.64967,
+          0.19914
+        ],
+        "top": [
+          0.0,
+          0.30086,
+          0.64967,
+          0.2818
+        ],
+        "bottom": [
+          0.0,
+          0.00953,
+          0.64967,
+          0.2818
+        ],
+        "front": [
+          0.6592,
+          0.80086,
+          0.2818,
+          0.19914
+        ],
+        "back": [
+          0.6592,
+          0.59219,
+          0.2818,
+          0.19914
+        ],
+        "wheels": [
+          0.6592,
+          0.00953,
+          0.2818,
+          0.57313
+        ]
+      }
+    }
   }
 }

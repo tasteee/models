@@ -117,12 +117,12 @@
   },
   "geometry": {
     "triangle_count": 47444,
-    "vertex_count": 38957,
+    "vertex_count": 38936,
     "mesh_count": 9,
     "primitive_count": 38,
     "material_count": 18,
     "texture_count": 0,
-    "file_size_bytes": 1542696,
+    "file_size_bytes": 1559912,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -231,7 +231,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "7ac9182d-a196-5404-8d4a-aa2a6fb85dbe",
@@ -253,7 +253,7 @@
     {
       "level": 1,
       "file": "pony-car-blue-white-lod1.glb",
-      "triangle_count": 18972,
+      "triangle_count": 18973,
       "screen_coverage_threshold": 0.25
     },
     {
@@ -283,5 +283,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "pony-car-blue-white-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 7.05,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.80986,
+          0.70932,
+          0.19014
+        ],
+        "right": [
+          0.0,
+          0.61121,
+          0.70932,
+          0.19014
+        ],
+        "top": [
+          0.0,
+          0.32904,
+          0.70932,
+          0.27366
+        ],
+        "bottom": [
+          0.0,
+          0.04686,
+          0.70932,
+          0.27366
+        ],
+        "front": [
+          0.71783,
+          0.80986,
+          0.27366,
+          0.19014
+        ],
+        "back": [
+          0.71783,
+          0.61121,
+          0.27366,
+          0.19014
+        ],
+        "wheels": [
+          0.71783,
+          0.04686,
+          0.27366,
+          0.55584
+        ]
+      }
+    }
   }
 }

@@ -115,12 +115,12 @@
   },
   "geometry": {
     "triangle_count": 67734,
-    "vertex_count": 53885,
+    "vertex_count": 53850,
     "mesh_count": 8,
     "primitive_count": 44,
     "material_count": 22,
     "texture_count": 0,
-    "file_size_bytes": 2169504,
+    "file_size_bytes": 2167720,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -224,7 +224,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "8b3e9b44-975e-53e1-a432-e84021a63474",
@@ -276,5 +276,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "ice-cream-truck-white-pink-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 13.632,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.72396,
+          0.47345,
+          0.27604
+        ],
+        "right": [
+          0.0,
+          0.44352,
+          0.47345,
+          0.27604
+        ],
+        "top": [
+          0.0,
+          0.22396,
+          0.47345,
+          0.21516
+        ],
+        "bottom": [
+          0.0,
+          0.0044,
+          0.47345,
+          0.21516
+        ],
+        "front": [
+          0.47785,
+          0.72396,
+          0.21516,
+          0.27604
+        ],
+        "back": [
+          0.47785,
+          0.44352,
+          0.21516,
+          0.27604
+        ],
+        "wheels": [
+          0.47785,
+          0.0044,
+          0.21516,
+          0.43472
+        ]
+      }
+    }
   }
 }

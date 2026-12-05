@@ -118,12 +118,12 @@
   },
   "geometry": {
     "triangle_count": 86962,
-    "vertex_count": 69028,
+    "vertex_count": 68911,
     "mesh_count": 13,
     "primitive_count": 44,
     "material_count": 21,
     "texture_count": 0,
-    "file_size_bytes": 2749084,
+    "file_size_bytes": 2744940,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -262,7 +262,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "97177d43-fbef-51ea-b81f-82ea0ba31dc1",
@@ -314,5 +314,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "semi-cab-blue-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 14.777,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.71519,
+          0.60904,
+          0.28481
+        ],
+        "right": [
+          0.0,
+          0.42633,
+          0.60904,
+          0.28481
+        ],
+        "top": [
+          0.0,
+          0.21519,
+          0.60904,
+          0.20707
+        ],
+        "bottom": [
+          0.0,
+          0.00406,
+          0.60904,
+          0.20707
+        ],
+        "front": [
+          0.6131,
+          0.71519,
+          0.20707,
+          0.28481
+        ],
+        "back": [
+          0.6131,
+          0.42633,
+          0.20707,
+          0.28481
+        ],
+        "wheels": [
+          0.6131,
+          0.00406,
+          0.20707,
+          0.41821
+        ]
+      }
+    }
   }
 }

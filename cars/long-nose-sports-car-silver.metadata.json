@@ -116,12 +116,12 @@
   },
   "geometry": {
     "triangle_count": 44266,
-    "vertex_count": 37422,
+    "vertex_count": 37436,
     "mesh_count": 8,
     "primitive_count": 40,
     "material_count": 17,
     "texture_count": 0,
-    "file_size_bytes": 1443616,
+    "file_size_bytes": 1444068,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -215,7 +215,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "1972fe9d-9afd-5492-944e-1fa696ace7e7",
@@ -267,5 +267,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "long-nose-sports-car-silver-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 7.014,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.84603,
+          0.70212,
+          0.15397
+        ],
+        "right": [
+          0.0,
+          0.68351,
+          0.70212,
+          0.15397
+        ],
+        "top": [
+          0.0,
+          0.39419,
+          0.70212,
+          0.28077
+        ],
+        "bottom": [
+          0.0,
+          0.10486,
+          0.70212,
+          0.28077
+        ],
+        "front": [
+          0.71068,
+          0.84603,
+          0.28077,
+          0.15397
+        ],
+        "back": [
+          0.71068,
+          0.68351,
+          0.28077,
+          0.15397
+        ],
+        "wheels": [
+          0.71068,
+          0.10486,
+          0.28077,
+          0.5701
+        ]
+      }
+    }
   }
 }

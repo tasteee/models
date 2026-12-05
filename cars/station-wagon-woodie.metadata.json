@@ -115,12 +115,12 @@
   },
   "geometry": {
     "triangle_count": 58340,
-    "vertex_count": 45932,
+    "vertex_count": 45936,
     "mesh_count": 9,
     "primitive_count": 32,
     "material_count": 18,
     "texture_count": 0,
-    "file_size_bytes": 1797356,
+    "file_size_bytes": 1797484,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -219,7 +219,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "001cc022-876c-5cf0-88bf-5775fc61b528",
@@ -271,5 +271,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "station-wagon-woodie-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 7.107,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.80478,
+          0.7215,
+          0.19522
+        ],
+        "right": [
+          0.0,
+          0.60112,
+          0.7215,
+          0.19522
+        ],
+        "top": [
+          0.0,
+          0.33106,
+          0.7215,
+          0.26162
+        ],
+        "bottom": [
+          0.0,
+          0.061,
+          0.7215,
+          0.26162
+        ],
+        "front": [
+          0.72994,
+          0.80478,
+          0.26162,
+          0.19522
+        ],
+        "back": [
+          0.72994,
+          0.60112,
+          0.26162,
+          0.19522
+        ],
+        "wheels": [
+          0.72994,
+          0.061,
+          0.26162,
+          0.53168
+        ]
+      }
+    }
   }
 }

@@ -118,12 +118,12 @@
   },
   "geometry": {
     "triangle_count": 88922,
-    "vertex_count": 78903,
+    "vertex_count": 78835,
     "mesh_count": 10,
     "primitive_count": 44,
     "material_count": 27,
     "texture_count": 0,
-    "file_size_bytes": 3097292,
+    "file_size_bytes": 3095116,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -242,7 +242,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "52978949-d196-55ea-b6c4-9abb184cc474",
@@ -264,7 +264,7 @@
     {
       "level": 1,
       "file": "fire-truck-lime-lod1.glb",
-      "triangle_count": 36769,
+      "triangle_count": 36770,
       "screen_coverage_threshold": 0.25
     },
     {
@@ -294,5 +294,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": "paint2",
+      "uv_set": 0,
+      "mask": "fire-truck-lime-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 13.338,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.73572,
+          0.74824,
+          0.26428
+        ],
+        "right": [
+          0.0,
+          0.46694,
+          0.74824,
+          0.26428
+        ],
+        "top": [
+          0.0,
+          0.23572,
+          0.74824,
+          0.22672
+        ],
+        "bottom": [
+          0.0,
+          0.0045,
+          0.74824,
+          0.22672
+        ],
+        "front": [
+          0.75274,
+          0.73572,
+          0.22672,
+          0.26428
+        ],
+        "back": [
+          0.75274,
+          0.46694,
+          0.22672,
+          0.26428
+        ],
+        "wheels": [
+          0.75274,
+          0.0045,
+          0.22672,
+          0.45794
+        ]
+      }
+    }
   }
 }

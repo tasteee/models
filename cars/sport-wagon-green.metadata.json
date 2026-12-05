@@ -115,12 +115,12 @@
   },
   "geometry": {
     "triangle_count": 55210,
-    "vertex_count": 45859,
+    "vertex_count": 45857,
     "mesh_count": 8,
     "primitive_count": 40,
     "material_count": 18,
     "texture_count": 0,
-    "file_size_bytes": 1780304,
+    "file_size_bytes": 1780240,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -214,7 +214,7 @@
   "customization": {
     "supports_recoloring": true,
     "supports_material_replacement": true,
-    "supports_texture_replacement": false
+    "supports_texture_replacement": true
   },
   "relationships": {
     "family_id": "da541365-c36f-55ae-9cab-303c271ee59c",
@@ -266,5 +266,65 @@
     "change_notes": [
       "Initial release."
     ]
+  },
+  "extensions": {
+    "paint_prep": {
+      "paint_material": "paint",
+      "second_paint_material": null,
+      "uv_set": 0,
+      "mask": "sport-wagon-green-mask.png",
+      "mask_channels": {
+        "r": "paint",
+        "g": "paint2",
+        "b": "decals-and-livery",
+        "black": "trim, glass, lights, wheels and everything else"
+      },
+      "uv_layout": "atlas by facing direction, one texel scale",
+      "atlas_size_m": 7.091,
+      "regions_uv": {
+        "left": [
+          0.0,
+          0.8158,
+          0.71946,
+          0.1842
+        ],
+        "right": [
+          0.0,
+          0.62313,
+          0.71946,
+          0.1842
+        ],
+        "top": [
+          0.0,
+          0.35105,
+          0.71946,
+          0.26362
+        ],
+        "bottom": [
+          0.0,
+          0.07897,
+          0.71946,
+          0.26362
+        ],
+        "front": [
+          0.72792,
+          0.8158,
+          0.26362,
+          0.1842
+        ],
+        "back": [
+          0.72792,
+          0.62313,
+          0.26362,
+          0.1842
+        ],
+        "wheels": [
+          0.72792,
+          0.07897,
+          0.26362,
+          0.5357
+        ]
+      }
+    }
   }
 }
