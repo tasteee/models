@@ -14,3 +14,5 @@ Revision 3 changes only the bra: less projection, a rounded molded profile, and 
 Revision 4 rounds the cup farther along the marked side arc without moving the underwire or neckline perimeter. The brief is unchanged. See [the side comparison](Balconette-Cup-Profile-R4.jpg).
 
 Brief revision 3: rear cut follows the supplied cheeky diagram, with high curved rear leg openings. The front panel, hip joins and gusset were kept as authored in revision 2. [Before-and-after views](Cheeky-Hipster-Rear-Comparison.jpg). The bra remains unchanged.
+
+Brief revision 4 widens rear coverage without widening the waistband or changing the cut at the hips. The front and gusset remain unchanged. [Rear width comparison](Cheeky-Hipster-Wider-Rear-Comparison.jpg). The bra is unchanged.
