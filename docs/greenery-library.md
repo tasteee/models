@@ -600,10 +600,10 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Still smoking A, B
 
 ### Swamp Cypress
-- [ ] Full collection published
-- [ ] Young A, Young B
-- [ ] Mature A, Mature B, Mature C
-- [ ] Mossy version of every shape
+- [x] Full collection published
+- [x] Young A, Young B
+- [x] Mature A, Mature B, Mature C
+- [x] Mossy version of every shape
 
 ### Leaning Dead Pine
 - [ ] Full collection published
