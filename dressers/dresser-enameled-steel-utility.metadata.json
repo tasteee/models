@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "8de3bcd5-62d3-5448-a999-3f871371ff7c",
+  "name": "Enameled Steel Utility Chest",
+  "slug": "dresser-enameled-steel-utility",
+  "description": "Enameled utility chest with soft rolled edges and unlabeled metal label pulls.",
+  "category": "furniture",
+  "subcategories": [
+    "dressers"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "Enameled Steel Utility Chest",
+    "drawer storage",
+    "bedroom",
+    "dresser"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.772,
+    "height": 1.012,
+    "depth": 0.4555,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.386,
+      0.0,
+      -0.213
+    ],
+    "max": [
+      0.386,
+      1.012,
+      0.2425
+    ],
+    "center": [
+      0.0,
+      0.506,
+      0.01475
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "green",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 9284,
+    "vertex_count": 18856,
+    "mesh_count": 5,
+    "primitive_count": 20,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 663260,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dresser-enameled-steel-utility.glb",
+    "thumbnail": "dresser-enameled-steel-utility.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Carcass"
+    },
+    {
+      "id": "part-2",
+      "node": "Drawer 01"
+    },
+    {
+      "id": "part-3",
+      "node": "Drawer 02"
+    },
+    {
+      "id": "part-4",
+      "node": "Drawer 03"
+    },
+    {
+      "id": "part-5",
+      "node": "Drawer 04"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Inner joinery 4",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Case 4",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Selected front tone 4",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pulls 4",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Handcrafted drawer joinery, modeled storage cavities and verified support geometry",
+    "references": [
+      "Bedroom Library and supplied art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "dressers",
+      "design_id": "DR-06",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.012,
+          0
+        ]
+      },
+      "drawer_parts": {
+        "node_names": [
+          "Drawer 01",
+          "Drawer 02",
+          "Drawer 03",
+          "Drawer 04"
+        ],
+        "travel_direction": [
+          0,
+          0,
+          1
+        ],
+        "sampled_open_offset_m": 0.16,
+        "runtime_animation": false
+      },
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "floor-base-center"
+      }
+    }
+  }
+}

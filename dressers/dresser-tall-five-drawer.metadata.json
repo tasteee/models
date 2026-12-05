@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "159273c8-4659-5846-b122-a414f38ec861",
+  "name": "Tall Five-Drawer Chest",
+  "slug": "dresser-tall-five-drawer",
+  "description": "Tall graduated five-drawer chest with deeper lower boxes and traditional warm oak joinery.",
+  "category": "furniture",
+  "subcategories": [
+    "dressers"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "Tall Five-Drawer Chest",
+    "drawer storage",
+    "bedroom",
+    "dresser"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.729,
+    "height": 1.185,
+    "depth": 0.513784,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3645,
+      0.0,
+      -0.2355
+    ],
+    "max": [
+      0.3645,
+      1.185,
+      0.278284
+    ],
+    "center": [
+      -0.0,
+      0.5925,
+      0.021392
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 10424,
+    "vertex_count": 20592,
+    "mesh_count": 6,
+    "primitive_count": 23,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 731048,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dresser-tall-five-drawer.glb",
+    "thumbnail": "dresser-tall-five-drawer.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Carcass"
+    },
+    {
+      "id": "part-2",
+      "node": "Drawer 01"
+    },
+    {
+      "id": "part-3",
+      "node": "Drawer 02"
+    },
+    {
+      "id": "part-4",
+      "node": "Drawer 03"
+    },
+    {
+      "id": "part-5",
+      "node": "Drawer 04"
+    },
+    {
+      "id": "part-6",
+      "node": "Drawer 05"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Case 0",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Inner joinery 0",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Selected front tone 0",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pulls 0",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Handcrafted drawer joinery, modeled storage cavities and verified support geometry",
+    "references": [
+      "Bedroom Library and supplied art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "dressers",
+      "design_id": "DR-02",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.185,
+          0
+        ]
+      },
+      "drawer_parts": {
+        "node_names": [
+          "Drawer 01",
+          "Drawer 02",
+          "Drawer 03",
+          "Drawer 04",
+          "Drawer 05"
+        ],
+        "travel_direction": [
+          0,
+          0,
+          1
+        ],
+        "sampled_open_offset_m": 0.16,
+        "runtime_animation": false
+      },
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "floor-base-center"
+      }
+    }
+  }
+}

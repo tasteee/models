@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "68fee8c7-b355-57db-83fb-0f245e206cfa",
+  "name": "Stacked Campaign Chest",
+  "slug": "dresser-campaign-stacked",
+  "description": "Campaign chest with stacked case sections, recessed metal pulls and brass corner plates.",
+  "category": "furniture",
+  "subcategories": [
+    "dressers"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "Stacked Campaign Chest",
+    "drawer storage",
+    "bedroom",
+    "dresser"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.971,
+    "height": 1.082,
+    "depth": 0.544194,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4855,
+      0.0,
+      -0.2565
+    ],
+    "max": [
+      0.4855,
+      1.082,
+      0.287694
+    ],
+    "center": [
+      0.0,
+      0.541,
+      0.015597
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 9828,
+    "vertex_count": 19712,
+    "mesh_count": 5,
+    "primitive_count": 16,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 695724,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dresser-campaign-stacked.glb",
+    "thumbnail": "dresser-campaign-stacked.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Carcass"
+    },
+    {
+      "id": "part-2",
+      "node": "Drawer 01"
+    },
+    {
+      "id": "part-3",
+      "node": "Drawer 02"
+    },
+    {
+      "id": "part-4",
+      "node": "Drawer 03"
+    },
+    {
+      "id": "part-5",
+      "node": "Drawer 04"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Inner joinery 6",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Case 6",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Selected front tone 6",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pulls 6",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Handcrafted drawer joinery, modeled storage cavities and verified support geometry",
+    "references": [
+      "Bedroom Library and supplied art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "dressers",
+      "design_id": "DR-08",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.082,
+          0
+        ]
+      },
+      "drawer_parts": {
+        "node_names": [
+          "Drawer 01",
+          "Drawer 02",
+          "Drawer 03",
+          "Drawer 04"
+        ],
+        "travel_direction": [
+          0,
+          0,
+          1
+        ],
+        "sampled_open_offset_m": 0.16,
+        "runtime_animation": false
+      },
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "floor-base-center"
+      }
+    }
+  }
+}

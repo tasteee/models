@@ -42,15 +42,15 @@ The first released set is a Shaker queen platform, fitted queen bedding, a two-d
 
 ### Dressers and chests (10)
 - [x] DR-01 · Shaker six-drawer. Wide low dresser and two banks of three.
-- [ ] DR-02 · Tall five-drawer chest. Narrow footprint and increasing drawer depth.
-- [ ] DR-03 · Mid-century tapered-leg dresser. Asymmetric fronts and long open underside.
-- [ ] DR-04 · Waterfall dresser. Continuous rounded top edge, period pulls.
-- [ ] DR-05 · Lingerie chest. Extra narrow vertical stack for a tight corner.
-- [ ] DR-06 · Enameled steel utility chest. Rolled sheet edges and label pulls.
-- [ ] DR-07 · Farmhouse bureau. Chunky trim, small upper drawers and wide bottom drawers.
-- [ ] DR-08 · Campaign chest. Two visually distinct stacked sections and inset metal hardware.
-- [ ] DR-09 · Cane-front triple dresser. Distinct three-bay layout and textured inserts.
-- [ ] DR-10 · Low window-height dresser. Shallow enough for a low sill, deep blanket drawers.
+- [x] DR-02 · Tall five-drawer chest. Narrow footprint and increasing drawer depth.
+- [x] DR-03 · Mid-century tapered-leg dresser. Asymmetric fronts and long open underside.
+- [x] DR-04 · Waterfall dresser. Continuous rounded top edge, period pulls.
+- [x] DR-05 · Lingerie chest. Extra narrow vertical stack for a tight corner.
+- [x] DR-06 · Enameled steel utility chest. Rolled sheet edges and label pulls.
+- [x] DR-07 · Farmhouse bureau. Chunky trim, small upper drawers and wide bottom drawers.
+- [x] DR-08 · Campaign chest. Two visually distinct stacked sections and inset metal hardware.
+- [x] DR-09 · Cane-front triple dresser. Distinct three-bay layout and textured inserts.
+- [x] DR-10 · Low window-height dresser. Shallow enough for a low sill, deep blanket drawers.
 
 ### Bedding shapes (10)
 - [x] BD-01 · Made everyday duvet. Even coverage and clean turned-back hem.

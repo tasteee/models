@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "6556006e-5e97-53ff-b5f8-076ff71772c2",
+  "name": "Farmhouse Bureau",
+  "slug": "dresser-farmhouse-bureau",
+  "description": "Farmhouse bureau with chunky case trim, three small top drawers and wide lower drawers.",
+  "category": "furniture",
+  "subcategories": [
+    "dressers"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "Farmhouse Bureau",
+    "drawer storage",
+    "bedroom",
+    "dresser"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.427,
+    "height": 1.035,
+    "depth": 0.560735,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.7135,
+      0.0,
+      -0.257
+    ],
+    "max": [
+      0.7135,
+      1.035,
+      0.303735
+    ],
+    "center": [
+      0.0,
+      0.5175,
+      0.023367
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 12672,
+    "vertex_count": 24624,
+    "mesh_count": 7,
+    "primitive_count": 27,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 874224,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dresser-farmhouse-bureau.glb",
+    "thumbnail": "dresser-farmhouse-bureau.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Carcass"
+    },
+    {
+      "id": "part-2",
+      "node": "Drawer 01"
+    },
+    {
+      "id": "part-3",
+      "node": "Drawer 02"
+    },
+    {
+      "id": "part-4",
+      "node": "Drawer 03"
+    },
+    {
+      "id": "part-5",
+      "node": "Drawer 04"
+    },
+    {
+      "id": "part-6",
+      "node": "Drawer 05"
+    },
+    {
+      "id": "part-7",
+      "node": "Drawer 06"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Case 5",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Selected front tone 5",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Inner joinery 5",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pulls 5",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Handcrafted drawer joinery, modeled storage cavities and verified support geometry",
+    "references": [
+      "Bedroom Library and supplied art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "dressers",
+      "design_id": "DR-07",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.035,
+          0
+        ]
+      },
+      "drawer_parts": {
+        "node_names": [
+          "Drawer 01",
+          "Drawer 02",
+          "Drawer 03",
+          "Drawer 04",
+          "Drawer 05",
+          "Drawer 06"
+        ],
+        "travel_direction": [
+          0,
+          0,
+          1
+        ],
+        "sampled_open_offset_m": 0.16,
+        "runtime_animation": false
+      },
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "floor-base-center"
+      }
+    }
+  }
+}
