@@ -1,0 +1,705 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "de9338d0-b720-5858-9433-8a098a0c09e1",
+  "name": "Butterfly",
+  "slug": "butterfly",
+  "description": "A rigged, animated butterfly with flat two-sided wings (monarch, swallowtail, morpho and more), stylized mid-poly with a scale-textured coat. Clips: eat, fly, idle, jump, walk. 7 coat presets (colors and patterns) on one model, plus coat masks for custom colors. Faces +Z, feet on the ground at y = 0. Measured at 0.094 m wide, 0.014 m tall and 0.048 m long.",
+  "category": "animals",
+  "subcategories": [
+    "insects"
+  ],
+  "tags": [
+    "butterfly",
+    "insect",
+    "garden",
+    "flowers",
+    "rigged",
+    "animated"
+  ],
+  "aliases": [
+    "monarch",
+    "swallowtail",
+    "moth",
+    "insect"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.094312,
+    "height": 0.014345,
+    "depth": 0.048424
+  },
+  "bounds": {
+    "min": [
+      -0.047156,
+      7e-06,
+      -0.027237
+    ],
+    "max": [
+      0.047156,
+      0.014352,
+      0.021187
+    ],
+    "center": [
+      0.0,
+      0.00718,
+      -0.003025
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "scales"
+  ],
+  "colors": [
+    "orange",
+    "black",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.2
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.094312,
+      0.014345,
+      0.048424
+    ],
+    "offset": [
+      0.0,
+      0.00718,
+      -0.003025
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 17896,
+    "vertex_count": 12547,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 1,
+    "file_size_bytes": 1190112,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "butterfly.glb",
+    "thumbnail": "butterfly.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "animations": [
+    {
+      "id": "eat",
+      "clip_name": "eat",
+      "duration_seconds": 2,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "fly",
+      "clip_name": "fly",
+      "duration_seconds": 0.2667,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "idle",
+      "clip_name": "idle",
+      "duration_seconds": 4,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "jump",
+      "clip_name": "jump",
+      "duration_seconds": 1.3333,
+      "loop": false,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "walk",
+      "clip_name": "walk",
+      "duration_seconds": 0.6,
+      "loop": true,
+      "playback_speed": 1.0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "coat",
+      "material": "coat",
+      "label": "Coat (scale color and pattern)",
+      "properties": [
+        "base-color",
+        "base-color-texture"
+      ]
+    },
+    {
+      "id": "iris",
+      "material": "iris",
+      "label": "Eye color",
+      "properties": [
+        "base-color"
+      ]
+    },
+    {
+      "id": "nose",
+      "material": "nose",
+      "label": "Nose",
+      "properties": [
+        "base-color"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "butterflies"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "coat": "Monarch"
+  },
+  "variants": [
+    {
+      "id": "monarch",
+      "attributes": {
+        "coat": "Monarch"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "butterfly-coat-monarch.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    },
+    {
+      "id": "painted-lady",
+      "attributes": {
+        "coat": "Painted lady"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "butterfly-coat-painted-lady.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    },
+    {
+      "id": "tiger-swallowtail",
+      "attributes": {
+        "coat": "Tiger swallowtail"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "butterfly-coat-tiger-swallowtail.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    },
+    {
+      "id": "blue-morpho",
+      "attributes": {
+        "coat": "Blue morpho"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "butterfly-coat-blue-morpho.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    },
+    {
+      "id": "cabbage-white",
+      "attributes": {
+        "coat": "Cabbage white"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "butterfly-coat-cabbage-white.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    },
+    {
+      "id": "red-admiral",
+      "attributes": {
+        "coat": "Red admiral"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "butterfly-coat-red-admiral.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    },
+    {
+      "id": "buckeye",
+      "attributes": {
+        "coat": "Common buckeye"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "butterfly-coat-buckeye.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    }
+  ],
+  "lods": [
+    {
+      "level": 1,
+      "file": "butterfly-lod1.glb",
+      "triangle_count": 9842,
+      "screen_coverage_threshold": 0.2
+    },
+    {
+      "level": 2,
+      "file": "butterfly-lod2.glb",
+      "triangle_count": 5010,
+      "screen_coverage_threshold": 0.07
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": false
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural sculpt (signed-distance body) with an IK-baked rig in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "coat": {
+      "material": "coat",
+      "uv": "TEXCOORD_0",
+      "texture_size": 1024,
+      "masks": [
+        {
+          "file": "butterfly-coat-mask-a.png",
+          "channels": {
+            "r": "body-dark",
+            "g": "veins",
+            "b": "margin"
+          }
+        },
+        {
+          "file": "butterfly-coat-mask-b.png",
+          "channels": {
+            "r": "spots",
+            "g": "band",
+            "b": "stripes"
+          }
+        },
+        {
+          "file": "butterfly-coat-mask-c.png",
+          "channels": {
+            "r": "eyespots",
+            "g": "underside",
+            "b": "shade"
+          }
+        }
+      ],
+      "layers": {
+        "body-dark": "Body, legs and antennae.",
+        "veins": "Wing veins radiating from the body.",
+        "margin": "Dark outer wing rims and forewing tips.",
+        "spots": "White dots in the dark wing rims and across the forewing tips.",
+        "band": "Band across each forewing and along the hindwing rims (red admiral).",
+        "stripes": "Dark bars across the forewings and dark wing bases (tiger swallowtail).",
+        "eyespots": "One eyespot on each forewing and hindwing.",
+        "underside": "Underside of the wings.",
+        "shade": "Fur grain; multiply the final color by it."
+      },
+      "compose": "color = base; for each preset layer in order: color = mix(color, layer.color, mask * layer.opacity); then color *= shade. All in sRGB.",
+      "fixed_materials": [
+        "iris",
+        "pupil",
+        "sclera",
+        "nose"
+      ],
+      "default_preset": "monarch",
+      "presets": {
+        "monarch": {
+          "label": "Monarch",
+          "base": "#e8781e",
+          "layers": [
+            {
+              "layer": "body-dark",
+              "color": "#1a1614",
+              "opacity": 1.0
+            },
+            {
+              "layer": "veins",
+              "color": "#1a1614",
+              "opacity": 1.0
+            },
+            {
+              "layer": "margin",
+              "color": "#1a1614",
+              "opacity": 1.0
+            },
+            {
+              "layer": "spots",
+              "color": "#f4f0e6",
+              "opacity": 1.0
+            },
+            {
+              "layer": "underside",
+              "color": "#e0a456",
+              "opacity": 0.6
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#3a2c28",
+          "texture": "butterfly-coat-monarch.jpg"
+        },
+        "painted-lady": {
+          "label": "Painted lady",
+          "base": "#e8943a",
+          "layers": [
+            {
+              "layer": "body-dark",
+              "color": "#4a3a2e",
+              "opacity": 1.0
+            },
+            {
+              "layer": "veins",
+              "color": "#3a2a1e",
+              "opacity": 0.35
+            },
+            {
+              "layer": "margin",
+              "color": "#2a201a",
+              "opacity": 1.0
+            },
+            {
+              "layer": "spots",
+              "color": "#f2eee4",
+              "opacity": 1.0
+            },
+            {
+              "layer": "eyespots",
+              "color": "#2a3a5a",
+              "opacity": 0.8
+            },
+            {
+              "layer": "underside",
+              "color": "#cbbba3",
+              "opacity": 0.8
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#3a2c28",
+          "texture": "butterfly-coat-painted-lady.jpg"
+        },
+        "tiger-swallowtail": {
+          "label": "Tiger swallowtail",
+          "base": "#f2d040",
+          "layers": [
+            {
+              "layer": "body-dark",
+              "color": "#1c1a16",
+              "opacity": 1.0
+            },
+            {
+              "layer": "veins",
+              "color": "#1c1a16",
+              "opacity": 0.45
+            },
+            {
+              "layer": "stripes",
+              "color": "#1c1a16",
+              "opacity": 1.0
+            },
+            {
+              "layer": "margin",
+              "color": "#1c1a16",
+              "opacity": 1.0
+            },
+            {
+              "layer": "spots",
+              "color": "#f2d040",
+              "opacity": 0.9
+            },
+            {
+              "layer": "eyespots",
+              "color": "#e86a2a",
+              "opacity": 0.9
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#3a2c28",
+          "texture": "butterfly-coat-tiger-swallowtail.jpg"
+        },
+        "blue-morpho": {
+          "label": "Blue morpho",
+          "base": "#2a7ad8",
+          "layers": [
+            {
+              "layer": "body-dark",
+              "color": "#1a1410",
+              "opacity": 1.0
+            },
+            {
+              "layer": "veins",
+              "color": "#1a3a7a",
+              "opacity": 0.4
+            },
+            {
+              "layer": "margin",
+              "color": "#14100c",
+              "opacity": 1.0
+            },
+            {
+              "layer": "spots",
+              "color": "#f2f0ea",
+              "opacity": 0.8
+            },
+            {
+              "layer": "underside",
+              "color": "#7a5a3a",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#3a2c28",
+          "texture": "butterfly-coat-blue-morpho.jpg"
+        },
+        "cabbage-white": {
+          "label": "Cabbage white",
+          "base": "#f2f0e8",
+          "layers": [
+            {
+              "layer": "body-dark",
+              "color": "#3a3a38",
+              "opacity": 1.0
+            },
+            {
+              "layer": "margin",
+              "color": "#3a3a38",
+              "opacity": 0.55
+            },
+            {
+              "layer": "eyespots",
+              "color": "#2a2a28",
+              "opacity": 0.9
+            },
+            {
+              "layer": "underside",
+              "color": "#e8e8bb",
+              "opacity": 0.7
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#3a2c28",
+          "texture": "butterfly-coat-cabbage-white.jpg"
+        },
+        "red-admiral": {
+          "label": "Red admiral",
+          "base": "#1e1a18",
+          "layers": [
+            {
+              "layer": "body-dark",
+              "color": "#1a1614",
+              "opacity": 1.0
+            },
+            {
+              "layer": "band",
+              "color": "#e0502a",
+              "opacity": 1.0
+            },
+            {
+              "layer": "spots",
+              "color": "#f2f0ea",
+              "opacity": 1.0
+            },
+            {
+              "layer": "underside",
+              "color": "#5a4a3a",
+              "opacity": 0.7
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#3a2c28",
+          "texture": "butterfly-coat-red-admiral.jpg"
+        },
+        "buckeye": {
+          "label": "Common buckeye",
+          "base": "#8a6a4a",
+          "layers": [
+            {
+              "layer": "body-dark",
+              "color": "#3a2e24",
+              "opacity": 1.0
+            },
+            {
+              "layer": "band",
+              "color": "#e8d8b8",
+              "opacity": 0.9
+            },
+            {
+              "layer": "margin",
+              "color": "#6a4a2a",
+              "opacity": 0.6
+            },
+            {
+              "layer": "eyespots",
+              "color": "#2a2a4a",
+              "opacity": 1.0
+            },
+            {
+              "layer": "spots",
+              "color": "#e8783a",
+              "opacity": 0.7
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#3a2c28",
+          "texture": "butterfly-coat-buckeye.jpg"
+        }
+      }
+    },
+    "rig": {
+      "bones": [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "tail0",
+        "tail1",
+        "tail2",
+        "ear.L",
+        "ear.R",
+        "leg1.L",
+        "leg1.R",
+        "leg2.L",
+        "leg2.R",
+        "leg3.L",
+        "leg3.R",
+        "wing_fore.L",
+        "wing_fore.R",
+        "wing_hind.L",
+        "wing_hind.R"
+      ],
+      "forward_axis": "+Z",
+      "feet_on": "y = 0 in the rest pose",
+      "clips_in_place": true,
+      "clip_notes": {
+        "idle": "perched, wings slowly closing overhead and opening flat",
+        "walk": "tripod crawl in place with wings closed overhead",
+        "fly": "wing beats with legs folded and body pitched up, in place; raise the root for flight",
+        "jump": "crouch, take off with two beats, glide down, land (not looping)",
+        "eat": "sipping, head dipping, wings half open"
+      },
+      "fps": 30
+    }
+  }
+}

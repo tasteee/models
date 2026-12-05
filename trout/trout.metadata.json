@@ -1,0 +1,635 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "a5533bd2-6a7d-54c5-9829-141acfe9a316",
+  "name": "Trout",
+  "slug": "trout",
+  "description": "A rigged, animated trout (rainbow, brown, brook, cutthroat, golden or steelhead coats), stylized mid-poly with a scale-textured coat. Clips: eat, idle, jump, swim, swim-fast. 6 coat presets (colors and patterns) on one model, plus coat masks for custom colors. Faces +Z, feet on the ground at y = 0. Measured at 0.079 m wide, 0.099 m tall and 0.337 m long.",
+  "category": "animals",
+  "subcategories": [
+    "fish"
+  ],
+  "tags": [
+    "trout",
+    "fish",
+    "stream",
+    "lake",
+    "fishing",
+    "rigged",
+    "animated"
+  ],
+  "aliases": [
+    "rainbow trout",
+    "brown trout",
+    "brook trout",
+    "fish"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.078738,
+    "height": 0.098754,
+    "depth": 0.336971
+  },
+  "bounds": {
+    "min": [
+      -0.039422,
+      0.002034,
+      -0.174019
+    ],
+    "max": [
+      0.039316,
+      0.100788,
+      0.162952
+    ],
+    "center": [
+      -5.3e-05,
+      0.051411,
+      -0.005533
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "scales"
+  ],
+  "colors": [
+    "green",
+    "pink",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.2
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.078738,
+      0.098754,
+      0.336971
+    ],
+    "offset": [
+      -5.3e-05,
+      0.051411,
+      -0.005533
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 13728,
+    "vertex_count": 7957,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 1,
+    "file_size_bytes": 773008,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "trout.glb",
+    "thumbnail": "trout.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "animations": [
+    {
+      "id": "eat",
+      "clip_name": "eat",
+      "duration_seconds": 1.5,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "idle",
+      "clip_name": "idle",
+      "duration_seconds": 3,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "jump",
+      "clip_name": "jump",
+      "duration_seconds": 1.5,
+      "loop": false,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "swim",
+      "clip_name": "swim",
+      "duration_seconds": 0.8,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "swim-fast",
+      "clip_name": "swim-fast",
+      "duration_seconds": 0.4,
+      "loop": true,
+      "playback_speed": 1.0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "coat",
+      "material": "coat",
+      "label": "Coat (scale color and pattern)",
+      "properties": [
+        "base-color",
+        "base-color-texture"
+      ]
+    },
+    {
+      "id": "iris",
+      "material": "iris",
+      "label": "Eye color",
+      "properties": [
+        "base-color"
+      ]
+    },
+    {
+      "id": "nose",
+      "material": "nose",
+      "label": "Nose",
+      "properties": [
+        "base-color"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "trout"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "coat": "Rainbow trout"
+  },
+  "variants": [
+    {
+      "id": "rainbow",
+      "attributes": {
+        "coat": "Rainbow trout"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "trout-coat-rainbow.jpg"
+        },
+        "iris": {
+          "base_color": "#d4b030"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    },
+    {
+      "id": "brown",
+      "attributes": {
+        "coat": "Brown trout"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "trout-coat-brown.jpg"
+        },
+        "iris": {
+          "base_color": "#d4b030"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    },
+    {
+      "id": "brook",
+      "attributes": {
+        "coat": "Brook trout"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "trout-coat-brook.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    },
+    {
+      "id": "cutthroat",
+      "attributes": {
+        "coat": "Cutthroat trout"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "trout-coat-cutthroat.jpg"
+        },
+        "iris": {
+          "base_color": "#d4b030"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    },
+    {
+      "id": "golden",
+      "attributes": {
+        "coat": "Golden trout"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "trout-coat-golden.jpg"
+        },
+        "iris": {
+          "base_color": "#d4b030"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    },
+    {
+      "id": "steelhead",
+      "attributes": {
+        "coat": "Steelhead"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "trout-coat-steelhead.jpg"
+        },
+        "iris": {
+          "base_color": "#d4b030"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    }
+  ],
+  "lods": [
+    {
+      "level": 1,
+      "file": "trout-lod1.glb",
+      "triangle_count": 7550,
+      "screen_coverage_threshold": 0.2
+    },
+    {
+      "level": 2,
+      "file": "trout-lod2.glb",
+      "triangle_count": 3842,
+      "screen_coverage_threshold": 0.07
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": false
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural sculpt (signed-distance body) with an IK-baked rig in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "coat": {
+      "material": "coat",
+      "uv": "TEXCOORD_0",
+      "texture_size": 1024,
+      "masks": [
+        {
+          "file": "trout-coat-mask-a.png",
+          "channels": {
+            "r": "back-dark",
+            "g": "belly-light",
+            "b": "band"
+          }
+        },
+        {
+          "file": "trout-coat-mask-b.png",
+          "channels": {
+            "r": "spots-black",
+            "g": "spots-red",
+            "b": "vermiculation"
+          }
+        },
+        {
+          "file": "trout-coat-mask-c.png",
+          "channels": {
+            "r": "fins-low",
+            "g": "throat",
+            "b": "shade"
+          }
+        }
+      ],
+      "layers": {
+        "back-dark": "Darker back and top of the head, shading down the sides.",
+        "belly-light": "Light belly and lower sides.",
+        "band": "Lateral band along the side and gill cover (rainbow pink).",
+        "spots-black": "Small black spots on the back, upper sides, dorsal fin and tail.",
+        "spots-red": "Red spots along the sides (brown, brook).",
+        "vermiculation": "Pale worm-like marks on the back and dorsal fin (brook).",
+        "fins-low": "Pectoral, pelvic and anal fins and the lower tail.",
+        "throat": "Red slash under each side of the jaw (cutthroat).",
+        "shade": "Fur grain; multiply the final color by it."
+      },
+      "compose": "color = base; for each preset layer in order: color = mix(color, layer.color, mask * layer.opacity); then color *= shade. All in sRGB.",
+      "fixed_materials": [
+        "iris",
+        "pupil",
+        "sclera",
+        "nose"
+      ],
+      "default_preset": "rainbow",
+      "presets": {
+        "rainbow": {
+          "label": "Rainbow trout",
+          "base": "#9ea48c",
+          "layers": [
+            {
+              "layer": "back-dark",
+              "color": "#4b5c3c",
+              "opacity": 1.0
+            },
+            {
+              "layer": "belly-light",
+              "color": "#ebe9df",
+              "opacity": 1.0
+            },
+            {
+              "layer": "band",
+              "color": "#d46f7c",
+              "opacity": 0.85
+            },
+            {
+              "layer": "spots-black",
+              "color": "#1c1c18",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#d4b030",
+          "nose": "#3a2c28",
+          "texture": "trout-coat-rainbow.jpg"
+        },
+        "brown": {
+          "label": "Brown trout",
+          "base": "#b08b4c",
+          "layers": [
+            {
+              "layer": "back-dark",
+              "color": "#5b4b2b",
+              "opacity": 1.0
+            },
+            {
+              "layer": "belly-light",
+              "color": "#ead69c",
+              "opacity": 1.0
+            },
+            {
+              "layer": "spots-black",
+              "color": "#2a1e14",
+              "opacity": 0.9
+            },
+            {
+              "layer": "spots-red",
+              "color": "#c0392b",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#d4b030",
+          "nose": "#3a2c28",
+          "texture": "trout-coat-brown.jpg"
+        },
+        "brook": {
+          "label": "Brook trout",
+          "base": "#596a3a",
+          "layers": [
+            {
+              "layer": "back-dark",
+              "color": "#2f3a22",
+              "opacity": 1.0
+            },
+            {
+              "layer": "vermiculation",
+              "color": "#cac272",
+              "opacity": 1.0
+            },
+            {
+              "layer": "spots-red",
+              "color": "#d04a3a",
+              "opacity": 1.0
+            },
+            {
+              "layer": "belly-light",
+              "color": "#de7a3a",
+              "opacity": 0.9
+            },
+            {
+              "layer": "fins-low",
+              "color": "#d0582a",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#3a2c28",
+          "texture": "trout-coat-brook.jpg"
+        },
+        "cutthroat": {
+          "label": "Cutthroat trout",
+          "base": "#a99b6b",
+          "layers": [
+            {
+              "layer": "back-dark",
+              "color": "#566141",
+              "opacity": 1.0
+            },
+            {
+              "layer": "belly-light",
+              "color": "#e7ddc1",
+              "opacity": 1.0
+            },
+            {
+              "layer": "band",
+              "color": "#d99b7b",
+              "opacity": 0.4
+            },
+            {
+              "layer": "spots-black",
+              "color": "#22201a",
+              "opacity": 1.0
+            },
+            {
+              "layer": "throat",
+              "color": "#d03a2a",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#d4b030",
+          "nose": "#3a2c28",
+          "texture": "trout-coat-cutthroat.jpg"
+        },
+        "golden": {
+          "label": "Golden trout",
+          "base": "#d9b142",
+          "layers": [
+            {
+              "layer": "back-dark",
+              "color": "#6b7b3b",
+              "opacity": 0.9
+            },
+            {
+              "layer": "belly-light",
+              "color": "#e4532c",
+              "opacity": 0.9
+            },
+            {
+              "layer": "band",
+              "color": "#e05a2a",
+              "opacity": 0.9
+            },
+            {
+              "layer": "fins-low",
+              "color": "#e8a030",
+              "opacity": 1.0
+            },
+            {
+              "layer": "spots-black",
+              "color": "#2a2418",
+              "opacity": 0.6
+            }
+          ],
+          "iris": "#d4b030",
+          "nose": "#3a2c28",
+          "texture": "trout-coat-golden.jpg"
+        },
+        "steelhead": {
+          "label": "Steelhead",
+          "base": "#c8ccd1",
+          "layers": [
+            {
+              "layer": "back-dark",
+              "color": "#4b5b6b",
+              "opacity": 1.0
+            },
+            {
+              "layer": "belly-light",
+              "color": "#f3f3ef",
+              "opacity": 1.0
+            },
+            {
+              "layer": "band",
+              "color": "#d89aa2",
+              "opacity": 0.45
+            },
+            {
+              "layer": "spots-black",
+              "color": "#22242a",
+              "opacity": 0.75
+            }
+          ],
+          "iris": "#d4b030",
+          "nose": "#3a2c28",
+          "texture": "trout-coat-steelhead.jpg"
+        }
+      }
+    },
+    "rig": {
+      "bones": [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "tail0",
+        "tail1",
+        "tail2",
+        "tail3",
+        "fin_pec.L",
+        "fin_pec.R",
+        "fin_pel.L",
+        "fin_pel.R",
+        "fin_dorsal",
+        "fin_anal"
+      ],
+      "forward_axis": "+Z",
+      "feet_on": "y = 0 in the rest pose",
+      "clips_in_place": true,
+      "clip_notes": {
+        "idle": "hovering, slow sway, fins sculling",
+        "swim": "swimming in place, a wave running down the body to the tail",
+        "swim-fast": "fast swimming in place with bigger tail beats",
+        "jump": "tail kick, leap clear of the water, curl, dive back (in place, not looping)",
+        "eat": "darts forward and snaps, then drifts back"
+      },
+      "fps": 30
+    }
+  }
+}
