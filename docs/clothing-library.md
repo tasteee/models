@@ -7,7 +7,7 @@ A production checklist for 15 reference images. Rows record garments, visible ac
 - [x] [Low-rise cheeky hipster brief](../undergarment-starter/low-rise-cheeky-hipster-brief.glb) · CL-REF-09 base cut, default black with ivory waist lace; two same-mesh looks. The five cataloged reference prints remain separate look tasks.
 - [x] [Lavender underwire balconette bra](../undergarment-starter/lavender-underwire-balconette-bra.glb) · CL-REF-01 starter cut, original micro-dots and plain lavender look. Wing sheerness, exact print and rear fastening are not confirmed.
 
-The starter cuts were refined after review: narrower hipster front and rounded padded balconette cups. Both are static shaped samples. Avatar fit, rigging, motion checks, alternate representations, and game-side controls are not complete.
+The starter cuts were refined after review: narrower hipster front and a rounder balconette profile, checked from the side. Both are static shaped samples. Avatar fit, rigging, motion checks, alternate representations, and game-side controls are not complete.
 
 ## What to model, and what to reuse
 
