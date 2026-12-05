@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "2b4f0b7e-7d5f-58c8-b077-c51f36e20660",
+  "name": "Apple Sapling B — Bare Winter",
+  "slug": "apple-sapling-b-winter",
+  "description": "A slender young apple tree with a two-arm leaning form, bare for winter, showing its full branch and twig structure.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous",
+    "fruit-trees"
+  ],
+  "tags": [
+    "fruit-tree",
+    "apple",
+    "deciduous",
+    "broadleaf",
+    "orchard",
+    "sapling",
+    "winter",
+    "bare",
+    "leafless"
+  ],
+  "aliases": [
+    "apple tree",
+    "orchard apple",
+    "Malus domestica"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.997561,
+    "height": 1.798414,
+    "depth": 0.868154
+  },
+  "bounds": {
+    "min": [
+      -0.258063,
+      0.0,
+      -0.633981
+    ],
+    "max": [
+      0.739498,
+      1.798414,
+      0.234173
+    ],
+    "center": [
+      0.240718,
+      0.899207,
+      -0.199904
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "brown",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.062,
+      1.25,
+      0.062
+    ],
+    "offset": [
+      0,
+      0.625,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1542,
+    "vertex_count": 883,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 39736,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "apple-sapling-b-winter.glb",
+    "thumbnail": "apple-sapling-b-winter.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate"
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "fruit-tree-apple",
+    "collection_ids": [
+      "apples",
+      "fruit-trees",
+      "greenery"
+    ],
+    "variant_group_id": "apple-sapling-b",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "201cdf61-3bb8-5b56-bf66-772641493bbe"
+    ]
+  },
+  "variant_attributes": {
+    "growth_stage": "sapling",
+    "shape": "B",
+    "shape_name": "Two-arm leaning",
+    "season_state": "winter"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "orchard",
+      "garden",
+      "farmland",
+      "countryside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers"
+    ],
+    "minimum_spacing_m": 0.5,
+    "preferred_spacing_m": 1.05,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "apple-sapling-b-winter-lod1.glb",
+      "triangle_count": 982,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "apple-sapling-b-winter-lod2.glb",
+      "triangle_count": 359,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 102",
+      "tools/fruit_tree.py and tools/species.py (fruit tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

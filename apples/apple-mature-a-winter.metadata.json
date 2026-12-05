@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "c1e9ce24-76c6-5a1e-a7c3-4cd6bf973e7d",
+  "name": "Apple Mature A — Bare Winter",
+  "slug": "apple-mature-a-winter",
+  "description": "A mature apple tree with a rounded orchard crown form, bare for winter, showing its full branch and twig structure.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous",
+    "fruit-trees"
+  ],
+  "tags": [
+    "fruit-tree",
+    "apple",
+    "deciduous",
+    "broadleaf",
+    "orchard",
+    "mature",
+    "winter",
+    "bare",
+    "leafless",
+    "rounded-crown"
+  ],
+  "aliases": [
+    "apple tree",
+    "orchard apple",
+    "Malus domestica"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 6.073776,
+    "height": 5.402843,
+    "depth": 5.997009
+  },
+  "bounds": {
+    "min": [
+      -3.031519,
+      0.0,
+      -3.017475
+    ],
+    "max": [
+      3.042257,
+      5.402843,
+      2.979534
+    ],
+    "center": [
+      0.005369,
+      2.701421,
+      -0.018971
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "brown",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.408,
+      1.35,
+      0.408
+    ],
+    "offset": [
+      0,
+      0.675,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 27535,
+    "vertex_count": 15804,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 673192,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "apple-mature-a-winter.glb",
+    "thumbnail": "apple-mature-a-winter.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate"
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "fruit-tree-apple",
+    "collection_ids": [
+      "apples",
+      "fruit-trees",
+      "greenery"
+    ],
+    "variant_group_id": "apple-mature-a",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "fc138eec-7079-5ead-affd-dc6f2365353a",
+      "1b4ca02e-358f-53d2-9128-08281d80abb2"
+    ]
+  },
+  "variant_attributes": {
+    "growth_stage": "mature",
+    "shape": "A",
+    "shape_name": "Rounded orchard crown",
+    "season_state": "winter"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "orchard",
+      "garden",
+      "farmland",
+      "countryside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers"
+    ],
+    "minimum_spacing_m": 3.04,
+    "preferred_spacing_m": 6.38,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "apple-mature-a-winter-lod1.glb",
+      "triangle_count": 23376,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "apple-mature-a-winter-lod2.glb",
+      "triangle_count": 8651,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 301",
+      "tools/fruit_tree.py and tools/species.py (fruit tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

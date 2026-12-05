@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "20103374-a727-5d5a-a941-230e2b1bcefd",
+  "name": "Apple Young C — Bare Winter",
+  "slug": "apple-young-c-winter",
+  "description": "A young apple tree with a low spreader form, bare for winter, showing its full branch and twig structure.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous",
+    "fruit-trees"
+  ],
+  "tags": [
+    "fruit-tree",
+    "apple",
+    "deciduous",
+    "broadleaf",
+    "orchard",
+    "young",
+    "winter",
+    "bare",
+    "leafless",
+    "spreading-crown"
+  ],
+  "aliases": [
+    "apple tree",
+    "orchard apple",
+    "Malus domestica"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 4.36862,
+    "height": 2.439351,
+    "depth": 3.595471
+  },
+  "bounds": {
+    "min": [
+      -2.042379,
+      0.0,
+      -1.889715
+    ],
+    "max": [
+      2.326241,
+      2.439351,
+      1.705756
+    ],
+    "center": [
+      0.141931,
+      1.219675,
+      -0.091979
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "brown",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.204,
+      0.6,
+      0.204
+    ],
+    "offset": [
+      0,
+      0.3,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 7945,
+    "vertex_count": 4629,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 198036,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "apple-young-c-winter.glb",
+    "thumbnail": "apple-young-c-winter.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate"
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "fruit-tree-apple",
+    "collection_ids": [
+      "apples",
+      "fruit-trees",
+      "greenery"
+    ],
+    "variant_group_id": "apple-young-c",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "6411c683-b68b-5009-b715-05ec8fa1e295",
+      "ca32877a-83ed-5e12-9b3d-d2766d18ec6c"
+    ]
+  },
+  "variant_attributes": {
+    "growth_stage": "young",
+    "shape": "C",
+    "shape_name": "Low spreader",
+    "season_state": "winter"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "orchard",
+      "garden",
+      "farmland",
+      "countryside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers"
+    ],
+    "minimum_spacing_m": 2.18,
+    "preferred_spacing_m": 4.59,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "apple-young-c-winter-lod1.glb",
+      "triangle_count": 6374,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "apple-young-c-winter-lod2.glb",
+      "triangle_count": 2596,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 203",
+      "tools/fruit_tree.py and tools/species.py (fruit tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
