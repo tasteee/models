@@ -214,9 +214,9 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Large grove A, Large grove B, Large grove C
 
 ### Banyan
-- [ ] Full collection published
-- [ ] Young A, Young B
-- [ ] Mature A, Mature B, Mature C (huge, with aerial roots)
+- [x] Full collection published
+- [x] Young A, Young B
+- [x] Mature A, Mature B, Mature C (huge, with aerial roots)
 
 ### Bird of Paradise
 - [x] Full collection published
