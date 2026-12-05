@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "f44ecebe-f333-522d-b9e3-4d70b629dccd",
+  "name": "Leaning Dead Pine Heavy Lean A · Bow above roots",
+  "slug": "leaning-dead-pine-heavy-lean-a",
+  "description": "Bow above roots; bare pine silhouette with weathered bark and modeled whorled breaks.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "conifers"
+  ],
+  "tags": [
+    "outdoor",
+    "pine",
+    "mature"
+  ],
+  "aliases": [
+    "leaning dead pine",
+    "dead pine",
+    "pine snag",
+    "Heavy lean"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 12.83531,
+    "height": 12.702324,
+    "depth": 8.569972,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.605432,
+      0.0,
+      -5.602695
+    ],
+    "max": [
+      10.229878,
+      12.702324,
+      2.967277
+    ],
+    "center": [
+      3.812223,
+      6.351162,
+      -1.317709
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "wood"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "dark-brown",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      1.142,
+      4.065,
+      1.142
+    ],
+    "offset": [
+      0,
+      2.0325,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 4722,
+    "vertex_count": 13420,
+    "mesh_count": 1,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 357180,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "leaning-dead-pine-heavy-lean-a.glb",
+    "thumbnail": "leaning-dead-pine-heavy-lean-a.webp"
+  },
+  "variants": [
+    {
+      "id": "slight-lean-a",
+      "asset_id": "d742730b-766b-500c-923b-5b22ec109fc9",
+      "attributes": {
+        "condition": "slight-lean",
+        "shape": "A"
+      }
+    },
+    {
+      "id": "slight-lean-b",
+      "asset_id": "af3436fe-db16-50dc-a3e3-78c4fb6f00f2",
+      "attributes": {
+        "condition": "slight-lean",
+        "shape": "B"
+      }
+    },
+    {
+      "id": "heavy-lean-b",
+      "asset_id": "4867c70b-abd2-5a9f-a958-fdd637247bfc",
+      "attributes": {
+        "condition": "heavy-lean",
+        "shape": "B"
+      }
+    },
+    {
+      "id": "fallen-a",
+      "asset_id": "fe94c798-655e-5f6f-a67b-f14abc0c2f01",
+      "attributes": {
+        "condition": "fallen",
+        "shape": "A"
+      }
+    },
+    {
+      "id": "fallen-b",
+      "asset_id": "d592dda8-c429-5885-8de7-5ccbb68f454b",
+      "attributes": {
+        "condition": "fallen",
+        "shape": "B"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "dead-pine",
+      "node": "Primary Leaning Dead Pine.002"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "wood-1",
+      "material": "Pine bark ridges.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-2",
+      "material": "Dry pine bark silver.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-3",
+      "material": "Warm pine plate.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-4",
+      "material": "Dark root furrow.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-5",
+      "material": "Char-like narrow shade.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-6",
+      "material": "Pine weathered flake.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-7",
+      "material": "Exposed dead end grain.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "wood-8",
+      "material": "Aged heartwood tear.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed pine centerlines, desiccated branch whorls, roots and static paired support geometry",
+    "references": [
+      "Supplied stylized mid-poly asset art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "spooky_trees": {
+      "family": "leaning-dead-pine",
+      "growth_stage": "standing-dead",
+      "shape": "A",
+      "condition": "heavy-lean",
+      "placement_anchor": "primary pine base",
+      "nominal_centerline_lean_deg": 39.26,
+      "primary_stem_length_m": 16.28,
+      "primary_canopy_height_m": 12.7023,
+      "static": true,
+      "paired_contact_sample": null
+    }
+  }
+}

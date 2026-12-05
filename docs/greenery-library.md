@@ -606,10 +606,10 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Mossy version of every shape
 
 ### Leaning Dead Pine
-- [ ] Full collection published
-- [ ] Slight lean A, B
-- [ ] Heavy lean A, B
-- [ ] Fallen against another tree A, B
+- [x] Full collection published
+- [x] Slight lean A, B
+- [x] Heavy lean A, B
+- [x] Fallen against another tree A, B
 
 ## Stumpy and Broken
 
