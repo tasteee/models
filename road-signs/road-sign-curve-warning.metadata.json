@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "e8067a21-ff22-5ed3-9ced-4cc01b4d74cc",
+  "name": "Curve Warning Sign",
+  "slug": "road-sign-curve-warning",
+  "description": "A yellow diamond warning sign with a black right-pointing chevron on a galvanized post. Real-world size about 1.07 m wide, 2.94 m tall.",
+  "category": "signage",
+  "subcategories": [
+    "road-signs"
+  ],
+  "tags": [
+    "road-sign",
+    "warning",
+    "outdoor"
+  ],
+  "aliases": [
+    "curve warning sign"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.0748,
+    "height": 2.9374,
+    "depth": 0.17
+  },
+  "bounds": {
+    "min": [
+      -0.5374,
+      0.0,
+      -0.045
+    ],
+    "max": [
+      0.5374,
+      2.9374,
+      0.125
+    ],
+    "center": [
+      0.0,
+      1.4687,
+      0.04
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center"
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "yellow",
+    "black",
+    "gray",
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.0748,
+      2.9374,
+      0.2
+    ],
+    "offset": [
+      0.0,
+      1.4687,
+      0.04
+    ]
+  },
+  "geometry": {
+    "triangle_count": 84,
+    "vertex_count": 138,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 9584,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "road-sign-curve-warning.glb",
+    "thumbnail": "road-sign-curve-warning.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.5374,
+        -0.045
+      ],
+      [
+        0.5374,
+        -0.045
+      ],
+      [
+        0.5374,
+        0.125
+      ],
+      [
+        -0.5374,
+        0.125
+      ]
+    ],
+    "area_m2": 0.1827
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "post",
+      "node": "Post",
+      "parent_part": null
+    },
+    {
+      "id": "signface",
+      "node": "SignFace",
+      "parent_part": null
+    },
+    {
+      "id": "chevron0",
+      "node": "Chevron0",
+      "parent_part": null
+    },
+    {
+      "id": "chevron1",
+      "node": "Chevron1",
+      "parent_part": null
+    },
+    {
+      "id": "mount",
+      "node": "Mount",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "post",
+      "material": "GalvanizedSteel",
+      "label": "Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "face",
+      "material": "SignYellow",
+      "label": "Sign face",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "chevron",
+      "material": "SignBlack",
+      "label": "Chevron",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "8ea8aec4-267d-5c7c-bbe6-6252d0ebed2f",
+    "collection_ids": [
+      "road-signs"
+    ],
+    "variant_group_id": "8ea8aec4-267d-5c7c-bbe6-6252d0ebed2f",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "df61059c-54b4-57e1-9536-51581bdd8084",
+      "c76af74d-c8fc-5a3e-9975-46e5fe0a2cda",
+      "482993f9-b1b6-50f9-9a9f-93b7bdd15f2b",
+      "bc949c18-8796-5d0d-8afc-9b1a2f55b5a8",
+      "4e2ed0d7-b4ab-5fdf-954f-8696b02506c8",
+      "bb287037-fb9f-5985-9fde-50b8e08dc71f",
+      "5146abb5-7154-5a25-864f-5c6c2ff8225b",
+      "c979dca9-0562-5de3-8fd7-30cb6d3635b5",
+      "ea755eb1-dac1-531b-b6ae-7c3e558810b9",
+      "03482e20-1328-55e9-a0b3-463906e1698e",
+      "2181a2c6-dd3a-5d92-a2c0-abbbe736ce20"
+    ]
+  },
+  "variant_attributes": {
+    "kind": "curve-warning",
+    "category": "road-sign"
+  },
+  "extensions": {
+    "road_sign_collection": {
+      "kind": "curve-warning"
+    }
+  },
+  "lights": [],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "street",
+      "sidewalk",
+      "alley",
+      "rural-road"
+    ],
+    "companion_categories": [
+      "infrastructure",
+      "lighting"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 3.224,
+    "preferred_spacing_m": 8.598,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "road-sign-curve-warning-lod1.glb",
+      "triangle_count": 42,
+      "screen_coverage_threshold": 0.15
+    },
+    {
+      "level": 2,
+      "file": "road-sign-curve-warning-lod2.glb",
+      "triangle_count": 28,
+      "screen_coverage_threshold": 0.05
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed street furniture shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "docs/art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T12:00:00Z",
+    "updated_at": "2026-12-05T12:00:00Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "9a58e298cd109d6ea930fd4014a8cf50da013ef33089075dc814aee07a6805df"
+  }
+}
