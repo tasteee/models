@@ -1,19 +1,41 @@
 <script>
   import { onMount, tick } from 'svelte';
-  const endpoint=import.meta.env.VITE_CATALOG_URL || 'https://raw.githubusercontent.com/tasteee/models/main/catalog.json';
+  import bundledCatalogUrl from '../catalog.json?url';
+  import { metadataSearchText, modelSearchText, normalizeSearch } from './model-search.js';
+  import PreviewMetadata from './PreviewMetadata.svelte';
+  const customEndpoint=import.meta.env.VITE_CATALOG_URL;
+  const endpoint=customEndpoint || 'https://raw.githubusercontent.com/tasteee/models/main/catalog.json';
   const STORE='tasteee.models.preferences.v1';
   const sizes=new Intl.NumberFormat(undefined,{maximumFractionDigits:2});
   const ints=new Intl.NumberFormat();
   const formats=[{label:'Name',value:'name'},{label:'Height',value:'height'},{label:'Triangle count',value:'triangles'}];
-  const favorite='favorites', perPage=48;
+  const favorite='favorites', pageSizes=[5,20,50,100,250];
+  let perPage=$state(50);
   let assets=$state([]), q=$state(''), selected=$state(null), order=$state(1), sort=$state('name'), active=$state('all'), page=$state(1), search=$state();
   let lists=$state([]), saved=$state({}), editing=$state(false), warmed=$state(false), listDialog=$state(null), draft=$state(''), draftDesc=$state(''), formError=$state(''), viewer=$state(), previewError=$state(''), previewLoaded=$state(false), failure=$state(''), loading=$state(true), ready=$state(false);
+  const editStore=STORE+'.metadata.'+endpoint;
+  let overrides=$state({});
+  let metadata=$state(null), metadataError=$state('');
   const available=$derived([{id:favorite,name:'Favorites',description:''},...lists]);
   const activeList=$derived(available.find(e=>e.id===active));
   const matches=(row,id)=>saved[id]?.includes(row.id) ?? false;
+  let category=$state(''), selectedTags=$state([]), tagsOpen=$state(false);
+  const fields=a=>overrides[a.id]?.fields ?? a;
+  const libraryTags=$derived([...new Set(assets.flatMap(asset=>fields(asset).tags??[])
+    .filter(tag=>typeof tag==='string' && tag.trim()))].sort((a,b)=>a.localeCompare(b)));
+  const listed=$derived(assets.filter(a=>active==='all'||matches(a,active)));
+  const categories=$derived([...new Set(listed.map(a=>fields(a).category).filter(Boolean))].sort());
+  const inCategory=$derived(listed.filter(a=>!category||fields(a).category===category));
+  const tags=$derived([...new Set(inCategory.flatMap(a=>fields(a).tags??[]))].sort());
+  const orderedTags=$derived([...selectedTags,...tags.filter(value=>!selectedTags.includes(value))]);
+  function selectCategory(value){category=value;selectedTags=[];page=1;}
+  function selectTag(value){
+    selectedTags=selectedTags.includes(value) ? selectedTags.filter(tag=>tag!==value) : [value,...selectedTags];
+    page=1;
+  }
   const filtered=$derived.by(()=>{
-    const tokens=q.toLowerCase().trim().split(/\s+/).filter(Boolean);
-    return assets.filter(a=>(active==='all'||matches(a,active)) && tokens.every(t=>[a.name,a.slug,a.growthStage,a.season,a.shape].join(' ').toLowerCase().includes(t))).toSorted((a,b)=>{
+    const tokens=normalizeSearch(q).split(' ').filter(Boolean);
+    return inCategory.filter(a=>selectedTags.every(tag=>fields(a).tags?.includes(tag)) && tokens.every(t=>(overrides[a.id]?.searchText ?? a.searchText).includes(t))).toSorted((a,b)=>{
       const delta=sort==='height'?(a.dimensions.height-b.dimensions.height):sort==='triangles'?((a.triangles||0)-(b.triangles||0)):a.name.localeCompare(b.name,undefined,{numeric:true});
       return order*(delta||a.name.localeCompare(b.name,undefined,{numeric:true}));
     });
@@ -24,10 +46,11 @@
   const dim=(a)=>[a.dimensions.width,a.dimensions.height,a.dimensions.depth].map(fmt).join(' × ')+' m';
   const get=(e)=>e.detail?.value ?? e.currentTarget?.value ?? '';
   $effect(()=>{
-    if(ready){try{localStorage.setItem(STORE,JSON.stringify({lists,saved}));}catch{}}
+    if(ready){try{localStorage.setItem(STORE,JSON.stringify({lists,saved,perPage}));}catch{}}
   });
   onMount(()=>{
-    try{ const s=JSON.parse(localStorage.getItem(STORE)||'{}');lists=Array.isArray(s.lists)?s.lists:[];saved=s.saved&&typeof s.saved==='object'?s.saved:{}; }catch{}
+    try{ const s=JSON.parse(localStorage.getItem(STORE)||'{}');if(pageSizes.includes(s.perPage))perPage=s.perPage;lists=Array.isArray(s.lists)?s.lists:[];saved=s.saved&&typeof s.saved==='object'?s.saved:{}; }catch{}
+    try{ overrides=JSON.parse(localStorage.getItem(editStore)||'{}') || {}; }catch{}
     ready=true;void load();
   });
   async function load(){
@@ -38,11 +61,49 @@
       const doc=await res.json(), base=res.url || new URL(endpoint,location.href).href;
       if(!Array.isArray(doc.assets)) throw Error('Catalog format is invalid');
       const url=(p)=>new URL(p,base).href;
-      assets=doc.assets.map(a=>({...a,model:url(a.model),thumbnail:url(a.thumbnail)}));
+      const bundledSearch=!customEndpoint && doc.assets.some(a=>a.searchText==null || a.category==null)
+        ? await loadBundledSearch() : new Map();
+      const missing=doc.assets.filter(a=>(a.searchText==null || a.category==null) && !bundledSearch.has(a.id) && typeof a.metadata==='string');
+      await loadMissingSearch(missing,url,bundledSearch);
+      assets=doc.assets.map(a=>({
+        ...a,
+        category:a.category??bundledSearch.get(a.id)?.category,
+        tags:a.tags??bundledSearch.get(a.id)?.tags,
+        metadataUrl:a.metadata ? url(a.metadata) : (!customEndpoint ? url(a.model.replace(/\.glb$/i,'.metadata.json')) : null),
+        model:url(a.model),
+        thumbnail:url(a.thumbnail),
+        searchText:modelSearchText({...a,searchText:a.searchText??bundledSearch.get(a.id)?.searchText}),
+      }));
     }catch(err){ failure=err instanceof Error?err.message:'Catalog unavailable'; }
     finally{loading=false;}
   }
-  function choose(id){active=id;page=1;}
+  async function loadBundledSearch(){
+    try{
+      const response=await fetch(bundledCatalogUrl);
+      if(response.ok){
+        const catalog=await response.json();
+        return new Map(catalog.assets.map(a=>[a.id,a]));
+      }
+    }catch{}
+    return new Map();
+  }
+  async function loadMissingSearch(rows,url,index){
+    // Legacy catalogs can contain models newer than the bundled index.
+    const batchSize=8;
+    const signal=AbortSignal.timeout(5000);
+    for(let start=0;start<rows.length&&!signal.aborted;start+=batchSize){
+      await Promise.all(rows.slice(start,start+batchSize).map(async asset=>{
+        try{
+          const response=await fetch(url(asset.metadata),{signal});
+          if(response.ok){
+            const record=await response.json();
+            index.set(asset.id,{category:record.category,tags:record.tags,searchText:metadataSearchText(record)});
+          }
+        }catch{}
+      }));
+    }
+  }
+  function choose(id){active=id;selectCategory('');}
   function toggle(asset,id){
     const set=new Set(saved[id]||[]);
     if(set.has(asset.id))set.delete(asset.id);else set.add(asset.id);
@@ -63,8 +124,34 @@
   function deleteList(){
     const id=listDialog.id;lists=lists.filter(l=>l.id!==id);const next={...saved};delete next[id];saved=next;choose('all');listDialog=null;
   }
+  async function readMetadata(asset){
+    metadata=null; metadataError='';
+    try{
+      let record=asset;
+      if(asset.metadataUrl){
+        const response=await fetch(asset.metadataUrl);
+        if(!response.ok)throw Error();
+        record={...asset,...await response.json()};
+      }
+      if(selected?.id===asset.id)metadata={...record,...overrides[asset.id]?.fields};
+    }catch{
+      if(selected?.id===asset.id)metadataError='Couldn’t load model metadata.';
+    }
+  }
+  function saveMetadata(fields){
+    const updated={...metadata,...fields};
+    const changes={...overrides,[selected.id]:{fields,searchText:modelSearchText({...updated,searchText:''})}};
+    localStorage.setItem(editStore,JSON.stringify(changes));
+    overrides=changes;
+    metadata=updated;
+  }
+  async function searchTerm(term){
+    selected=null; q=term; choose('all');
+    await tick();
+    search?.shadowRoot?.querySelector('input')?.focus();
+  }
   async function preview(asset){
-    selected=asset;previewLoaded=false;previewError='';
+    selected=asset;void readMetadata(asset);previewLoaded=false;previewError='';
     try{ if(!warmed){await import('@google/model-viewer');warmed=true;} }
     catch{ if(selected?.id===asset.id)previewError='The 3D viewer could not load.'; }
   }
@@ -77,17 +164,15 @@
 <svelte:window onkeydown={focusSearch}/>
 <header class="top"><div class="shell masthead"><a class="mark" href="./" aria-label="Models home"><span aria-hidden="true">◇</span> Models</a><a href="https://github.com/tasteee/models" class="repo">GitHub ↗</a></div></header>
 <main class="shell">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-mark" aria-hidden="true">◇</div>
-    <h1 id="hero-title">Your model library</h1>
+  <div class="hero">
     <p>Search, organize into lists, and inspect your models in 3D.</p>
     <search class="search">
-      <z-input bind:this={search} label="Search all models" type="search" placeholder="Search all models…" value={q} oninput={(e)=>{q=get(e);if(q)active='all';page=1;}}>
+      <z-input bind:this={search} label="Search all models" type="search" placeholder="Search by name, category, or keyword…" value={q} oninput={(e)=>{q=get(e);if(q)active='all';page=1;}}>
         <span slot="prefix" aria-hidden="true">⌕</span>
         {#if q}<z-button slot="suffix" kind="plain" size="xs" aria-label="Clear search" onclick={()=>{q='';page=1;}}>×</z-button>{:else}<z-kbd slot="suffix" size="xs">/</z-kbd>{/if}
       </z-input>
     </search>
-  </section>
+  </div>
   <section aria-label="Model library">
     <div class="listbar">
       <div role="group" aria-label="Filter by list" class="chips">
@@ -101,15 +186,38 @@
     {#if activeList && activeList.id!==favorite}
       <div class="listdesc"><span>{activeList.description || 'No list description'}</span><z-button size="sm" kind="outline" onclick={()=>showList('edit')}>Edit list</z-button></div>
     {/if}
+    {#if categories.length || category}
+      <div class="facets">
+        <div class="term-list" role="group" aria-label="Filter by category">
+          <button aria-pressed={!category} onclick={()=>selectCategory('')}>All categories</button>
+          {#each categories as value}<button aria-pressed={category===value} onclick={()=>selectCategory(value)}>{value}</button>{/each}
+        </div>
+        {#if tags.length || selectedTags.length}
+          <button class="tags-toggle" aria-expanded={tagsOpen} onclick={()=>tagsOpen=!tagsOpen}>{tagsOpen?'Hide tags':'Browse tags'} {tagsOpen?'▴':'▾'}</button>
+          {#if !tagsOpen}
+            {#each selectedTags as tag (tag)}<button class="clear-tag" aria-label={'Remove tag '+tag} onclick={()=>selectTag(tag)}>{tag} ×</button>{/each}
+          {/if}
+          {#if tagsOpen}<div class="term-list tag-cloud" role="group" aria-label="Filter by tag">
+            {#each orderedTags as value (value)}<button aria-pressed={selectedTags.includes(value)} onclick={()=>selectTag(value)}>{value}</button>{/each}
+          </div>{/if}
+        {/if}
+      </div>
+    {/if}
     <div class="subbar">
       <p role="status">{loading?'Loading models…':filtered.length===assets.length?assets.length+' models':filtered.length+' of '+assets.length+' models'}</p>
-      <div class="sort"><z-select label="Sort models" size="sm" kind="outline" options={formats} value={sort} onchange={(e)=>{sort=get(e)||'name';page=1;}}></z-select>
+      <div class="sort">
+        <label class="page-size">Per page
+          <select value={perPage} onchange={(event)=>{perPage=Number(event.currentTarget.value);page=1;}}>
+            {#each pageSizes as size}<option value={size}>{size}</option>{/each}
+          </select>
+        </label>
+        <z-select label="Sort models" size="sm" kind="outline" options={formats} value={sort} onchange={(e)=>{sort=get(e)||'name';page=1;}}></z-select>
         <z-button kind="outline" size="sm" aria-label={order===1?'Sort descending':'Sort ascending'} onclick={()=>{order=-order;page=1;}}>{order===1?'↑':'↓'}</z-button>
       </div>
     </div>
     {#if loading}<div class="empty"><z-spinner></z-spinner></div>
     {:else if failure}<div class="empty"><z-empty-state heading="Couldn’t open the model catalog" description={failure}><z-button onclick={load}>Try again</z-button></z-empty-state></div>
-    {:else if !visible.length}<div class="empty"><z-empty-state heading={q?'No models match your search':active==='all'?'No models yet':'This list is empty'} description={q?'Try a different term or switch lists.':'Open a model to add it to a list.'}></z-empty-state></div>
+    {:else if !visible.length}<div class="empty"><z-empty-state heading={q||category||selectedTags.length?'No models match your search':active==='all'?'No models yet':'This list is empty'} description={q||category||selectedTags.length?'Try another search term or clear a filter.':'Open a model to add it to a list.'}></z-empty-state></div>
     {:else}
       <div class="grid" aria-label="Models">
         {#each visible as model (model.id)}
@@ -142,11 +250,20 @@
           <img src={selected.thumbnail} alt={selected.name}/>
           <div class="viewstatus">{#if !previewError}<z-spinner></z-spinner>{/if}<span>{previewError||'Loading 3D viewer…'}</span></div>
         {/if}
+        <div class="canvas-info">
+          <a href={selected.model} target="_blank" rel="noreferrer" aria-label="Open GLB in a new tab">Open GLB ↗</a>
+          <div class="canvas-stats">
+            {#if selected.triangles != null}<span>{ints.format(selected.triangles)} triangles</span>{/if}
+            <span aria-label={'Dimensions '+dim(selected)}>{dim(selected)}</span>
+          </div>
+        </div>
       </div>
       <aside aria-label="Model details" class="details">
-        <h3>Model details</h3>
-        <dl><div><dt>Dimensions</dt><dd>{dim(selected)}</dd></div><div><dt>Triangles</dt><dd>{ints.format(selected.triangles||0)}</dd></div><div><dt>Season</dt><dd>{selected.season}</dd></div><div><dt>Growth stage</dt><dd>{selected.growthStage}</dd></div></dl>
-        <a class="plainlink" href={selected.model} target="_blank" rel="noreferrer">Open GLB ↗</a>
+        {#if metadata}
+          {#key selected.id}<PreviewMetadata record={metadata} tagSuggestions={libraryTags} onsave={saveMetadata} onsearch={searchTerm}/>{/key}
+        {:else if metadataError}
+          <p role="status">{metadataError}</p><button onclick={()=>readMetadata(selected)}>Retry</button>
+        {:else}<p role="status">Loading metadata…</p>{/if}
         <h3>Lists</h3>
         {#each available as list (list.id)}
           <z-button size="sm" kind={matches(selected,list.id)?'soft':'outline'} aria-pressed={matches(selected,list.id)} onclick={()=>toggle(selected,list.id)}>{matches(selected,list.id)?'✓ ':''}{list.name}</z-button>

@@ -10,6 +10,7 @@ import '@tasteee/zest/z-input';
 import '@tasteee/zest/z-kbd';
 import '@tasteee/zest/z-select';
 import '@tasteee/zest/z-spinner';
+import '@tasteee/zest/z-tag-input';
 import './style.css';
 import App from './App.svelte';
 mount(App,{target:document.getElementById('app')});
