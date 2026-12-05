@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "b90c4c6a-753f-54a8-9f26-8a1edd07308c",
+  "slug": "christmas-lights-c9-corner",
+  "name": "C9 Christmas lights · corner",
+  "description": "A rounded 90-degree corner module with one meter of reach along each eave axis.",
+  "category": "lighting",
+  "subcategories": [
+    "string-lights"
+  ],
+  "tags": [
+    "christmas",
+    "holiday",
+    "winter",
+    "outdoor",
+    "sheltered-outdoor"
+  ],
+  "aliases": [
+    "eave",
+    "corner",
+    "roofline",
+    "c9"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.015,
+    "height": 0.111,
+    "depth": 1.014266,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0,
+      -0.09,
+      -1
+    ],
+    "max": [
+      1.015,
+      0.021,
+      0.014266
+    ],
+    "center": [
+      0.5075,
+      -0.0345,
+      -0.492867
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "strand-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "rubber",
+    "metal"
+  ],
+  "colors": [
+    "red",
+    "gold",
+    "green",
+    "blue",
+    "white"
+  ],
+  "environment": [
+    "outdoor",
+    "sheltered-outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2460,
+    "vertex_count": 3238,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 102180,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "christmas-lights-c9-corner.glb",
+    "thumbnail": "christmas-lights-c9-corner.webp"
+  },
+  "provenance": {
+    "creation_method": "Original geometry, modeled and rendered in Blender using CLI Anything."
+  },
+  "extensions": {
+    "light_module": {
+      "series": "vintage-c9-multicolor",
+      "snap_start": {
+        "node": "snap_start",
+        "position_m": [
+          0,
+          0,
+          0
+        ],
+        "path_direction": [
+          1,
+          0,
+          0
+        ]
+      },
+      "snap_end": {
+        "node": "snap_end",
+        "position_m": [
+          1,
+          0,
+          -1
+        ],
+        "path_direction": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "placement": "Match start to previous end; align local +X to its path direction.",
+      "light_output": "Emissive mesh only; no runtime lights or animation."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
