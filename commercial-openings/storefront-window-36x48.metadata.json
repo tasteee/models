@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "71e0c350-a1ce-5710-8e72-305fa5b0edbf",
+  "slug": "storefront-window-36x48",
+  "name": "Commercial single-pane window · 36 × 48",
+  "description": "Slim commercial fixed pane sized to the existing 36 × 48 in game opening and 36-in sill. The pane is separate so games can choose to enable glass collision.",
+  "category": "architecture",
+  "subcategories": [
+    "windows",
+    "storefront-windows"
+  ],
+  "tags": [
+    "commercial",
+    "storefront",
+    "commercial-openings",
+    "shopfront"
+  ],
+  "aliases": [
+    "restaurant-window",
+    "glazing",
+    "storefront-bay"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.913384,
+    "height": 1.217905,
+    "depth": 0.11938,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.456692,
+      0.000559,
+      -0.055372
+    ],
+    "max": [
+      0.456692,
+      1.218463,
+      0.064008
+    ],
+    "center": [
+      0.0,
+      0.609511,
+      0.004318
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber"
+  ],
+  "colors": [
+    "grey",
+    "bronze",
+    "blue"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.9144,
+      1.2192,
+      0.078
+    ],
+    "offset": [
+      0.0,
+      0.6096,
+      0.025
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "attachment_points": [
+    {
+      "id": "opening-bottom-center",
+      "type": "window-opening",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "node": "opening-bottom-center"
+    }
+  ],
+  "relationships": {
+    "related_asset_ids": [
+      "ab8bdc32-043c-5998-8fb4-35b3102dc57b"
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1620,
+    "vertex_count": 3240,
+    "mesh_count": 15,
+    "primitive_count": 15,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 118476,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "storefront-window-36x48.glb",
+    "thumbnail": "storefront-window-36x48.webp"
+  },
+  "extensions": {
+    "fit": {
+      "status": "existing 36 × 48 opening and sill dimensions; glazing collision is a separate game decision",
+      "rough_opening_in": [
+        36,
+        48
+      ],
+      "rough_opening_m": [
+        0.9144,
+        1.2192
+      ],
+      "rough_opening_ticks": [
+        144,
+        192
+      ],
+      "sill_in": 36,
+      "sill_m": 0.9144,
+      "wall_depth_m": 0.1524,
+      "profile_status": "existing 36 × 48 opening and sill dimensions; glazing collision is a separate game decision",
+      "origin": "opening bottom-center at wall midplane",
+      "exterior": "local +Z",
+      "glass_nodes": [
+        "pane-01-glass"
+      ],
+      "pane_proxy_m": [
+        [
+          [
+            -0.4064,
+            0.049276,
+            0.014478
+          ],
+          [
+            0.4064,
+            1.169924,
+            0.020828
+          ]
+        ]
+      ]
+    }
+  },
+  "provenance": {
+    "creation_method": "Original game art authored in Blender. Seating, windows, and doors in the proof layouts are illustrative; no historical measurements inferred."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

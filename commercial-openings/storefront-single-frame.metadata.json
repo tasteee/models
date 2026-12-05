@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "017cbc2a-0abd-5376-a848-c3d54add2fe0",
+  "slug": "storefront-single-frame",
+  "name": "Commercial single-door frame",
+  "description": "Dark anodized commercial frame and aluminum threshold for the existing 38 × 84 in opening. Separate hinge anchor matches the published exterior-leaf convention.",
+  "category": "architecture",
+  "subcategories": [
+    "doors",
+    "door-frames"
+  ],
+  "tags": [
+    "commercial",
+    "storefront",
+    "commercial-openings",
+    "shopfront"
+  ],
+  "aliases": [
+    "commercial-jamb",
+    "storefront-frame"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.9652,
+    "height": 2.133092,
+    "depth": 0.152146,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4826,
+      0.0,
+      -0.076073
+    ],
+    "max": [
+      0.4826,
+      2.133092,
+      0.076073
+    ],
+    "center": [
+      0.0,
+      1.066546,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "grey",
+    "bronze"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "collision": {
+    "type": "compound",
+    "is_solid": true,
+    "colliders": [
+      {
+        "type": "box",
+        "is_solid": true,
+        "dimensions": [
+          0.0254,
+          2.1336,
+          0.081026
+        ],
+        "offset": [
+          -0.4699,
+          1.0668,
+          0.035687
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "type": "box",
+        "is_solid": true,
+        "dimensions": [
+          0.0254,
+          2.1336,
+          0.081026
+        ],
+        "offset": [
+          0.4699,
+          1.0668,
+          0.035687
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "type": "box",
+        "is_solid": true,
+        "dimensions": [
+          0.00508,
+          2.1336,
+          0.071374
+        ],
+        "offset": [
+          -0.48006,
+          1.0668,
+          -0.040513
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "type": "box",
+        "is_solid": true,
+        "dimensions": [
+          0.00508,
+          2.1336,
+          0.071374
+        ],
+        "offset": [
+          0.48006,
+          1.0668,
+          -0.040513
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "type": "box",
+        "is_solid": true,
+        "dimensions": [
+          0.9652,
+          0.0254,
+          0.1524
+        ],
+        "offset": [
+          0.0,
+          2.1209,
+          0.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "type": "box",
+        "is_solid": true,
+        "dimensions": [
+          0.9652,
+          0.018974,
+          0.1524
+        ],
+        "offset": [
+          0.0,
+          0.009487,
+          0.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "attachment_points": [
+    {
+      "id": "opening-finished-datum",
+      "type": "door-opening",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "node": "opening-finished-datum"
+    },
+    {
+      "id": "leaf-hinge",
+      "type": "door-hinge",
+      "position": [
+        -0.4572,
+        0.028575,
+        -0.00635
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "node": "leaf-hinge",
+      "compatible_types": [
+        "door-leaf"
+      ]
+    },
+    {
+      "id": "leaf-hinge-right-mirrored",
+      "type": "door-hinge",
+      "position": [
+        0.4572,
+        0.028575,
+        -0.00635
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "node": "leaf-hinge-right-mirrored",
+      "compatible_types": [
+        "door-leaf"
+      ]
+    }
+  ],
+  "relationships": {
+    "related_asset_ids": [
+      "b989f50c-f90c-5426-89da-7c23e2ea3e22"
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1728,
+    "vertex_count": 3456,
+    "mesh_count": 16,
+    "primitive_count": 16,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 127268,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "storefront-single-frame.glb",
+    "thumbnail": "storefront-single-frame.webp"
+  },
+  "extensions": {
+    "fit": {
+      "status": "existing opening dimensions; published 38-inch hinge convention; live game binding unverified",
+      "rough_opening_in": [
+        38,
+        84
+      ],
+      "rough_opening_m": [
+        0.9652,
+        2.1336
+      ],
+      "rough_opening_ticks": [
+        152,
+        336
+      ],
+      "sill_in": 0,
+      "sill_m": 0.0,
+      "wall_depth_m": 0.1524,
+      "profile_status": "existing opening dimensions; published 38-inch hinge convention; live game binding unverified",
+      "origin": "opening bottom-center at wall midplane",
+      "exterior": "local +Z",
+      "frame_id": "storefront-single-frame",
+      "leaf_id": "storefront-single-glass-leaf",
+      "closed_leaf_box_m": [
+        [
+          0.003175,
+          0.0015875,
+          -0.01016
+        ],
+        [
+          0.911225,
+          2.07645,
+          0.03429
+        ]
+      ],
+      "height_of_threshold_m": 0.0189738,
+      "mirror_right_leaf_on_x": true,
+      "verified_swing_target_deg": 90,
+      "hinge_left_m": [
+        -0.4572,
+        0.028575,
+        -0.00635
+      ],
+      "hinge_right_m": [
+        0.4572,
+        0.028575,
+        -0.00635
+      ],
+      "moving_collision_includes_glass": true,
+      "swing_sign_open_left_y": 1,
+      "swing_sign_open_right_y": -1,
+      "fixed_frame_boxes_m": [
+        [
+          [
+            -0.4826,
+            0.0,
+            -0.004826
+          ],
+          [
+            -0.4572,
+            2.1336,
+            0.0762
+          ]
+        ],
+        [
+          [
+            0.4572,
+            0.0,
+            -0.004826
+          ],
+          [
+            0.4826,
+            2.1336,
+            0.0762
+          ]
+        ],
+        [
+          [
+            -0.4826,
+            0.0,
+            -0.0762
+          ],
+          [
+            -0.47752,
+            2.1336,
+            -0.004826
+          ]
+        ],
+        [
+          [
+            0.47752,
+            0.0,
+            -0.0762
+          ],
+          [
+            0.4826,
+            2.1336,
+            -0.004826
+          ]
+        ],
+        [
+          [
+            -0.4826,
+            2.1082,
+            -0.0762
+          ],
+          [
+            0.4826,
+            2.1336,
+            0.0762
+          ]
+        ],
+        [
+          [
+            -0.4826,
+            0.0,
+            -0.0762
+          ],
+          [
+            0.4826,
+            0.0189738,
+            0.0762
+          ]
+        ]
+      ],
+      "nominal_clear_at_open_in": 34.65,
+      "nominal_clear_at_open_m": 0.88011,
+      "no_static_center_post": false
+    }
+  },
+  "provenance": {
+    "creation_method": "Original game art authored in Blender. Seating, windows, and doors in the proof layouts are illustrative; no historical measurements inferred."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

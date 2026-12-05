@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "ce9d664e-3d3f-5d44-a102-22f464d0aa61",
+  "slug": "storefront-vertical-pull",
+  "name": "Commercial vertical pull handle",
+  "description": "Satin vertical pull to mount in place of the default exterior horizontal pull. Interior push rail stays on the glass leaf.",
+  "category": "building-materials",
+  "subcategories": [
+    "door-hardware"
+  ],
+  "tags": [
+    "commercial",
+    "storefront",
+    "commercial-openings",
+    "shopfront"
+  ],
+  "aliases": [
+    "vertical-pull",
+    "door-handle"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.028071,
+    "height": 0.270676,
+    "depth": 0.032259,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.014326,
+      -0.135084,
+      -0.000254
+    ],
+    "max": [
+      0.013745,
+      0.135592,
+      0.032005
+    ],
+    "center": [
+      -0.00029,
+      0.000254,
+      0.015876
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "hardware-mount",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "grey",
+    "bronze"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "attachment_points": [
+    {
+      "id": "hardware-origin",
+      "type": "pull-handle",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "node": "hardware-origin",
+      "compatible_types": [
+        "door-hardware"
+      ]
+    }
+  ],
+  "relationships": {
+    "related_asset_ids": [
+      "b989f50c-f90c-5426-89da-7c23e2ea3e22",
+      "aed9c0c0-1d16-51c6-a5ee-664aec0a0c5d"
+    ]
+  },
+  "geometry": {
+    "triangle_count": 208,
+    "vertex_count": 176,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 7920,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "storefront-vertical-pull.glb",
+    "thumbnail": "storefront-vertical-pull.webp"
+  },
+  "extensions": {
+    "fit": {
+      "status": "optional replacement asset; attach to either leaf exterior-hardware-mount"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original game art authored in Blender. Seating, windows, and doors in the proof layouts are illustrative; no historical measurements inferred."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

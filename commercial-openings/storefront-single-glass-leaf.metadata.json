@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "b989f50c-f90c-5426-89da-7c23e2ea3e22",
+  "slug": "storefront-single-glass-leaf",
+  "name": "Commercial glass leaf · single",
+  "description": "Single commercial glass leaf with a kick rail, an interior horizontal push rail, and a removable exterior horizontal pull. Uses the published left-hinge axis of the 38 × 84 rough opening.",
+  "category": "architecture",
+  "subcategories": [
+    "doors",
+    "door-leaves"
+  ],
+  "tags": [
+    "commercial",
+    "storefront",
+    "commercial-openings",
+    "shopfront"
+  ],
+  "aliases": [
+    "glass-door",
+    "push-bar",
+    "commercial-leaf"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.91882,
+    "height": 2.074862,
+    "depth": 0.101608,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.007315,
+      0.001588,
+      -0.051893
+    ],
+    "max": [
+      0.911504,
+      2.07645,
+      0.049715
+    ],
+    "center": [
+      0.452095,
+      1.039019,
+      -0.001089
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "hinge-axis-bottom",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber"
+  ],
+  "colors": [
+    "grey",
+    "bronze",
+    "blue"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.90805,
+      2.074863,
+      0.04445
+    ],
+    "offset": [
+      0.4572,
+      1.039019,
+      0.012065
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "attachment_points": [
+    {
+      "id": "hinge",
+      "type": "door-leaf",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "node": "hinge",
+      "compatible_types": [
+        "door-hinge"
+      ]
+    },
+    {
+      "id": "exterior-hardware-mount",
+      "type": "door-hardware",
+      "position": [
+        0.779907,
+        1.016,
+        0.017653
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "node": "exterior-hardware-mount",
+      "compatible_types": [
+        "pull-handle"
+      ]
+    }
+  ],
+  "relationships": {
+    "related_asset_ids": [
+      "017cbc2a-0abd-5376-a848-c3d54add2fe0",
+      "ce9d664e-3d3f-5d44-a102-22f464d0aa61"
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2364,
+    "vertex_count": 4148,
+    "mesh_count": 26,
+    "primitive_count": 26,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 154568,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "storefront-single-glass-leaf.glb",
+    "thumbnail": "storefront-single-glass-leaf.webp"
+  },
+  "extensions": {
+    "fit": {
+      "status": "existing opening dimensions; published 38-inch hinge convention; live game binding unverified",
+      "rough_opening_in": [
+        38,
+        84
+      ],
+      "rough_opening_m": [
+        0.9652,
+        2.1336
+      ],
+      "rough_opening_ticks": [
+        152,
+        336
+      ],
+      "sill_in": 0,
+      "sill_m": 0.0,
+      "wall_depth_m": 0.1524,
+      "profile_status": "existing opening dimensions; published 38-inch hinge convention; live game binding unverified",
+      "origin": "opening bottom-center at wall midplane",
+      "exterior": "local +Z",
+      "frame_id": "storefront-single-frame",
+      "leaf_id": "storefront-single-glass-leaf",
+      "closed_leaf_box_m": [
+        [
+          0.003175,
+          0.0015875,
+          -0.01016
+        ],
+        [
+          0.911225,
+          2.07645,
+          0.03429
+        ]
+      ],
+      "height_of_threshold_m": 0.0189738,
+      "mirror_right_leaf_on_x": true,
+      "verified_swing_target_deg": 90,
+      "hinge_left_m": [
+        -0.4572,
+        0.028575,
+        -0.00635
+      ],
+      "hinge_right_m": [
+        0.4572,
+        0.028575,
+        -0.00635
+      ],
+      "moving_collision_includes_glass": true,
+      "swing_sign_open_left_y": 1,
+      "swing_sign_open_right_y": -1,
+      "fixed_frame_boxes_m": [
+        [
+          [
+            -0.4826,
+            0.0,
+            -0.004826
+          ],
+          [
+            -0.4572,
+            2.1336,
+            0.0762
+          ]
+        ],
+        [
+          [
+            0.4572,
+            0.0,
+            -0.004826
+          ],
+          [
+            0.4826,
+            2.1336,
+            0.0762
+          ]
+        ],
+        [
+          [
+            -0.4826,
+            0.0,
+            -0.0762
+          ],
+          [
+            -0.47752,
+            2.1336,
+            -0.004826
+          ]
+        ],
+        [
+          [
+            0.47752,
+            0.0,
+            -0.0762
+          ],
+          [
+            0.4826,
+            2.1336,
+            -0.004826
+          ]
+        ],
+        [
+          [
+            -0.4826,
+            2.1082,
+            -0.0762
+          ],
+          [
+            0.4826,
+            2.1336,
+            0.0762
+          ]
+        ],
+        [
+          [
+            -0.4826,
+            0.0,
+            -0.0762
+          ],
+          [
+            0.4826,
+            0.0189738,
+            0.0762
+          ]
+        ]
+      ],
+      "nominal_clear_at_open_in": 34.65,
+      "nominal_clear_at_open_m": 0.88011,
+      "glass_nodes": [
+        "leaf-glass"
+      ],
+      "default_removable_hardware_node": "default-exterior-horizontal-pull",
+      "moving_collider_excludes_decorative_hardware": true,
+      "visual_clear_width_at_90_m": 0.864685
+    }
+  },
+  "provenance": {
+    "creation_method": "Original game art authored in Blender. Seating, windows, and doors in the proof layouts are illustrative; no historical measurements inferred."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
