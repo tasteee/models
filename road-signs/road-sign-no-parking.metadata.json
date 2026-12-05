@@ -1,0 +1,359 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "03482e20-1328-55e9-a0b3-463906e1698e",
+  "name": "No Parking Sign",
+  "slug": "road-sign-no-parking",
+  "description": "A white no-parking sign with a black P inside a red ring and slash on a galvanized post. Real-world size about 0.46 m wide, 2.71 m tall.",
+  "category": "signage",
+  "subcategories": [
+    "road-signs"
+  ],
+  "tags": [
+    "road-sign",
+    "parking",
+    "outdoor"
+  ],
+  "aliases": [
+    "no parking sign"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.46,
+    "height": 2.705,
+    "depth": 0.185
+  },
+  "bounds": {
+    "min": [
+      -0.23,
+      0.0,
+      -0.045
+    ],
+    "max": [
+      0.23,
+      2.705,
+      0.14
+    ],
+    "center": [
+      0.0,
+      1.3525,
+      0.0475
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center"
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "black",
+    "red",
+    "gray",
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.46,
+      2.705,
+      0.2
+    ],
+    "offset": [
+      0.0,
+      1.3525,
+      0.0475
+    ]
+  },
+  "geometry": {
+    "triangle_count": 680,
+    "vertex_count": 567,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 28108,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "road-sign-no-parking.glb",
+    "thumbnail": "road-sign-no-parking.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.23,
+        -0.045
+      ],
+      [
+        0.23,
+        -0.045
+      ],
+      [
+        0.23,
+        0.14
+      ],
+      [
+        -0.23,
+        0.14
+      ]
+    ],
+    "area_m2": 0.0851
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "post",
+      "node": "Post",
+      "parent_part": null
+    },
+    {
+      "id": "signface",
+      "node": "SignFace",
+      "parent_part": null
+    },
+    {
+      "id": "text-p",
+      "node": "Text_P",
+      "parent_part": null
+    },
+    {
+      "id": "redring",
+      "node": "RedRing",
+      "parent_part": null
+    },
+    {
+      "id": "redslash",
+      "node": "RedSlash",
+      "parent_part": null
+    },
+    {
+      "id": "mount",
+      "node": "Mount",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "post",
+      "material": "GalvanizedSteel",
+      "label": "Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "face",
+      "material": "SignWhite",
+      "label": "Sign face",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "text",
+      "material": "SignBlack",
+      "label": "P legend",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "ring",
+      "material": "SignRed",
+      "label": "Ring and slash",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "8ea8aec4-267d-5c7c-bbe6-6252d0ebed2f",
+    "collection_ids": [
+      "road-signs"
+    ],
+    "variant_group_id": "8ea8aec4-267d-5c7c-bbe6-6252d0ebed2f",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "df61059c-54b4-57e1-9536-51581bdd8084",
+      "c76af74d-c8fc-5a3e-9975-46e5fe0a2cda",
+      "482993f9-b1b6-50f9-9a9f-93b7bdd15f2b",
+      "bc949c18-8796-5d0d-8afc-9b1a2f55b5a8",
+      "4e2ed0d7-b4ab-5fdf-954f-8696b02506c8",
+      "bb287037-fb9f-5985-9fde-50b8e08dc71f",
+      "5146abb5-7154-5a25-864f-5c6c2ff8225b",
+      "e8067a21-ff22-5ed3-9ced-4cc01b4d74cc",
+      "c979dca9-0562-5de3-8fd7-30cb6d3635b5",
+      "ea755eb1-dac1-531b-b6ae-7c3e558810b9",
+      "2181a2c6-dd3a-5d92-a2c0-abbbe736ce20"
+    ]
+  },
+  "variant_attributes": {
+    "kind": "no-parking",
+    "category": "road-sign"
+  },
+  "extensions": {
+    "road_sign_collection": {
+      "kind": "no-parking"
+    }
+  },
+  "lights": [],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "street",
+      "sidewalk",
+      "alley",
+      "rural-road"
+    ],
+    "companion_categories": [
+      "infrastructure",
+      "lighting"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 1.38,
+    "preferred_spacing_m": 3.68,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "road-sign-no-parking-lod1.glb",
+      "triangle_count": 340,
+      "screen_coverage_threshold": 0.15
+    },
+    {
+      "level": 2,
+      "file": "road-sign-no-parking-lod2.glb",
+      "triangle_count": 236,
+      "screen_coverage_threshold": 0.05
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed street furniture shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "docs/art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T12:00:00Z",
+    "updated_at": "2026-12-05T12:00:00Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "36e56d68bc673eb04b67f664d85de1840c70e3454a06aca7a31dbf373dea3357"
+  }
+}
