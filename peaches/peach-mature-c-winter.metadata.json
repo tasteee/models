@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "99508a97-c662-515c-8153-df50166aaf4e",
+  "name": "Peach Mature C — Bare Winter",
+  "slug": "peach-mature-c-winter",
+  "description": "A mature peach tree with a gnarled old tree form, bare for winter, showing its full branch and twig structure.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous",
+    "fruit-trees"
+  ],
+  "tags": [
+    "fruit-tree",
+    "peach",
+    "deciduous",
+    "broadleaf",
+    "orchard",
+    "mature",
+    "winter",
+    "bare",
+    "leafless",
+    "leaning",
+    "gnarled"
+  ],
+  "aliases": [
+    "peach tree",
+    "Prunus persica"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 4.475671,
+    "height": 4.34214,
+    "depth": 3.906462
+  },
+  "bounds": {
+    "min": [
+      -2.570194,
+      0.0,
+      -2.20766
+    ],
+    "max": [
+      1.905477,
+      4.34214,
+      1.698802
+    ],
+    "center": [
+      -0.332358,
+      2.17107,
+      -0.254429
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "brown",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.408,
+      1.4,
+      0.408
+    ],
+    "offset": [
+      0,
+      0.7,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 10911,
+    "vertex_count": 6370,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 271540,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "peach-mature-c-winter.glb",
+    "thumbnail": "peach-mature-c-winter.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate"
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "fruit-tree-peach",
+    "collection_ids": [
+      "peaches",
+      "fruit-trees",
+      "greenery"
+    ],
+    "variant_group_id": "peach-mature-c",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "710cfc28-d771-5841-92c9-71e0568b8bf8",
+      "e5600aad-ef31-5078-b63b-aba22552703d"
+    ]
+  },
+  "variant_attributes": {
+    "growth_stage": "mature",
+    "shape": "C",
+    "shape_name": "Gnarled old tree",
+    "season_state": "winter"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "orchard",
+      "garden",
+      "farmland",
+      "countryside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers"
+    ],
+    "minimum_spacing_m": 2.24,
+    "preferred_spacing_m": 4.7,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "peach-mature-c-winter-lod1.glb",
+      "triangle_count": 8670,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "peach-mature-c-winter-lod2.glb",
+      "triangle_count": 3388,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 423",
+      "tools/fruit_tree.py and tools/species.py (fruit tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

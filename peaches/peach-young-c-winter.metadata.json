@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "7ed9f7fc-5bd3-579c-ad0e-2dc1703ad2c5",
+  "name": "Peach Young C — Bare Winter",
+  "slug": "peach-young-c-winter",
+  "description": "A young peach tree with a leaning young tree form, bare for winter, showing its full branch and twig structure.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous",
+    "fruit-trees"
+  ],
+  "tags": [
+    "fruit-tree",
+    "peach",
+    "deciduous",
+    "broadleaf",
+    "orchard",
+    "young",
+    "winter",
+    "bare",
+    "leafless",
+    "leaning"
+  ],
+  "aliases": [
+    "peach tree",
+    "Prunus persica"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.426431,
+    "height": 2.53498,
+    "depth": 1.83823
+  },
+  "bounds": {
+    "min": [
+      -1.072166,
+      0.0,
+      -1.030545
+    ],
+    "max": [
+      0.354265,
+      2.53498,
+      0.807685
+    ],
+    "center": [
+      -0.35895,
+      1.26749,
+      -0.11143
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "brown",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.144,
+      2.4,
+      0.144
+    ],
+    "offset": [
+      0,
+      1.2,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2580,
+    "vertex_count": 1507,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 65928,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "peach-young-c-winter.glb",
+    "thumbnail": "peach-young-c-winter.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate"
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "fruit-tree-peach",
+    "collection_ids": [
+      "peaches",
+      "fruit-trees",
+      "greenery"
+    ],
+    "variant_group_id": "peach-young-c",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "94d5f74c-5d8a-5d93-8463-67716b6aa72c",
+      "b705702a-759b-5f6f-b7c1-f31c78974210"
+    ]
+  },
+  "variant_attributes": {
+    "growth_stage": "young",
+    "shape": "C",
+    "shape_name": "Leaning young tree",
+    "season_state": "winter"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "orchard",
+      "garden",
+      "farmland",
+      "countryside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers"
+    ],
+    "minimum_spacing_m": 0.92,
+    "preferred_spacing_m": 1.93,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "peach-young-c-winter-lod1.glb",
+      "triangle_count": 1568,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "peach-young-c-winter-lod2.glb",
+      "triangle_count": 672,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 413",
+      "tools/fruit_tree.py and tools/species.py (fruit tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
