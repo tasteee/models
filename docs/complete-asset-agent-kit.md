@@ -315,6 +315,8 @@ Metadata may include collection, family and variant group identifiers, parent as
 
 ### Reusable finishes are the default
 
+For multi-zone customization, placed graphics, interchangeable parts and live surfaces, follow [the asset customization specification](asset-customization.md).
+
 - **Tint** a named material for solid color changes. Red and blue paint can share the same maps; preserve metalness, roughness and clearcoat where appropriate. Do not make a texture just to change a flat color.
 - **Swap a material or texture** for a different surface or print (e.g. cotton vs. satin, stripes vs. polka dots). Use tileable patterns at a consistent physical scale and reuse them across compatible assets. Use UV-mapped artwork or a decal for a placed graphic or livery. Do not bake colors or prints into mesh geometry.
 - **Isolate what changes.** Use stable, descriptive material slot names (e.g. `body_paint` or `shirt_fabric`); keep glass, trim, tires, decals and other independent surfaces separate. Do not tint the entire scene by default. Include one finished default appearance that works without variant support.

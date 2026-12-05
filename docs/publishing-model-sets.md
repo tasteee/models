@@ -2,6 +2,8 @@
 
 Publish **one flat folder per collection**. Give every independently cataloged geometry asset its own GLB, metadata file, and thumbnail, but do not nest each model in another folder. A finish-only variant (color, texture, or print) belongs to the same asset and does not get a duplicate GLB or catalog row. The [Complete Asset Agent Kit](complete-asset-agent-kit.md) still defines the working package layout, art standard, taxonomy, and source metadata.
 
+See [the asset customization specification](asset-customization.md) for publishing configurable assets without duplicating geometry or catalog entries.
+
 ## 1. Upload the complete collection
 
 For example, `elms/` contains:
