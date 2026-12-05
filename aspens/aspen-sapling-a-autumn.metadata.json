@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "c1a7b4cd-2b04-50a1-b685-fb223aeebea5",
+  "name": "Aspen Sapling A — Autumn",
+  "slug": "aspen-sapling-a-autumn",
+  "description": "Open single shoot with gold and yellow aspen foliage.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor"
+  ],
+  "aliases": [
+    "sapling aspen A",
+    "autumn deciduous tree"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.24368,
+    "height": 2.693468,
+    "depth": 1.436154
+  },
+  "bounds": {
+    "min": [
+      -0.562423,
+      0.0,
+      -0.771247
+    ],
+    "max": [
+      0.681258,
+      2.693468,
+      0.664907
+    ],
+    "center": [
+      0.059417,
+      1.346734,
+      -0.05317
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "cream",
+    "brown",
+    "dark-brown",
+    "yellow",
+    "gold"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.077,
+      1.024,
+      0.077
+    ],
+    "offset": [
+      0,
+      0.512,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 3077,
+    "vertex_count": 7851,
+    "mesh_count": 2,
+    "primitive_count": 12,
+    "material_count": 12,
+    "texture_count": 0,
+    "file_size_bytes": 217032,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "aspen-sapling-a-autumn.glb",
+    "thumbnail": "aspen-sapling-a-autumn.webp"
+  },
+  "variants": [
+    {
+      "id": "green",
+      "asset_id": "193e2348-18af-52bc-ba6e-e5573879a16f",
+      "attributes": {
+        "season": "green"
+      }
+    },
+    {
+      "id": "winter",
+      "asset_id": "b12f60af-2e5e-5092-bd40-adab88d188c7",
+      "attributes": {
+        "season": "winter"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-branches",
+      "node": "Trunk and Branches"
+    },
+    {
+      "id": "foliage",
+      "node": "Foliage Autumn"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "palette-1",
+      "material": "Bark · sage ivory",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "material": "Bark · pale celery",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "material": "Bark · cool gray-green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "material": "Bark · muted olive twigs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-5",
+      "material": "Bark · rough slate foot",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-6",
+      "material": "Bark · charcoal eye scars",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-7",
+      "material": "Bark · oxidized scars",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-8",
+      "material": "Autumn · old gold",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-9",
+      "material": "Autumn · warm yellow",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-10",
+      "material": "Autumn · lemon",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-11",
+      "material": "Autumn · bright gold",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-12",
+      "material": "Autumn · sunlit straw",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shapes and seasonal palettes",
+    "references": [
+      "Supplied stylized mid-poly asset art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "aspen_collection": {
+      "growth_stage": "sapling",
+      "shape": "A",
+      "season": "autumn",
+      "season_group": "aspen-sapling-a",
+      "placement_anchor": "trunk base",
+      "separate_foliage": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "aspen-sapling-a-autumn-lod1.glb",
+      "triangle_count": 2137
+    },
+    {
+      "level": 2,
+      "file": "aspen-sapling-a-autumn-lod2.glb",
+      "triangle_count": 1603
+    }
+  ]
+}

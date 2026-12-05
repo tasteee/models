@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "bea148ee-ebcd-5aaa-a47e-99409a59419b",
+  "name": "Aspen Mature B — Green",
+  "slug": "aspen-mature-b-green",
+  "description": "Twin column with layered green aspen foliage.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor",
+    "mature"
+  ],
+  "aliases": [
+    "mature aspen B",
+    "green deciduous tree"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 7.91462,
+    "height": 14.366425,
+    "depth": 8.405785
+  },
+  "bounds": {
+    "min": [
+      -3.754114,
+      0.0,
+      -4.619695
+    ],
+    "max": [
+      4.160506,
+      14.366425,
+      3.78609
+    ],
+    "center": [
+      0.203196,
+      7.183212,
+      -0.416802
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "cream",
+    "brown",
+    "dark-brown",
+    "green",
+    "dark-green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      1.224,
+      5.459,
+      1.224
+    ],
+    "offset": [
+      0,
+      2.7295,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 22672,
+    "vertex_count": 61948,
+    "mesh_count": 2,
+    "primitive_count": 12,
+    "material_count": 12,
+    "texture_count": 0,
+    "file_size_bytes": 1632964,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "aspen-mature-b-green.glb",
+    "thumbnail": "aspen-mature-b-green.webp"
+  },
+  "variants": [
+    {
+      "id": "autumn",
+      "asset_id": "eeabd4d1-ebe4-5f48-b0c9-cae972422be6",
+      "attributes": {
+        "season": "autumn"
+      }
+    },
+    {
+      "id": "winter",
+      "asset_id": "5bba9396-b3be-511c-bdd0-281ee145a210",
+      "attributes": {
+        "season": "winter"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-branches",
+      "node": "Trunk and Branches.006"
+    },
+    {
+      "id": "foliage",
+      "node": "Foliage Green.006"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "palette-1",
+      "material": "Bark · sage ivory",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "material": "Bark · pale celery",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "material": "Bark · cool gray-green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "material": "Bark · muted olive twigs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-5",
+      "material": "Bark · rough slate foot",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-6",
+      "material": "Bark · charcoal eye scars",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-7",
+      "material": "Bark · oxidized scars",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-8",
+      "material": "Green · shadow",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-9",
+      "material": "Green · sage",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-10",
+      "material": "Green · green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-11",
+      "material": "Green · spring",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-12",
+      "material": "Green · sunlit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shapes and seasonal palettes",
+    "references": [
+      "Supplied stylized mid-poly asset art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "aspen_collection": {
+      "growth_stage": "mature",
+      "shape": "B",
+      "season": "green",
+      "season_group": "aspen-mature-b",
+      "placement_anchor": "trunk base",
+      "separate_foliage": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "aspen-mature-b-green-lod1.glb",
+      "triangle_count": 13780
+    },
+    {
+      "level": 2,
+      "file": "aspen-mature-b-green-lod2.glb",
+      "triangle_count": 8452
+    }
+  ]
+}

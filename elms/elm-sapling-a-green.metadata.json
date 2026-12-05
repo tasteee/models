@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "6d63bb48-f758-5c1e-b9c1-e42ba8a50db7",
+  "name": "Elm Sapling A — Green",
+  "slug": "elm-sapling-a-green",
+  "description": "Single open leader with layered green elm foliage.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor"
+  ],
+  "aliases": [
+    "sapling elm A",
+    "green deciduous tree"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.593506,
+    "height": 2.881839,
+    "depth": 1.189228
+  },
+  "bounds": {
+    "min": [
+      -0.777191,
+      0.0,
+      -0.657356
+    ],
+    "max": [
+      0.816314,
+      2.881839,
+      0.531872
+    ],
+    "center": [
+      0.019562,
+      1.440919,
+      -0.062742
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "dark-brown",
+    "green",
+    "dark-green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.083,
+      1.095,
+      0.083
+    ],
+    "offset": [
+      0,
+      0.5475,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 3678,
+    "vertex_count": 9698,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 263356,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "elm-sapling-a-green.glb",
+    "thumbnail": "elm-sapling-a-green.webp"
+  },
+  "variants": [
+    {
+      "id": "autumn",
+      "asset_id": "7a7b6b57-b6ce-5cac-8c16-adbb979ff290",
+      "attributes": {
+        "season": "autumn"
+      }
+    },
+    {
+      "id": "winter",
+      "asset_id": "034a2fa3-9c16-5299-ba99-96a5085fd0c2",
+      "attributes": {
+        "season": "winter"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-branches",
+      "node": "Trunk and Branches"
+    },
+    {
+      "id": "foliage",
+      "node": "Foliage Green"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "palette-1",
+      "material": "Bark · ash gray brown",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "material": "Bark · weathered warm ridge",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "material": "Bark · dark elm grooves",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "material": "Bark · branch brown",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-5",
+      "material": "Bark · shaded root flare",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-6",
+      "material": "Green · deep elm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-7",
+      "material": "Green · olive elm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-8",
+      "material": "Green · elm leaf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-9",
+      "material": "Green · fern gold",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-10",
+      "material": "Green · light leaf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shapes and seasonal palettes",
+    "references": [
+      "Supplied stylized mid-poly asset art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "elm_collection": {
+      "growth_stage": "sapling",
+      "shape": "A",
+      "season": "green",
+      "season_group": "elm-sapling-a",
+      "placement_anchor": "trunk base",
+      "separate_foliage": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "elm-sapling-a-green-lod1.glb",
+      "triangle_count": 2450
+    },
+    {
+      "level": 2,
+      "file": "elm-sapling-a-green-lod2.glb",
+      "triangle_count": 1728
+    }
+  ]
+}

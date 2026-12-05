@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "8bda93bc-a60d-5426-af28-9f5154ff2e7f",
+  "name": "Birch Sapling A — Autumn",
+  "slug": "birch-sapling-a-autumn",
+  "description": "Slender whip with gold and yellow birch foliage.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor"
+  ],
+  "aliases": [
+    "sapling birch A",
+    "autumn deciduous tree"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.264105,
+    "height": 2.53459,
+    "depth": 1.312158
+  },
+  "bounds": {
+    "min": [
+      -0.591301,
+      0.0,
+      -0.662049
+    ],
+    "max": [
+      0.672804,
+      2.53459,
+      0.650109
+    ],
+    "center": [
+      0.040752,
+      1.267295,
+      -0.00597
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "cream",
+    "brown",
+    "dark-brown",
+    "yellow",
+    "gold"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.061,
+      0.963,
+      0.061
+    ],
+    "offset": [
+      0,
+      0.4815,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 5418,
+    "vertex_count": 12966,
+    "mesh_count": 2,
+    "primitive_count": 12,
+    "material_count": 12,
+    "texture_count": 0,
+    "file_size_bytes": 353836,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "birch-sapling-a-autumn.glb",
+    "thumbnail": "birch-sapling-a-autumn.webp"
+  },
+  "variants": [
+    {
+      "id": "green",
+      "asset_id": "ade33e80-c329-599f-9276-6c6a9fa7fbd1",
+      "attributes": {
+        "season": "green"
+      }
+    },
+    {
+      "id": "winter",
+      "asset_id": "4c5a875c-89d2-590c-9ecc-f4a843db1602",
+      "attributes": {
+        "season": "winter"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-branches",
+      "node": "Trunk and Branches"
+    },
+    {
+      "id": "foliage",
+      "node": "Foliage Autumn"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "palette-1",
+      "material": "Bark · ivory paper",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "material": "Bark · cool ivory",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "material": "Bark · pale underlayer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "material": "Bark · bronze twigs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-5",
+      "material": "Bark · rough umber base",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-6",
+      "material": "Bark · charcoal lenticels",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-7",
+      "material": "Bark · weathered ochre scars",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-8",
+      "material": "Autumn · olive gold",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-9",
+      "material": "Autumn · old gold",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-10",
+      "material": "Autumn · birch gold",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-11",
+      "material": "Autumn · honey yellow",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-12",
+      "material": "Autumn · bright straw",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shapes and seasonal palettes",
+    "references": [
+      "Supplied stylized mid-poly asset art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "birch_collection": {
+      "growth_stage": "sapling",
+      "shape": "A",
+      "season": "autumn",
+      "season_group": "birch-sapling-a",
+      "placement_anchor": "trunk base",
+      "separate_foliage": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "birch-sapling-a-autumn-lod1.glb",
+      "triangle_count": 4232
+    },
+    {
+      "level": 2,
+      "file": "birch-sapling-a-autumn-lod2.glb",
+      "triangle_count": 3512
+    }
+  ]
+}

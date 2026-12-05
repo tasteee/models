@@ -1,6 +1,6 @@
 # Complete 3D Asset Production Agent Kit
 
-For this GitHub repo, follow the [model-set publishing checklist](publishing-model-sets.md) after producing and validating assets. It specifies which files to upload, how to keep each asset browsable, and when to mark a collection complete.
+For this GitHub repo, follow the [model-set publishing checklist](publishing-model-sets.md) after producing and validating assets. It specifies the flat GitHub layout and how to publish and verify a complete collection.
 
 ## Start here — instructions for the agent
 

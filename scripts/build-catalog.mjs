@@ -7,6 +7,7 @@ const assets = names.flatMap((collection) => {
   const prefix = (path) => collection + '/' + path;
   return data.assets.map((asset) => ({
     ...asset, collection, model: prefix(asset.model), thumbnail: prefix(asset.thumbnail),
+    ...(asset.metadata ? { metadata: prefix(asset.metadata) } : {}),
     lods: (asset.lods ?? []).map((lod) => ({ ...lod, model: prefix(lod.model) })),
   }));
 });
