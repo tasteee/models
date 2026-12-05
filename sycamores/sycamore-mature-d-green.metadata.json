@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "e30f6688-8862-54e8-8c95-7545bbd57805",
+  "name": "Sycamore Mature D — Green",
+  "slug": "sycamore-mature-d-green",
+  "description": "Asymmetric creek giant with layered green sycamore foliage.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor",
+    "mature"
+  ],
+  "aliases": [
+    "mature sycamore D",
+    "green deciduous tree"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 34.297379,
+    "height": 29.222775,
+    "depth": 27.52885
+  },
+  "bounds": {
+    "min": [
+      -13.472994,
+      0.0,
+      -12.204926
+    ],
+    "max": [
+      20.824385,
+      29.222775,
+      15.323924
+    ],
+    "center": [
+      3.675695,
+      14.611387,
+      1.559499
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "dark-brown",
+    "white",
+    "green",
+    "dark-green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      2.141,
+      11.105,
+      2.141
+    ],
+    "offset": [
+      0,
+      5.5525,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 31642,
+    "vertex_count": 90079,
+    "mesh_count": 2,
+    "primitive_count": 12,
+    "material_count": 12,
+    "texture_count": 0,
+    "file_size_bytes": 2361952,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "sycamore-mature-d-green.glb",
+    "thumbnail": "sycamore-mature-d-green.webp"
+  },
+  "variants": [
+    {
+      "id": "autumn",
+      "asset_id": "4a782bbf-1f8e-5169-93c9-20f2b5417c56",
+      "attributes": {
+        "season": "autumn"
+      }
+    },
+    {
+      "id": "winter",
+      "asset_id": "cfec6737-d4f3-5ba5-ab36-d25c5646fae4",
+      "attributes": {
+        "season": "winter"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-branches",
+      "node": "Trunk and Branches.008"
+    },
+    {
+      "id": "foliage",
+      "node": "Foliage Green.008"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "palette-1",
+      "material": "Bark · pale limestone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "material": "Bark · ivory peel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "material": "Bark · sage gray plate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "material": "Bark · basal gray brown",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-5",
+      "material": "Bark · furrow",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-6",
+      "material": "Bark · warm khaki plate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-7",
+      "material": "Bark · dark flake",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-8",
+      "material": "Green · deep",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-9",
+      "material": "Green · olive",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-10",
+      "material": "Green · plane leaf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-11",
+      "material": "Green · sunlit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-12",
+      "material": "Green · fresh",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shapes and seasonal palettes",
+    "references": [
+      "Supplied stylized mid-poly asset art direction",
+      "https://research.fs.usda.gov/silvics/sycamore",
+      "https://hgic.clemson.edu/factsheet/sycamore/"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "sycamore_collection": {
+      "growth_stage": "mature",
+      "shape": "D",
+      "season": "green",
+      "season_group": "sycamore-mature-d",
+      "placement_anchor": "trunk base",
+      "separate_foliage": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "sycamore-mature-d-green-lod1.glb",
+      "triangle_count": 20546
+    },
+    {
+      "level": 2,
+      "file": "sycamore-mature-d-green-lod2.glb",
+      "triangle_count": 11258
+    }
+  ]
+}
