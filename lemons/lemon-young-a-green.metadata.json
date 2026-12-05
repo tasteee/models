@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "49d198c8-5d26-5cbc-acf8-45a422fadbf3",
+  "name": "Lemon Young A — Green",
+  "slug": "lemon-young-a-green",
+  "description": "A young lemon tree with a open bush form, in evergreen leaf without fruit.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "evergreen",
+    "fruit-trees"
+  ],
+  "tags": [
+    "fruit-tree",
+    "lemon",
+    "citrus",
+    "evergreen",
+    "broadleaf",
+    "orchard",
+    "young",
+    "green-foliage",
+    "bushy"
+  ],
+  "aliases": [
+    "lemon tree",
+    "Citrus limon"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.84662,
+    "height": 2.42132,
+    "depth": 2.712399
+  },
+  "bounds": {
+    "min": [
+      -1.433615,
+      0.0,
+      -1.297971
+    ],
+    "max": [
+      1.413005,
+      2.42132,
+      1.414428
+    ],
+    "center": [
+      -0.010305,
+      1.21066,
+      0.058229
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green",
+    "dark-green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.144,
+      0.4,
+      0.144
+    ],
+    "offset": [
+      0,
+      0.2,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 17512,
+    "vertex_count": 15085,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 593012,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "lemon-young-a-green.glb",
+    "thumbnail": "lemon-young-a-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "subtropical",
+      "mediterranean"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "lemon-leaf-shade-green",
+      "material": "Lemon leaf · shade green",
+      "label": "Lemon leaf · shade green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lemon-leaf-mid-green",
+      "material": "Lemon leaf · mid green",
+      "label": "Lemon leaf · mid green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lemon-leaf-light-new-growth",
+      "material": "Lemon leaf · light new growth",
+      "label": "Lemon leaf · light new growth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "fruit-tree-lemon",
+    "collection_ids": [
+      "lemons",
+      "fruit-trees",
+      "greenery"
+    ],
+    "variant_group_id": "lemon-young-a",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "7fcc77b3-29a3-53d7-b9bc-6213f4376886"
+    ]
+  },
+  "variant_attributes": {
+    "growth_stage": "young",
+    "shape": "A",
+    "shape_name": "Open bush",
+    "season_state": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "orchard",
+      "grove",
+      "garden",
+      "courtyard"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers"
+    ],
+    "minimum_spacing_m": 1.42,
+    "preferred_spacing_m": 2.99,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "lemon-young-a-green-lod1.glb",
+      "triangle_count": 8002,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "lemon-young-a-green-lod2.glb",
+      "triangle_count": 3977,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 711",
+      "tools/fruit_tree.py and tools/species.py (fruit tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

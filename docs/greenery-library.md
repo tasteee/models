@@ -172,11 +172,11 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Fruiting version of every young and mature shape
 
 ### Lemon
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
-- [ ] Fruiting version of every young and mature shape
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
+- [x] Fruiting version of every young and mature shape
 
 ### Olive
 - [ ] Full collection published
