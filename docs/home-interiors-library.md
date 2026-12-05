@@ -30,16 +30,16 @@
 
 ### Armchairs
 
-- [ ] **AC-01 · Wingback.** Tall back, pronounced side wings, rolled front arms, slim carved legs and tightly fitted upholstery.
-- [ ] **AC-02 · Club chair.** Low barrel-like leather body, thick rolled arms, short stout feet and worn seam edges.
-- [ ] **AC-03 · Mid-century sling.** Angled walnut frame, suspended leather seat, thin cushion and exposed side supports.
-- [ ] **AC-04 · Upholstered reading chair.** Deep seat, broad softly squared arms, loose back cushion, grounded block feet.
-- [ ] **AC-05 · Rattan fan chair.** Open fan-shaped back, radiating cane ribs, high round seat and separate tie-on pad.
-- [ ] **AC-06 · Rocking chair.** Spindle back, shaped wooden rockers, sweeping arms and thin tie-on cushion.
-- [ ] **AC-07 · Swivel barrel.** Continuous rounded upper shell, scoop-shaped seat opening and inset circular base.
-- [ ] **AC-08 · Oversized beanbag chair.** Slumped bag volume, stitched panels, deep seated depression and side carry loop.
-- [ ] **AC-09 · Gothic throne accent.** Tall narrow pointed crown, dark carved posts and flat velvet panels; restrained ornament.
-- [ ] **AC-10 · Cantilever lounge chair.** Bent steel frame, suspended broad upholstered panels, squared arms and no rear legs.
+- [x] **AC-01 · Wingback.** Tall back, pronounced side wings, rolled front arms, slim carved legs and tightly fitted upholstery.
+- [x] **AC-02 · Club chair.** Low barrel-like leather body, thick rolled arms, short stout feet and worn seam edges.
+- [x] **AC-03 · Mid-century sling.** Angled walnut frame, suspended leather seat, thin cushion and exposed side supports.
+- [x] **AC-04 · Upholstered reading chair.** Deep seat, broad softly squared arms, loose back cushion, grounded block feet.
+- [x] **AC-05 · Rattan fan chair.** Open fan-shaped back, radiating cane ribs, high round seat and separate tie-on pad.
+- [x] **AC-06 · Rocking chair.** Spindle back, shaped wooden rockers, sweeping arms and thin tie-on cushion.
+- [x] **AC-07 · Swivel barrel.** Continuous rounded upper shell, scoop-shaped seat opening and inset circular base.
+- [x] **AC-08 · Oversized beanbag chair.** Slumped bag volume, stitched panels, deep seated depression and side carry loop.
+- [x] **AC-09 · Gothic throne accent.** Tall narrow pointed crown, dark carved posts and flat velvet panels; restrained ornament.
+- [x] **AC-10 · Cantilever lounge chair.** Bent steel frame, suspended broad upholstered panels, squared arms and no rear legs.
 
 ### Coffee tables
 

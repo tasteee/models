@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "ec1405f1-0924-5148-acef-9aba66cae230",
+  "name": "Armchair · Mid-Century Sling",
+  "slug": "armchair-mid-century-sling",
+  "description": "Open walnut-style support carrying a suspended seat and reclined leather back.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "armchairs"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "armchair",
+    "accent chair",
+    "lounge chair",
+    "Mid-Century Sling"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.822,
+    "height": 0.865286,
+    "depth": 0.821249,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.411,
+      0.0,
+      -0.405
+    ],
+    "max": [
+      0.411,
+      0.865286,
+      0.416249
+    ],
+    "center": [
+      0.0,
+      0.432643,
+      0.005625
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "leather",
+    "wood"
+  ],
+  "colors": [
+    "tan",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.822,
+      0.865286,
+      0.821249
+    ],
+    "offset": [
+      0.0,
+      0.432643,
+      0.005625
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1140,
+    "vertex_count": 722,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 30076,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "armchair-mid-century-sling.glb",
+    "thumbnail": "armchair-mid-century-sling.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        0.0,
+        0.42689,
+        0.151
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Structural frame.001"
+    },
+    {
+      "id": "part-2",
+      "node": "Seat and back cushions.002"
+    },
+    {
+      "id": "part-3",
+      "node": "Trim and hardware.002"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame finish · Mid-Century Sling",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Upholstery · Mid-Century Sling",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Piping and accents · Mid-Century Sling",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "armchairs",
+      "design_id": "AC-03",
+      "shape": "sling",
+      "seats": 1,
+      "static": true
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "f773c398-f19d-5b4d-9a6d-f4f2bf9a8009",
+  "name": "Armchair · Gothic Throne Accent",
+  "slug": "armchair-gothic-throne",
+  "description": "Dark pointed throne surround, velvet panels and carved arm supports.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "armchairs"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "armchair",
+    "accent chair",
+    "lounge chair",
+    "Gothic Throne Accent"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.754,
+    "height": 1.343995,
+    "depth": 0.7495,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.377,
+      0.0,
+      -0.341
+    ],
+    "max": [
+      0.377,
+      1.343995,
+      0.4085
+    ],
+    "center": [
+      0.0,
+      0.671997,
+      0.03375
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "colors": [
+    "red",
+    "dark-brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.754,
+      1.343995,
+      0.7495
+    ],
+    "offset": [
+      0.0,
+      0.671997,
+      0.03375
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2758,
+    "vertex_count": 2819,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 106888,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "armchair-gothic-throne.glb",
+    "thumbnail": "armchair-gothic-throne.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        0.0,
+        0.519,
+        0.151
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.006"
+    },
+    {
+      "id": "part-2",
+      "node": "Structural frame.005"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions.008"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware.008"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame finish · Gothic Throne Accent",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Upholstery · Gothic Throne Accent",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Piping and accents · Gothic Throne Accent",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "armchairs",
+      "design_id": "AC-09",
+      "shape": "gothic",
+      "seats": 1,
+      "static": true
+    }
+  }
+}

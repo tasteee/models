@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "023cfae9-0d0f-5d5f-8c5a-f0e4746ebce3",
+  "name": "Armchair · Rattan Fan",
+  "slug": "armchair-rattan-fan",
+  "description": "Open cane fan back with radial ribs, curved arms and a tie-on seat pad.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "armchairs"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "armchair",
+    "accent chair",
+    "lounge chair",
+    "Rattan Fan"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.999783,
+    "height": 1.262888,
+    "depth": 0.739,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.499891,
+      0.0,
+      -0.3175
+    ],
+    "max": [
+      0.499891,
+      1.262888,
+      0.4215
+    ],
+    "center": [
+      0.0,
+      0.631444,
+      0.052
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wicker",
+    "wood",
+    "fabric"
+  ],
+  "colors": [
+    "tan",
+    "beige"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.999783,
+      1.262888,
+      0.739
+    ],
+    "offset": [
+      0.0,
+      0.631444,
+      0.052
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 3006,
+    "vertex_count": 1829,
+    "mesh_count": 5,
+    "primitive_count": 6,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 75004,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "armchair-rattan-fan.glb",
+    "thumbnail": "armchair-rattan-fan.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        0.0,
+        0.488388,
+        0.151
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.003"
+    },
+    {
+      "id": "part-2",
+      "node": "Upholstered body.003"
+    },
+    {
+      "id": "part-3",
+      "node": "Structural frame.003"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware.004"
+    },
+    {
+      "id": "part-5",
+      "node": "Seat and back cushions.004"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame finish · Rattan Fan",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Natural woven cane.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Piping and accents · Rattan Fan",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Upholstery · Rattan Fan",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "armchairs",
+      "design_id": "AC-05",
+      "shape": "rattan",
+      "seats": 1,
+      "static": true
+    }
+  }
+}

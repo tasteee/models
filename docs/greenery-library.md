@@ -588,10 +588,10 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Large: calm face, screaming face, sleepy face
 
 ### Hollow Tree
-- [ ] Full collection published
-- [ ] Small: open hollow, hollow with nest
-- [ ] Medium: open hollow, hollow with door
-- [ ] Large: open hollow, walk-through hollow
+- [x] Full collection published
+- [x] Small: open hollow, hollow with nest
+- [x] Medium: open hollow, hollow with door
+- [x] Large: open hollow, walk-through hollow
 
 ### Lightning-Split Trunk
 - [ ] Full collection published
