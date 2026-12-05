@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "6290bbfe-df08-5dcb-a87b-58d84c2001a3",
+  "name": "Bookcase · Gothic Pointed Arch",
+  "slug": "bookcase-gothic-pointed-arch",
+  "description": "Dark timber Gothic bookcase with a pointed crown and a separately editable lower shelf node.",
+  "category": "furniture",
+  "subcategories": [
+    "shelving",
+    "storage"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "bookcase",
+    "bookshelf",
+    "shelving",
+    "Gothic Pointed Arch"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.139038,
+    "height": 2.072,
+    "depth": 0.466,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.569519,
+      0.0,
+      -0.216
+    ],
+    "max": [
+      0.569519,
+      2.072,
+      0.25
+    ],
+    "center": [
+      0.0,
+      1.036,
+      0.017
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "dark-brown",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.139038,
+      2.072,
+      0.466
+    ],
+    "offset": [
+      0.0,
+      1.036,
+      0.017
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2288,
+    "vertex_count": 3730,
+    "mesh_count": 5,
+    "primitive_count": 7,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 139556,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "bookcase-gothic-pointed-arch.glb",
+    "thumbnail": "bookcase-gothic-pointed-arch.webp"
+  },
+  "surface_zones": [
+    {
+      "id": "lower-base",
+      "type": "shelf",
+      "position": [
+        0.0,
+        0.191,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.862,
+        "depth": 0.377
+      },
+      "supported_categories": [
+        "decor",
+        "books"
+      ]
+    },
+    {
+      "id": "lift-out-shelf",
+      "type": "shelf",
+      "position": [
+        0.0,
+        0.559,
+        0.003
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.839,
+        "depth": 0.35200000000000004
+      },
+      "supported_categories": [
+        "decor",
+        "books"
+      ]
+    },
+    {
+      "id": "upper-open-shelf",
+      "type": "shelf",
+      "position": [
+        0.0,
+        1.112,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.85,
+        "depth": 0.377
+      },
+      "supported_categories": [
+        "decor",
+        "books"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.007"
+    },
+    {
+      "id": "part-2",
+      "node": "Cabinet shell.007"
+    },
+    {
+      "id": "part-3",
+      "node": "Veneer and trim.001"
+    },
+    {
+      "id": "part-4",
+      "node": "Open and internal shelves.006"
+    },
+    {
+      "id": "part-5",
+      "node": "Removable display shelf"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Support finish.007",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Primary finish.007",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Trim and exposed edge.007",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "bookcases",
+      "design_id": "BC-08",
+      "shape": "gothic-pointed-arch",
+      "static": true,
+      "removable_part_node": "Removable display shelf",
+      "remove_dependent_surface_zone": "lift-out-shelf"
+    }
+  }
+}

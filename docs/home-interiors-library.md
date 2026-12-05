@@ -82,16 +82,16 @@
 
 ### Bookcases
 
-- [ ] **BC-01 · Narrow budget five-shelf.** Fixed rectangular shelves, flat laminate, closed backing and simple toe-kick.
-- [ ] **BC-02 · Leaning ladder.** Back-leaning stiles and five open shelves that get progressively shallower upward.
-- [ ] **BC-03 · Oak library case.** Tall double bay with side pilasters, crown molding and optional simple anchor pairs.
-- [ ] **BC-04 · Low cube organizer.** Two rows of three deep cubbies in a wide, squat grid.
-- [ ] **BC-05 · Industrial frame.** Black steel X braces, thick reclaimed plank shelves and open sides.
-- [ ] **BC-06 · Barrister stack.** Four stacked glass-front tiers with distinct framed lift-door seams and shaped feet.
-- [ ] **BC-07 · Asymmetric display shelf.** Offset horizontal and vertical compartments with alternating wide and tall openings.
-- [ ] **BC-08 · Gothic pointed arch.** Dark wood frame with a pointed upper bay, removable lower display shelf and restrained tracery.
-- [ ] **BC-09 · Corner wedge.** Triangular shelves, clipped front corners and finished sides for a freestanding corner fit.
-- [ ] **BC-10 · Mid-century partition shelf.** Double-sided staggered shelves, slim posts and floating box compartments.
+- [x] **BC-01 · Narrow budget five-shelf.** Fixed rectangular shelves, flat laminate, closed backing and simple toe-kick.
+- [x] **BC-02 · Leaning ladder.** Back-leaning stiles and five open shelves that get progressively shallower upward.
+- [x] **BC-03 · Oak library case.** Tall double bay with side pilasters, crown molding and optional simple anchor pairs.
+- [x] **BC-04 · Low cube organizer.** Two rows of three deep cubbies in a wide, squat grid.
+- [x] **BC-05 · Industrial frame.** Black steel X braces, thick reclaimed plank shelves and open sides.
+- [x] **BC-06 · Barrister stack.** Four stacked glass-front tiers with distinct framed lift-door seams and shaped feet.
+- [x] **BC-07 · Asymmetric display shelf.** Offset horizontal and vertical compartments with alternating wide and tall openings.
+- [x] **BC-08 · Gothic pointed arch.** Dark wood frame with a pointed upper bay, removable lower display shelf and restrained tracery.
+- [x] **BC-09 · Corner wedge.** Triangular shelves, clipped front corners and finished sides for a freestanding corner fit.
+- [x] **BC-10 · Mid-century partition shelf.** Double-sided staggered shelves, slim posts and floating box compartments.
 
 ### Other lamps: wall and ceiling
 

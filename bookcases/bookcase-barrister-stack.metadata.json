@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "a5c7857d-1823-525c-afac-fe7024d4ac08",
+  "name": "Bookcase · Barrister Stack",
+  "slug": "bookcase-barrister-stack",
+  "description": "Four stacked barrister tiers behind transparent fixed glazing. Lift fronts are static closed.",
+  "category": "furniture",
+  "subcategories": [
+    "shelving",
+    "storage"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "bookcase",
+    "bookshelf",
+    "shelving",
+    "Barrister Stack"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.067,
+    "height": 1.589,
+    "depth": 0.4505,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5335,
+      0.0,
+      -0.2115
+    ],
+    "max": [
+      0.5335,
+      1.589,
+      0.239
+    ],
+    "center": [
+      0.0,
+      0.7945,
+      0.01375
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.067,
+      1.589,
+      0.4505
+    ],
+    "offset": [
+      0.0,
+      0.7945,
+      0.01375
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 5740,
+    "vertex_count": 9792,
+    "mesh_count": 5,
+    "primitive_count": 7,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 348624,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "bookcase-barrister-stack.glb",
+    "thumbnail": "bookcase-barrister-stack.webp"
+  },
+  "surface_zones": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet and supports.005"
+    },
+    {
+      "id": "part-2",
+      "node": "Cabinet shell.005"
+    },
+    {
+      "id": "part-3",
+      "node": "Doors and drawer fronts"
+    },
+    {
+      "id": "part-4",
+      "node": "glass"
+    },
+    {
+      "id": "part-5",
+      "node": "Hardware.003"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Support finish.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Trim and exposed edge.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Primary finish.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Clear neutral bookcase glass",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Weathered decorative metal.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "bookcases",
+      "design_id": "BC-06",
+      "shape": "barrister-stack",
+      "static": true,
+      "closed_interior_is_not_a_placement_zone": true
+    }
+  }
+}
