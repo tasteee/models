@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "6a4ea4e4-bb0f-544d-bd7c-8336dd62256b",
+  "name": "Concrete Trash Can",
+  "slug": "street-furniture-trash-can",
+  "description": "A tapered concrete trash barrel with a rim and a dark opening. Real-world size about 0.74 m wide, 0.82 m tall.",
+  "category": "furniture",
+  "subcategories": [
+    "street-furniture"
+  ],
+  "tags": [
+    "street-furniture",
+    "trash-can",
+    "outdoor"
+  ],
+  "aliases": [
+    "concrete trash can"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.74,
+    "height": 0.8238,
+    "depth": 0.74
+  },
+  "bounds": {
+    "min": [
+      -0.37,
+      0.0,
+      -0.37
+    ],
+    "max": [
+      0.37,
+      0.8238,
+      0.37
+    ],
+    "center": [
+      0.0,
+      0.4119,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center"
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.74,
+      0.8238,
+      0.74
+    ],
+    "offset": [
+      0.0,
+      0.4119,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 664,
+    "vertex_count": 471,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 21512,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "street-furniture-trash-can.glb",
+    "thumbnail": "street-furniture-trash-can.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.37,
+        -0.37
+      ],
+      [
+        0.37,
+        -0.37
+      ],
+      [
+        0.37,
+        0.37
+      ],
+      [
+        -0.37,
+        0.37
+      ]
+    ],
+    "area_m2": 0.5476
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body",
+      "parent_part": null
+    },
+    {
+      "id": "rim",
+      "node": "Rim",
+      "parent_part": null
+    },
+    {
+      "id": "opening",
+      "node": "Opening",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "body",
+      "material": "Concrete",
+      "label": "Barrel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "134fd981-8496-5283-9074-584ec82e9b7c",
+    "collection_ids": [
+      "street-furniture"
+    ],
+    "variant_group_id": "134fd981-8496-5283-9074-584ec82e9b7c",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "83c30620-fa02-5d34-8f66-06b29842aaaf",
+      "a06e7f7c-9d05-5bf8-887d-0c6c26f0b5b1",
+      "76617e67-c591-53f1-b745-0c45f8c8bf5b",
+      "c0e343bb-1abb-5392-a205-ec620b4f0cf7",
+      "d302ddd2-f14e-5751-8b18-c6f3e27e1d00",
+      "0174e703-0e33-5d91-bba4-fdb47f5f9fdb",
+      "b1b55d3f-7646-565c-80b9-ed9b2b25fdf3",
+      "eb58d44d-b103-5215-a3af-1693f2037ac3",
+      "d6b2ecf3-13f4-5ad2-86a0-3a02bb1518c6",
+      "2d1f5c28-91a5-57c8-b038-e5b8ef76c521",
+      "e2cba8f7-c87d-5c27-bfd0-2f1d3d1c0994"
+    ]
+  },
+  "variant_attributes": {
+    "kind": "trash-can",
+    "category": "street-furniture"
+  },
+  "extensions": {
+    "street_furniture_collection": {
+      "kind": "trash-can"
+    }
+  },
+  "lights": [],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "street",
+      "sidewalk",
+      "park",
+      "parking-lot",
+      "highway"
+    ],
+    "companion_categories": [
+      "infrastructure",
+      "lighting",
+      "signage"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 2.22,
+    "preferred_spacing_m": 5.92,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "street-furniture-trash-can-lod1.glb",
+      "triangle_count": 332,
+      "screen_coverage_threshold": 0.15
+    },
+    {
+      "level": 2,
+      "file": "street-furniture-trash-can-lod2.glb",
+      "triangle_count": 232,
+      "screen_coverage_threshold": 0.05
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed street furniture shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "docs/art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T12:00:00Z",
+    "updated_at": "2026-12-05T12:00:00Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "eb10aa0b00ce08a0b35278eae332411192ee5cbcb4b19cf11fed7c1da53ced6b"
+  }
+}
