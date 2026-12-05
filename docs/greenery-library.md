@@ -392,10 +392,10 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Large A, Large B
 
 ### Cholla
-- [ ] Full collection published
-- [ ] Small A, Small B
-- [ ] Medium A, Medium B
-- [ ] Large A, Large B
+- [x] Full collection published
+- [x] Small A, Small B
+- [x] Medium A, Medium B
+- [x] Large A, Large B
 
 ### Agave
 - [ ] Full collection published

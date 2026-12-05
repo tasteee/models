@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "fa9b75b1-e8b6-5af1-95fd-63c7e9feebe4",
+  "name": "Cholla Large B",
+  "slug": "cholla-large-b-green",
+  "description": "A large cholla cactus with a wide spreading form, made of knobbly jointed stems covered in dense straw-silver spines, on a dark woody trunk.",
+  "category": "vegetation",
+  "subcategories": [
+    "cacti",
+    "succulents"
+  ],
+  "tags": [
+    "cactus",
+    "cholla",
+    "desert",
+    "spiny",
+    "branching",
+    "large"
+  ],
+  "aliases": [
+    "cholla",
+    "teddy bear cholla",
+    "Cylindropuntia"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.243176,
+    "height": 1.08849,
+    "depth": 1.128697
+  },
+  "bounds": {
+    "min": [
+      -0.720799,
+      0.0,
+      -0.492298
+    ],
+    "max": [
+      0.522377,
+      1.08849,
+      0.636399
+    ],
+    "center": [
+      -0.099211,
+      0.544245,
+      0.072051
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage",
+    "spines",
+    "bark"
+  ],
+  "colors": [
+    "green",
+    "yellow",
+    "silver",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      1.4,
+      1.088,
+      1.4
+    ],
+    "offset": [
+      0,
+      0.544,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 55002,
+    "vertex_count": 63436,
+    "mesh_count": 4,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 2365220,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "cholla-large-b-green.glb",
+    "thumbnail": "cholla-large-b-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "desert",
+      "arid"
+    ],
+    "seasons": [
+      "all-year"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "cholla-fruit-yellow-green",
+      "material": "Cholla fruit · yellow green",
+      "label": "Cholla fruit · yellow green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "cholla-joint-pale-green",
+      "material": "Cholla joint · pale green",
+      "label": "Cholla joint · pale green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "cholla-joint-old-grey-green",
+      "material": "Cholla joint · old grey green",
+      "label": "Cholla joint · old grey green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "cholla-spines-straw-silver",
+      "material": "Cholla spines · straw silver",
+      "label": "Cholla spines · straw silver",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "cactus-cholla",
+    "collection_ids": [
+      "chollas",
+      "cacti",
+      "succulents",
+      "greenery"
+    ],
+    "variant_group_id": "cholla-large-b",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "growth_stage": "large",
+    "shape": "B",
+    "shape_name": "Wide spreading",
+    "variant": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "desert",
+      "canyon",
+      "mesa",
+      "rock-garden",
+      "roadside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.62,
+    "preferred_spacing_m": 1.31,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "cholla-large-b-green-lod1.glb",
+      "triangle_count": 11258,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "cholla-large-b-green-lod2.glb",
+      "triangle_count": 2037,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 8302",
+      "tools/cactus.py and tools/cactus_species.py (cactus and succulent generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
