@@ -1,6 +1,6 @@
 <script>
   import { onMount, tick } from 'svelte';
-  const endpoint=import.meta.env.VITE_CATALOG_URL || 'https://raw.githubusercontent.com/tasteee/models/main/maples/catalog.json';
+  const endpoint=import.meta.env.VITE_CATALOG_URL || 'https://raw.githubusercontent.com/tasteee/models/main/catalog.json';
   const STORE='tasteee.models.preferences.v1';
   const sizes=new Intl.NumberFormat(undefined,{maximumFractionDigits:2});
   const ints=new Intl.NumberFormat();
