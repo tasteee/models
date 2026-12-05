@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "9faaab6d-63ca-59aa-8885-7fa6c3b02c17",
+  "name": "Full-Size Crew Cab Pickup — Cream",
+  "slug": "crew-cab-pickup-cream",
+  "description": "A full-size crew cab pickup with a big dark grille, fender flares and off-road tires, in cream paint. Measured at 6.3 m long, 2.3 m wide and 2.4 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "trucks"
+  ],
+  "tags": [
+    "vehicle",
+    "truck",
+    "pickup",
+    "off-road",
+    "road"
+  ],
+  "aliases": [
+    "crew cab",
+    "four-door pickup",
+    "half-ton truck"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.266,
+    "height": 2.390718,
+    "depth": 6.285
+  },
+  "bounds": {
+    "min": [
+      -1.133,
+      0.0,
+      -3.16
+    ],
+    "max": [
+      1.133,
+      2.390718,
+      3.125
+    ],
+    "center": [
+      0.0,
+      1.195359,
+      -0.0175
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "cream",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.266,
+      2.390718,
+      6.285
+    ],
+    "offset": [
+      0.0,
+      1.195359,
+      -0.0175
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 57536,
+    "vertex_count": 49494,
+    "mesh_count": 9,
+    "primitive_count": 40,
+    "material_count": 19,
+    "texture_count": 0,
+    "file_size_bytes": 1954472,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "crew-cab-pickup-cream.glb",
+    "thumbnail": "crew-cab-pickup-cream.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "bed",
+      "node": "bed",
+      "parent_part": null
+    },
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.88,
+        0.43,
+        2.04
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.88,
+        0.43,
+        2.04
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.88,
+        0.43,
+        -1.66
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.88,
+        0.43,
+        -1.66
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "729c3fb4-cc4e-5984-932e-789d77822074",
+    "collection_ids": [
+      "trucks"
+    ],
+    "variant_group_id": "729c3fb4-cc4e-5984-932e-789d77822074",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "92d3baa9-c07f-55c9-a278-f5d0ec4d4b6c",
+      "c6d8aaf2-5f3a-59f1-bef8-49a5fb4b10bc"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Full-Size Crew Cab Pickup",
+    "paint": "Cream"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "crew-cab-pickup-cream-lod1.glb",
+      "triangle_count": 23008,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "crew-cab-pickup-cream-lod2.glb",
+      "triangle_count": 8926,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

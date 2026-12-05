@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "1122e821-0770-5c63-b6f4-0140c44fe70e",
+  "name": "Mini Hatch — Red and White",
+  "slug": "mini-hatch-red-white",
+  "description": "A tiny boxy two-door hatch with round headlamps and a contrast roof, in red and white paint. Measured at 4.1 m long, 1.8 m wide and 1.4 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars"
+  ],
+  "tags": [
+    "vehicle",
+    "car",
+    "hatchback",
+    "compact",
+    "road"
+  ],
+  "aliases": [
+    "city car",
+    "small hatchback",
+    "mini car"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.774514,
+    "height": 1.422864,
+    "depth": 4.091007
+  },
+  "bounds": {
+    "min": [
+      -0.887257,
+      0.001142,
+      -2.025
+    ],
+    "max": [
+      0.887257,
+      1.424006,
+      2.066007
+    ],
+    "center": [
+      0.0,
+      0.712574,
+      0.020504
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "red",
+    "white",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.774514,
+      1.422864,
+      4.091007
+    ],
+    "offset": [
+      0.0,
+      0.712574,
+      0.020504
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 49466,
+    "vertex_count": 39996,
+    "mesh_count": 9,
+    "primitive_count": 32,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 1559128,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mini-hatch-red-white.glb",
+    "thumbnail": "mini-hatch-red-white.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "livery",
+      "node": "livery",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.75,
+        0.3,
+        1.3
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.75,
+        0.3,
+        1.3
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.75,
+        0.3,
+        -1.24
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.75,
+        0.3,
+        -1.24
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "paint2",
+      "material": "paint2",
+      "label": "Accent paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "d1c8d6e0-0ddb-53b9-9bde-a9ffcce46a31",
+    "collection_ids": [
+      "cars"
+    ],
+    "variant_group_id": "d1c8d6e0-0ddb-53b9-9bde-a9ffcce46a31",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "99a8324d-99d0-5250-b930-ab2274a6350d",
+      "237d3f18-26c9-5faf-8446-19ecb3afaf8f"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Mini Hatch",
+    "paint": "Red and White"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "mini-hatch-red-white-lod1.glb",
+      "triangle_count": 19780,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "mini-hatch-red-white-lod2.glb",
+      "triangle_count": 6070,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

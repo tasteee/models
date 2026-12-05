@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "45faaa86-4005-5d46-8c81-d4c03b051cbd",
+  "name": "Long-Nose Sports Car — Silver",
+  "slug": "long-nose-sports-car-silver",
+  "description": "A long, low front-engine sports car with a set-back cabin and side intakes, in silver paint. Measured at 4.9 m long, 2.0 m wide and 1.2 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars"
+  ],
+  "tags": [
+    "vehicle",
+    "car",
+    "coupe",
+    "sports-car",
+    "modern",
+    "road"
+  ],
+  "aliases": [
+    "grand tourer",
+    "supercar",
+    "sports car"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.96946,
+    "height": 1.218744,
+    "depth": 4.925005
+  },
+  "bounds": {
+    "min": [
+      -0.98473,
+      0.001256,
+      -2.425
+    ],
+    "max": [
+      0.98473,
+      1.22,
+      2.500005
+    ],
+    "center": [
+      0.0,
+      0.610628,
+      0.037502
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "silver",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.96946,
+      1.218744,
+      4.925005
+    ],
+    "offset": [
+      0.0,
+      0.610628,
+      0.037502
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 44266,
+    "vertex_count": 37422,
+    "mesh_count": 8,
+    "primitive_count": 40,
+    "material_count": 17,
+    "texture_count": 0,
+    "file_size_bytes": 1443616,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "long-nose-sports-car-silver.glb",
+    "thumbnail": "long-nose-sports-car-silver.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.8175,
+        0.33,
+        1.38
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.8175,
+        0.33,
+        1.38
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.8175,
+        0.33,
+        -1.4
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.8175,
+        0.33,
+        -1.4
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "1972fe9d-9afd-5492-944e-1fa696ace7e7",
+    "collection_ids": [
+      "cars"
+    ],
+    "variant_group_id": "1972fe9d-9afd-5492-944e-1fa696ace7e7",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "1fe2f7d5-b903-5f8f-8374-f333c1aca6bd",
+      "a8a11c69-47c1-575a-ba32-f3a9885c4ff2"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Long-Nose Sports Car",
+    "paint": "Silver"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "long-nose-sports-car-silver-lod1.glb",
+      "triangle_count": 17699,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "long-nose-sports-car-silver-lod2.glb",
+      "triangle_count": 6197,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

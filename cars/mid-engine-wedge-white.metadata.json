@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "9c1bd027-4cdb-5f0f-937b-02a120710188",
+  "name": "Mid-Engine Wedge — White",
+  "slug": "mid-engine-wedge-white",
+  "description": "A small mid-engine two-seat wedge with pop-up headlamps and side scoops, in white paint. Measured at 4.3 m long, 1.8 m wide and 1.2 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars"
+  ],
+  "tags": [
+    "vehicle",
+    "car",
+    "coupe",
+    "sports-car",
+    "compact",
+    "classic",
+    "road"
+  ],
+  "aliases": [
+    "wedge sports car",
+    "mid-engine coupe",
+    "two-seater"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.769934,
+    "height": 1.178142,
+    "depth": 4.325006
+  },
+  "bounds": {
+    "min": [
+      -0.884967,
+      0.00118,
+      -2.145
+    ],
+    "max": [
+      0.884967,
+      1.179322,
+      2.180006
+    ],
+    "center": [
+      0.0,
+      0.590251,
+      0.017503
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.769934,
+      1.178142,
+      4.325006
+    ],
+    "offset": [
+      0.0,
+      0.590251,
+      0.017503
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 39845,
+    "vertex_count": 33292,
+    "mesh_count": 8,
+    "primitive_count": 36,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 1290096,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mid-engine-wedge-white.glb",
+    "thumbnail": "mid-engine-wedge-white.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.7425,
+        0.31,
+        1.27
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.7425,
+        0.31,
+        1.27
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.7425,
+        0.31,
+        -1.25
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.7425,
+        0.31,
+        -1.25
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "a35bc474-69f5-5d26-9910-f256114133cc",
+    "collection_ids": [
+      "cars"
+    ],
+    "variant_group_id": "a35bc474-69f5-5d26-9910-f256114133cc",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "e3463d01-a832-59c1-aa34-df4b8560e77e",
+      "62d93469-7940-5b63-96cc-fd3972337c92"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Mid-Engine Wedge",
+    "paint": "White"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "mid-engine-wedge-white-lod1.glb",
+      "triangle_count": 15933,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "mid-engine-wedge-white-lod2.glb",
+      "triangle_count": 4821,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

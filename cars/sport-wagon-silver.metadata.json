@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "23b8dc7f-78ff-5e26-8eee-eb313188be22",
+  "name": "Sport Wagon — Silver",
+  "slug": "sport-wagon-silver",
+  "description": "A low modern sport wagon with flush roof rails and a roof spoiler, in silver paint. Measured at 5.1 m long, 1.9 m wide and 1.5 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars"
+  ],
+  "tags": [
+    "vehicle",
+    "car",
+    "wagon",
+    "modern",
+    "road"
+  ],
+  "aliases": [
+    "estate",
+    "sport estate",
+    "touring wagon"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.869454,
+    "height": 1.464999,
+    "depth": 5.10203
+  },
+  "bounds": {
+    "min": [
+      -0.934727,
+      0.001275,
+      -2.53693
+    ],
+    "max": [
+      0.934727,
+      1.466274,
+      2.5651
+    ],
+    "center": [
+      0.0,
+      0.733774,
+      0.014085
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "silver",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.869454,
+      1.464999,
+      5.10203
+    ],
+    "offset": [
+      0.0,
+      0.733774,
+      0.014085
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 55210,
+    "vertex_count": 45859,
+    "mesh_count": 8,
+    "primitive_count": 40,
+    "material_count": 18,
+    "texture_count": 0,
+    "file_size_bytes": 1780304,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "sport-wagon-silver.glb",
+    "thumbnail": "sport-wagon-silver.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.7875,
+        0.335,
+        1.45
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.7875,
+        0.335,
+        1.45
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.7875,
+        0.335,
+        -1.42
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.7875,
+        0.335,
+        -1.42
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "da541365-c36f-55ae-9cab-303c271ee59c",
+    "collection_ids": [
+      "cars"
+    ],
+    "variant_group_id": "da541365-c36f-55ae-9cab-303c271ee59c",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "34903aff-840b-54fd-a589-c9ccc3c8403f",
+      "a1283030-a58c-5b52-83be-2c3252badb5a"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Sport Wagon",
+    "paint": "Silver"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "sport-wagon-silver-lod1.glb",
+      "triangle_count": 22077,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "sport-wagon-silver-lod2.glb",
+      "triangle_count": 7594,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

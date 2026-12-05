@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "13988007-ca0c-5c1d-8ae8-539db21dff99",
+  "name": "Dually Work Truck — White",
+  "slug": "dually-pickup-white",
+  "description": "A crew cab dually with dual rear wheels, an 8 ft bed, headache rack and toolbox, in white paint. Measured at 7.1 m long, 2.6 m wide and 2.5 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "trucks"
+  ],
+  "tags": [
+    "vehicle",
+    "truck",
+    "pickup",
+    "industrial",
+    "road"
+  ],
+  "aliases": [
+    "dually",
+    "one-ton truck",
+    "work truck"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.6,
+    "height": 2.45912,
+    "depth": 7.08
+  },
+  "bounds": {
+    "min": [
+      -1.3,
+      0.001598,
+      -3.88
+    ],
+    "max": [
+      1.3,
+      2.460718,
+      3.2
+    ],
+    "center": [
+      0.0,
+      1.231158,
+      -0.34
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.6,
+      2.45912,
+      7.08
+    ],
+    "offset": [
+      0.0,
+      1.231158,
+      -0.34
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 64032,
+    "vertex_count": 52635,
+    "mesh_count": 9,
+    "primitive_count": 38,
+    "material_count": 21,
+    "texture_count": 0,
+    "file_size_bytes": 2102616,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dually-pickup-white.glb",
+    "thumbnail": "dually-pickup-white.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "bed",
+      "node": "bed",
+      "parent_part": null
+    },
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.885,
+        0.42,
+        2.08
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.885,
+        0.42,
+        2.08
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        1.105,
+        0.42,
+        -2.22
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -1.105,
+        0.42,
+        -2.22
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "745aa8ac-a33a-594a-a744-e12c60b18ff5",
+    "collection_ids": [
+      "trucks"
+    ],
+    "variant_group_id": "745aa8ac-a33a-594a-a744-e12c60b18ff5",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "9743828f-1c9b-5b44-b1b3-b2da4b95cfaf",
+      "c3764b31-6843-52ca-beda-a1cfc36910b2"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Dually Work Truck",
+    "paint": "White"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "dually-pickup-white-lod1.glb",
+      "triangle_count": 25607,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "dually-pickup-white-lod2.glb",
+      "triangle_count": 8490,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
