@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "e53d3be8-af16-5514-b23f-dc532364a694",
+  "name": "Span-Wire Traffic Signal",
+  "slug": "traffic-signal-span-wire",
+  "description": "Two poles with a sagging span wire and a three-lamp traffic signal hanging over the road, the courthouse-square style. Real-world size about 8.40 m wide, 7.01 m tall.",
+  "category": "infrastructure",
+  "subcategories": [
+    "traffic-signals"
+  ],
+  "tags": [
+    "traffic-signal",
+    "traffic-light",
+    "span-wire",
+    "intersection",
+    "outdoor"
+  ],
+  "aliases": [
+    "span-wire traffic signal"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 8.396,
+    "height": 7.015,
+    "depth": 0.4859
+  },
+  "bounds": {
+    "min": [
+      -4.198,
+      0.0,
+      -0.198
+    ],
+    "max": [
+      4.198,
+      7.015,
+      0.2879
+    ],
+    "center": [
+      0.0,
+      3.5075,
+      0.045
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center"
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "silver",
+    "black",
+    "red",
+    "yellow",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      8.396,
+      7.015,
+      0.488
+    ],
+    "offset": [
+      0.0,
+      3.5075,
+      0.0449
+    ]
+  },
+  "geometry": {
+    "triangle_count": 496,
+    "vertex_count": 628,
+    "mesh_count": 16,
+    "primitive_count": 16,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 35156,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "traffic-signal-span-wire.glb",
+    "thumbnail": "traffic-signal-span-wire.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -4.198,
+        -0.198
+      ],
+      [
+        4.198,
+        -0.198
+      ],
+      [
+        4.198,
+        0.2879
+      ],
+      [
+        -4.198,
+        0.2879
+      ]
+    ],
+    "area_m2": 4.0796
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "pole-west",
+      "node": "Pole_west",
+      "parent_part": null
+    },
+    {
+      "id": "pole-east",
+      "node": "Pole_east",
+      "parent_part": null
+    },
+    {
+      "id": "wirea",
+      "node": "WireA",
+      "parent_part": null
+    },
+    {
+      "id": "wireb",
+      "node": "WireB",
+      "parent_part": null
+    },
+    {
+      "id": "hanger",
+      "node": "Hanger",
+      "parent_part": null
+    },
+    {
+      "id": "head-housing",
+      "node": "Head_housing",
+      "parent_part": null
+    },
+    {
+      "id": "head-red",
+      "node": "Head_red",
+      "parent_part": null
+    },
+    {
+      "id": "head-yellow",
+      "node": "Head_yellow",
+      "parent_part": null
+    },
+    {
+      "id": "head-green",
+      "node": "Head_green",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "pole",
+      "material": "GalvanizedSteel",
+      "label": "Poles, wire and hanger",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "housing",
+      "material": "SignalBlack",
+      "label": "Signal housing",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lens-green",
+      "material": "LensGreen",
+      "label": "Green lamp (lit)",
+      "properties": [
+        "base-color",
+        "roughness",
+        "emission"
+      ]
+    },
+    {
+      "id": "lens-red-dark",
+      "material": "DarkLensRed",
+      "label": "Red lamp (unlit)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lens-yellow-dark",
+      "material": "DarkLensYellow",
+      "label": "Yellow lamp (unlit)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "94a77f87-6e9e-5c22-870a-11cdb1ede2a3",
+    "collection_ids": [
+      "traffic-signals"
+    ],
+    "variant_group_id": "94a77f87-6e9e-5c22-870a-11cdb1ede2a3",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "3f967a65-f9e4-5a36-8723-6e60a58e68b7",
+      "b6ac91a3-091c-547c-ab7a-8eb51db7a1b2",
+      "b81553d3-4f52-5bc9-afea-a847d2bb54e4",
+      "d61bb419-9b14-5246-8577-d1fc4f7c6e40",
+      "48b0ddc7-e904-5c95-bf09-177734a36252",
+      "c86449fe-c968-588b-86a1-e2c6616b8bf4",
+      "186e3342-4dde-5001-aade-62822df6afe3",
+      "210bff8b-fde4-5e16-9e2a-b695a778d832",
+      "9e8bb171-f024-5b18-ab83-414a1bf838d4",
+      "d23817f8-4195-534a-a921-1d2da29fe433",
+      "d72a2b98-fe67-527f-b5dd-b0658efd75eb"
+    ]
+  },
+  "variant_attributes": {
+    "kind": "span-wire",
+    "category": "traffic-signal"
+  },
+  "extensions": {
+    "traffic_signal_collection": {
+      "kind": "span-wire",
+      "default_state": "green"
+    }
+  },
+  "lights": [
+    {
+      "id": "red",
+      "type": "spot",
+      "position": [
+        0.0,
+        5.91,
+        0.15
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "color": [
+        1.0,
+        0.1,
+        0.1
+      ],
+      "intensity": 600,
+      "intensity_unit": "candela",
+      "range_m": 25,
+      "inner_cone_rad": 0.3,
+      "outer_cone_rad": 0.5,
+      "enabled": false,
+      "casts_shadow": false
+    },
+    {
+      "id": "yellow",
+      "type": "spot",
+      "position": [
+        0.0,
+        5.55,
+        0.15
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "color": [
+        1.0,
+        0.8,
+        0.1
+      ],
+      "intensity": 600,
+      "intensity_unit": "candela",
+      "range_m": 25,
+      "inner_cone_rad": 0.3,
+      "outer_cone_rad": 0.5,
+      "enabled": false,
+      "casts_shadow": false
+    },
+    {
+      "id": "green",
+      "type": "spot",
+      "position": [
+        0.0,
+        5.19,
+        0.15
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "color": [
+        0.1,
+        0.9,
+        0.2
+      ],
+      "intensity": 600,
+      "intensity_unit": "candela",
+      "range_m": 25,
+      "inner_cone_rad": 0.3,
+      "outer_cone_rad": 0.5,
+      "enabled": true,
+      "casts_shadow": false,
+      "emissive_material": "LensGreen"
+    }
+  ],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "intersection",
+      "street",
+      "sidewalk",
+      "railroad-crossing",
+      "school-zone"
+    ],
+    "companion_categories": [
+      "infrastructure",
+      "lighting"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 25.188,
+    "preferred_spacing_m": 67.168,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "traffic-signal-span-wire-lod1.glb",
+      "triangle_count": 248,
+      "screen_coverage_threshold": 0.15
+    },
+    {
+      "level": 2,
+      "file": "traffic-signal-span-wire-lod2.glb",
+      "triangle_count": 160,
+      "screen_coverage_threshold": 0.05
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed street furniture shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "docs/art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T12:00:00Z",
+    "updated_at": "2026-12-05T12:00:00Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "0f3750767cb8fd6f7e9ee3fc907194a3a53b818de6f02c84bc419a771411dbbe"
+  }
+}

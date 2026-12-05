@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "b6ac91a3-091c-547c-ab7a-8eb51db7a1b2",
+  "name": "Pole-Mounted Traffic Signal with Turn Arrow",
+  "slug": "traffic-signal-pole-arrow",
+  "description": "A side pole with a four-lamp traffic signal: red, yellow, green, and a green left-turn arrow, arrow lit. Real-world size about 0.73 m wide, 5.21 m tall.",
+  "category": "infrastructure",
+  "subcategories": [
+    "traffic-signals"
+  ],
+  "tags": [
+    "traffic-signal",
+    "traffic-light",
+    "intersection",
+    "outdoor"
+  ],
+  "aliases": [
+    "pole-mounted traffic signal with turn arrow"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.728,
+    "height": 5.21,
+    "depth": 0.4859
+  },
+  "bounds": {
+    "min": [
+      -0.198,
+      0.0,
+      -0.198
+    ],
+    "max": [
+      0.53,
+      5.21,
+      0.2879
+    ],
+    "center": [
+      0.166,
+      2.605,
+      0.045
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center"
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "silver",
+    "black",
+    "red",
+    "yellow",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.728,
+      5.21,
+      0.488
+    ],
+    "offset": [
+      0.166,
+      2.605,
+      0.0449
+    ]
+  },
+  "geometry": {
+    "triangle_count": 428,
+    "vertex_count": 542,
+    "mesh_count": 13,
+    "primitive_count": 13,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 30440,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "traffic-signal-pole-arrow.glb",
+    "thumbnail": "traffic-signal-pole-arrow.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.198,
+        -0.198
+      ],
+      [
+        0.53,
+        -0.198
+      ],
+      [
+        0.53,
+        0.2879
+      ],
+      [
+        -0.198,
+        0.2879
+      ]
+    ],
+    "area_m2": 0.3537
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "pole",
+      "node": "Pole",
+      "parent_part": null
+    },
+    {
+      "id": "head-housing",
+      "node": "Head_housing",
+      "parent_part": null
+    },
+    {
+      "id": "head-red",
+      "node": "Head_red",
+      "parent_part": null
+    },
+    {
+      "id": "head-yellow",
+      "node": "Head_yellow",
+      "parent_part": null
+    },
+    {
+      "id": "head-green",
+      "node": "Head_green",
+      "parent_part": null
+    },
+    {
+      "id": "head-arrow",
+      "node": "Head_arrow",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "pole",
+      "material": "GalvanizedSteel",
+      "label": "Pole and bracket",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "housing",
+      "material": "SignalBlack",
+      "label": "Signal housing",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lens-green",
+      "material": "LensGreen",
+      "label": "Green arrow lamp (lit)",
+      "properties": [
+        "base-color",
+        "roughness",
+        "emission"
+      ]
+    },
+    {
+      "id": "lens-red-dark",
+      "material": "DarkLensRed",
+      "label": "Red lamp (unlit)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lens-yellow-dark",
+      "material": "DarkLensYellow",
+      "label": "Yellow lamp (unlit)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lens-green-dark",
+      "material": "DarkLensGreen",
+      "label": "Green lamp (unlit)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "94a77f87-6e9e-5c22-870a-11cdb1ede2a3",
+    "collection_ids": [
+      "traffic-signals"
+    ],
+    "variant_group_id": "94a77f87-6e9e-5c22-870a-11cdb1ede2a3",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "e53d3be8-af16-5514-b23f-dc532364a694",
+      "3f967a65-f9e4-5a36-8723-6e60a58e68b7",
+      "b81553d3-4f52-5bc9-afea-a847d2bb54e4",
+      "d61bb419-9b14-5246-8577-d1fc4f7c6e40",
+      "48b0ddc7-e904-5c95-bf09-177734a36252",
+      "c86449fe-c968-588b-86a1-e2c6616b8bf4",
+      "186e3342-4dde-5001-aade-62822df6afe3",
+      "210bff8b-fde4-5e16-9e2a-b695a778d832",
+      "9e8bb171-f024-5b18-ab83-414a1bf838d4",
+      "d23817f8-4195-534a-a921-1d2da29fe433",
+      "d72a2b98-fe67-527f-b5dd-b0658efd75eb"
+    ]
+  },
+  "variant_attributes": {
+    "kind": "pole-arrow",
+    "category": "traffic-signal"
+  },
+  "extensions": {
+    "traffic_signal_collection": {
+      "kind": "pole-arrow",
+      "default_state": "green-arrow"
+    }
+  },
+  "lights": [
+    {
+      "id": "red",
+      "type": "spot",
+      "position": [
+        0.32,
+        4.99,
+        0.15
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "color": [
+        1.0,
+        0.1,
+        0.1
+      ],
+      "intensity": 600,
+      "intensity_unit": "candela",
+      "range_m": 25,
+      "inner_cone_rad": 0.3,
+      "outer_cone_rad": 0.5,
+      "enabled": false,
+      "casts_shadow": false
+    },
+    {
+      "id": "yellow",
+      "type": "spot",
+      "position": [
+        0.32,
+        4.63,
+        0.15
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "color": [
+        1.0,
+        0.8,
+        0.1
+      ],
+      "intensity": 600,
+      "intensity_unit": "candela",
+      "range_m": 25,
+      "inner_cone_rad": 0.3,
+      "outer_cone_rad": 0.5,
+      "enabled": false,
+      "casts_shadow": false
+    },
+    {
+      "id": "green",
+      "type": "spot",
+      "position": [
+        0.32,
+        4.27,
+        0.15
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "color": [
+        0.1,
+        0.9,
+        0.2
+      ],
+      "intensity": 600,
+      "intensity_unit": "candela",
+      "range_m": 25,
+      "inner_cone_rad": 0.3,
+      "outer_cone_rad": 0.5,
+      "enabled": false,
+      "casts_shadow": false
+    },
+    {
+      "id": "arrow",
+      "type": "spot",
+      "position": [
+        0.32,
+        3.91,
+        0.15
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "color": [
+        0.1,
+        0.9,
+        0.2
+      ],
+      "intensity": 600,
+      "intensity_unit": "candela",
+      "range_m": 25,
+      "inner_cone_rad": 0.3,
+      "outer_cone_rad": 0.5,
+      "enabled": true,
+      "casts_shadow": false,
+      "emissive_material": "LensGreen"
+    }
+  ],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "intersection",
+      "street",
+      "sidewalk",
+      "railroad-crossing",
+      "school-zone"
+    ],
+    "companion_categories": [
+      "infrastructure",
+      "lighting"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 2.184,
+    "preferred_spacing_m": 5.824,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "traffic-signal-pole-arrow-lod1.glb",
+      "triangle_count": 214,
+      "screen_coverage_threshold": 0.15
+    },
+    {
+      "level": 2,
+      "file": "traffic-signal-pole-arrow-lod2.glb",
+      "triangle_count": 140,
+      "screen_coverage_threshold": 0.05
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed street furniture shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "docs/art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T12:00:00Z",
+    "updated_at": "2026-12-05T12:00:00Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "ed1b41fd6aec1e658ef64ce765be7c42771bd789226b304d7e60060ac272ae20"
+  }
+}
