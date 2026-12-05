@@ -26,11 +26,24 @@ Original mid-poly seasonal props for the asset viewer. Checked items have indivi
 
 ## Good next additions
 
-- [ ] Net and trunk-wrap lights for shrubs and trees
-- [ ] Tight-radius light pieces for columns and doorway arches
+- [x] Net and trunk-wrap lights for shrubs and trees
+- [x] Fixed-fit column wrap and doorway arch
 - [ ] Window-frame and doorway mounting guides, if the game editor needs them
 - [ ] Shorter and steeper roof-rake modules for other building pitches
-- [ ] Pairable lawn figures: grazing reindeer and snowman
-- [ ] Oversize yard ornaments and porch lanterns
-- [ ] Mailbox and fence-post toppers
+- [x] Pairable lawn figures: grazing reindeer and snowman
+- [x] Oversize yard ornaments and porch lanterns
+- [ ] Fence-post toppers (mailbox topper complete)
 - [ ] Lit, unlit, and alternate color presets for existing geometry rather than duplicate GLBs
+
+## Christmas After Dark
+
+- [x] 2 × 2 m warm-white full-height curtain
+- [x] 1.8 m ice-white hanging snowfall tubes
+- [x] Multicolor draped shrub net lights
+- [x] Eight-turn warm-white tree-trunk wrap
+- [x] Multicolor pre-shaped doorway arch
+- [x] Coal-and-carrot snowman with scarf
+- [x] Brass-trimmed porch lantern
+- [x] Trio of oversize anti-roll lawn ornaments
+- [x] Evergreen-and-velvet mailbox topper
+- [x] Grazing wire reindeer companion
