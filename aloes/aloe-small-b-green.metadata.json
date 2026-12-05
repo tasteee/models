@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "bc566b3f-8920-5c00-a6ff-91e13836c11a",
+  "name": "Aloe Small B",
+  "slug": "aloe-small-b-green",
+  "description": "A small aloe with a twin rosettes form, a rosette of thick tapering grey-green leaves with pale teeth; flowering clumps send up coral red spikes.",
+  "category": "vegetation",
+  "subcategories": [
+    "succulents"
+  ],
+  "tags": [
+    "succulent",
+    "aloe",
+    "desert",
+    "rosette",
+    "small"
+  ],
+  "aliases": [
+    "aloe",
+    "aloe vera",
+    "Aloe"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.284188,
+    "height": 0.138472,
+    "depth": 0.371097
+  },
+  "bounds": {
+    "min": [
+      -0.116592,
+      -0.007146,
+      -0.216029
+    ],
+    "max": [
+      0.167596,
+      0.131326,
+      0.155068
+    ],
+    "center": [
+      0.025502,
+      0.06209,
+      -0.03048
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage",
+    "petals"
+  ],
+  "colors": [
+    "green",
+    "grey",
+    "red",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.44,
+      0.138,
+      0.44
+    ],
+    "offset": [
+      0,
+      0.069,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 5148,
+    "vertex_count": 3796,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 154656,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "aloe-small-b-green.glb",
+    "thumbnail": "aloe-small-b-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "desert",
+      "arid",
+      "subtropical"
+    ],
+    "seasons": [
+      "all-year"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "aloe-leaf-grey-green",
+      "material": "Aloe leaf · grey green",
+      "label": "Aloe leaf · grey green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "aloe-pale-teeth",
+      "material": "Aloe · pale teeth",
+      "label": "Aloe · pale teeth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "succulent-aloe",
+    "collection_ids": [
+      "aloes",
+      "succulents",
+      "greenery"
+    ],
+    "variant_group_id": "aloe-small-b",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "growth_stage": "small",
+    "shape": "B",
+    "shape_name": "Twin rosettes",
+    "variant": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "courtyard",
+      "rock-garden",
+      "planter",
+      "desert"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.19,
+    "preferred_spacing_m": 0.39,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "aloe-small-b-green-lod1.glb",
+      "triangle_count": 1656,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "aloe-small-b-green-lod2.glb",
+      "triangle_count": 480,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 8702",
+      "tools/cactus.py and tools/cactus_species.py (cactus and succulent generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
