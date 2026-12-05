@@ -1,0 +1,358 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "848705d2-db5d-5187-a56d-2e58670b4736",
+  "name": "Floodlight on Pole",
+  "slug": "streetlight-floodlight",
+  "description": "A short black pole with a rectangular floodlight head tilted down. Real-world size about 0.77 m wide, 4.77 m tall.",
+  "category": "lighting",
+  "subcategories": [
+    "streetlights"
+  ],
+  "tags": [
+    "streetlight",
+    "floodlight",
+    "outdoor"
+  ],
+  "aliases": [
+    "floodlight on pole"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.7657,
+    "height": 4.7697,
+    "depth": 0.42
+  },
+  "bounds": {
+    "min": [
+      -0.176,
+      0.0,
+      -0.21
+    ],
+    "max": [
+      0.5897,
+      4.7697,
+      0.21
+    ],
+    "center": [
+      0.2069,
+      2.3849,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center"
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "black",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.5,
+      4.5,
+      0.5
+    ],
+    "offset": [
+      0,
+      2.3849,
+      0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 152,
+    "vertex_count": 206,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 12744,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "streetlight-floodlight.glb",
+    "thumbnail": "streetlight-floodlight.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.176,
+        -0.21
+      ],
+      [
+        0.5897,
+        -0.21
+      ],
+      [
+        0.5897,
+        0.21
+      ],
+      [
+        -0.176,
+        0.21
+      ]
+    ],
+    "area_m2": 0.3216
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "pole",
+      "node": "Pole",
+      "parent_part": null
+    },
+    {
+      "id": "floodhead",
+      "node": "FloodHead",
+      "parent_part": null
+    },
+    {
+      "id": "floodlens",
+      "node": "FloodLens",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "pole",
+      "material": "PoleBlack",
+      "label": "Pole and bracket",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lens",
+      "material": "LampLens",
+      "label": "Flood lens",
+      "properties": [
+        "base-color",
+        "roughness",
+        "emission"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "c053d540-3198-5935-b15d-0426bf3d9af1",
+    "collection_ids": [
+      "streetlights"
+    ],
+    "variant_group_id": "c053d540-3198-5935-b15d-0426bf3d9af1",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "163dc450-bbd8-538e-a059-3525b674bd58",
+      "c445e69c-f7fe-58e5-b826-97decbceddc5",
+      "bce6c711-8634-5105-a7ea-cb2ad04e1e3d",
+      "afe60363-547e-508d-9825-637b7b36172d",
+      "2e0eceb3-8d74-57b8-98da-a09a68e80ffc",
+      "a138191f-18a6-5c2e-a102-51b8acebe6d0",
+      "5e002bc6-8892-57d4-91b4-69c975939e86",
+      "83804e28-137b-5dde-969a-cbb2be2690dc",
+      "226f6942-bbf1-5269-9d7b-234cba26b22c",
+      "cf9f28f7-62d5-546f-8b0c-de85e858bf90",
+      "815f5687-1010-5026-b9c1-0666725f4553"
+    ]
+  },
+  "variant_attributes": {
+    "kind": "floodlight",
+    "category": "streetlight"
+  },
+  "extensions": {
+    "streetlight_collection": {
+      "kind": "floodlight",
+      "light_type": "spot",
+      "temperature_k": 4000
+    }
+  },
+  "lights": [
+    {
+      "id": "main",
+      "type": "spot",
+      "position": [
+        0.47,
+        4.48,
+        -0.0
+      ],
+      "rotation": [
+        -0.5,
+        -0.5,
+        0,
+        0.7071
+      ],
+      "color": [
+        0.85,
+        0.9,
+        1.0
+      ],
+      "temperature_k": 4000,
+      "intensity": 2000,
+      "intensity_unit": "candela",
+      "range_m": 25,
+      "enabled": true,
+      "casts_shadow": false,
+      "emissive_material": "LampLens",
+      "inner_cone_rad": 0.4,
+      "outer_cone_rad": 0.7
+    }
+  ],
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "street",
+      "sidewalk",
+      "parking-lot",
+      "downtown",
+      "highway"
+    ],
+    "companion_categories": [
+      "infrastructure",
+      "vegetation"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 2.297,
+    "preferred_spacing_m": 6.126,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "streetlight-floodlight-lod1.glb",
+      "triangle_count": 76,
+      "screen_coverage_threshold": 0.15
+    },
+    {
+      "level": 2,
+      "file": "streetlight-floodlight-lod2.glb",
+      "triangle_count": 48,
+      "screen_coverage_threshold": 0.05
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed street furniture shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "docs/art-direction.png"
+    ]
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T12:00:00Z",
+    "updated_at": "2026-12-05T12:00:00Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "ffd66d7c9e96a7989e8cff677333ffba08e99ac63280ca4388caf6a3e76244d6"
+  }
+}
