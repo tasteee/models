@@ -195,10 +195,10 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Coconut version of every mature shape
 
 ### Fan Palm
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
 
 ### Banana
 - [ ] Full collection published
