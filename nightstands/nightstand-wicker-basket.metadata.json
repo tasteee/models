@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "1ae57713-1a7b-5503-8412-1511ffe9f91a",
+  "name": "Wicker-Basket Nightstand",
+  "slug": "nightstand-wicker-basket",
+  "description": "Open wooden stand with a lift-out woven basket and an open shelf above it.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "Wicker-Basket Nightstand",
+    "floor",
+    "bedroom",
+    "nightstand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.482,
+    "height": 0.616,
+    "depth": 0.383,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.241,
+      0.0,
+      -0.1915
+    ],
+    "max": [
+      0.241,
+      0.616,
+      0.1915
+    ],
+    "center": [
+      0.0,
+      0.308,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "wicker"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 27580,
+    "vertex_count": 16432,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 695976,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "nightstand-wicker-basket.glb",
+    "thumbnail": "nightstand-wicker-basket.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Carcass"
+    },
+    {
+      "id": "part-2",
+      "node": "Lift-out wicker basket"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Main cabinet finish 4",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Face detail 4",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Wicker strand tone 0",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Wicker strand tone 1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Wicker strand tone 2",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Handcrafted nightstand joinery, carved profiles and measured shelf or mounting supports",
+    "references": [
+      "Bedroom Library and supplied art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "nightstands",
+      "design_id": "NS-06",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.616,
+          0
+        ]
+      },
+      "surface_anchors_m": [
+        [
+          0,
+          0.616,
+          0
+        ],
+        [
+          0,
+          0.3995,
+          0
+        ]
+      ],
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "floor-base-center"
+      },
+      "editable_parts": {
+        "node_names": [
+          "Lift-out wicker basket"
+        ],
+        "runtime_animation": false
+      },
+      "accessory": {
+        "node": "Lift-out wicker basket",
+        "opening": "front",
+        "removable_geometry_only": true
+      }
+    }
+  }
+}

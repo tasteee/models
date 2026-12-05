@@ -30,15 +30,15 @@ The first released set is a Shaker queen platform, fitted queen bedding, a two-d
 
 ### Nightstands (10)
 - [x] NS-01 · Shaker two-drawer. Plain faces and conventional bedside height.
-- [ ] NS-02 · Floating single drawer. Wall mount, no floor legs.
-- [ ] NS-03 · Open cube. Thick opening and flat lamp surface.
-- [ ] NS-04 · Drum cabinet. Oval enclosure, curved front and small recessed toe.
-- [ ] NS-05 · Telephone table. Narrow footprint, open lower shelf, slim turned feet.
-- [ ] NS-06 · Wicker-basket stand. Separate removable basket, open frame.
-- [ ] NS-07 · Three-tier round shelf. Three usable circular surfaces and metal uprights.
-- [ ] NS-08 · Spindle-leg one drawer. Tapered legs, compact upper case.
-- [ ] NS-09 · Tall pedestal cabinet. Tall door and recessed base.
-- [ ] NS-10 · Vintage waterfall bedside. Rounded continuous front edge and two stepped pulls.
+- [x] NS-02 · Floating single drawer. Wall mount, no floor legs.
+- [x] NS-03 · Open cube. Thick opening and flat lamp surface.
+- [x] NS-04 · Drum cabinet. Oval enclosure, curved front and small recessed toe.
+- [x] NS-05 · Telephone table. Narrow footprint, open lower shelf, slim turned feet.
+- [x] NS-06 · Wicker-basket stand. Separate removable basket, open frame.
+- [x] NS-07 · Three-tier round shelf. Three usable circular surfaces and metal uprights.
+- [x] NS-08 · Spindle-leg one drawer. Tapered legs, compact upper case.
+- [x] NS-09 · Tall pedestal cabinet. Tall door and recessed base.
+- [x] NS-10 · Vintage waterfall bedside. Rounded continuous front edge and two stepped pulls.
 
 ### Dressers and chests (10)
 - [x] DR-01 · Shaker six-drawer. Wide low dresser and two banks of three.

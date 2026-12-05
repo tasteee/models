@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "8c80f17e-8322-5d6b-8b13-7199823983fb",
+  "name": "Oval Drum Cabinet",
+  "slug": "nightstand-drum-cabinet",
+  "description": "Oval enclosed drum cabinet with exterior fluting, recessed toe kick and separate curved door.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "Oval Drum Cabinet",
+    "floor",
+    "bedroom",
+    "nightstand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.488,
+    "height": 0.597,
+    "depth": 0.4245,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.244,
+      0.0,
+      -0.2
+    ],
+    "max": [
+      0.244,
+      0.597,
+      0.2245
+    ],
+    "center": [
+      0.0,
+      0.2985,
+      0.01225
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 6008,
+    "vertex_count": 5118,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 204840,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "nightstand-drum-cabinet.glb",
+    "thumbnail": "nightstand-drum-cabinet.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Carcass"
+    },
+    {
+      "id": "part-2",
+      "node": "Curved cabinet door"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Dark inner joins 2",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Main cabinet finish 2",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Face detail 2",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Cast satin brass",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Handcrafted nightstand joinery, carved profiles and measured shelf or mounting supports",
+    "references": [
+      "Bedroom Library and supplied art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "nightstands",
+      "design_id": "NS-04",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.597,
+          0
+        ]
+      },
+      "surface_anchors_m": [
+        [
+          0,
+          0.597,
+          0
+        ],
+        [
+          0,
+          0.338,
+          -0.024
+        ]
+      ],
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "floor-base-center"
+      },
+      "editable_parts": {
+        "node_names": [
+          "Curved cabinet door"
+        ],
+        "runtime_animation": false
+      }
+    }
+  }
+}

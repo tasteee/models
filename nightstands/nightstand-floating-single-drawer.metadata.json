@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "5beffd00-37a0-5a5c-b078-d09156b5c711",
+  "name": "Floating Single-Drawer Nightstand",
+  "slug": "nightstand-floating-single-drawer",
+  "description": "Wall-mounted floating nightstand with a recessed cleat and one independently modeled drawer.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "Floating Single-Drawer Nightstand",
+    "wall",
+    "bedroom",
+    "nightstand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.458,
+    "height": 0.238,
+    "depth": 0.339869,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.229,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.229,
+      0.238,
+      0.339869
+    ],
+    "center": [
+      0.0,
+      0.119,
+      0.169935
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-back-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "z"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2536,
+    "vertex_count": 5040,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 181428,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "nightstand-floating-single-drawer.glb",
+    "thumbnail": "nightstand-floating-single-drawer.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Carcass"
+    },
+    {
+      "id": "part-2",
+      "node": "Floating drawer"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Main cabinet finish 0",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Dark inner joins 0",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Face detail 0",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Cast satin brass",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Handcrafted nightstand joinery, carved profiles and measured shelf or mounting supports",
+    "references": [
+      "Bedroom Library and supplied art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "nightstands",
+      "design_id": "NS-02",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.238,
+          0.1645
+        ]
+      },
+      "surface_anchors_m": [
+        [
+          0,
+          0.238,
+          0.1645
+        ]
+      ],
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Z=0",
+        "role": "wall-back-bottom-center",
+        "facing_room_normal": [
+          0,
+          0,
+          1
+        ],
+        "suggested_install_height_m": 0.366
+      },
+      "editable_parts": {
+        "node_names": [
+          "Floating drawer"
+        ],
+        "runtime_animation": false
+      }
+    }
+  }
+}

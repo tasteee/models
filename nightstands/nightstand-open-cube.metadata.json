@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "db3665fb-3036-5205-b6e1-c7a4af3611b6",
+  "name": "Open Cube Nightstand",
+  "slug": "nightstand-open-cube",
+  "description": "Open cube with stout side panels, a separate recessed plinth and a usable inner shelf.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "Open Cube Nightstand",
+    "floor",
+    "bedroom",
+    "nightstand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.475,
+    "height": 0.521,
+    "depth": 0.403,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2375,
+      0.0,
+      -0.2005
+    ],
+    "max": [
+      0.2375,
+      0.521,
+      0.2025
+    ],
+    "center": [
+      0.0,
+      0.2605,
+      0.001
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1504,
+    "vertex_count": 3072,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 110484,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "nightstand-open-cube.glb",
+    "thumbnail": "nightstand-open-cube.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Carcass"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Dark inner joins 1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Main cabinet finish 1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Face detail 1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Handcrafted nightstand joinery, carved profiles and measured shelf or mounting supports",
+    "references": [
+      "Bedroom Library and supplied art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "nightstands",
+      "design_id": "NS-03",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.521,
+          0
+        ]
+      },
+      "surface_anchors_m": [
+        [
+          0,
+          0.521,
+          0
+        ],
+        [
+          0,
+          0.132,
+          0.035
+        ]
+      ],
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "floor-base-center"
+      }
+    }
+  }
+}

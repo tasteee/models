@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "52277cb9-f31f-5cd1-83f5-bff7ed6dfe82",
+  "name": "Vintage Waterfall Bedside",
+  "slug": "nightstand-vintage-waterfall",
+  "description": "Warm vintage bedside cabinet with a rounded wrap-over waterfall top and two separate stepped-pull drawers.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "Vintage Waterfall Bedside",
+    "floor",
+    "bedroom",
+    "nightstand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.496,
+    "height": 0.626,
+    "depth": 0.425869,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.248,
+      0.0,
+      -0.2045
+    ],
+    "max": [
+      0.248,
+      0.626,
+      0.221369
+    ],
+    "center": [
+      0.0,
+      0.313,
+      0.008435
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 4540,
+    "vertex_count": 8708,
+    "mesh_count": 3,
+    "primitive_count": 11,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 311060,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "nightstand-vintage-waterfall.glb",
+    "thumbnail": "nightstand-vintage-waterfall.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Carcass"
+    },
+    {
+      "id": "part-2",
+      "node": "Waterfall drawer 1"
+    },
+    {
+      "id": "part-3",
+      "node": "Waterfall drawer 2"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Dark inner joins 8",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Main cabinet finish 8",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Face detail 8",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Cast satin brass",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Handcrafted nightstand joinery, carved profiles and measured shelf or mounting supports",
+    "references": [
+      "Bedroom Library and supplied art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "nightstands",
+      "design_id": "NS-10",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.626,
+          -0.019
+        ]
+      },
+      "surface_anchors_m": [
+        [
+          0,
+          0.626,
+          -0.019
+        ]
+      ],
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "floor-base-center"
+      },
+      "editable_parts": {
+        "node_names": [
+          "Waterfall drawer 1",
+          "Waterfall drawer 2"
+        ],
+        "runtime_animation": false
+      }
+    }
+  }
+}
