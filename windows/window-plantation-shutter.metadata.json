@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "0b7bd79f-f9b1-54c3-8528-cdd14024c272",
+  "name": "Plantation Shutter Window",
+  "slug": "window-plantation-shutter",
+  "description": "A fixed window with interior louvered plantation shutters that swing open, sized to fill the 36 x 48 in window opening of a 6 in wall. Mount it 36 in above the floor. Measured at 0.914 m wide, 1.219 m tall and 0.152 m deep.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "exterior",
+    "shutters",
+    "louvered",
+    "coastal"
+  ],
+  "aliases": [
+    "window",
+    "shuttered window",
+    "louvered window"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.9144,
+    "height": 1.2192,
+    "depth": 0.1524
+  },
+  "nominal_dimensions": {
+    "unit": "meters",
+    "width": 0.9144,
+    "height": 1.2192,
+    "depth": 0.1524
+  },
+  "bounds": {
+    "min": [
+      -0.4572,
+      0.0,
+      -0.0762
+    ],
+    "max": [
+      0.4572,
+      1.2192,
+      0.0762
+    ],
+    "center": [
+      0.0,
+      0.6096,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "white",
+    "silver"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.9144,
+      1.2192,
+      0.1524
+    ],
+    "offset": [
+      0.0,
+      0.6096,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3108,
+    "vertex_count": 4202,
+    "mesh_count": 5,
+    "primitive_count": 7,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 158704,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "window-plantation-shutter.glb",
+    "thumbnail": "window-plantation-shutter.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "frame",
+      "node": "frame",
+      "parent_part": null
+    },
+    {
+      "id": "sash-fixed-glass",
+      "node": "sash-fixed-glass",
+      "parent_part": "sash-fixed"
+    },
+    {
+      "id": "sash-fixed",
+      "node": "sash-fixed",
+      "parent_part": null,
+      "pivot": [
+        0,
+        0.0318,
+        0
+      ]
+    },
+    {
+      "id": "shutter-left",
+      "node": "shutter-left",
+      "parent_part": null,
+      "pivot": [
+        -0.4166,
+        0.0546,
+        -0.0406
+      ]
+    },
+    {
+      "id": "shutter-right",
+      "node": "shutter-right",
+      "parent_part": null,
+      "pivot": [
+        0.4166,
+        0.0546,
+        -0.0406
+      ]
+    }
+  ],
+  "joints": [
+    {
+      "id": "shutter-left",
+      "node": "shutter-left",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0,
+      "maximum": 1.6,
+      "default": 0
+    },
+    {
+      "id": "shutter-right",
+      "node": "shutter-right",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.6,
+      "maximum": 0,
+      "default": 0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Paint or stain",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "glass",
+      "material": "glass",
+      "label": "Glass",
+      "properties": [
+        "base-color",
+        "opacity"
+      ]
+    },
+    {
+      "id": "hardware",
+      "material": "hardware",
+      "label": "Hardware",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "windows"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "style": "Plantation Shutter Window",
+    "finish": "White"
+  },
+  "variants": [
+    {
+      "id": "white",
+      "attributes": {
+        "finish": "White"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#eeece6",
+          "roughness": 0.45,
+          "metallic": 0
+        }
+      }
+    },
+    {
+      "id": "black",
+      "attributes": {
+        "finish": "Black"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#1e1f21",
+          "roughness": 0.45,
+          "metallic": 0
+        }
+      }
+    },
+    {
+      "id": "bronze",
+      "attributes": {
+        "finish": "Dark bronze"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#4a3a2c",
+          "roughness": 0.45,
+          "metallic": 0
+        }
+      }
+    },
+    {
+      "id": "cream",
+      "attributes": {
+        "finish": "Cream"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#e9e0cb",
+          "roughness": 0.45,
+          "metallic": 0
+        }
+      }
+    }
+  ],
+  "lods": [
+    {
+      "level": 1,
+      "file": "window-plantation-shutter-lod1.glb",
+      "triangle_count": 2722,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "window-plantation-shutter-lod2.glb",
+      "triangle_count": 2272,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "game opening profiles from src/fixture-room.ts and kit-building.ts, as given by the user"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "fit": {
+      "fits": "window opening 36 x 48 in in a 6 in wall",
+      "opening": {
+        "width_m": 0.9144,
+        "height_m": 1.2192,
+        "width_ticks": 144,
+        "height_ticks": 192,
+        "sill_m": 0.9144
+      },
+      "mount_height_m": 0.9144,
+      "place_at": "origin on the bottom center of the opening, 0.9144 m above the floor top, on the wall center plane",
+      "glass_nodes": "every pane is its own `*-glass` node; hide them for the game's open-window look",
+      "wall_thickness_m": 0.1524,
+      "exterior_face": "+Z"
+    }
+  }
+}

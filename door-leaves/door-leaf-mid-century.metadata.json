@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "3e01b3c6-ee78-52fb-9fa0-60c78b3684de",
+  "name": "Mid-Century Door Leaf",
+  "slug": "door-leaf-mid-century",
+  "description": "A mid-century flush door with three stepped square amber lites and a round knob. Door leaf only, for the 38 x 84 in exterior door opening; the origin is on the hinge axis at the bottom. Measured at 0.922 m wide, 2.080 m tall and 0.177 m deep.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "exterior",
+    "outdoor",
+    "mid-century",
+    "retro",
+    "glass-lite"
+  ],
+  "aliases": [
+    "door",
+    "front door",
+    "entry door",
+    "door slab",
+    "atomic door",
+    "mcm door"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.92202,
+    "height": 2.079625,
+    "depth": 0.17653
+  },
+  "nominal_dimensions": {
+    "unit": "meters",
+    "width": 0.9144,
+    "height": 2.0796,
+    "depth": 0.0444
+  },
+  "bounds": {
+    "min": [
+      -0.00762,
+      0.0,
+      -0.06604
+    ],
+    "max": [
+      0.9144,
+      2.079625,
+      0.11049
+    ],
+    "center": [
+      0.45339,
+      1.039813,
+      0.022225
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "hinge-axis-bottom",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "yellow",
+    "gold"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.92202,
+      2.079625,
+      0.17653
+    ],
+    "offset": [
+      0.45339,
+      1.039813,
+      0.022225
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4220,
+    "vertex_count": 4485,
+    "mesh_count": 2,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 172612,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "door-leaf-mid-century.glb",
+    "thumbnail": "door-leaf-mid-century.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "leaf-glass",
+      "node": "leaf-glass",
+      "parent_part": "leaf"
+    },
+    {
+      "id": "leaf",
+      "node": "leaf",
+      "parent_part": null
+    }
+  ],
+  "joints": [
+    {
+      "id": "leaf",
+      "node": "leaf",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0,
+      "maximum": 1.7453,
+      "default": 0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "amber",
+      "material": "amber",
+      "label": "Amber glass",
+      "properties": [
+        "base-color",
+        "opacity"
+      ]
+    },
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Paint or stain",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "hardware",
+      "material": "hardware",
+      "label": "Hardware",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "door-leaves"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "style": "Mid-Century Door Leaf",
+    "finish": "Mustard"
+  },
+  "variants": [
+    {
+      "id": "white",
+      "attributes": {
+        "finish": "White"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#eeece6",
+          "roughness": 0.45,
+          "metallic": 0
+        }
+      }
+    },
+    {
+      "id": "black",
+      "attributes": {
+        "finish": "Black"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#1e1f21",
+          "roughness": 0.45,
+          "metallic": 0
+        }
+      }
+    },
+    {
+      "id": "navy",
+      "attributes": {
+        "finish": "Navy"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#22304a",
+          "roughness": 0.45,
+          "metallic": 0
+        }
+      }
+    },
+    {
+      "id": "red",
+      "attributes": {
+        "finish": "Red"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#8c2620",
+          "roughness": 0.45,
+          "metallic": 0
+        }
+      }
+    },
+    {
+      "id": "sage",
+      "attributes": {
+        "finish": "Sage"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#7f8c72",
+          "roughness": 0.45,
+          "metallic": 0
+        }
+      }
+    },
+    {
+      "id": "teal",
+      "attributes": {
+        "finish": "Teal"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#2f6b6a",
+          "roughness": 0.45,
+          "metallic": 0
+        }
+      }
+    },
+    {
+      "id": "oak",
+      "attributes": {
+        "finish": "Oak stain"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#a8743f",
+          "roughness": 0.55,
+          "metallic": 0
+        }
+      }
+    },
+    {
+      "id": "walnut",
+      "attributes": {
+        "finish": "Walnut stain"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#5b3b25",
+          "roughness": 0.55,
+          "metallic": 0
+        }
+      }
+    }
+  ],
+  "lods": [
+    {
+      "level": 1,
+      "file": "door-leaf-mid-century-lod1.glb",
+      "triangle_count": 3133,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "door-leaf-mid-century-lod2.glb",
+      "triangle_count": 2071,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "game opening profiles from src/fixture-room.ts and kit-building.ts, as given by the user"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "attachment_points": [
+    {
+      "id": "hinge",
+      "type": "door-leaf",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "node": null,
+      "compatible_types": [
+        "door-hinge"
+      ]
+    }
+  ],
+  "extensions": {
+    "fit": {
+      "fits": "exterior door opening 38 x 84 in, inside any door-frame-* model",
+      "opening": {
+        "width_m": 0.9652,
+        "height_m": 2.1336,
+        "width_ticks": 152,
+        "height_ticks": 336,
+        "sill_m": 0
+      },
+      "leaf_size_m": [
+        0.9144,
+        2.0796,
+        0.0444
+      ],
+      "hinge_side": "left seen from outside (-X); mirror with scale.x = -1 for a right-hand door",
+      "swing": "inswing; rotate the leaf node about +Y from 0 to 1.745 rad (100 degrees)",
+      "place_at": "the frame node `leaf-hinge`, or [-0.4572, 0.0286, -0.0063] from the frame origin",
+      "wall_thickness_m": 0.1524
+    }
+  }
+}

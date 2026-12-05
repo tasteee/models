@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "bfb9737f-d782-5510-88d5-0f74a8071a66",
+  "name": "Colonial Six-Over-Six Window",
+  "slug": "window-colonial",
+  "description": "A six-over-six colonial double-hung window with a muntin grid on both sashes, sized to fill the 36 x 48 in window opening of a 6 in wall. Mount it 36 in above the floor. Measured at 0.914 m wide, 1.219 m tall and 0.152 m deep.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "exterior",
+    "colonial",
+    "double-hung",
+    "grid"
+  ],
+  "aliases": [
+    "window",
+    "six over six",
+    "divided lite window"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.9144,
+    "height": 1.2192,
+    "depth": 0.1524
+  },
+  "nominal_dimensions": {
+    "unit": "meters",
+    "width": 0.9144,
+    "height": 1.2192,
+    "depth": 0.1524
+  },
+  "bounds": {
+    "min": [
+      -0.4572,
+      0.0,
+      -0.0762
+    ],
+    "max": [
+      0.4572,
+      1.2192,
+      0.0762
+    ],
+    "center": [
+      0.0,
+      0.6096,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "white",
+    "gold"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.9144,
+      1.2192,
+      0.1524
+    ],
+    "offset": [
+      0.0,
+      0.6096,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1892,
+    "vertex_count": 2156,
+    "mesh_count": 5,
+    "primitive_count": 6,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 85000,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "window-colonial.glb",
+    "thumbnail": "window-colonial.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "frame",
+      "node": "frame",
+      "parent_part": null
+    },
+    {
+      "id": "sash-lower-glass",
+      "node": "sash-lower-glass",
+      "parent_part": "sash-lower"
+    },
+    {
+      "id": "sash-lower",
+      "node": "sash-lower",
+      "parent_part": null,
+      "pivot": [
+        0,
+        0.0318,
+        0
+      ]
+    },
+    {
+      "id": "sash-upper-glass",
+      "node": "sash-upper-glass",
+      "parent_part": "sash-upper"
+    },
+    {
+      "id": "sash-upper",
+      "node": "sash-upper",
+      "parent_part": null,
+      "pivot": [
+        0,
+        0.5874,
+        0
+      ]
+    }
+  ],
+  "joints": [
+    {
+      "id": "sash-upper",
+      "node": "sash-upper",
+      "type": "prismatic",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "meters",
+      "minimum": -0.5,
+      "maximum": 0,
+      "default": 0
+    },
+    {
+      "id": "sash-lower",
+      "node": "sash-lower",
+      "type": "prismatic",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "meters",
+      "minimum": 0,
+      "maximum": 0.5,
+      "default": 0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Paint or stain",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "glass",
+      "material": "glass",
+      "label": "Glass",
+      "properties": [
+        "base-color",
+        "opacity"
+      ]
+    },
+    {
+      "id": "hardware",
+      "material": "hardware",
+      "label": "Hardware",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "windows"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "style": "Colonial Six-Over-Six Window",
+    "finish": "White"
+  },
+  "variants": [
+    {
+      "id": "white",
+      "attributes": {
+        "finish": "White"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#eeece6",
+          "roughness": 0.45,
+          "metallic": 0
+        }
+      }
+    },
+    {
+      "id": "black",
+      "attributes": {
+        "finish": "Black"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#1e1f21",
+          "roughness": 0.45,
+          "metallic": 0
+        }
+      }
+    },
+    {
+      "id": "bronze",
+      "attributes": {
+        "finish": "Dark bronze"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#4a3a2c",
+          "roughness": 0.45,
+          "metallic": 0
+        }
+      }
+    },
+    {
+      "id": "cream",
+      "attributes": {
+        "finish": "Cream"
+      },
+      "material_overrides": {
+        "paint": {
+          "base_color": "#e9e0cb",
+          "roughness": 0.45,
+          "metallic": 0
+        }
+      }
+    }
+  ],
+  "lods": [
+    {
+      "level": 1,
+      "file": "window-colonial-lod1.glb",
+      "triangle_count": 1390,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "window-colonial-lod2.glb",
+      "triangle_count": 882,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "game opening profiles from src/fixture-room.ts and kit-building.ts, as given by the user"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "fit": {
+      "fits": "window opening 36 x 48 in in a 6 in wall",
+      "opening": {
+        "width_m": 0.9144,
+        "height_m": 1.2192,
+        "width_ticks": 144,
+        "height_ticks": 192,
+        "sill_m": 0.9144
+      },
+      "mount_height_m": 0.9144,
+      "place_at": "origin on the bottom center of the opening, 0.9144 m above the floor top, on the wall center plane",
+      "glass_nodes": "every pane is its own `*-glass` node; hide them for the game's open-window look",
+      "wall_thickness_m": 0.1524,
+      "exterior_face": "+Z"
+    }
+  }
+}
