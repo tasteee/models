@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "bc968ca3-87f1-5946-9bb8-7f59b6907e5c",
+  "name": "Side Table · Sofa C-Table",
+  "slug": "side-table-sofa-c-table",
+  "description": "Offset cantilever serving top with a shallow under-sofa steel foot.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "side table",
+    "end table",
+    "accent table",
+    "Sofa C-Table"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6555,
+    "height": 0.6115,
+    "depth": 0.411,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3585,
+      0.0,
+      -0.2055
+    ],
+    "max": [
+      0.297,
+      0.6115,
+      0.2055
+    ],
+    "center": [
+      -0.03075,
+      0.30575,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.6555,
+      0.6115,
+      0.411
+    ],
+    "offset": [
+      -0.03075,
+      0.30575,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1316,
+    "vertex_count": 2688,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 95892,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "side-table-sofa-c-table.glb",
+    "thumbnail": "side-table-sofa-c-table.webp"
+  },
+  "surface_zones": [
+    {
+      "id": "offset-top",
+      "type": "tabletop",
+      "position": [
+        -0.1,
+        0.6115,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.436,
+        "depth": 0.325
+      },
+      "supported_categories": [
+        "decor",
+        "books"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Structural frame.001"
+    },
+    {
+      "id": "part-2",
+      "node": "tabletop.001"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Recess finish.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Support finish.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Primary finish.001",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "side-tables",
+      "design_id": "ST-02",
+      "shape": "sofa-c-table",
+      "static": true
+    }
+  }
+}

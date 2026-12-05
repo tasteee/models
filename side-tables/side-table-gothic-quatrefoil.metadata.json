@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "a6b285f6-e854-5444-912d-903a87279370",
+  "name": "Side Table · Gothic Quatrefoil",
+  "slug": "side-table-gothic-quatrefoil",
+  "description": "Carved four-lobed top over pointed crossed braces in a dark timber finish.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "side table",
+    "end table",
+    "accent table",
+    "Gothic Quatrefoil"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.54,
+    "height": 0.656789,
+    "depth": 0.54,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.27,
+      0.0,
+      -0.27
+    ],
+    "max": [
+      0.27,
+      0.656789,
+      0.27
+    ],
+    "center": [
+      0.0,
+      0.328395,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "dark-brown",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.54,
+      0.656789,
+      0.54
+    ],
+    "offset": [
+      0.0,
+      0.328395,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1208,
+    "vertex_count": 1956,
+    "mesh_count": 2,
+    "primitive_count": 4,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 66412,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "side-table-gothic-quatrefoil.glb",
+    "thumbnail": "side-table-gothic-quatrefoil.webp"
+  },
+  "surface_zones": [
+    {
+      "id": "quatrefoil-top",
+      "type": "tabletop",
+      "position": [
+        0.0,
+        0.656789,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.208,
+        "depth": 0.208
+      },
+      "supported_categories": [
+        "decor",
+        "books"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "tabletop.008"
+    },
+    {
+      "id": "part-2",
+      "node": "Structural frame.008"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Primary finish.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Trim and exposed edge.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Support finish.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "side-tables",
+      "design_id": "ST-10",
+      "shape": "gothic-quatrefoil",
+      "static": true
+    }
+  }
+}

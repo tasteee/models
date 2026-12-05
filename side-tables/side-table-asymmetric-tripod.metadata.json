@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "b1dfb74d-1522-5def-bedc-8a99681a3da2",
+  "name": "Side Table · Asymmetric Tripod",
+  "slug": "side-table-asymmetric-tripod",
+  "description": "Rounded terrazzo triangle with three differently angled feet and geometric chips.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "side table",
+    "end table",
+    "accent table",
+    "Asymmetric Tripod"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.523563,
+    "height": 0.557914,
+    "depth": 0.483157,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.24828,
+      0.0,
+      -0.278445
+    ],
+    "max": [
+      0.275283,
+      0.557914,
+      0.204712
+    ],
+    "center": [
+      0.013501,
+      0.278957,
+      -0.036867
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "wood"
+  ],
+  "colors": [
+    "beige",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.523563,
+      0.557914,
+      0.483157
+    ],
+    "offset": [
+      0.013501,
+      0.278957,
+      -0.036867
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 464,
+    "vertex_count": 906,
+    "mesh_count": 3,
+    "primitive_count": 6,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 30604,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "side-table-asymmetric-tripod.glb",
+    "thumbnail": "side-table-asymmetric-tripod.webp"
+  },
+  "surface_zones": [
+    {
+      "id": "triangular-top",
+      "type": "tabletop",
+      "position": [
+        0.009,
+        0.557592,
+        0.052
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.193,
+        "depth": 0.122
+      },
+      "supported_categories": [
+        "decor",
+        "books"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "tabletop.004"
+    },
+    {
+      "id": "part-2",
+      "node": "Structural frame.004"
+    },
+    {
+      "id": "part-3",
+      "node": "Trim and hardware.003"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Primary finish.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Trim and exposed edge.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Support finish.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Weathered decorative metal.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "side-tables",
+      "design_id": "ST-06",
+      "shape": "asymmetric-tripod",
+      "static": true
+    }
+  }
+}

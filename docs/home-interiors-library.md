@@ -56,16 +56,16 @@
 
 ### Side tables
 
-- [ ] **ST-01 · Small pedestal martini.** Tiny round dish top, slender turned metal stem, weighted circular foot.
-- [ ] **ST-02 · Sofa C-table.** Offset cantilever top and thin steel floor foot that tucks under a sofa.
-- [ ] **ST-03 · Turned spool.** Solid turned wood with two wide rims, narrow waist and shallow carved rings.
-- [ ] **ST-04 · Square two-tier.** Four posts, simple top and open lower shelf for books; clean oak construction.
-- [ ] **ST-05 · Rattan drum.** Open woven cylinder, solid round tray-like cap and wide rim.
-- [ ] **ST-06 · Asymmetric tripod.** Soft triangular terrazzo top with three visibly different angled leg positions.
-- [ ] **ST-07 · Telephone stand.** Tall narrow footprint, single small drawer above an open shelf, slender bent legs.
-- [ ] **ST-08 · Industrial crate cube.** Dark metal corner plates, inset wood panels, open front cubby and low caster feet.
-- [ ] **ST-09 · Marble drink ledge.** Narrow elongated capsule slab, off-center angular brass stand and heavy base.
-- [ ] **ST-10 · Gothic quatrefoil.** Four-lobed wooden top with curved apron and crossed pointed braces.
+- [x] **ST-01 · Small pedestal martini.** Tiny round dish top, slender turned metal stem, weighted circular foot.
+- [x] **ST-02 · Sofa C-table.** Offset cantilever top and thin steel floor foot that tucks under a sofa.
+- [x] **ST-03 · Turned spool.** Solid turned wood with two wide rims, narrow waist and shallow carved rings.
+- [x] **ST-04 · Square two-tier.** Four posts, simple top and open lower shelf for books; clean oak construction.
+- [x] **ST-05 · Rattan drum.** Open woven cylinder, solid round tray-like cap and wide rim.
+- [x] **ST-06 · Asymmetric tripod.** Soft triangular terrazzo top with three visibly different angled leg positions.
+- [x] **ST-07 · Telephone stand.** Tall narrow footprint, single small drawer above an open shelf, slender bent legs.
+- [x] **ST-08 · Industrial crate cube.** Dark metal corner plates, inset wood panels, open front cubby and low caster feet.
+- [x] **ST-09 · Marble drink ledge.** Narrow elongated capsule slab, off-center angular brass stand and heavy base.
+- [x] **ST-10 · Gothic quatrefoil.** Four-lobed wooden top with curved apron and crossed pointed braces.
 
 ### Media consoles
 
