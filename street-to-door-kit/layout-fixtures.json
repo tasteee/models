@@ -1,0 +1,39 @@
+{
+  "units": "inches",
+  "coordinates": "Blender/building local X/Y horizontal, Z up. yaw is quarter-turn degrees about +Z.",
+  "house": {
+    "pieces": [
+      ["sidewalk-straight-8ft", -96, 0, 0, 0], ["curb-straight-8ft", -96, 0, 0, 0],
+      ["driveway-apron-12ft", 0, 0, 0, 0], ["sidewalk-straight-8ft", 144, 0, 0, 0], ["curb-straight-8ft", 144, 0, 0, 0],
+      ["front-walk-4ft", 48, 60, 6, 0], ["porch-steps-3-rise", 48, 156, 6, 0],
+      ["house-landing-4ft", 48, 192, 24, 0]
+    ],
+    "context_boxes": [
+      [-108, -86, -8, 252, -12, 0],[-108, -12, -8, 0, -6, 0],[144, -12, -8, 252, -6, 0],
+      [36, 240, 18, 108, 304, 24],
+      [24,240,24,54,252,108],[90,240,24,120,252,108]
+    ],
+    "routes": [
+      {"name":"driveway to porch through 36-inch opening","waypoints":[[72,-65,0],[72,64,6],[72,147,6],[72,216,24],[72,275,24]],"allow_steps":true},
+      {"name":"porch to driveway","waypoints":[[72,275,24],[72,216,24],[72,147,6],[72,64,6],[72,-46,0]],"allow_steps":true},
+      {"name":"sidewalk across driveway flares","waypoints":[[-68,36,6],[212,36,6]],"allow_steps":false}
+    ]
+  },
+  "storefront": {
+    "pieces": [
+      ["sidewalk-straight-8ft", -96, 0, 0, 0], ["curb-straight-8ft", -96, 0, 0, 0],
+      ["curb-ramp-8ft",0,0,0,0], ["sidewalk-straight-8ft",96,0,0,0], ["curb-straight-8ft",96,0,0,0],
+      ["sidewalk-corner-90",192,0,0,0], ["curb-return-90",192,0,0,0], ["sidewalk-straight-8ft",252,60,0,90], ["curb-straight-8ft",252,60,0,90],
+      ["storefront-landing-8ft",0,60,6,0]
+    ],
+    "context_boxes": [
+      [-110,-85,-8,273,-12,0],[-110,-12,-8,0,-6,0],[96,-12,-8,273,-6,0],[258,-6,-8,273,158,0],
+      [-8,120,0,104,210,6],[-22,120,6,18,129,102],[78,120,6,119,129,102]
+    ],
+    "routes": [
+      {"name":"road through ramp and storefront threshold","waypoints":[[48,-65,0],[48,64,6],[48,165,6]],"allow_steps":false},
+      {"name":"storefront down the ramp","waypoints":[[48,165,6],[48,64,6],[48,-46,0]],"allow_steps":false},
+      {"name":"sidewalk through the 90-degree corner","waypoints":[[113,30,6],[222,30,6],[222,139,6]],"allow_steps":false}
+    ]
+  }
+}

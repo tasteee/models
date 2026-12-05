@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "96a6e861-a968-5b2b-a1e4-c977b104445e",
+  "name": "Storefront landing, 8 × 5 ft",
+  "slug": "street-storefront-landing-8ft",
+  "description": "Wide level eight-by-five-foot entry landing for direct sidewalk-to-storefront transitions.",
+  "category": "infrastructure",
+  "subcategories": [
+    "landings"
+  ],
+  "aliases": [
+    "landing",
+    "landings",
+    "entry-kit",
+    "hardscape"
+  ],
+  "tags": [
+    "street-to-door",
+    "modular",
+    "concrete",
+    "outdoor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.1524,
+    "depth": 1.524,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.1524,
+      -1.524
+    ],
+    "max": [
+      2.4384,
+      0.0,
+      0.0
+    ],
+    "center": [
+      1.2192,
+      -0.0762,
+      -0.762
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "finished-floor-corner",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "grey",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "terrain",
+      "ground",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 0.00635
+  },
+  "collision": {
+    "type": "mesh",
+    "is_solid": true,
+    "file": "street-storefront-landing-8ft-collision.glb"
+  },
+  "geometry": {
+    "triangle_count": 12,
+    "vertex_count": 24,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 3,
+    "texture_count": 3,
+    "file_size_bytes": 43292,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "street-storefront-landing-8ft.glb",
+    "thumbnail": "street-storefront-landing-8ft.webp",
+    "collision": "street-storefront-landing-8ft-collision.glb"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original geometry and material artwork, authored in Blender via CLI Anything."
+  },
+  "extensions": {
+    "street_to_door": {
+      "kit_frame": "Comanche building-local X/Y ground, Z up; GLB X/Y-up/Z with Z = -author Y",
+      "unit_grid_m": 0.00635,
+      "span_in": [
+        96,
+        60
+      ],
+      "top_in": 0,
+      "anchors_ticks": {
+        "walk_in": [
+          192,
+          0,
+          0
+        ],
+        "walk_out": [
+          192,
+          240,
+          0
+        ]
+      },
+      "collision_triangles": 12,
+      "collision_profile": "shared top grade; visual grooves and tactile studs do not affect walking",
+      "finish_ids": [
+        "clean",
+        "cracked",
+        "patched"
+      ],
+      "finish_uv_repeat_in": 48
+    }
+  }
+}

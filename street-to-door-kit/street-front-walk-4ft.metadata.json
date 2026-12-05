@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "f3ed25ce-44be-543f-9b6c-a424858c8f16",
+  "name": "Front walkway, 4 × 8 ft",
+  "slug": "street-front-walk-4ft",
+  "description": "Four-foot-clear, eight-foot-long front walk with a shallow expansion joint and a flat walkable face.",
+  "category": "infrastructure",
+  "subcategories": [
+    "walkways"
+  ],
+  "aliases": [
+    "walk",
+    "walkways",
+    "entry-kit",
+    "hardscape"
+  ],
+  "tags": [
+    "street-to-door",
+    "modular",
+    "concrete",
+    "outdoor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2192,
+    "height": 0.1524,
+    "depth": 2.4384,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.1524,
+      -2.4384
+    ],
+    "max": [
+      1.2192,
+      0.0,
+      0.0
+    ],
+    "center": [
+      0.6096,
+      -0.0762,
+      -1.2192
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "finished-floor-corner",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "grey",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "terrain",
+      "ground",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 0.00635
+  },
+  "collision": {
+    "type": "mesh",
+    "is_solid": true,
+    "file": "street-front-walk-4ft-collision.glb"
+  },
+  "geometry": {
+    "triangle_count": 36,
+    "vertex_count": 54,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 3,
+    "texture_count": 3,
+    "file_size_bytes": 44392,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "street-front-walk-4ft.glb",
+    "thumbnail": "street-front-walk-4ft.webp",
+    "collision": "street-front-walk-4ft-collision.glb"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original geometry and material artwork, authored in Blender via CLI Anything."
+  },
+  "extensions": {
+    "street_to_door": {
+      "kit_frame": "Comanche building-local X/Y ground, Z up; GLB X/Y-up/Z with Z = -author Y",
+      "unit_grid_m": 0.00635,
+      "span_in": [
+        48,
+        96
+      ],
+      "top_in": 0,
+      "anchors_ticks": {
+        "walk_in": [
+          96,
+          0,
+          0
+        ],
+        "walk_out": [
+          96,
+          384,
+          0
+        ]
+      },
+      "collision_triangles": 12,
+      "collision_profile": "shared top grade; visual grooves and tactile studs do not affect walking",
+      "finish_ids": [
+        "clean",
+        "cracked",
+        "patched"
+      ],
+      "finish_uv_repeat_in": 48
+    }
+  }
+}

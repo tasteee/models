@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "20e8c043-36cf-5f74-b4ba-f703752e0bd5",
+  "name": "Curb ramp with flared sides",
+  "slug": "street-curb-ramp-8ft",
+  "description": "Flared sidewalk curb ramp with an exact 6-inch rise over its 72-inch central approach, plus an art-only ochre tactile strip.",
+  "category": "infrastructure",
+  "subcategories": [
+    "ramps"
+  ],
+  "aliases": [
+    "curb-ramp",
+    "ramps",
+    "entry-kit",
+    "hardscape"
+  ],
+  "tags": [
+    "street-to-door",
+    "modular",
+    "concrete",
+    "outdoor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.254,
+    "depth": 1.8288,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.1016,
+      -1.524
+    ],
+    "max": [
+      2.4384,
+      0.1524,
+      0.3048
+    ],
+    "center": [
+      1.2192,
+      0.0254,
+      -0.6096
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grade-corner",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "grey",
+    "tan",
+    "yellow"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "terrain",
+      "ground",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 0.00635
+  },
+  "collision": {
+    "type": "mesh",
+    "is_solid": true,
+    "file": "street-curb-ramp-8ft-collision.glb"
+  },
+  "geometry": {
+    "triangle_count": 1566,
+    "vertex_count": 4614,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 4,
+    "texture_count": 3,
+    "file_size_bytes": 201864,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "street-curb-ramp-8ft.glb",
+    "thumbnail": "street-curb-ramp-8ft.webp",
+    "collision": "street-curb-ramp-8ft-collision.glb"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original geometry and material artwork, authored in Blender via CLI Anything."
+  },
+  "extensions": {
+    "street_to_door": {
+      "kit_frame": "Comanche building-local X/Y ground, Z up; GLB X/Y-up/Z with Z = -author Y",
+      "unit_grid_m": 0.00635,
+      "span_in": [
+        96,
+        72
+      ],
+      "top_in": 6,
+      "anchors_ticks": {
+        "sidewalk_left": [
+          0,
+          120,
+          24
+        ],
+        "sidewalk_right": [
+          384,
+          120,
+          24
+        ],
+        "curb_left": [
+          0,
+          -12,
+          24
+        ],
+        "curb_right": [
+          384,
+          -12,
+          24
+        ],
+        "road_in": [
+          192,
+          -48,
+          0
+        ],
+        "walk_out": [
+          192,
+          240,
+          24
+        ]
+      },
+      "collision_triangles": 64,
+      "collision_profile": "shared top grade; visual grooves and tactile studs do not affect walking",
+      "finish_ids": [
+        "clean",
+        "cracked",
+        "patched"
+      ],
+      "finish_uv_repeat_in": 48
+    }
+  }
+}

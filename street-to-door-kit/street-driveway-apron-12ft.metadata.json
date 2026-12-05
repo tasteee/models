@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "7d52810c-9b49-5d45-a126-9800ea346823",
+  "name": "Driveway apron, 12 ft",
+  "slug": "street-driveway-apron-12ft",
+  "description": "Twelve-foot-wide driveway transition with tapers on both shoulders, aligned to curb and sidewalk on the sides.",
+  "category": "infrastructure",
+  "subcategories": [
+    "driveways"
+  ],
+  "aliases": [
+    "driveway",
+    "driveways",
+    "entry-kit",
+    "hardscape"
+  ],
+  "tags": [
+    "street-to-door",
+    "modular",
+    "concrete",
+    "outdoor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.6576,
+    "height": 0.254,
+    "depth": 1.8288,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.1016,
+      -1.524
+    ],
+    "max": [
+      3.6576,
+      0.1524,
+      0.3048
+    ],
+    "center": [
+      1.8288,
+      0.0254,
+      -0.6096
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grade-corner",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "grey",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "terrain",
+      "ground",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 0.00635
+  },
+  "collision": {
+    "type": "mesh",
+    "is_solid": true,
+    "file": "street-driveway-apron-12ft-collision.glb"
+  },
+  "geometry": {
+    "triangle_count": 64,
+    "vertex_count": 110,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 3,
+    "texture_count": 3,
+    "file_size_bytes": 46776,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "street-driveway-apron-12ft.glb",
+    "thumbnail": "street-driveway-apron-12ft.webp",
+    "collision": "street-driveway-apron-12ft-collision.glb"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original geometry and material artwork, authored in Blender via CLI Anything."
+  },
+  "extensions": {
+    "street_to_door": {
+      "kit_frame": "Comanche building-local X/Y ground, Z up; GLB X/Y-up/Z with Z = -author Y",
+      "unit_grid_m": 0.00635,
+      "span_in": [
+        144,
+        72
+      ],
+      "top_in": 6,
+      "anchors_ticks": {
+        "sidewalk_left": [
+          0,
+          120,
+          24
+        ],
+        "sidewalk_right": [
+          576,
+          120,
+          24
+        ],
+        "curb_left": [
+          0,
+          -12,
+          24
+        ],
+        "curb_right": [
+          576,
+          -12,
+          24
+        ],
+        "road_in": [
+          288,
+          -48,
+          0
+        ],
+        "walk_out": [
+          288,
+          240,
+          24
+        ]
+      },
+      "collision_triangles": 64,
+      "collision_profile": "shared top grade; visual grooves and tactile studs do not affect walking",
+      "finish_ids": [
+        "clean",
+        "cracked",
+        "patched"
+      ],
+      "finish_uv_repeat_in": 48
+    }
+  }
+}

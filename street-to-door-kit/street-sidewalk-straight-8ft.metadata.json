@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "dbbbbfab-fe10-5af5-9f8d-12c40c7085fc",
+  "name": "Straight sidewalk, 8 ft",
+  "slug": "street-sidewalk-straight-8ft",
+  "description": "A five-foot-wide sidewalk bay 6 inches above road grade, with a recessed center expansion joint.",
+  "category": "infrastructure",
+  "subcategories": [
+    "sidewalks"
+  ],
+  "aliases": [
+    "sidewalk",
+    "sidewalks",
+    "entry-kit",
+    "hardscape"
+  ],
+  "tags": [
+    "street-to-door",
+    "modular",
+    "concrete",
+    "outdoor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.1524,
+    "depth": 1.524,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -1.524
+    ],
+    "max": [
+      2.4384,
+      0.1524,
+      0.0
+    ],
+    "center": [
+      1.2192,
+      0.0762,
+      -0.762
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grade-corner",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "grey",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "terrain",
+      "ground",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 0.00635
+  },
+  "collision": {
+    "type": "mesh",
+    "is_solid": true,
+    "file": "street-sidewalk-straight-8ft-collision.glb"
+  },
+  "geometry": {
+    "triangle_count": 36,
+    "vertex_count": 54,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 3,
+    "texture_count": 3,
+    "file_size_bytes": 44428,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "street-sidewalk-straight-8ft.glb",
+    "thumbnail": "street-sidewalk-straight-8ft.webp",
+    "collision": "street-sidewalk-straight-8ft-collision.glb"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original geometry and material artwork, authored in Blender via CLI Anything."
+  },
+  "extensions": {
+    "street_to_door": {
+      "kit_frame": "Comanche building-local X/Y ground, Z up; GLB X/Y-up/Z with Z = -author Y",
+      "unit_grid_m": 0.00635,
+      "span_in": [
+        96,
+        60
+      ],
+      "top_in": 6,
+      "anchors_ticks": {
+        "sidewalk_left": [
+          0,
+          120,
+          24
+        ],
+        "sidewalk_right": [
+          384,
+          120,
+          24
+        ]
+      },
+      "collision_triangles": 12,
+      "collision_profile": "shared top grade; visual grooves and tactile studs do not affect walking",
+      "finish_ids": [
+        "clean",
+        "cracked",
+        "patched"
+      ],
+      "finish_uv_repeat_in": 48
+    }
+  }
+}

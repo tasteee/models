@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "66b8fe94-d79f-5b44-b0b1-a86f6d8ded31",
+  "name": "90° outside curb return",
+  "slug": "street-curb-return-90",
+  "description": "An L-shaped outside curb matching the right angle of the five-foot corner pad.",
+  "category": "infrastructure",
+  "subcategories": [
+    "curbs"
+  ],
+  "aliases": [
+    "curb-corner",
+    "curbs",
+    "entry-kit",
+    "hardscape"
+  ],
+  "tags": [
+    "street-to-door",
+    "modular",
+    "concrete",
+    "outdoor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.6764,
+    "height": 0.2286,
+    "depth": 1.6764,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.0762,
+      -1.524
+    ],
+    "max": [
+      1.6764,
+      0.1524,
+      0.1524
+    ],
+    "center": [
+      0.8382,
+      0.0381,
+      -0.6858
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grade-corner",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "grey",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "terrain",
+      "ground",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 0.00635
+  },
+  "collision": {
+    "type": "mesh",
+    "is_solid": true,
+    "file": "street-curb-return-90-collision.glb"
+  },
+  "geometry": {
+    "triangle_count": 20,
+    "vertex_count": 36,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 3,
+    "texture_count": 3,
+    "file_size_bytes": 43792,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "street-curb-return-90.glb",
+    "thumbnail": "street-curb-return-90.webp",
+    "collision": "street-curb-return-90-collision.glb"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original geometry and material artwork, authored in Blender via CLI Anything."
+  },
+  "extensions": {
+    "street_to_door": {
+      "kit_frame": "Comanche building-local X/Y ground, Z up; GLB X/Y-up/Z with Z = -author Y",
+      "unit_grid_m": 0.00635,
+      "span_in": [
+        66,
+        66
+      ],
+      "top_in": 6,
+      "anchors_ticks": {
+        "curb_left": [
+          0,
+          -12,
+          24
+        ],
+        "curb_out": [
+          252,
+          240,
+          24
+        ]
+      },
+      "collision_triangles": 20,
+      "collision_profile": "shared top grade; visual grooves and tactile studs do not affect walking",
+      "finish_ids": [
+        "clean",
+        "cracked",
+        "patched"
+      ],
+      "finish_uv_repeat_in": 48
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "c8c36294-8d5b-5c95-8d40-d78543205942",
+  "name": "Front steps, three 6-inch rises",
+  "slug": "street-porch-steps-3-rise",
+  "description": "Three porch risers with 12-inch treads and a walk-smoothing collision ramp that aligns to the lower and upper landings.",
+  "category": "infrastructure",
+  "subcategories": [
+    "steps"
+  ],
+  "aliases": [
+    "steps",
+    "entry-kit",
+    "hardscape"
+  ],
+  "tags": [
+    "street-to-door",
+    "modular",
+    "concrete",
+    "outdoor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2192,
+    "height": 0.6096,
+    "depth": 0.9144,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.1524,
+      -0.9144
+    ],
+    "max": [
+      1.2192,
+      0.4572,
+      0.0
+    ],
+    "center": [
+      0.6096,
+      0.1524,
+      -0.4572
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "finished-floor-corner",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "grey",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "terrain",
+      "ground",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 0.00635
+  },
+  "collision": {
+    "type": "mesh",
+    "is_solid": true,
+    "file": "street-porch-steps-3-rise-collision.glb"
+  },
+  "geometry": {
+    "triangle_count": 28,
+    "vertex_count": 48,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 3,
+    "texture_count": 3,
+    "file_size_bytes": 44188,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "street-porch-steps-3-rise.glb",
+    "thumbnail": "street-porch-steps-3-rise.webp",
+    "collision": "street-porch-steps-3-rise-collision.glb"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original geometry and material artwork, authored in Blender via CLI Anything."
+  },
+  "extensions": {
+    "street_to_door": {
+      "kit_frame": "Comanche building-local X/Y ground, Z up; GLB X/Y-up/Z with Z = -author Y",
+      "unit_grid_m": 0.00635,
+      "span_in": [
+        48,
+        36
+      ],
+      "top_in": 18,
+      "anchors_ticks": {
+        "walk_in": [
+          96,
+          0,
+          0
+        ],
+        "walk_out": [
+          96,
+          144,
+          72
+        ]
+      },
+      "collision_triangles": 12,
+      "collision_profile": "smooth ramp joins exact visual floor datums; treads are visual",
+      "finish_ids": [
+        "clean",
+        "cracked",
+        "patched"
+      ],
+      "finish_uv_repeat_in": 48
+    }
+  }
+}
