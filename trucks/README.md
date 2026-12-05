@@ -1,6 +1,6 @@
 # Trucks Collection
 
-Five pickups (compact, heavy-duty crew cab, full-size crew cab, dually and regular cab long bed), a lifted 4x4, box truck, semi cab, dump truck and tow truck, plus an angular electric truck, a classic step-side pickup and a rusted farm truck. The set has 39 models: 13 vehicles in two or three paints each. Each main GLB holds one vehicle in meter units, with +Y up, +Z forward and the origin on the ground under the center of the vehicle. Every model has two lower-detail LODs (`-lod1`, `-lod2`).
+Five pickups (compact, heavy-duty crew cab, full-size crew cab, dually and regular cab long bed), a lifted 4x4, box truck, semi cab, dump truck and tow truck, plus an angular electric truck, a classic step-side pickup and a rusted farm truck. The set has 39 models: 13 vehicles in two or three paints each. Each main GLB holds one vehicle in meter units, with +Y up, +Z forward and the origin on the ground under the center of the vehicle. Every model has two lower-detail LODs: `-lod1` keeps about 60% of the triangles and `-lod2` about 30%. All GLBs go through a glTF-Transform pass before publishing: identical meshes are shared (matching wheels use one mesh), and UVs are stored as 16-bit values. Positions and normals stay full floats, so wheel and part pivots are exact. The files are plain glTF 2.0 with no required extensions, so three.js, model-viewer and Blender load them with no decoder.
 
 | Vehicle | Paints | Length | Height |
 | --- | --- | --- | --- |

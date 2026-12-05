@@ -1,6 +1,6 @@
 # Vans and Buses Collection
 
-Delivery van, camper van, school bus, ice cream truck, split-window bus and a square 80s minivan. The set has 17 models: 6 vehicles in two or three paints each. Each main GLB holds one vehicle in meter units, with +Y up, +Z forward and the origin on the ground under the center of the vehicle. Every model has two lower-detail LODs (`-lod1`, `-lod2`).
+Delivery van, camper van, school bus, ice cream truck, split-window bus and a square 80s minivan. The set has 17 models: 6 vehicles in two or three paints each. Each main GLB holds one vehicle in meter units, with +Y up, +Z forward and the origin on the ground under the center of the vehicle. Every model has two lower-detail LODs: `-lod1` keeps about 60% of the triangles and `-lod2` about 30%. All GLBs go through a glTF-Transform pass before publishing: identical meshes are shared (matching wheels use one mesh), and UVs are stored as 16-bit values. Positions and normals stay full floats, so wheel and part pivots are exact. The files are plain glTF 2.0 with no required extensions, so three.js, model-viewer and Blender load them with no decoder.
 
 | Vehicle | Paints | Length | Height |
 | --- | --- | --- | --- |
