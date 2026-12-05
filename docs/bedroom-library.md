@@ -54,14 +54,14 @@ The first released set is a Shaker queen platform, fitted queen bedding, a two-d
 
 ### Bedding shapes (10)
 - [x] BD-01 · Made everyday duvet. Even coverage and clean turned-back hem.
-- [ ] BD-02 · Patchwork quilt. Thin layered edge, stitched original blocks and neat corners.
-- [ ] BD-03 · Rumpled linen. Uneven folds and one lifted side; no simulated cloth.
-- [ ] BD-04 · Hotel tuck. Tight corners, exposed sheet band, crisp folded top edge.
-- [ ] BD-05 · Turned-down comforter. Deep fold and separate pillow set.
-- [ ] BD-06 · Bare fitted mattress. Visible mattress side and shaped fitted-sheet corners.
-- [ ] BD-07 · Chenille bedspread. Long skirt profile with soft corner drop.
-- [ ] BD-08 · Layered guest bed. Separate folded foot blanket and grouped pillows.
-- [ ] BD-09 · Narrow twin coverlet. Short side drops for rails and a tight wall fit.
-- [ ] BD-10 · Pulled-aside duvet. Off-center bundle with deliberately exposed mattress.
+- [x] BD-02 · Patchwork quilt. Thin layered edge, stitched original blocks and neat corners.
+- [x] BD-03 · Rumpled linen. Uneven folds and one lifted side; no simulated cloth.
+- [x] BD-04 · Hotel tuck. Tight corners, exposed sheet band, crisp folded top edge.
+- [x] BD-05 · Turned-down comforter. Deep fold and separate pillow set.
+- [x] BD-06 · Bare fitted mattress. Visible mattress side and shaped fitted-sheet corners.
+- [x] BD-07 · Chenille bedspread. Long skirt profile with soft corner drop.
+- [x] BD-08 · Layered guest bed. Separate folded foot blanket and grouped pillows.
+- [x] BD-09 · Narrow twin coverlet. Short side drops for rails and a tight wall fit.
+- [x] BD-10 · Pulled-aside duvet. Off-center bundle with deliberately exposed mattress.
 
 **Art and publishing:** Keep the handcrafted mid-poly look, believable scale, and ten genuinely different silhouettes per family. Aim for an everyday mix: modest, traditional, vintage, a little contemporary, and a few more distinctive pieces. Publish each verified family in one flat folder with individual GLBs, WebPs, full metadata, lineup, and catalog. Preserve Blender sources and iterations privately. Check actual placement and clearances; distinguish measured placement, movable geometry, and runtime interaction.
