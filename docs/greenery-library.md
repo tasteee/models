@@ -576,10 +576,10 @@ Check off each requirement once its models and variants are published. “Full c
 ## Spooky and Dead Trees
 
 ### Gnarled Dead Oak
-- [ ] Full collection published
-- [ ] Young A, Young B
-- [ ] Mature A, Mature B, Mature C
-- [ ] Ancient A, Ancient B
+- [x] Full collection published
+- [x] Young A, Young B
+- [x] Mature A, Mature B, Mature C
+- [x] Ancient A, Ancient B
 
 ### Haunted Face Tree
 - [ ] Full collection published
