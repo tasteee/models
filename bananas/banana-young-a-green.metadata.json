@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "fbc64111-dd84-5c31-822e-409c73a95ac5",
+  "name": "Banana Young A — Green",
+  "slug": "banana-young-a-green",
+  "description": "A young banana plant with a upright young plant form, with broad, wind-torn paddle leaves.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "tropical",
+    "fruit-trees"
+  ],
+  "tags": [
+    "banana",
+    "tropical",
+    "large-leaf",
+    "herbaceous",
+    "evergreen",
+    "young",
+    "green-foliage"
+  ],
+  "aliases": [
+    "banana plant",
+    "banana tree",
+    "Musa"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.661758,
+    "height": 2.180238,
+    "depth": 2.661287
+  },
+  "bounds": {
+    "min": [
+      -1.440002,
+      0.0,
+      -1.431583
+    ],
+    "max": [
+      1.221756,
+      2.180238,
+      1.229704
+    ],
+    "center": [
+      -0.109123,
+      1.090119,
+      -0.10094
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "stem-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "green",
+    "dark-green",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.2,
+      1.5,
+      0.2
+    ],
+    "offset": [
+      0,
+      0.75,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2229,
+    "vertex_count": 1439,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 64552,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "banana-young-a-green.glb",
+    "thumbnail": "banana-young-a-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "tropical",
+      "subtropical"
+    ],
+    "seasons": [
+      "all-year"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "banana-leaf-midrib",
+      "material": "Banana leaf · midrib",
+      "label": "Banana leaf · midrib",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "banana-leaf-fresh-green",
+      "material": "Banana leaf · fresh green",
+      "label": "Banana leaf · fresh green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "banana-leaf-mid-green",
+      "material": "Banana leaf · mid green",
+      "label": "Banana leaf · mid green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "banana-leaf-tired-green",
+      "material": "Banana leaf · tired green",
+      "label": "Banana leaf · tired green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "tropical-banana",
+    "collection_ids": [
+      "bananas",
+      "tropical",
+      "fruit-trees",
+      "greenery"
+    ],
+    "variant_group_id": "banana-young-a",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "growth_stage": "young",
+    "shape": "A",
+    "shape_name": "Upright young plant",
+    "variant": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "plantation",
+      "garden",
+      "jungle-edge",
+      "village",
+      "riverbank"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 1.33,
+    "preferred_spacing_m": 2.79,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "banana-young-a-green-lod1.glb",
+      "triangle_count": 1286,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "banana-young-a-green-lod2.glb",
+      "triangle_count": 505,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 3201",
+      "tools/tropical.py and tools/tropical_species.py (tropical greenery generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
