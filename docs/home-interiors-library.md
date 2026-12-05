@@ -186,16 +186,16 @@
 
 ### Framed wall pieces
 
-- [ ] **WA-01 · Wide landscape frame.** Thick oak frame, generous mat and simple original landscape artwork.
-- [ ] **WA-02 · Tall narrow botanical frame.** Slim dark frame, sage mat and original stylized leaf plate.
-- [ ] **WA-03 · Oval portrait frame.** Oval molded dark timber, recessed mat and neutral invented silhouette.
-- [ ] **WA-04 · Floating square canvas.** Canvas wrap slightly separated from a slim deep frame, no glass.
-- [ ] **WA-05 · Deep shadow box.** Recessed small origami-style paper objects, stepped inner sides and optional clear front.
-- [ ] **WA-06 · Suspended print rails.** Poster held between top and bottom timber bars with a short hanging cord.
-- [ ] **WA-07 · Arched artwork frame.** Rounded top frame with straight sides, restrained gothic finish, original abstract insert.
-- [ ] **WA-08 · Textile frame.** Shallow wood stretcher with woven wall textile and visible lower fringe.
-- [ ] **WA-09 · Hinged two-frame diptych.** Two narrow framed prints linked by small hinges, distinct angled tabletop stance.
-- [ ] **WA-10 · Small gallery triptych.** Matched slim frames in descending widths; separable picture units for independent placement.
+- [x] **WA-01 · Wide landscape frame.** Thick oak frame, generous mat and simple original landscape artwork.
+- [x] **WA-02 · Tall narrow botanical frame.** Slim dark frame, sage mat and original stylized leaf plate.
+- [x] **WA-03 · Oval portrait frame.** Oval molded dark timber, recessed mat and neutral invented silhouette.
+- [x] **WA-04 · Floating square canvas.** Canvas wrap slightly separated from a slim deep frame, no glass.
+- [x] **WA-05 · Deep shadow box.** Recessed small origami-style paper objects, stepped inner sides and optional clear front.
+- [x] **WA-06 · Suspended print rails.** Poster held between top and bottom timber bars with a short hanging cord.
+- [x] **WA-07 · Arched artwork frame.** Rounded top frame with straight sides, restrained gothic finish, original abstract insert.
+- [x] **WA-08 · Textile frame.** Shallow wood stretcher with woven wall textile and visible lower fringe.
+- [x] **WA-09 · Hinged two-frame diptych.** Two narrow framed prints linked by small hinges, distinct angled tabletop stance.
+- [x] **WA-10 · Small gallery triptych.** Matched slim frames in descending widths; separable picture units for independent placement.
 
 ### Trays and catchalls
 

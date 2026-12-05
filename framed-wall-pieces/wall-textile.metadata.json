@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "14c543b8-542e-5ad3-97c3-22940423c1ec",
+  "name": "Textile Frame",
+  "slug": "wall-textile",
+  "description": "Shallow framed geometric woven textile with modeled lower cotton fringe.",
+  "category": "decoration",
+  "subcategories": [
+    "art"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "wall art",
+    "framed art",
+    "Textile Frame"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.61,
+    "height": 0.602055,
+    "depth": 0.021868,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.305,
+      -0.302055,
+      0.0
+    ],
+    "max": [
+      0.305,
+      0.3,
+      0.021868
+    ],
+    "center": [
+      0.0,
+      -0.001028,
+      0.010934
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-mount-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "tan",
+    "brown",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "z"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2522,
+    "vertex_count": 1803,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 1,
+    "file_size_bytes": 170972,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "wall-textile.glb",
+    "thumbnail": "wall-textile.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Textile Frame"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Flush mounting back.007",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Satin timber 8",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Beveled grain accent 8",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Mat board.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Original Artwork 08.1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Cotton fringe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Profiled frame geometry, hand-built paper objects and original artwork",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "framed-wall-pieces",
+      "design_id": "WA-08",
+      "shape": "textile",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Z=0",
+        "role": "flush-wall-mount",
+        "facing_room_normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      "artwork": {
+        "original": true,
+        "embedded": true,
+        "glass": false
+      }
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "7b648223-f872-5efe-aea0-d122a6391da3",
+  "name": "Deep Shadow Box",
+  "slug": "wall-deep-shadow-box",
+  "description": "Deep inset display case with three modeled folded-paper objects and an open front.",
+  "category": "decoration",
+  "subcategories": [
+    "art"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "wall art",
+    "framed art",
+    "Deep Shadow Box"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.51,
+    "height": 0.45,
+    "depth": 0.087736,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.255,
+      -0.225,
+      0.0
+    ],
+    "max": [
+      0.255,
+      0.225,
+      0.087736
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.043868
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-mount-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper",
+    "wood"
+  ],
+  "colors": [
+    "green",
+    "cream",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "z"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 635,
+    "vertex_count": 807,
+    "mesh_count": 1,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 1,
+    "file_size_bytes": 88476,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "wall-deep-shadow-box.glb",
+    "thumbnail": "wall-deep-shadow-box.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Deep Shadow Box"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Flush mounting back.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Satin timber 5",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Beveled grain accent 5",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Mat board.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Original Artwork 05.1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Folded archival paper 0",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Folded archival paper 1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Folded archival paper 2",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Profiled frame geometry, hand-built paper objects and original artwork",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "framed-wall-pieces",
+      "design_id": "WA-05",
+      "shape": "deep-shadow-box",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Z=0",
+        "role": "flush-wall-mount",
+        "facing_room_normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      "artwork": {
+        "original": true,
+        "embedded": true,
+        "glass": false
+      }
+    }
+  }
+}

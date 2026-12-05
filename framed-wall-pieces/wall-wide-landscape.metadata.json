@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "05c1a144-0cb4-5df2-8b59-73d100a1e145",
+  "name": "Wide Landscape Frame",
+  "slug": "wall-wide-landscape",
+  "description": "Generous mat and thick oak molding around an original layered hills landscape.",
+  "category": "decoration",
+  "subcategories": [
+    "art"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "wall art",
+    "framed art",
+    "Wide Landscape Frame"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.86,
+    "height": 0.54,
+    "depth": 0.035853,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.43,
+      -0.27,
+      0.0
+    ],
+    "max": [
+      0.43,
+      0.27,
+      0.035853
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.017927
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-mount-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper",
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "green",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "z"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 630,
+    "vertex_count": 743,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 1,
+    "file_size_bytes": 92452,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "wall-wide-landscape.glb",
+    "thumbnail": "wall-wide-landscape.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Wide Landscape Frame"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Flush mounting back",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Satin timber 1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Beveled grain accent 1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Mat board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Original Artwork 01.1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Profiled frame geometry, hand-built paper objects and original artwork",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "framed-wall-pieces",
+      "design_id": "WA-01",
+      "shape": "wide-landscape",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Z=0",
+        "role": "flush-wall-mount",
+        "facing_room_normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      "artwork": {
+        "original": true,
+        "embedded": true,
+        "glass": false
+      }
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "0e0f3a0a-d7f1-5cc0-af31-f8fbd01e78e5",
+  "name": "Arched Artwork Frame",
+  "slug": "wall-arched-artwork",
+  "description": "Rounded top, straight legs, restrained gothic finish and original arch-themed abstraction.",
+  "category": "decoration",
+  "subcategories": [
+    "art"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "wall art",
+    "framed art",
+    "Arched Artwork Frame"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.402,
+    "height": 0.625,
+    "depth": 0.026,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.201,
+      -0.3125,
+      0.0
+    ],
+    "max": [
+      0.201,
+      0.3125,
+      0.026
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.013
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-mount-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper",
+    "wood"
+  ],
+  "colors": [
+    "tan",
+    "brown",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "z"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1079,
+    "vertex_count": 840,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 1,
+    "file_size_bytes": 140056,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "wall-arched-artwork.glb",
+    "thumbnail": "wall-arched-artwork.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Arched Artwork Frame"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Flush mounting back.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Satin timber 7",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Beveled grain accent 7",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Mat board.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Original Artwork 07.1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Profiled frame geometry, hand-built paper objects and original artwork",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "framed-wall-pieces",
+      "design_id": "WA-07",
+      "shape": "arched-artwork",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Z=0",
+        "role": "flush-wall-mount",
+        "facing_room_normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      "artwork": {
+        "original": true,
+        "embedded": true,
+        "glass": false
+      }
+    }
+  }
+}

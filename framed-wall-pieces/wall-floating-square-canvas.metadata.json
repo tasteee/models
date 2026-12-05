@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "7707f42d-6d1c-518e-a08d-a0b4b29d870e",
+  "name": "Floating Square Canvas",
+  "slug": "wall-floating-square-canvas",
+  "description": "Wrapped canvas with exposed sides floating inside a deep square frame; no glass.",
+  "category": "decoration",
+  "subcategories": [
+    "art"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "wall art",
+    "framed art",
+    "Floating Square Canvas"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.57,
+    "height": 0.57,
+    "depth": 0.041787,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.285,
+      -0.285,
+      0.0
+    ],
+    "max": [
+      0.285,
+      0.285,
+      0.041787
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.020894
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-mount-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "cream",
+    "brown",
+    "green",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "z"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 378,
+    "vertex_count": 484,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 1,
+    "file_size_bytes": 88312,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "wall-floating-square-canvas.glb",
+    "thumbnail": "wall-floating-square-canvas.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Floating Square Canvas"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Flush mounting back.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Satin timber 4",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Beveled grain accent 4",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Canvas wrapped edge",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Original Artwork 04.1",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Profiled frame geometry, hand-built paper objects and original artwork",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "framed-wall-pieces",
+      "design_id": "WA-04",
+      "shape": "floating-square-canvas",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Z=0",
+        "role": "flush-wall-mount",
+        "facing_room_normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      "artwork": {
+        "original": true,
+        "embedded": true,
+        "glass": false
+      }
+    }
+  }
+}
