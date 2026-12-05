@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "b45d2d41-bb9a-5a45-ad49-69bb928e6eca",
+  "name": "Lifted 4x4 Pickup — Orange",
+  "slug": "lifted-4x4-orange",
+  "description": "A lifted 4x4 pickup with off-road tires and a light bar, in orange paint. Measured at 6.1 m long, 2.2 m wide and 2.6 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "trucks"
+  ],
+  "tags": [
+    "vehicle",
+    "truck",
+    "pickup",
+    "off-road",
+    "road"
+  ],
+  "aliases": [
+    "lifted truck",
+    "monster pickup",
+    "off-road truck"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.226,
+    "height": 2.640718,
+    "depth": 6.050809
+  },
+  "bounds": {
+    "min": [
+      -1.113,
+      0.0,
+      -2.96
+    ],
+    "max": [
+      1.113,
+      2.640718,
+      3.090809
+    ],
+    "center": [
+      0.0,
+      1.320359,
+      0.065405
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "orange",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.226,
+      2.640718,
+      6.050809
+    ],
+    "offset": [
+      0.0,
+      1.320359,
+      0.065405
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 58420,
+    "vertex_count": 50743,
+    "mesh_count": 10,
+    "primitive_count": 42,
+    "material_count": 19,
+    "texture_count": 0,
+    "file_size_bytes": 2001316,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "lifted-4x4-orange.glb",
+    "thumbnail": "lifted-4x4-orange.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "bed",
+      "node": "bed",
+      "parent_part": null
+    },
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "spare",
+      "node": "spare",
+      "parent_part": null,
+      "pivot": [
+        0,
+        1.485,
+        -2
+      ]
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.91,
+        0.53,
+        1.85
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.91,
+        0.53,
+        1.85
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.91,
+        0.53,
+        -1.55
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.91,
+        0.53,
+        -1.55
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "065d4998-0da4-5bb6-82d5-23b21aaeabb2",
+    "collection_ids": [
+      "trucks"
+    ],
+    "variant_group_id": "065d4998-0da4-5bb6-82d5-23b21aaeabb2",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "f72442a7-8f42-5bac-b8f6-07b0b06ca262",
+      "1ad9011a-c5c5-543a-9816-16334f02bd69"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Lifted 4x4 Pickup",
+    "paint": "Orange"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "lifted-4x4-orange-lod1.glb",
+      "triangle_count": 23359,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "lifted-4x4-orange-lod2.glb",
+      "triangle_count": 9788,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

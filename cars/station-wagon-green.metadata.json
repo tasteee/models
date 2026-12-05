@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "a82efa7f-6559-5c05-9d53-19f91cff6833",
+  "name": "Station Wagon — Green",
+  "slug": "station-wagon-green",
+  "description": "A long-roof station wagon with roof rails, in green paint. Measured at 5.1 m long, 1.9 m wide and 1.6 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars"
+  ],
+  "tags": [
+    "vehicle",
+    "car",
+    "wagon",
+    "road"
+  ],
+  "aliases": [
+    "estate car",
+    "wagon"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.859458,
+    "height": 1.576225,
+    "depth": 5.12801
+  },
+  "bounds": {
+    "min": [
+      -0.929729,
+      0.001275,
+      -2.562003
+    ],
+    "max": [
+      0.929729,
+      1.5775,
+      2.566007
+    ],
+    "center": [
+      0.0,
+      0.789387,
+      0.002002
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "dark-green",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.859458,
+      1.576225,
+      5.12801
+    ],
+    "offset": [
+      0.0,
+      0.789387,
+      0.002002
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 55296,
+    "vertex_count": 43176,
+    "mesh_count": 8,
+    "primitive_count": 30,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 1688924,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "station-wagon-green.glb",
+    "thumbnail": "station-wagon-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.7875,
+        0.335,
+        1.43
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.7875,
+        0.335,
+        1.43
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.7875,
+        0.335,
+        -1.38
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.7875,
+        0.335,
+        -1.38
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "001cc022-876c-5cf0-88bf-5775fc61b528",
+    "collection_ids": [
+      "cars"
+    ],
+    "variant_group_id": "001cc022-876c-5cf0-88bf-5775fc61b528",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "60d75872-8b1a-5056-884b-e3fa33432924",
+      "1e404e09-98a2-51de-aac3-2ad0d13e8110"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Station Wagon",
+    "paint": "Green"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "station-wagon-green-lod1.glb",
+      "triangle_count": 22111,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "station-wagon-green-lod2.glb",
+      "triangle_count": 6388,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "cb856f95-d1a2-5a32-afd9-d62e27e9b673",
+  "name": "Family Sedan — Red",
+  "slug": "family-sedan-red",
+  "description": "A four-door family sedan, in red paint. Measured at 5.1 m long, 1.9 m wide and 1.5 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars"
+  ],
+  "tags": [
+    "vehicle",
+    "car",
+    "sedan",
+    "road"
+  ],
+  "aliases": [
+    "saloon",
+    "four-door car"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.859458,
+    "height": 1.468725,
+    "depth": 5.08699
+  },
+  "bounds": {
+    "min": [
+      -0.929729,
+      0.001275,
+      -2.545981
+    ],
+    "max": [
+      0.929729,
+      1.47,
+      2.541009
+    ],
+    "center": [
+      0.0,
+      0.735637,
+      -0.002486
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "red",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.859458,
+      1.468725,
+      5.08699
+    ],
+    "offset": [
+      0.0,
+      0.735637,
+      -0.002486
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 47288,
+    "vertex_count": 38119,
+    "mesh_count": 8,
+    "primitive_count": 34,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 1487776,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "family-sedan-red.glb",
+    "thumbnail": "family-sedan-red.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.7875,
+        0.335,
+        1.43
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.7875,
+        0.335,
+        1.43
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.7875,
+        0.335,
+        -1.38
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.7875,
+        0.335,
+        -1.38
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "8b54de6a-0246-5620-8080-344b41a83406",
+    "collection_ids": [
+      "cars"
+    ],
+    "variant_group_id": "8b54de6a-0246-5620-8080-344b41a83406",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "e6e85a11-2a6a-52a0-8a4b-f1a8388e2f4e",
+      "68ea9173-bf0c-590a-9e57-0becb883fbb5"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Family Sedan",
+    "paint": "Red"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "family-sedan-red-lod1.glb",
+      "triangle_count": 18908,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "family-sedan-red-lod2.glb",
+      "triangle_count": 5778,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

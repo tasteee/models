@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "6d8a3092-519e-54b5-9512-915490ae4923",
+  "name": "Tow Truck — Red",
+  "slug": "tow-truck-red",
+  "description": "A tow truck with a boom, winch and wheel-lift, in red paint. Measured at 9.0 m long, 2.8 m wide and 3.1 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "trucks"
+  ],
+  "tags": [
+    "vehicle",
+    "truck",
+    "tow-truck",
+    "wrecker",
+    "light-bar",
+    "road"
+  ],
+  "aliases": [
+    "wrecker",
+    "tow rig"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.764,
+    "height": 3.141819,
+    "depth": 8.97
+  },
+  "bounds": {
+    "min": [
+      -1.382,
+      0.001903,
+      -5.72
+    ],
+    "max": [
+      1.382,
+      3.143722,
+      3.25
+    ],
+    "center": [
+      0.0,
+      1.572812,
+      -1.235
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "red",
+    "white",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.764,
+      3.141819,
+      8.97
+    ],
+    "offset": [
+      0.0,
+      1.572812,
+      -1.235
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 62958,
+    "vertex_count": 51572,
+    "mesh_count": 10,
+    "primitive_count": 36,
+    "material_count": 19,
+    "texture_count": 0,
+    "file_size_bytes": 2060300,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "tow-truck-red.glb",
+    "thumbnail": "tow-truck-red.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "bodywork",
+      "node": "bodywork",
+      "parent_part": null
+    },
+    {
+      "id": "boom",
+      "node": "boom",
+      "parent_part": null,
+      "pivot": [
+        0,
+        1.7,
+        -2.2
+      ]
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.99,
+        0.5,
+        2.1
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.99,
+        0.5,
+        2.1
+      ]
+    },
+    {
+      "id": "wheel-rear0-l",
+      "node": "wheel-rear0-l",
+      "parent_part": null,
+      "pivot": [
+        0.97,
+        0.5,
+        -3
+      ]
+    },
+    {
+      "id": "wheel-rear0-r",
+      "node": "wheel-rear0-r",
+      "parent_part": null,
+      "pivot": [
+        -0.97,
+        0.5,
+        -3
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "paint2",
+      "material": "paint2",
+      "label": "Accent paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "7cb8311b-79c5-58c2-a510-466d2c18e9f2",
+    "collection_ids": [
+      "trucks"
+    ],
+    "variant_group_id": "7cb8311b-79c5-58c2-a510-466d2c18e9f2",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "43f5e6e5-a914-5c8f-b876-d80ffa9e59f6",
+      "231c7bc0-7689-5449-9d8d-3f49de371fad"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Tow Truck",
+    "paint": "Red"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "tow-truck-red-lod1.glb",
+      "triangle_count": 25286,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "tow-truck-red-lod2.glb",
+      "triangle_count": 8889,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

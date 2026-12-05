@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "c9466b30-e306-5ca3-9be6-2e9a5fd968c9",
+  "name": "Delivery Van — White",
+  "slug": "delivery-van-white",
+  "description": "A high-roof delivery van with a sliding side door, in white paint. Measured at 6.3 m long, 2.3 m wide and 2.7 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "vans"
+  ],
+  "tags": [
+    "vehicle",
+    "van",
+    "delivery",
+    "road"
+  ],
+  "aliases": [
+    "cargo van",
+    "parcel van"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.266,
+    "height": 2.658592,
+    "depth": 6.322
+  },
+  "bounds": {
+    "min": [
+      -1.133,
+      0.001408,
+      -3.21
+    ],
+    "max": [
+      1.133,
+      2.66,
+      3.112
+    ],
+    "center": [
+      0.0,
+      1.330704,
+      -0.049
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "blue",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.266,
+      2.658592,
+      6.322
+    ],
+    "offset": [
+      0.0,
+      1.330704,
+      -0.049
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 49328,
+    "vertex_count": 39366,
+    "mesh_count": 8,
+    "primitive_count": 35,
+    "material_count": 17,
+    "texture_count": 0,
+    "file_size_bytes": 1562264,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "delivery-van-white.glb",
+    "thumbnail": "delivery-van-white.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "livery",
+      "node": "livery",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.86,
+        0.37,
+        2.18
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.86,
+        0.37,
+        2.18
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.86,
+        0.37,
+        -1.55
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.86,
+        0.37,
+        -1.55
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "paint2",
+      "material": "paint2",
+      "label": "Accent paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "0ef06134-0808-5d88-ba82-6592e81a27e7",
+    "collection_ids": [
+      "vans-and-buses"
+    ],
+    "variant_group_id": "0ef06134-0808-5d88-ba82-6592e81a27e7",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "7e1c492b-a583-5ae1-af6b-147e9b18ecec",
+      "1fa4180e-9984-5cb3-8b11-8629f43e19a0"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Delivery Van",
+    "paint": "White"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "delivery-van-white-lod1.glb",
+      "triangle_count": 19729,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "delivery-van-white-lod2.glb",
+      "triangle_count": 7528,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

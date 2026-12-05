@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "e16797ca-b22e-514f-b3b3-cb8c1cb06b63",
+  "name": "Fire Truck — Red",
+  "slug": "fire-truck-red",
+  "description": "A fire engine with a crew cab, equipment lockers and a roof ladder, in red paint. Measured at 10.0 m long, 3.0 m wide and 3.5 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "emergency",
+    "trucks"
+  ],
+  "tags": [
+    "vehicle",
+    "fire",
+    "emergency",
+    "ladder",
+    "light-bar",
+    "road"
+  ],
+  "aliases": [
+    "fire engine",
+    "pumper"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 3.024,
+    "height": 3.523021,
+    "depth": 9.98
+  },
+  "bounds": {
+    "min": [
+      -1.512,
+      0.001979,
+      -4.42
+    ],
+    "max": [
+      1.512,
+      3.525,
+      5.56
+    ],
+    "center": [
+      0.0,
+      1.763489,
+      0.57
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "red",
+    "white",
+    "silver",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.024,
+      3.523021,
+      9.98
+    ],
+    "offset": [
+      0.0,
+      1.763489,
+      0.57
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 88922,
+    "vertex_count": 78903,
+    "mesh_count": 10,
+    "primitive_count": 44,
+    "material_count": 27,
+    "texture_count": 0,
+    "file_size_bytes": 3097280,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fire-truck-red.glb",
+    "thumbnail": "fire-truck-red.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "ladder",
+      "node": "ladder",
+      "parent_part": null,
+      "pivot": [
+        0,
+        3.05,
+        -3.25
+      ]
+    },
+    {
+      "id": "livery",
+      "node": "livery",
+      "parent_part": null
+    },
+    {
+      "id": "module",
+      "node": "module",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        1.07,
+        0.52,
+        3.95
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -1.07,
+        0.52,
+        3.95
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        1.04,
+        0.52,
+        -2.2
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -1.04,
+        0.52,
+        -2.2
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "paint2",
+      "material": "paint2",
+      "label": "Accent paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "52978949-d196-55ea-b6c4-9abb184cc474",
+    "collection_ids": [
+      "emergency-vehicles"
+    ],
+    "variant_group_id": "52978949-d196-55ea-b6c4-9abb184cc474",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "a3092a13-a289-5ba0-9c99-b0425ca5c6e9",
+      "ee600ac8-f699-502f-9bf1-41b573e6623e"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Fire Truck",
+    "paint": "Red"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "fire-truck-red-lod1.glb",
+      "triangle_count": 36769,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "fire-truck-red-lod2.glb",
+      "triangle_count": 11977,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

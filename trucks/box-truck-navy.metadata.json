@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "1f4de951-13b4-5d8b-80db-1bd3221a54b6",
+  "name": "Box Truck — Navy",
+  "slug": "box-truck-navy",
+  "description": "A medium box truck with a cargo body and roll-up rear door, in navy paint. Measured at 9.3 m long, 2.8 m wide and 3.7 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "trucks"
+  ],
+  "tags": [
+    "vehicle",
+    "truck",
+    "box-truck",
+    "delivery",
+    "road"
+  ],
+  "aliases": [
+    "moving truck",
+    "cube truck"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.764,
+    "height": 3.668097,
+    "depth": 9.305
+  },
+  "bounds": {
+    "min": [
+      -1.382,
+      0.001903,
+      -6.055
+    ],
+    "max": [
+      1.382,
+      3.67,
+      3.25
+    ],
+    "center": [
+      0.0,
+      1.835951,
+      -1.4025
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "navy",
+    "white",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.764,
+      3.668097,
+      9.305
+    ],
+    "offset": [
+      0.0,
+      1.835951,
+      -1.4025
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 68576,
+    "vertex_count": 56418,
+    "mesh_count": 10,
+    "primitive_count": 32,
+    "material_count": 19,
+    "texture_count": 0,
+    "file_size_bytes": 2246052,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "box-truck-navy.glb",
+    "thumbnail": "box-truck-navy.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "cargo",
+      "node": "cargo",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "livery",
+      "node": "livery",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.99,
+        0.5,
+        2.1
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.99,
+        0.5,
+        2.1
+      ]
+    },
+    {
+      "id": "wheel-rear0-l",
+      "node": "wheel-rear0-l",
+      "parent_part": null,
+      "pivot": [
+        0.97,
+        0.5,
+        -4.1
+      ]
+    },
+    {
+      "id": "wheel-rear0-r",
+      "node": "wheel-rear0-r",
+      "parent_part": null,
+      "pivot": [
+        -0.97,
+        0.5,
+        -4.1
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "paint2",
+      "material": "paint2",
+      "label": "Accent paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "635df0b3-9100-5465-8166-595353f28f56",
+    "collection_ids": [
+      "trucks"
+    ],
+    "variant_group_id": "635df0b3-9100-5465-8166-595353f28f56",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "f6a15913-81aa-5944-bee2-16da5886845e",
+      "1d34cdcd-993e-550c-8402-c2061d273b90"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Box Truck",
+    "paint": "Navy"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "box-truck-navy-lod1.glb",
+      "triangle_count": 27424,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "box-truck-navy-lod2.glb",
+      "triangle_count": 9057,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

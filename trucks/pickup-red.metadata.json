@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "6befbd20-d277-543c-a719-d238bc642a4d",
+  "name": "Pickup Truck — Red",
+  "slug": "pickup-red",
+  "description": "A full-size pickup truck with an open cargo bed, in red paint. Measured at 5.9 m long, 2.2 m wide and 2.3 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "trucks"
+  ],
+  "tags": [
+    "vehicle",
+    "truck",
+    "pickup",
+    "road"
+  ],
+  "aliases": [
+    "pickup",
+    "pick-up truck"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.226,
+    "height": 2.339158,
+    "depth": 5.91
+  },
+  "bounds": {
+    "min": [
+      -1.113,
+      0.00156,
+      -2.96
+    ],
+    "max": [
+      1.113,
+      2.340718,
+      2.95
+    ],
+    "center": [
+      0.0,
+      1.171139,
+      -0.005
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "red",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.226,
+      2.339158,
+      5.91
+    ],
+    "offset": [
+      0.0,
+      1.171139,
+      -0.005
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 47900,
+    "vertex_count": 39094,
+    "mesh_count": 9,
+    "primitive_count": 41,
+    "material_count": 18,
+    "texture_count": 0,
+    "file_size_bytes": 1529232,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "pickup-red.glb",
+    "thumbnail": "pickup-red.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "bed",
+      "node": "bed",
+      "parent_part": null
+    },
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.83,
+        0.41,
+        1.85
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.83,
+        0.41,
+        1.85
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.83,
+        0.41,
+        -1.55
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.83,
+        0.41,
+        -1.55
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "3e982d90-4c9a-5eb4-90fd-27e15c3d00c5",
+    "collection_ids": [
+      "trucks"
+    ],
+    "variant_group_id": "3e982d90-4c9a-5eb4-90fd-27e15c3d00c5",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "aefd5063-c9a0-5f49-a962-b86b00958b7e",
+      "47d32d3d-a6ff-5a78-9af8-9963e56e53f2"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Pickup Truck",
+    "paint": "Red"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "pickup-red-lod1.glb",
+      "triangle_count": 19153,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "pickup-red-lod2.glb",
+      "triangle_count": 5756,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

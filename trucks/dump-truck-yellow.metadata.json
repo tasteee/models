@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "9814d3a5-bab6-50f1-8347-85d2bedc9a18",
+  "name": "Dump Truck — Yellow",
+  "slug": "dump-truck-yellow",
+  "description": "A tandem-axle dump truck with a tipping bed, in yellow paint. Measured at 9.4 m long, 3.1 m wide and 3.8 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "trucks"
+  ],
+  "tags": [
+    "vehicle",
+    "truck",
+    "dump-truck",
+    "construction",
+    "road"
+  ],
+  "aliases": [
+    "tipper truck",
+    "dumper"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 3.06,
+    "height": 3.75665,
+    "depth": 9.45
+  },
+  "bounds": {
+    "min": [
+      -1.53,
+      0.002017,
+      -5.7
+    ],
+    "max": [
+      1.53,
+      3.758667,
+      3.75
+    ],
+    "center": [
+      0.0,
+      1.880342,
+      -0.975
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "yellow",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.06,
+      3.75665,
+      9.45
+    ],
+    "offset": [
+      0.0,
+      1.880342,
+      -0.975
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 82910,
+    "vertex_count": 67084,
+    "mesh_count": 12,
+    "primitive_count": 41,
+    "material_count": 20,
+    "texture_count": 0,
+    "file_size_bytes": 2680844,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dump-truck-yellow.glb",
+    "thumbnail": "dump-truck-yellow.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "dump-bed",
+      "node": "dump-bed",
+      "parent_part": null,
+      "pivot": [
+        0,
+        1.32,
+        -5.45
+      ]
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "livery",
+      "node": "livery",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        1.06,
+        0.53,
+        2.6
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -1.06,
+        0.53,
+        2.6
+      ]
+    },
+    {
+      "id": "wheel-rear0-l",
+      "node": "wheel-rear0-l",
+      "parent_part": null,
+      "pivot": [
+        1.03,
+        0.53,
+        -3.45
+      ]
+    },
+    {
+      "id": "wheel-rear0-r",
+      "node": "wheel-rear0-r",
+      "parent_part": null,
+      "pivot": [
+        -1.03,
+        0.53,
+        -3.45
+      ]
+    },
+    {
+      "id": "wheel-rear1-l",
+      "node": "wheel-rear1-l",
+      "parent_part": null,
+      "pivot": [
+        1.03,
+        0.53,
+        -4.8
+      ]
+    },
+    {
+      "id": "wheel-rear1-r",
+      "node": "wheel-rear1-r",
+      "parent_part": null,
+      "pivot": [
+        -1.03,
+        0.53,
+        -4.8
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "paint2",
+      "material": "paint2",
+      "label": "Accent paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "bd0309a0-1085-529e-b0da-666a393c0dfd",
+    "collection_ids": [
+      "trucks"
+    ],
+    "variant_group_id": "bd0309a0-1085-529e-b0da-666a393c0dfd",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "c2063c96-5c32-58c4-b8ad-25782d6f9222",
+      "240db24e-aa5a-52ae-8695-34b97d64eade"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Dump Truck",
+    "paint": "Yellow"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "dump-truck-yellow-lod1.glb",
+      "triangle_count": 33159,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "dump-truck-yellow-lod2.glb",
+      "triangle_count": 11869,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "8bfc85ef-ebe3-583d-8447-7d910e795577",
+  "name": "Ambulance — White and Orange",
+  "slug": "ambulance-white-orange",
+  "description": "A box ambulance with a patient module, warning lights and rear doors, in white and orange paint. Measured at 6.9 m long, 2.5 m wide and 3.1 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "emergency",
+    "vans"
+  ],
+  "tags": [
+    "vehicle",
+    "ambulance",
+    "emergency",
+    "medical",
+    "light-bar",
+    "road"
+  ],
+  "aliases": [
+    "ems",
+    "paramedic truck"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.5,
+    "height": 3.053478,
+    "depth": 6.907
+  },
+  "bounds": {
+    "min": [
+      -1.25,
+      0.001522,
+      -3.545
+    ],
+    "max": [
+      1.25,
+      3.055,
+      3.362
+    ],
+    "center": [
+      0.0,
+      1.528261,
+      -0.0915
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "orange",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.5,
+      3.053478,
+      6.907
+    ],
+    "offset": [
+      0.0,
+      1.528261,
+      -0.0915
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 65648,
+    "vertex_count": 54130,
+    "mesh_count": 9,
+    "primitive_count": 43,
+    "material_count": 23,
+    "texture_count": 0,
+    "file_size_bytes": 2164672,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "ambulance-white-orange.glb",
+    "thumbnail": "ambulance-white-orange.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "livery",
+      "node": "livery",
+      "parent_part": null
+    },
+    {
+      "id": "module",
+      "node": "module",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.865,
+        0.4,
+        2.35
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.865,
+        0.4,
+        2.35
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.845,
+        0.4,
+        -1.85
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.845,
+        0.4,
+        -1.85
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "paint2",
+      "material": "paint2",
+      "label": "Accent paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "901c937a-91ae-57cf-b9cd-9c151028df86",
+    "collection_ids": [
+      "emergency-vehicles"
+    ],
+    "variant_group_id": "901c937a-91ae-57cf-b9cd-9c151028df86",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "4c501d8d-6f48-5a04-b252-4b8d9f3f37d5",
+      "a68c82ad-ccbb-5b68-9a44-5eb390ad397d"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Ambulance",
+    "paint": "White and Orange"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "ambulance-white-orange-lod1.glb",
+      "triangle_count": 26254,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "ambulance-white-orange-lod2.glb",
+      "triangle_count": 9129,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

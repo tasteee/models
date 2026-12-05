@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "8a4adc43-2028-5c18-9183-100322eb114f",
+  "name": "Police SUV — Navy",
+  "slug": "cop-suv-navy",
+  "description": "A police SUV with a roof light bar, push bar and door livery, in navy paint. Measured at 5.5 m long, 2.1 m wide and 2.3 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "emergency",
+    "suvs"
+  ],
+  "tags": [
+    "vehicle",
+    "police",
+    "emergency",
+    "suv",
+    "light-bar",
+    "road"
+  ],
+  "aliases": [
+    "cop suv",
+    "police interceptor",
+    "patrol suv"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.12,
+    "height": 2.328724,
+    "depth": 5.52
+  },
+  "bounds": {
+    "min": [
+      -1.06,
+      0.001522,
+      -2.7
+    ],
+    "max": [
+      1.06,
+      2.330246,
+      2.82
+    ],
+    "center": [
+      0.0,
+      1.165884,
+      0.06
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "navy",
+    "white",
+    "blue",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.12,
+      2.328724,
+      5.52
+    ],
+    "offset": [
+      0.0,
+      1.165884,
+      0.06
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 68484,
+    "vertex_count": 53054,
+    "mesh_count": 9,
+    "primitive_count": 40,
+    "material_count": 21,
+    "texture_count": 0,
+    "file_size_bytes": 2095436,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "cop-suv-navy.glb",
+    "thumbnail": "cop-suv-navy.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "livery",
+      "node": "livery",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.85,
+        0.4,
+        1.62
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.85,
+        0.4,
+        1.62
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.85,
+        0.4,
+        -1.42
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.85,
+        0.4,
+        -1.42
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "85eea80c-109a-5b49-86ec-94475fe10886",
+    "collection_ids": [
+      "emergency-vehicles"
+    ],
+    "variant_group_id": "85eea80c-109a-5b49-86ec-94475fe10886",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "6a0aac83-af44-5931-bd19-72f41e2990df",
+      "8e8c8061-90dd-57b8-bb88-4cbc15f2c89a"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Police SUV",
+    "paint": "Navy"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "cop-suv-navy-lod1.glb",
+      "triangle_count": 27387,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "cop-suv-navy-lod2.glb",
+      "triangle_count": 9799,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

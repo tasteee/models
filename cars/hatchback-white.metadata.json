@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "db08d406-67b8-579e-b3f4-7385bb92c176",
+  "name": "Compact Hatchback — White",
+  "slug": "hatchback-white",
+  "description": "A compact five-door hatchback, in white paint. Measured at 4.3 m long, 1.8 m wide and 1.6 m tall.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars"
+  ],
+  "tags": [
+    "vehicle",
+    "car",
+    "hatchback",
+    "compact",
+    "road"
+  ],
+  "aliases": [
+    "city car",
+    "small car"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.769462,
+    "height": 1.603453,
+    "depth": 4.348732
+  },
+  "bounds": {
+    "min": [
+      -0.884731,
+      0.00118,
+      -2.172766
+    ],
+    "max": [
+      0.884731,
+      1.604633,
+      2.175966
+    ],
+    "center": [
+      0.0,
+      0.802906,
+      0.0016
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.769462,
+      1.603453,
+      4.348732
+    ],
+    "offset": [
+      0.0,
+      0.802906,
+      0.0016
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 45442,
+    "vertex_count": 37046,
+    "mesh_count": 8,
+    "primitive_count": 34,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 1460284,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "hatchback-white.glb",
+    "thumbnail": "hatchback-white.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "body",
+      "node": "body",
+      "parent_part": null
+    },
+    {
+      "id": "cabin",
+      "node": "cabin",
+      "parent_part": null
+    },
+    {
+      "id": "details",
+      "node": "details",
+      "parent_part": null
+    },
+    {
+      "id": "exterior",
+      "node": "exterior",
+      "parent_part": null
+    },
+    {
+      "id": "wheel-front-l",
+      "node": "wheel-front-l",
+      "parent_part": null,
+      "pivot": [
+        0.7525,
+        0.31,
+        1.3
+      ]
+    },
+    {
+      "id": "wheel-front-r",
+      "node": "wheel-front-r",
+      "parent_part": null,
+      "pivot": [
+        -0.7525,
+        0.31,
+        1.3
+      ]
+    },
+    {
+      "id": "wheel-rear-l",
+      "node": "wheel-rear-l",
+      "parent_part": null,
+      "pivot": [
+        0.7525,
+        0.31,
+        -1.4
+      ]
+    },
+    {
+      "id": "wheel-rear-r",
+      "node": "wheel-rear-r",
+      "parent_part": null,
+      "pivot": [
+        -0.7525,
+        0.31,
+        -1.4
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Body paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "5263a942-1eba-5a65-954d-3fbfdab9e26c",
+    "collection_ids": [
+      "cars"
+    ],
+    "variant_group_id": "5263a942-1eba-5a65-954d-3fbfdab9e26c",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "636ce626-1b4d-50a8-8f87-dd74e4fbccec",
+      "d29646cb-dc79-5d2d-9119-3f831f556300"
+    ]
+  },
+  "variant_attributes": {
+    "model": "Compact Hatchback",
+    "paint": "White"
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "hatchback-white-lod1.glb",
+      "triangle_count": 18172,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "hatchback-white-lod2.glb",
+      "triangle_count": 5574,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "tools/vehicles.py and tools/vehicle_specs.py (vehicle generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
