@@ -1,0 +1,362 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "b6ccd591-794a-5de1-b71b-0301d9187ac8",
+  "name": "Boxwood Cone \u2014 Medium",
+  "slug": "boxwood-cone-medium",
+  "description": "A trimmed boxwood cone topiary on a short trunk. Real-world size about 0.65 m wide, 0.96 m tall.",
+  "category": "vegetation",
+  "subcategories": [
+    "shrubs",
+    "evergreens"
+  ],
+  "tags": [
+    "boxwood",
+    "topiary",
+    "evergreen",
+    "dense-foliage",
+    "trimmed",
+    "outdoor",
+    "garden",
+    "cone"
+  ],
+  "aliases": [
+    "boxwood cone",
+    "boxwood topiary cone",
+    "cone boxwood"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.6492,
+    "height": 0.9635,
+    "depth": 0.6609
+  },
+  "bounds": {
+    "min": [
+      -0.3292,
+      0.0,
+      -0.3306
+    ],
+    "max": [
+      0.32,
+      0.9635,
+      0.3304
+    ],
+    "center": [
+      -0.0046,
+      0.4818,
+      -0.0001
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center"
+  },
+  "materials": [
+    "foliage",
+    "bark"
+  ],
+  "colors": [
+    "green",
+    "dark-green"
+  ],
+  "environment": [
+    "outdoor",
+    "sheltered-outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.5225,
+      0.912,
+      0.5225
+    ],
+    "offset": [
+      0,
+      0.4818,
+      0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1088,
+    "vertex_count": 786,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 151552,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "boxwood-cone-medium.glb",
+    "thumbnail": "boxwood-cone-medium.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.3292,
+        -0.3306
+      ],
+      [
+        0.32,
+        -0.3306
+      ],
+      [
+        0.32,
+        0.3304
+      ],
+      [
+        -0.3292,
+        0.3304
+      ]
+    ],
+    "area_m2": 0.4291
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "foliage",
+      "node": "FoliageCore",
+      "parent_part": null
+    },
+    {
+      "id": "trunk",
+      "node": "Trunk",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "foliage-mid",
+      "material": "BoxwoodFoliageMid",
+      "label": "Foliage (mid)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage-light",
+      "material": "BoxwoodFoliageLight",
+      "label": "Foliage (light)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage-dark",
+      "material": "BoxwoodFoliageDark",
+      "label": "Foliage (dark)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "bark",
+      "material": "BoxwoodBark",
+      "label": "Trunk bark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "6131fb77-9c88-55fc-8c03-103de18d87f0",
+    "collection_ids": [
+      "boxwoods"
+    ],
+    "variant_group_id": "bb0d8b10-7b2d-599f-ab27-7e3fa2fbb647",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "ba2b3f8e-d835-5e10-85ac-37f5bb67e24a",
+      "1a73abd7-457b-5b7f-bc34-ef671813bab7",
+      "0bf71cb2-b2ee-5e9e-8d31-fa7d271eb5c7",
+      "fe59042a-ce0c-5f8b-a97f-cdc5621b21dc",
+      "bf555082-1280-5365-9d4e-dcf69130578f",
+      "ba512cea-8d90-558b-ac5e-e50bd11c7499",
+      "465c2e4f-4738-50c6-8c2a-8176a6f1d862",
+      "65eadc13-95df-5f36-b5fa-f849a2994c66",
+      "75df6be3-de2e-501a-ab62-cd636ce42066",
+      "9e6ab2e0-0ebd-52f2-a90f-f7e0a485067f",
+      "69c7d538-e9d6-5b4b-b063-3d517d588c3b"
+    ]
+  },
+  "variant_attributes": {
+    "shape": "cone",
+    "size": "medium",
+    "species": "boxwood"
+  },
+  "variants": [
+    {
+      "id": "small",
+      "asset_id": "bf555082-1280-5365-9d4e-dcf69130578f",
+      "attributes": {
+        "size": "small"
+      }
+    },
+    {
+      "id": "large",
+      "asset_id": "fe59042a-ce0c-5f8b-a97f-cdc5621b21dc",
+      "attributes": {
+        "size": "large"
+      }
+    }
+  ],
+  "extensions": {
+    "boxwood_collection": {
+      "shape": "cone",
+      "size": "medium",
+      "species": "boxwood"
+    }
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "formal-garden",
+      "park",
+      "courtyard"
+    ],
+    "companion_categories": [
+      "vegetation",
+      "architecture"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 0.793,
+    "preferred_spacing_m": 1.322,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "boxwood-cone-medium-lod1.glb",
+      "triangle_count": 652,
+      "screen_coverage_threshold": 0.15
+    },
+    {
+      "level": 2,
+      "file": "boxwood-cone-medium-lod2.glb",
+      "triangle_count": 344,
+      "screen_coverage_threshold": 0.05
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed trimmed topiary shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "timestamps": {
+    "created_at": "2026-12-05T12:00:00Z",
+    "updated_at": "2026-12-05T12:00:00Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "3bbe08146397956f7ceefba89d851fb1951b1300642ce32dd90453463fa672b0"
+  }
+}
