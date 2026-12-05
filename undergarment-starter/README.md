@@ -12,3 +12,5 @@ These are high-detail static samples, not sized or fitted to a game avatar. No r
 Revision 3 changes only the bra: less projection, a rounded molded profile, and a neckline that blends into the cup. The brief and prior revisions remain unchanged; the brief rear is an authored cheeky cut because the reference shows the front only. See [the same-angle comparison and rear view](Rounded-Cups-and-Brief-Rear.jpg).
 
 Revision 4 rounds the cup farther along the marked side arc without moving the underwire or neckline perimeter. The brief is unchanged. See [the side comparison](Balconette-Cup-Profile-R4.jpg).
+
+Brief revision 3: rear cut follows the supplied cheeky diagram, with high curved rear leg openings. The front panel, hip joins and gusset were kept as authored in revision 2. [Before-and-after views](Cheeky-Hipster-Rear-Comparison.jpg). The bra remains unchanged.
