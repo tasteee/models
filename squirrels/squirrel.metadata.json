@@ -1,0 +1,512 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "8ae01ee0-4b55-5b46-960f-019eb7afadb7",
+  "name": "Squirrel",
+  "slug": "squirrel",
+  "description": "A rigged, animated tree squirrel with a bushy tail, stylized mid-poly with a fur-textured coat. Clips: eat, idle, jump, run, sit, walk. 4 coat presets (colors and patterns) on one model, plus coat masks for custom colors. Faces +Z, feet on the ground at y = 0. Measured at 0.091 m wide, 0.276 m tall and 0.336 m long.",
+  "category": "animals",
+  "subcategories": [
+    "mammals"
+  ],
+  "tags": [
+    "squirrel",
+    "wildlife",
+    "rigged",
+    "animated"
+  ],
+  "aliases": [
+    "tree squirrel",
+    "gray squirrel"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.090862,
+    "height": 0.275893,
+    "depth": 0.336118
+  },
+  "bounds": {
+    "min": [
+      -0.045179,
+      0.000234,
+      -0.188818
+    ],
+    "max": [
+      0.045683,
+      0.276127,
+      0.1473
+    ],
+    "center": [
+      0.000252,
+      0.138181,
+      -0.020759
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fur"
+  ],
+  "colors": [
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.2
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.090862,
+      0.275893,
+      0.336118
+    ],
+    "offset": [
+      0.000252,
+      0.138181,
+      -0.020759
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 13728,
+    "vertex_count": 14150,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 1,
+    "file_size_bytes": 1435116,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "squirrel.glb",
+    "thumbnail": "squirrel.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "animations": [
+    {
+      "id": "eat",
+      "clip_name": "eat",
+      "duration_seconds": 2,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "idle",
+      "clip_name": "idle",
+      "duration_seconds": 3,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "jump",
+      "clip_name": "jump",
+      "duration_seconds": 1.2667,
+      "loop": false,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "run",
+      "clip_name": "run",
+      "duration_seconds": 0.3,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "sit",
+      "clip_name": "sit",
+      "duration_seconds": 2,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "walk",
+      "clip_name": "walk",
+      "duration_seconds": 0.6,
+      "loop": true,
+      "playback_speed": 1.0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "coat",
+      "material": "coat",
+      "label": "Coat (fur color and pattern)",
+      "properties": [
+        "base-color",
+        "base-color-texture"
+      ]
+    },
+    {
+      "id": "iris",
+      "material": "iris",
+      "label": "Eye color",
+      "properties": [
+        "base-color"
+      ]
+    },
+    {
+      "id": "nose",
+      "material": "nose",
+      "label": "Nose",
+      "properties": [
+        "base-color"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "squirrels"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "coat": "Eastern gray"
+  },
+  "variants": [
+    {
+      "id": "eastern-gray",
+      "attributes": {
+        "coat": "Eastern gray"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "squirrel-coat-eastern-gray.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    },
+    {
+      "id": "fox",
+      "attributes": {
+        "coat": "Fox squirrel"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "squirrel-coat-fox.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    },
+    {
+      "id": "red",
+      "attributes": {
+        "coat": "Red squirrel"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "squirrel-coat-red.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    },
+    {
+      "id": "black",
+      "attributes": {
+        "coat": "Black"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "squirrel-coat-black.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#3a2c28"
+        }
+      }
+    }
+  ],
+  "lods": [
+    {
+      "level": 1,
+      "file": "squirrel-lod1.glb",
+      "triangle_count": 7550,
+      "screen_coverage_threshold": 0.2
+    },
+    {
+      "level": 2,
+      "file": "squirrel-lod2.glb",
+      "triangle_count": 3842,
+      "screen_coverage_threshold": 0.07
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": false
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural sculpt (signed-distance body) with an IK-baked rig in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "coat": {
+      "material": "coat",
+      "uv": "TEXCOORD_0",
+      "texture_size": 1024,
+      "masks": [
+        {
+          "file": "squirrel-coat-mask-a.png",
+          "channels": {
+            "r": "belly-light",
+            "g": "side-warm",
+            "b": "tail-frost"
+          }
+        },
+        {
+          "file": "squirrel-coat-mask-b.png",
+          "channels": {
+            "r": "eye-ring",
+            "g": "back-dark",
+            "b": "inner-ear"
+          }
+        },
+        {
+          "file": "squirrel-coat-mask-c.png",
+          "channels": {
+            "r": "shade"
+          }
+        }
+      ],
+      "layers": {
+        "belly-light": "Lighter belly, chest, throat and inner legs.",
+        "side-warm": "Warm flanks and legs.",
+        "tail-frost": "Pale fringe on the outside of the tail.",
+        "eye-ring": "Pale ring around each eye.",
+        "back-dark": "Darker stripe along the back.",
+        "inner-ear": "Pink inside of upright ears; always applied.",
+        "shade": "Fur grain; multiply the final color by it."
+      },
+      "compose": "color = base; for each preset layer in order: color = mix(color, layer.color, mask * layer.opacity); then color = mix(color, #c9958e, inner-ear * 0.85); then color *= shade. All in sRGB.",
+      "fixed_materials": [
+        "iris",
+        "pupil",
+        "sclera",
+        "nose"
+      ],
+      "default_preset": "eastern-gray",
+      "presets": {
+        "eastern-gray": {
+          "label": "Eastern gray",
+          "base": "#8b8781",
+          "layers": [
+            {
+              "layer": "side-warm",
+              "color": "#8f7458",
+              "opacity": 0.55
+            },
+            {
+              "layer": "belly-light",
+              "color": "#ece8e0",
+              "opacity": 1.0
+            },
+            {
+              "layer": "tail-frost",
+              "color": "#e6e1d8",
+              "opacity": 0.8
+            },
+            {
+              "layer": "eye-ring",
+              "color": "#e9e3d6",
+              "opacity": 0.9
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#3a2c28",
+          "texture": "squirrel-coat-eastern-gray.jpg"
+        },
+        "fox": {
+          "label": "Fox squirrel",
+          "base": "#8a6a4f",
+          "layers": [
+            {
+              "layer": "side-warm",
+              "color": "#b77a45",
+              "opacity": 0.8
+            },
+            {
+              "layer": "belly-light",
+              "color": "#d9a060",
+              "opacity": 1.0
+            },
+            {
+              "layer": "tail-frost",
+              "color": "#c98a4e",
+              "opacity": 0.7
+            },
+            {
+              "layer": "eye-ring",
+              "color": "#d8b080",
+              "opacity": 0.6
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#3a2c28",
+          "texture": "squirrel-coat-fox.jpg"
+        },
+        "red": {
+          "label": "Red squirrel",
+          "base": "#b05a2c",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#efe6d6",
+              "opacity": 1.0
+            },
+            {
+              "layer": "eye-ring",
+              "color": "#efe6d6",
+              "opacity": 0.8
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#3a2c28",
+          "texture": "squirrel-coat-red.jpg"
+        },
+        "black": {
+          "label": "Black",
+          "base": "#1f1d1c",
+          "layers": [
+            {
+              "layer": "side-warm",
+              "color": "#3a2c22",
+              "opacity": 0.4
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#3a2c28",
+          "texture": "squirrel-coat-black.jpg"
+        }
+      }
+    },
+    "rig": {
+      "bones": [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "tail0",
+        "tail1",
+        "tail2",
+        "tail3",
+        "tail4",
+        "tail5",
+        "tail6",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "upperarm.L",
+        "forearm.L",
+        "hand.L",
+        "ear.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "upperarm.R",
+        "forearm.R",
+        "hand.R",
+        "ear.R"
+      ],
+      "forward_axis": "+Z",
+      "feet_on": "y = 0 in the rest pose",
+      "clips_in_place": true,
+      "clip_notes": {
+        "idle": "standing, breathing, looking around, ear twitch",
+        "walk": "four-beat walk in place",
+        "run": "gallop or bound in place",
+        "jump": "crouch, leap, land, recover (in place, not looping)",
+        "sit": "sitting, breathing, tail wrapped",
+        "eat": "head down, nibbling"
+      },
+      "fps": 30
+    }
+  }
+}

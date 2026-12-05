@@ -1,0 +1,709 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "e057711f-1d6a-526d-aa64-ef336da9f1b4",
+  "name": "Dog, Shepherd Build",
+  "slug": "dog-shepherd",
+  "description": "A rigged, animated large shepherd-build dog with upright ears and a bushy tail, stylized mid-poly with a fur-textured coat. Clips: eat, idle, jump, run, sit, walk. 11 coat presets (colors and patterns) on one model, plus coat masks for custom colors. Faces +Z, feet on the ground at y = 0. Measured at 0.310 m wide, 0.911 m tall and 1.292 m long.",
+  "category": "animals",
+  "subcategories": [
+    "mammals"
+  ],
+  "tags": [
+    "dog",
+    "pet",
+    "rigged",
+    "animated",
+    "medium-coat",
+    "upright-ears"
+  ],
+  "aliases": [
+    "german shepherd",
+    "large dog",
+    "malinois"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.309641,
+    "height": 0.910666,
+    "depth": 1.291591
+  },
+  "bounds": {
+    "min": [
+      -0.154714,
+      0.000224,
+      -0.656959
+    ],
+    "max": [
+      0.154927,
+      0.91089,
+      0.634632
+    ],
+    "center": [
+      0.000107,
+      0.455557,
+      -0.011163
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fur"
+  ],
+  "colors": [
+    "tan",
+    "black"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.2
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.309641,
+      0.910666,
+      1.291591
+    ],
+    "offset": [
+      0.000107,
+      0.455557,
+      -0.011163
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 19728,
+    "vertex_count": 13258,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 1,
+    "file_size_bytes": 1299504,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dog-shepherd.glb",
+    "thumbnail": "dog-shepherd.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "animations": [
+    {
+      "id": "eat",
+      "clip_name": "eat",
+      "duration_seconds": 2,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "idle",
+      "clip_name": "idle",
+      "duration_seconds": 3,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "jump",
+      "clip_name": "jump",
+      "duration_seconds": 1.2667,
+      "loop": false,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "run",
+      "clip_name": "run",
+      "duration_seconds": 0.5,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "sit",
+      "clip_name": "sit",
+      "duration_seconds": 2,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "walk",
+      "clip_name": "walk",
+      "duration_seconds": 1.0333,
+      "loop": true,
+      "playback_speed": 1.0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "coat",
+      "material": "coat",
+      "label": "Coat (fur color and pattern)",
+      "properties": [
+        "base-color",
+        "base-color-texture"
+      ]
+    },
+    {
+      "id": "iris",
+      "material": "iris",
+      "label": "Eye color",
+      "properties": [
+        "base-color"
+      ]
+    },
+    {
+      "id": "nose",
+      "material": "nose",
+      "label": "Nose",
+      "properties": [
+        "base-color"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "dogs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "coat": "Black and tan saddle"
+  },
+  "variants": [
+    {
+      "id": "yellow",
+      "attributes": {
+        "coat": "Yellow"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "dog-shepherd-coat-yellow.jpg"
+        },
+        "iris": {
+          "base_color": "#5a3518"
+        },
+        "nose": {
+          "base_color": "#1d1a1a"
+        }
+      }
+    },
+    {
+      "id": "black",
+      "attributes": {
+        "coat": "Black"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "dog-shepherd-coat-black.jpg"
+        },
+        "iris": {
+          "base_color": "#5a3518"
+        },
+        "nose": {
+          "base_color": "#1d1a1a"
+        }
+      }
+    },
+    {
+      "id": "chocolate",
+      "attributes": {
+        "coat": "Chocolate"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "dog-shepherd-coat-chocolate.jpg"
+        },
+        "iris": {
+          "base_color": "#8a6a2a"
+        },
+        "nose": {
+          "base_color": "#5a3a2c"
+        }
+      }
+    },
+    {
+      "id": "shepherd",
+      "attributes": {
+        "coat": "Black and tan saddle"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "dog-shepherd-coat-shepherd.jpg"
+        },
+        "iris": {
+          "base_color": "#5a3518"
+        },
+        "nose": {
+          "base_color": "#1d1a1a"
+        }
+      }
+    },
+    {
+      "id": "husky",
+      "attributes": {
+        "coat": "Gray and white husky"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "dog-shepherd-coat-husky.jpg"
+        },
+        "iris": {
+          "base_color": "#5f9bd6"
+        },
+        "nose": {
+          "base_color": "#1d1a1a"
+        }
+      }
+    },
+    {
+      "id": "dalmatian",
+      "attributes": {
+        "coat": "Dalmatian"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "dog-shepherd-coat-dalmatian.jpg"
+        },
+        "iris": {
+          "base_color": "#5a3518"
+        },
+        "nose": {
+          "base_color": "#1d1a1a"
+        }
+      }
+    },
+    {
+      "id": "tricolor",
+      "attributes": {
+        "coat": "Tricolor (beagle style)"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "dog-shepherd-coat-tricolor.jpg"
+        },
+        "iris": {
+          "base_color": "#5a3518"
+        },
+        "nose": {
+          "base_color": "#1d1a1a"
+        }
+      }
+    },
+    {
+      "id": "black-and-tan",
+      "attributes": {
+        "coat": "Black and tan points"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "dog-shepherd-coat-black-and-tan.jpg"
+        },
+        "iris": {
+          "base_color": "#5a3518"
+        },
+        "nose": {
+          "base_color": "#1d1a1a"
+        }
+      }
+    },
+    {
+      "id": "black-and-white",
+      "attributes": {
+        "coat": "Black and white"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "dog-shepherd-coat-black-and-white.jpg"
+        },
+        "iris": {
+          "base_color": "#5a3518"
+        },
+        "nose": {
+          "base_color": "#1d1a1a"
+        }
+      }
+    },
+    {
+      "id": "white-and-brown",
+      "attributes": {
+        "coat": "White with brown patches"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "dog-shepherd-coat-white-and-brown.jpg"
+        },
+        "iris": {
+          "base_color": "#5a3518"
+        },
+        "nose": {
+          "base_color": "#1d1a1a"
+        }
+      }
+    },
+    {
+      "id": "red",
+      "attributes": {
+        "coat": "Red"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "dog-shepherd-coat-red.jpg"
+        },
+        "iris": {
+          "base_color": "#5a3518"
+        },
+        "nose": {
+          "base_color": "#5a3a2c"
+        }
+      }
+    }
+  ],
+  "lods": [
+    {
+      "level": 1,
+      "file": "dog-shepherd-lod1.glb",
+      "triangle_count": 10850,
+      "screen_coverage_threshold": 0.2
+    },
+    {
+      "level": 2,
+      "file": "dog-shepherd-lod2.glb",
+      "triangle_count": 5522,
+      "screen_coverage_threshold": 0.07
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": false
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural sculpt (signed-distance body) with an IK-baked rig in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "coat": {
+      "material": "coat",
+      "uv": "TEXCOORD_0",
+      "texture_size": 1024,
+      "masks": [
+        {
+          "file": "dog-shepherd-coat-mask-a.png",
+          "channels": {
+            "r": "belly-light",
+            "g": "saddle",
+            "b": "white-low"
+          }
+        },
+        {
+          "file": "dog-shepherd-coat-mask-b.png",
+          "channels": {
+            "r": "tan-points",
+            "g": "mask-white",
+            "b": "spots"
+          }
+        },
+        {
+          "file": "dog-shepherd-coat-mask-c.png",
+          "channels": {
+            "r": "patch",
+            "g": "inner-ear",
+            "b": "shade"
+          }
+        }
+      ],
+      "layers": {
+        "belly-light": "Lighter belly, chest, throat and inner legs.",
+        "saddle": "Dark saddle over the back, neck top and tail top.",
+        "white-low": "White bib, belly, paws and lower muzzle (tuxedo, bicolor, socks).",
+        "tan-points": "Tan brows, cheeks, muzzle, chest spots and lower legs.",
+        "mask-white": "Husky face mask, underside and legs.",
+        "spots": "Dalmatian spots and dark ears.",
+        "patch": "Head patch over ears and eyes, plus a few body patches.",
+        "inner-ear": "Pink inside of upright ears; always applied.",
+        "shade": "Fur grain; multiply the final color by it."
+      },
+      "compose": "color = base; for each preset layer in order: color = mix(color, layer.color, mask * layer.opacity); then color = mix(color, #c9958e, inner-ear * 0.85); then color *= shade. All in sRGB.",
+      "fixed_materials": [
+        "iris",
+        "pupil",
+        "sclera",
+        "nose"
+      ],
+      "default_preset": "shepherd",
+      "presets": {
+        "yellow": {
+          "label": "Yellow",
+          "base": "#d6ad78",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#ead2ac",
+              "opacity": 0.6
+            }
+          ],
+          "iris": "#5a3518",
+          "nose": "#1d1a1a",
+          "texture": "dog-shepherd-coat-yellow.jpg"
+        },
+        "black": {
+          "label": "Black",
+          "base": "#1f1d1c",
+          "layers": [],
+          "iris": "#5a3518",
+          "nose": "#1d1a1a",
+          "texture": "dog-shepherd-coat-black.jpg"
+        },
+        "chocolate": {
+          "label": "Chocolate",
+          "base": "#5c3b27",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#7a5238",
+              "opacity": 0.5
+            }
+          ],
+          "iris": "#8a6a2a",
+          "nose": "#5a3a2c",
+          "texture": "dog-shepherd-coat-chocolate.jpg"
+        },
+        "shepherd": {
+          "label": "Black and tan saddle",
+          "base": "#b07a42",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#d6a96e",
+              "opacity": 0.6
+            },
+            {
+              "layer": "saddle",
+              "color": "#1f1b18",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#5a3518",
+          "nose": "#1d1a1a",
+          "texture": "dog-shepherd-coat-shepherd.jpg"
+        },
+        "husky": {
+          "label": "Gray and white husky",
+          "base": "#707175",
+          "layers": [
+            {
+              "layer": "saddle",
+              "color": "#3a3a3d",
+              "opacity": 0.6
+            },
+            {
+              "layer": "mask-white",
+              "color": "#f0eee9",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#5f9bd6",
+          "nose": "#1d1a1a",
+          "texture": "dog-shepherd-coat-husky.jpg"
+        },
+        "dalmatian": {
+          "label": "Dalmatian",
+          "base": "#efebe5",
+          "layers": [
+            {
+              "layer": "spots",
+              "color": "#1c1a1a",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#5a3518",
+          "nose": "#1d1a1a",
+          "texture": "dog-shepherd-coat-dalmatian.jpg"
+        },
+        "tricolor": {
+          "label": "Tricolor (beagle style)",
+          "base": "#efe9df",
+          "layers": [
+            {
+              "layer": "tan-points",
+              "color": "#a86a32",
+              "opacity": 1.0
+            },
+            {
+              "layer": "saddle",
+              "color": "#1f1b18",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#5a3518",
+          "nose": "#1d1a1a",
+          "texture": "dog-shepherd-coat-tricolor.jpg"
+        },
+        "black-and-tan": {
+          "label": "Black and tan points",
+          "base": "#1f1d1c",
+          "layers": [
+            {
+              "layer": "tan-points",
+              "color": "#a5652d",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#5a3518",
+          "nose": "#1d1a1a",
+          "texture": "dog-shepherd-coat-black-and-tan.jpg"
+        },
+        "black-and-white": {
+          "label": "Black and white",
+          "base": "#1f1d1c",
+          "layers": [
+            {
+              "layer": "white-low",
+              "color": "#efebe4",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#5a3518",
+          "nose": "#1d1a1a",
+          "texture": "dog-shepherd-coat-black-and-white.jpg"
+        },
+        "white-and-brown": {
+          "label": "White with brown patches",
+          "base": "#efe9df",
+          "layers": [
+            {
+              "layer": "patch",
+              "color": "#8a5a33",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#5a3518",
+          "nose": "#1d1a1a",
+          "texture": "dog-shepherd-coat-white-and-brown.jpg"
+        },
+        "red": {
+          "label": "Red",
+          "base": "#9a4f2a",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#c07a46",
+              "opacity": 0.6
+            }
+          ],
+          "iris": "#5a3518",
+          "nose": "#5a3a2c",
+          "texture": "dog-shepherd-coat-red.jpg"
+        }
+      }
+    },
+    "rig": {
+      "bones": [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "tail0",
+        "tail1",
+        "tail2",
+        "tail3",
+        "tail4",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "upperarm.L",
+        "forearm.L",
+        "hand.L",
+        "ear.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "upperarm.R",
+        "forearm.R",
+        "hand.R",
+        "ear.R"
+      ],
+      "forward_axis": "+Z",
+      "feet_on": "y = 0 in the rest pose",
+      "clips_in_place": true,
+      "clip_notes": {
+        "idle": "standing, breathing, looking around, ear twitch",
+        "walk": "four-beat walk in place",
+        "run": "gallop or bound in place",
+        "jump": "crouch, leap, land, recover (in place, not looping)",
+        "sit": "sitting, breathing, tail wrapped",
+        "eat": "head down, nibbling"
+      },
+      "fps": 30
+    }
+  }
+}

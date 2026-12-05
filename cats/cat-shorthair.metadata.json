@@ -1,0 +1,707 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "f288f08c-ec2e-5c30-8535-89c1164e83d0",
+  "name": "Cat, Short Hair",
+  "slug": "cat-shorthair",
+  "description": "A rigged, animated short-haired house cat, stylized mid-poly with a fur-textured coat. Clips: eat, idle, jump, run, sit, walk. 11 coat presets (colors and patterns) on one model, plus coat masks for custom colors. Faces +Z, feet on the ground at y = 0. Measured at 0.136 m wide, 0.338 m tall and 0.652 m long.",
+  "category": "animals",
+  "subcategories": [
+    "mammals"
+  ],
+  "tags": [
+    "cat",
+    "pet",
+    "rigged",
+    "animated",
+    "short-hair"
+  ],
+  "aliases": [
+    "house cat",
+    "kitty",
+    "domestic shorthair"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.136383,
+    "height": 0.337958,
+    "depth": 0.65168
+  },
+  "bounds": {
+    "min": [
+      -0.068174,
+      8e-05,
+      -0.39718
+    ],
+    "max": [
+      0.068209,
+      0.338038,
+      0.2545
+    ],
+    "center": [
+      1.8e-05,
+      0.169059,
+      -0.07134
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fur"
+  ],
+  "colors": [
+    "orange",
+    "cream"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.2
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.136383,
+      0.337958,
+      0.65168
+    ],
+    "offset": [
+      1.8e-05,
+      0.169059,
+      -0.07134
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 15728,
+    "vertex_count": 9861,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 1,
+    "file_size_bytes": 1115332,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "cat-shorthair.glb",
+    "thumbnail": "cat-shorthair.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "animations": [
+    {
+      "id": "eat",
+      "clip_name": "eat",
+      "duration_seconds": 2,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "idle",
+      "clip_name": "idle",
+      "duration_seconds": 3,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "jump",
+      "clip_name": "jump",
+      "duration_seconds": 1.2667,
+      "loop": false,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "run",
+      "clip_name": "run",
+      "duration_seconds": 0.4333,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "sit",
+      "clip_name": "sit",
+      "duration_seconds": 2,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "walk",
+      "clip_name": "walk",
+      "duration_seconds": 1,
+      "loop": true,
+      "playback_speed": 1.0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "coat",
+      "material": "coat",
+      "label": "Coat (fur color and pattern)",
+      "properties": [
+        "base-color",
+        "base-color-texture"
+      ]
+    },
+    {
+      "id": "iris",
+      "material": "iris",
+      "label": "Eye color",
+      "properties": [
+        "base-color"
+      ]
+    },
+    {
+      "id": "nose",
+      "material": "nose",
+      "label": "Nose",
+      "properties": [
+        "base-color"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "cats"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "coat": "Orange tabby"
+  },
+  "variants": [
+    {
+      "id": "orange-tabby",
+      "attributes": {
+        "coat": "Orange tabby"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cat-shorthair-coat-orange-tabby.jpg"
+        },
+        "iris": {
+          "base_color": "#d89a2a"
+        },
+        "nose": {
+          "base_color": "#c98b86"
+        }
+      }
+    },
+    {
+      "id": "brown-tabby",
+      "attributes": {
+        "coat": "Brown tabby"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cat-shorthair-coat-brown-tabby.jpg"
+        },
+        "iris": {
+          "base_color": "#8fae3a"
+        },
+        "nose": {
+          "base_color": "#c98b86"
+        }
+      }
+    },
+    {
+      "id": "gray-tabby",
+      "attributes": {
+        "coat": "Gray tabby"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cat-shorthair-coat-gray-tabby.jpg"
+        },
+        "iris": {
+          "base_color": "#8fae3a"
+        },
+        "nose": {
+          "base_color": "#c98b86"
+        }
+      }
+    },
+    {
+      "id": "black",
+      "attributes": {
+        "coat": "Black"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cat-shorthair-coat-black.jpg"
+        },
+        "iris": {
+          "base_color": "#d4b030"
+        },
+        "nose": {
+          "base_color": "#2a2222"
+        }
+      }
+    },
+    {
+      "id": "tuxedo",
+      "attributes": {
+        "coat": "Tuxedo"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cat-shorthair-coat-tuxedo.jpg"
+        },
+        "iris": {
+          "base_color": "#8fae3a"
+        },
+        "nose": {
+          "base_color": "#2a2222"
+        }
+      }
+    },
+    {
+      "id": "gray",
+      "attributes": {
+        "coat": "Solid gray"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cat-shorthair-coat-gray.jpg"
+        },
+        "iris": {
+          "base_color": "#d4b030"
+        },
+        "nose": {
+          "base_color": "#c98b86"
+        }
+      }
+    },
+    {
+      "id": "white",
+      "attributes": {
+        "coat": "White"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cat-shorthair-coat-white.jpg"
+        },
+        "iris": {
+          "base_color": "#5f9bd6"
+        },
+        "nose": {
+          "base_color": "#c98b86"
+        }
+      }
+    },
+    {
+      "id": "calico",
+      "attributes": {
+        "coat": "Calico"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cat-shorthair-coat-calico.jpg"
+        },
+        "iris": {
+          "base_color": "#d89a2a"
+        },
+        "nose": {
+          "base_color": "#c98b86"
+        }
+      }
+    },
+    {
+      "id": "tortoiseshell",
+      "attributes": {
+        "coat": "Tortoiseshell"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cat-shorthair-coat-tortoiseshell.jpg"
+        },
+        "iris": {
+          "base_color": "#d89a2a"
+        },
+        "nose": {
+          "base_color": "#2a2222"
+        }
+      }
+    },
+    {
+      "id": "siamese",
+      "attributes": {
+        "coat": "Siamese points"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cat-shorthair-coat-siamese.jpg"
+        },
+        "iris": {
+          "base_color": "#5f9bd6"
+        },
+        "nose": {
+          "base_color": "#5a4038"
+        }
+      }
+    },
+    {
+      "id": "zebra",
+      "attributes": {
+        "coat": "Zebra stripes (stylized)"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cat-shorthair-coat-zebra.jpg"
+        },
+        "iris": {
+          "base_color": "#5f9bd6"
+        },
+        "nose": {
+          "base_color": "#c98b86"
+        }
+      }
+    }
+  ],
+  "lods": [
+    {
+      "level": 1,
+      "file": "cat-shorthair-lod1.glb",
+      "triangle_count": 8650,
+      "screen_coverage_threshold": 0.2
+    },
+    {
+      "level": 2,
+      "file": "cat-shorthair-lod2.glb",
+      "triangle_count": 4402,
+      "screen_coverage_threshold": 0.07
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": false
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural sculpt (signed-distance body) with an IK-baked rig in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "coat": {
+      "material": "coat",
+      "uv": "TEXCOORD_0",
+      "texture_size": 1024,
+      "masks": [
+        {
+          "file": "cat-shorthair-coat-mask-a.png",
+          "channels": {
+            "r": "belly-light",
+            "g": "tabby",
+            "b": "white-low"
+          }
+        },
+        {
+          "file": "cat-shorthair-coat-mask-b.png",
+          "channels": {
+            "r": "patch-a",
+            "g": "patch-b",
+            "b": "points"
+          }
+        },
+        {
+          "file": "cat-shorthair-coat-mask-c.png",
+          "channels": {
+            "r": "zebra",
+            "g": "inner-ear",
+            "b": "shade"
+          }
+        }
+      ],
+      "layers": {
+        "belly-light": "Lighter belly, chest, throat and inner legs.",
+        "tabby": "Mackerel tabby stripes on body, legs, tail and forehead.",
+        "white-low": "White bib, belly, paws and lower muzzle (tuxedo, bicolor, socks).",
+        "patch-a": "First set of large patches (calico or tortoiseshell).",
+        "patch-b": "Second set of large patches, never overlapping patch-a.",
+        "points": "Colorpoint face, ears, legs and tail (Siamese).",
+        "zebra": "Bold stylized zebra stripes.",
+        "inner-ear": "Pink inside of upright ears; always applied.",
+        "shade": "Fur grain; multiply the final color by it."
+      },
+      "compose": "color = base; for each preset layer in order: color = mix(color, layer.color, mask * layer.opacity); then color = mix(color, #c9958e, inner-ear * 0.85); then color *= shade. All in sRGB.",
+      "fixed_materials": [
+        "iris",
+        "pupil",
+        "sclera",
+        "nose"
+      ],
+      "default_preset": "orange-tabby",
+      "presets": {
+        "orange-tabby": {
+          "label": "Orange tabby",
+          "base": "#c77a35",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#ecc995",
+              "opacity": 0.75
+            },
+            {
+              "layer": "tabby",
+              "color": "#8a4a1e",
+              "opacity": 0.85
+            }
+          ],
+          "iris": "#d89a2a",
+          "nose": "#c98b86",
+          "texture": "cat-shorthair-coat-orange-tabby.jpg"
+        },
+        "brown-tabby": {
+          "label": "Brown tabby",
+          "base": "#8a6f52",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#c9b293",
+              "opacity": 0.7
+            },
+            {
+              "layer": "tabby",
+              "color": "#2e241c",
+              "opacity": 0.9
+            }
+          ],
+          "iris": "#8fae3a",
+          "nose": "#c98b86",
+          "texture": "cat-shorthair-coat-brown-tabby.jpg"
+        },
+        "gray-tabby": {
+          "label": "Gray tabby",
+          "base": "#8e8b86",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#cfc9be",
+              "opacity": 0.7
+            },
+            {
+              "layer": "tabby",
+              "color": "#3b3936",
+              "opacity": 0.9
+            }
+          ],
+          "iris": "#8fae3a",
+          "nose": "#c98b86",
+          "texture": "cat-shorthair-coat-gray-tabby.jpg"
+        },
+        "black": {
+          "label": "Black",
+          "base": "#1d1c1e",
+          "layers": [],
+          "iris": "#d4b030",
+          "nose": "#2a2222",
+          "texture": "cat-shorthair-coat-black.jpg"
+        },
+        "tuxedo": {
+          "label": "Tuxedo",
+          "base": "#1d1c1e",
+          "layers": [
+            {
+              "layer": "white-low",
+              "color": "#efebe4",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#8fae3a",
+          "nose": "#2a2222",
+          "texture": "cat-shorthair-coat-tuxedo.jpg"
+        },
+        "gray": {
+          "label": "Solid gray",
+          "base": "#7b7f86",
+          "layers": [],
+          "iris": "#d4b030",
+          "nose": "#c98b86",
+          "texture": "cat-shorthair-coat-gray.jpg"
+        },
+        "white": {
+          "label": "White",
+          "base": "#efebe4",
+          "layers": [],
+          "iris": "#5f9bd6",
+          "nose": "#c98b86",
+          "texture": "cat-shorthair-coat-white.jpg"
+        },
+        "calico": {
+          "label": "Calico",
+          "base": "#eee8de",
+          "layers": [
+            {
+              "layer": "patch-a",
+              "color": "#c97a34",
+              "opacity": 1.0
+            },
+            {
+              "layer": "patch-b",
+              "color": "#25211f",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#d89a2a",
+          "nose": "#c98b86",
+          "texture": "cat-shorthair-coat-calico.jpg"
+        },
+        "tortoiseshell": {
+          "label": "Tortoiseshell",
+          "base": "#2a211c",
+          "layers": [
+            {
+              "layer": "patch-a",
+              "color": "#9a5626",
+              "opacity": 0.95
+            },
+            {
+              "layer": "patch-b",
+              "color": "#cf8c4c",
+              "opacity": 0.6
+            }
+          ],
+          "iris": "#d89a2a",
+          "nose": "#2a2222",
+          "texture": "cat-shorthair-coat-tortoiseshell.jpg"
+        },
+        "siamese": {
+          "label": "Siamese points",
+          "base": "#e6dac3",
+          "layers": [
+            {
+              "layer": "points",
+              "color": "#4a3a30",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#5f9bd6",
+          "nose": "#5a4038",
+          "texture": "cat-shorthair-coat-siamese.jpg"
+        },
+        "zebra": {
+          "label": "Zebra stripes (stylized)",
+          "base": "#f2efe9",
+          "layers": [
+            {
+              "layer": "zebra",
+              "color": "#1b1a1c",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#5f9bd6",
+          "nose": "#c98b86",
+          "texture": "cat-shorthair-coat-zebra.jpg"
+        }
+      }
+    },
+    "rig": {
+      "bones": [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "tail0",
+        "tail1",
+        "tail2",
+        "tail3",
+        "tail4",
+        "tail5",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "upperarm.L",
+        "forearm.L",
+        "hand.L",
+        "ear.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "upperarm.R",
+        "forearm.R",
+        "hand.R",
+        "ear.R"
+      ],
+      "forward_axis": "+Z",
+      "feet_on": "y = 0 in the rest pose",
+      "clips_in_place": true,
+      "clip_notes": {
+        "idle": "standing, breathing, looking around, ear twitch",
+        "walk": "four-beat walk in place",
+        "run": "gallop or bound in place",
+        "jump": "crouch, leap, land, recover (in place, not looping)",
+        "sit": "sitting, breathing, tail wrapped",
+        "eat": "head down, nibbling"
+      },
+      "fps": 30
+    }
+  }
+}
