@@ -2,6 +2,13 @@
 
 A production checklist for 15 reference images. Rows record garments, visible accessories, and reference looks or detail studies to recreate, not necessarily new meshes. Reference IDs are stable and paired with the original images in the owner's private reference index. Use the original when making a piece; if you cannot open it, ask for it rather than reconstructing from this text alone. Match the garment, not the person, pose, brand, store SKU, or styling photo.
 
+## Verified starter exports
+
+- [x] [Low-rise cheeky hipster brief](../undergarment-starter/low-rise-cheeky-hipster-brief.glb) · CL-REF-09 base cut, default black with ivory waist lace; two same-mesh looks. The five cataloged reference prints remain separate look tasks.
+- [x] [Lavender underwire balconette bra](../undergarment-starter/lavender-underwire-balconette-bra.glb) · CL-REF-01 starter cut, original micro-dots and plain lavender look. Wing sheerness, exact print and rear fastening are not confirmed.
+
+Both are static shaped samples. Avatar fit, rigging, motion checks, alternate representations, and game-side controls are not complete.
+
 ## What to model, and what to reuse
 
 - **New silhouette = geometry.** Neckline, strap position and support, fit, hem length, actual folds, cup shape, rise, leg openings, sole/heel, and garment construction can all change the base mesh. A crew-neck tee and a fitted baby tee may need separate cuts. The same crew-neck tee in five graphics needs one cut. Bikini, hipster, and boyshort bottoms are distinct cuts, even when all share the same fabric.

@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "62bcd822-b20e-5b0b-9f56-bd7b1b003ef8",
+  "slug": "low-rise-cheeky-hipster-brief",
+  "name": "Low-rise cheeky hipster brief",
+  "description": "Soft low-rise cheeky brief with cut leg openings and independent scalloped lace waistband. Rear coverage is an authored interpretation.",
+  "category": "clothing",
+  "subcategories": [
+    "bottoms"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "underwear",
+    "panties",
+    "hipster"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.344329,
+    "height": 0.209401,
+    "depth": 0.232692,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.172165,
+      0.00185,
+      -0.134792
+    ],
+    "max": [
+      0.172165,
+      0.211251,
+      0.0979
+    ],
+    "center": [
+      0.0,
+      0.10655,
+      -0.018446
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "garment-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "black",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "x",
+      "y",
+      "z"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": false,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 47888,
+    "vertex_count": 23970,
+    "mesh_count": 13,
+    "primitive_count": 13,
+    "material_count": 6,
+    "texture_count": 2,
+    "file_size_bytes": 892612,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-rise-cheeky-hipster-brief.glb",
+    "thumbnail": "low-rise-cheeky-hipster-brief.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Front fabric panel"
+    },
+    {
+      "id": "part-2",
+      "node": "Waist lace Front fabric panel"
+    },
+    {
+      "id": "part-3",
+      "node": "Sewn leg binding Front fabric panel -1"
+    },
+    {
+      "id": "part-4",
+      "node": "Sewn leg binding Front fabric panel 1"
+    },
+    {
+      "id": "part-5",
+      "node": "Finished jersey waist Front fabric panel"
+    },
+    {
+      "id": "part-6",
+      "node": "Back cheeky fabric panel"
+    },
+    {
+      "id": "part-7",
+      "node": "Waist lace Back cheeky fabric panel"
+    },
+    {
+      "id": "part-8",
+      "node": "Sewn leg binding Back cheeky fabric panel -1"
+    },
+    {
+      "id": "part-9",
+      "node": "Sewn leg binding Back cheeky fabric panel 1"
+    },
+    {
+      "id": "part-10",
+      "node": "Finished jersey waist Back cheeky fabric panel"
+    },
+    {
+      "id": "part-11",
+      "node": "Joined double-layer cotton gusset"
+    },
+    {
+      "id": "part-12",
+      "node": "Gusset edge 0"
+    },
+    {
+      "id": "part-13",
+      "node": "Gusset edge 1"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "fabric",
+      "material": "brief_fabric",
+      "properties": [
+        "base-color",
+        "roughness",
+        "base-color-texture"
+      ]
+    },
+    {
+      "id": "waist-lace",
+      "material": "brief_lace",
+      "properties": [
+        "base-color",
+        "roughness",
+        "base-color-texture"
+      ]
+    },
+    {
+      "id": "leg-binding",
+      "material": "brief_leg_binding",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "id": "ivory-body-blush-lace",
+      "attributes": {
+        "gltf_material_variant": "ivory-body-blush-lace"
+      }
+    },
+    {
+      "id": "ivory-micro-dot",
+      "attributes": {
+        "gltf_material_variant": "ivory-micro-dot"
+      }
+    }
+  ],
+  "provenance": {
+    "creation_method": "Hand-shaped cloth panels, Blender CLI Anything export; original artwork",
+    "references": [
+      "CL-REF-09"
+    ]
+  },
+  "extensions": {
+    "clothing": {
+      "representation": "static-shaped-sample",
+      "reference_ids": [
+        "CL-REF-09"
+      ],
+      "avatar_fit_tested": false,
+      "source_only_options": [
+        "waist-cotton-band",
+        "finished-bare-waist"
+      ],
+      "uncertain_reference_details": [
+        "rear cut"
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
