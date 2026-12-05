@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "da1c1fe5-e996-5df6-9f28-a467d44b2711",
+  "name": "Velvet Shell",
+  "slug": "cushion-velvet-shell",
+  "description": "Velvet shell cushion with radial fan fluting, a scalloped edge and a broad stable bottom.",
+  "category": "textiles",
+  "subcategories": [
+    "pillows"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "cushion",
+    "decorative pillow",
+    "Velvet Shell"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.440707,
+    "height": 0.155675,
+    "depth": 0.411604,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.220354,
+      0.0,
+      -0.225736
+    ],
+    "max": [
+      0.220353,
+      0.155675,
+      0.185869
+    ],
+    "center": [
+      -0.0,
+      0.077838,
+      -0.019934
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "blue",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 11424,
+    "vertex_count": 5714,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 208020,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "cushion-velvet-shell.glb",
+    "thumbnail": "cushion-velvet-shell.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Upholstery.005"
+    },
+    {
+      "id": "part-2",
+      "node": "Seams and stitchwork.004"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Primary dusty blue velvet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Base cloth or binding.005",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-tailored soft volumes, cloth detailing and modeled seams",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "cushions",
+      "design_id": "CU-06",
+      "shape": "velvet-shell",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "textile": {
+        "measured_lowest_contact_span_m": {
+          "width": 0.17786,
+          "depth": 0.16595
+        },
+        "compression": "authored-static",
+        "intended_support": "furniture"
+      }
+    }
+  }
+}

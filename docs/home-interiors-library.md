@@ -147,16 +147,16 @@
 
 ### Cushions
 
-- [ ] **CU-01 · Square linen.** Soft corner pinch, sewn edge, center loft and slight back compression.
-- [ ] **CU-02 · Tufted round.** Shallow disk, center button, radial puckers and piped perimeter.
-- [ ] **CU-03 · Lumbar rectangle.** Long low proportions, tapered end bulges and tight visible seam.
-- [ ] **CU-04 · Cylindrical bolster.** Round end caps, piping, slight flattening on contact plane.
-- [ ] **CU-05 · Knotted tube.** Interlocking visible loops with distinct crossings and compressed junctions.
-- [ ] **CU-06 · Velvet shell.** Fan-like ridges and scalloped upper edge, broad stabilized bottom.
-- [ ] **CU-07 · Flat seat pad.** Wide thin cushion, tie tabs and compressed underside for wooden chairs.
-- [ ] **CU-08 · Oversized floor pillow.** Boxed gusset, stitched corners, squat weight and broad base.
-- [ ] **CU-09 · Star novelty.** Soft five-point silhouette with asymmetric puff and stitched channels.
-- [ ] **CU-10 · Quilted backrest.** Chair-back wedge with upright taper, panel quilting and low seated foot.
+- [x] **CU-01 · Square linen.** Soft corner pinch, sewn edge, center loft and slight back compression.
+- [x] **CU-02 · Tufted round.** Shallow disk, center button, radial puckers and piped perimeter.
+- [x] **CU-03 · Lumbar rectangle.** Long low proportions, tapered end bulges and tight visible seam.
+- [x] **CU-04 · Cylindrical bolster.** Round end caps, piping, slight flattening on contact plane.
+- [x] **CU-05 · Knotted tube.** Interlocking visible loops with distinct crossings and compressed junctions.
+- [x] **CU-06 · Velvet shell.** Fan-like ridges and scalloped upper edge, broad stabilized bottom.
+- [x] **CU-07 · Flat seat pad.** Wide thin cushion, tie tabs and compressed underside for wooden chairs.
+- [x] **CU-08 · Oversized floor pillow.** Boxed gusset, stitched corners, squat weight and broad base.
+- [x] **CU-09 · Star novelty.** Soft five-point silhouette with asymmetric puff and stitched channels.
+- [x] **CU-10 · Quilted backrest.** Chair-back wedge with upright taper, panel quilting and low seated foot.
 
 ### Throws
 

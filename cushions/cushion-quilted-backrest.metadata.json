@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "58ba233a-51f4-5f84-bb61-b7777c07bbda",
+  "name": "Quilted Backrest",
+  "slug": "cushion-quilted-backrest",
+  "description": "Upright chair-back wedge with modeled diamond quilting and a flat tapered foot.",
+  "category": "textiles",
+  "subcategories": [
+    "pillows"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "cushion",
+    "decorative pillow",
+    "Quilted Backrest"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.407372,
+    "height": 0.4608,
+    "depth": 0.23345,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.203686,
+      0.0,
+      -0.094
+    ],
+    "max": [
+      0.203686,
+      0.4608,
+      0.13945
+    ],
+    "center": [
+      0.0,
+      0.2304,
+      0.022725
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "support-base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "beige",
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 12476,
+    "vertex_count": 6260,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 228392,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "cushion-quilted-backrest.glb",
+    "thumbnail": "cushion-quilted-backrest.webp"
+  },
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Upholstery.009"
+    },
+    {
+      "id": "part-2",
+      "node": "Seams and stitchwork.008"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Primary stitched tweed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Base cloth or binding.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Trim or top stitch.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-tailored soft volumes, cloth detailing and modeled seams",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "cushions",
+      "design_id": "CU-10",
+      "shape": "quilted-backrest",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "role": "support-anchor",
+        "facing_room_normal": [
+          0,
+          1,
+          0
+        ]
+      },
+      "textile": {
+        "measured_lowest_contact_span_m": {
+          "width": 0.40438,
+          "depth": 0.23193
+        },
+        "compression": "authored-static",
+        "intended_support": "chair-back-or-seat"
+      }
+    }
+  }
+}
