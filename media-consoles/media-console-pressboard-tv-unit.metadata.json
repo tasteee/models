@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "75562616-3f8a-599a-ade0-fedd2c63b6dd",
+  "name": "Media Console · Pressboard TV Unit",
+  "slug": "media-console-pressboard-tv-unit",
+  "description": "Dark pressboard and laminate TV stand with an open receiver shelf and two open side bins.",
+  "category": "furniture",
+  "subcategories": [
+    "cabinets",
+    "storage"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "media console",
+    "tv cabinet",
+    "tv stand",
+    "Pressboard TV Unit"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.19,
+    "height": 0.523,
+    "depth": 0.48,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.595,
+      0.0,
+      -0.24
+    ],
+    "max": [
+      0.595,
+      0.523,
+      0.24
+    ],
+    "center": [
+      0.0,
+      0.2615,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "plastic"
+  ],
+  "colors": [
+    "brown",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.19,
+      0.523,
+      0.48
+    ],
+    "offset": [
+      0.0,
+      0.2615,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2444,
+    "vertex_count": 4992,
+    "mesh_count": 3,
+    "primitive_count": 5,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 179476,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "media-console-pressboard-tv-unit.glb",
+    "thumbnail": "media-console-pressboard-tv-unit.webp"
+  },
+  "surface_zones": [
+    {
+      "id": "top",
+      "type": "tabletop",
+      "position": [
+        0.0,
+        0.523,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 1.086,
+        "depth": 0.382
+      },
+      "supported_categories": [
+        "decor",
+        "books",
+        "electronics"
+      ]
+    },
+    {
+      "id": "receiver-shelf",
+      "type": "shelf",
+      "position": [
+        0.0,
+        0.3075,
+        0.015
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.401,
+        "depth": 0.328
+      },
+      "supported_categories": [
+        "decor",
+        "books",
+        "electronics"
+      ]
+    },
+    {
+      "id": "left-bin-shelf",
+      "type": "shelf",
+      "position": [
+        -0.402,
+        0.385,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.244,
+        "depth": 0.32
+      },
+      "supported_categories": [
+        "decor",
+        "books",
+        "electronics"
+      ]
+    },
+    {
+      "id": "right-bin-shelf",
+      "type": "shelf",
+      "position": [
+        0.402,
+        0.385,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.244,
+        "depth": 0.32
+      },
+      "supported_categories": [
+        "decor",
+        "books",
+        "electronics"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Cabinet shell.002"
+    },
+    {
+      "id": "part-2",
+      "node": "Feet and supports.002"
+    },
+    {
+      "id": "part-3",
+      "node": "Open and internal shelves.001"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Support finish.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Primary finish.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Trim and exposed edge.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Recess finish.002",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "media-consoles",
+      "design_id": "MC-03",
+      "shape": "pressboard-tv-unit",
+      "static": true
+    }
+  }
+}

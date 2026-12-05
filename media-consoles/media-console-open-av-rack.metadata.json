@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "007e7951-a545-57c8-b1d7-104442bda516",
+  "name": "Media Console · Open AV Rack",
+  "slug": "media-console-open-av-rack",
+  "description": "Three open steel AV shelves with geometry-based rear ventilation slots and a cable route.",
+  "category": "furniture",
+  "subcategories": [
+    "cabinets",
+    "storage"
+  ],
+  "tags": [
+    "indoor",
+    "industrial"
+  ],
+  "aliases": [
+    "media console",
+    "tv cabinet",
+    "tv stand",
+    "Open AV Rack"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.763,
+    "height": 0.61,
+    "depth": 0.472,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3815,
+      0.0,
+      -0.236
+    ],
+    "max": [
+      0.3815,
+      0.61,
+      0.236
+    ],
+    "center": [
+      0.0,
+      0.305,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.763,
+      0.61,
+      0.472
+    ],
+    "offset": [
+      0.0,
+      0.305,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 4504,
+    "vertex_count": 9042,
+    "mesh_count": 4,
+    "primitive_count": 5,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 321460,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "media-console-open-av-rack.glb",
+    "thumbnail": "media-console-open-av-rack.webp"
+  },
+  "surface_zones": [
+    {
+      "id": "top",
+      "type": "tabletop",
+      "position": [
+        0.0,
+        0.6005,
+        0.048
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.6,
+        "depth": 0.274
+      },
+      "supported_categories": [
+        "decor",
+        "books",
+        "electronics"
+      ]
+    },
+    {
+      "id": "mid-shelf",
+      "type": "shelf",
+      "position": [
+        0.0,
+        0.3475,
+        0.048
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.6,
+        "depth": 0.274
+      },
+      "supported_categories": [
+        "decor",
+        "books",
+        "electronics"
+      ]
+    },
+    {
+      "id": "lower-shelf",
+      "type": "shelf",
+      "position": [
+        0.0,
+        0.1295,
+        0.048
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.6,
+        "depth": 0.274
+      },
+      "supported_categories": [
+        "decor",
+        "books",
+        "electronics"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Cabinet shell"
+    },
+    {
+      "id": "part-2",
+      "node": "Feet and supports"
+    },
+    {
+      "id": "part-3",
+      "node": "Open and internal shelves"
+    },
+    {
+      "id": "part-4",
+      "node": "Hardware"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Recess finish",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Support finish",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Primary finish",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Trim and exposed edge",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "media-consoles",
+      "design_id": "MC-01",
+      "shape": "open-av-rack",
+      "static": true
+    }
+  }
+}

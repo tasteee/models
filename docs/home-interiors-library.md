@@ -69,16 +69,16 @@
 
 ### Media consoles
 
-- [ ] **MC-01 · Open AV rack.** Thin black steel uprights, three ventilated shelves, rear cable route and no doors.
-- [ ] **MC-02 · Mid-century tambour.** Low walnut cabinet, curved ends, recessed ribbed doors and slim splayed feet.
-- [ ] **MC-03 · Pressboard TV unit.** Boxy budget stand, dark laminate panels, open middle shelf and side bins.
-- [ ] **MC-04 · Cottage cabinet.** Painted shaker doors, contrast timber top, paneled side ends and bun feet.
-- [ ] **MC-05 · Industrial locker.** Punched metal doors, riveted corners, deep plinth and center device bay.
-- [ ] **MC-06 · Low modern credenza.** Three flush push-front compartments, deep shadow gaps and a continuous recessed plinth.
-- [ ] **MC-07 · CRT corner stand.** Angled rear footprint, deep top for a tube TV, shallow open component shelves and caster feet.
-- [ ] **MC-08 · Masonry floating unit.** Wall-mount block with faux stone outer shell, wide black open cubby and no feet.
-- [ ] **MC-09 · Art Deco radio-style cabinet.** Rounded shoulders, sunburst wood veneers, brass dial motif and side speaker-like grilles.
-- [ ] **MC-10 · Tall TV armoire.** Two large framed doors, lower drawers, substantial cornice and enough depth for enclosed electronics.
+- [x] **MC-01 · Open AV rack.** Thin black steel uprights, three ventilated shelves, rear cable route and no doors.
+- [x] **MC-02 · Mid-century tambour.** Low walnut cabinet, curved ends, recessed ribbed doors and slim splayed feet.
+- [x] **MC-03 · Pressboard TV unit.** Boxy budget stand, dark laminate panels, open middle shelf and side bins.
+- [x] **MC-04 · Cottage cabinet.** Painted shaker doors, contrast timber top, paneled side ends and bun feet.
+- [x] **MC-05 · Industrial locker.** Punched metal doors, riveted corners, deep plinth and center device bay.
+- [x] **MC-06 · Low modern credenza.** Three flush push-front compartments, deep shadow gaps and a continuous recessed plinth.
+- [x] **MC-07 · CRT corner stand.** Angled rear footprint, deep top for a tube TV, shallow open component shelves and caster feet.
+- [x] **MC-08 · Masonry floating unit.** Wall-mount block with faux stone outer shell, wide black open cubby and no feet.
+- [x] **MC-09 · Art Deco radio-style cabinet.** Rounded shoulders, sunburst wood veneers, brass dial motif and side speaker-like grilles.
+- [x] **MC-10 · Tall TV armoire.** Two large framed doors, lower drawers, substantial cornice and enough depth for enclosed electronics.
 
 ### Bookcases
 

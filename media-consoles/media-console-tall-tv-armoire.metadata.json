@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "5ef573cc-745d-5dfa-a524-a86d903cf34c",
+  "name": "Media Console · Tall TV Armoire",
+  "slug": "media-console-tall-tv-armoire",
+  "description": "Tall closed TV armoire with a molded cornice, two framed doors, lower drawers and an interior shelf. Static.",
+  "category": "furniture",
+  "subcategories": [
+    "cabinets",
+    "storage"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "media console",
+    "tv cabinet",
+    "tv stand",
+    "Tall TV Armoire"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.366,
+    "height": 1.7735,
+    "depth": 0.713308,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.683,
+      0.0,
+      -0.3395
+    ],
+    "max": [
+      0.683,
+      1.7735,
+      0.373808
+    ],
+    "center": [
+      0.0,
+      0.88675,
+      0.017154
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.366,
+      1.7735,
+      0.713308
+    ],
+    "offset": [
+      0.0,
+      0.88675,
+      0.017154
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 5060,
+    "vertex_count": 9792,
+    "mesh_count": 5,
+    "primitive_count": 8,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 349460,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "media-console-tall-tv-armoire.glb",
+    "thumbnail": "media-console-tall-tv-armoire.webp"
+  },
+  "surface_zones": [
+    {
+      "id": "crown",
+      "type": "tabletop",
+      "position": [
+        0.0,
+        1.7735,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 1.15,
+        "depth": 0.52
+      },
+      "supported_categories": [
+        "decor",
+        "books",
+        "electronics"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Cabinet shell.009"
+    },
+    {
+      "id": "part-2",
+      "node": "Feet and supports.008"
+    },
+    {
+      "id": "part-3",
+      "node": "Open and internal shelves.005"
+    },
+    {
+      "id": "part-4",
+      "node": "Doors and drawer fronts.005"
+    },
+    {
+      "id": "part-5",
+      "node": "Hardware.006"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Support finish.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Primary finish.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Trim and exposed edge.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Weathered decorative metal.009",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "media-consoles",
+      "design_id": "MC-10",
+      "shape": "tall-tv-armoire",
+      "static": true,
+      "closed_interior_is_not_a_placement_zone": true
+    }
+  }
+}

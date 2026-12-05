@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "885ce1ae-4afa-57f3-a048-de5f854e87c9",
+  "name": "Media Console · Art Deco Radio Cabinet",
+  "slug": "media-console-art-deco-radio-cabinet",
+  "description": "Art Deco radio-inspired cabinet with geometric sunburst veneer and a static brass-look dial.",
+  "category": "furniture",
+  "subcategories": [
+    "cabinets",
+    "storage"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "media console",
+    "tv cabinet",
+    "tv stand",
+    "Art Deco Radio Cabinet"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.26,
+    "height": 1.013,
+    "depth": 0.519498,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.63,
+      0.0,
+      -0.226
+    ],
+    "max": [
+      0.63,
+      1.013,
+      0.293498
+    ],
+    "center": [
+      0.0,
+      0.5065,
+      0.033749
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.26,
+      1.013,
+      0.519498
+    ],
+    "offset": [
+      0.0,
+      0.5065,
+      0.033749
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 6084,
+    "vertex_count": 11986,
+    "mesh_count": 5,
+    "primitive_count": 8,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 426612,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "media-console-art-deco-radio-cabinet.glb",
+    "thumbnail": "media-console-art-deco-radio-cabinet.webp"
+  },
+  "surface_zones": [
+    {
+      "id": "crown",
+      "type": "tabletop",
+      "position": [
+        0.0,
+        1.013,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.54,
+        "depth": 0.34
+      },
+      "supported_categories": [
+        "decor",
+        "books",
+        "electronics"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Cabinet shell.008"
+    },
+    {
+      "id": "part-2",
+      "node": "Doors and drawer fronts.004"
+    },
+    {
+      "id": "part-3",
+      "node": "Feet and supports.007"
+    },
+    {
+      "id": "part-4",
+      "node": "Veneer and trim.001"
+    },
+    {
+      "id": "part-5",
+      "node": "Hardware.005"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Support finish.008",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Primary finish.008",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Recess finish.008",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Trim and exposed edge.008",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Weathered decorative metal.008",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "media-consoles",
+      "design_id": "MC-09",
+      "shape": "art-deco-radio-cabinet",
+      "static": true
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "3f11657a-17c9-5d3b-976a-8528aa7f4a1d",
+  "name": "Media Console · Cottage Cabinet",
+  "slug": "media-console-cottage-cabinet",
+  "description": "Painted cottage cabinet with inset Shaker fronts, paneled ends, warm timber cap and turned bun feet.",
+  "category": "furniture",
+  "subcategories": [
+    "cabinets",
+    "storage"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "media console",
+    "tv cabinet",
+    "tv stand",
+    "Cottage Cabinet"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.53,
+    "height": 0.6505,
+    "depth": 0.527,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.765,
+      0.0,
+      -0.242
+    ],
+    "max": [
+      0.765,
+      0.6505,
+      0.285
+    ],
+    "center": [
+      0.0,
+      0.32525,
+      0.0215
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.53,
+      0.6505,
+      0.527
+    ],
+    "offset": [
+      0.0,
+      0.32525,
+      0.0215
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 5992,
+    "vertex_count": 10542,
+    "mesh_count": 4,
+    "primitive_count": 7,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 373644,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "media-console-cottage-cabinet.glb",
+    "thumbnail": "media-console-cottage-cabinet.webp"
+  },
+  "surface_zones": [
+    {
+      "id": "top",
+      "type": "tabletop",
+      "position": [
+        0.0,
+        0.6505,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 1.36,
+        "depth": 0.365
+      },
+      "supported_categories": [
+        "decor",
+        "books",
+        "electronics"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Cabinet shell.003"
+    },
+    {
+      "id": "part-2",
+      "node": "Feet and supports.003"
+    },
+    {
+      "id": "part-3",
+      "node": "Doors and drawer fronts.001"
+    },
+    {
+      "id": "part-4",
+      "node": "Hardware.002"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Support finish.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Primary finish.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Trim and exposed edge.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Weathered decorative metal.003",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "media-consoles",
+      "design_id": "MC-04",
+      "shape": "cottage-cabinet",
+      "static": true
+    }
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "ec7e6b80-7bf6-509e-835d-347df5b0de2c",
+  "name": "Media Console · Industrial Locker",
+  "slug": "media-console-industrial-locker",
+  "description": "Riveted steel locker with physically open door vents, deep plinth and an open receiver bay.",
+  "category": "furniture",
+  "subcategories": [
+    "cabinets",
+    "storage"
+  ],
+  "tags": [
+    "indoor",
+    "industrial"
+  ],
+  "aliases": [
+    "media console",
+    "tv cabinet",
+    "tv stand",
+    "Industrial Locker"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.54,
+    "height": 0.651,
+    "depth": 0.516181,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.77,
+      0.0,
+      -0.2265
+    ],
+    "max": [
+      0.77,
+      0.651,
+      0.289681
+    ],
+    "center": [
+      0.0,
+      0.3255,
+      0.031591
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.54,
+      0.651,
+      0.516181
+    ],
+    "offset": [
+      0.0,
+      0.3255,
+      0.031591
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 9332,
+    "vertex_count": 19216,
+    "mesh_count": 5,
+    "primitive_count": 7,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 676376,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "media-console-industrial-locker.glb",
+    "thumbnail": "media-console-industrial-locker.webp"
+  },
+  "surface_zones": [
+    {
+      "id": "top",
+      "type": "tabletop",
+      "position": [
+        0.0,
+        0.651,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 1.39,
+        "depth": 0.35
+      },
+      "supported_categories": [
+        "decor",
+        "books",
+        "electronics"
+      ]
+    },
+    {
+      "id": "receiver-shelf",
+      "type": "shelf",
+      "position": [
+        0.0,
+        0.38,
+        0.011
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.425,
+        "depth": 0.315
+      },
+      "supported_categories": [
+        "decor",
+        "books",
+        "electronics"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Cabinet shell.004"
+    },
+    {
+      "id": "part-2",
+      "node": "Feet and supports.004"
+    },
+    {
+      "id": "part-3",
+      "node": "Doors and drawer fronts.002"
+    },
+    {
+      "id": "part-4",
+      "node": "Hardware.003"
+    },
+    {
+      "id": "part-5",
+      "node": "Open and internal shelves.002"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Support finish.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Primary finish.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Trim and exposed edge.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Weathered decorative metal.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "media-consoles",
+      "design_id": "MC-05",
+      "shape": "industrial-locker",
+      "static": true
+    }
+  }
+}
