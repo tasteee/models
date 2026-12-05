@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "67d02b9d-6761-54e1-81f6-9d2c7328f859",
+  "name": "Coffee Table · Shaker Rectangle",
+  "slug": "coffee-table-shaker-rectangle",
+  "description": "Beveled Shaker top on tapered legs with an open slatted shelf.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "coffee table",
+    "living room table",
+    "Shaker Rectangle"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.168,
+    "height": 0.448,
+    "depth": 0.646,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.584,
+      0.0,
+      -0.323
+    ],
+    "max": [
+      0.584,
+      0.448,
+      0.323
+    ],
+    "center": [
+      0.0,
+      0.224,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.168,
+      0.448,
+      0.646
+    ],
+    "offset": [
+      0.0,
+      0.224,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2868,
+    "vertex_count": 5832,
+    "mesh_count": 3,
+    "primitive_count": 4,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 207844,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "coffee-table-shaker-rectangle.glb",
+    "thumbnail": "coffee-table-shaker-rectangle.webp"
+  },
+  "surface_zones": [
+    {
+      "id": "top",
+      "type": "tabletop",
+      "position": [
+        0.0,
+        0.448,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 1.03,
+        "depth": 0.52
+      },
+      "supported_categories": [
+        "decor",
+        "books"
+      ]
+    },
+    {
+      "id": "shelf",
+      "type": "shelf",
+      "position": [
+        0.062,
+        0.162,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.085,
+        "depth": 0.409
+      },
+      "supported_categories": [
+        "decor",
+        "books"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "tabletop"
+    },
+    {
+      "id": "part-2",
+      "node": "Structural frame"
+    },
+    {
+      "id": "part-3",
+      "node": "shelf"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Primary finish",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Support finish",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Trim and exposed edge",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "coffee-tables",
+      "design_id": "CT-01",
+      "shape": "shaker-rectangle",
+      "static": true
+    }
+  }
+}

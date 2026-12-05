@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "73460e90-856a-5777-84c7-b7aef1c57a6e",
+  "name": "Coffee Table · Deco Mirrored Octagon",
+  "slug": "coffee-table-deco-mirrored-octagon",
+  "description": "Eight-sided dark Deco frame with metal flutes and a separate smoked mirrored top.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "coffee table",
+    "living room table",
+    "Deco Mirrored Octagon"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.126,
+    "height": 0.493,
+    "depth": 0.688,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.563,
+      0.0,
+      -0.344
+    ],
+    "max": [
+      0.563,
+      0.493,
+      0.344
+    ],
+    "center": [
+      0.0,
+      0.2465,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.126,
+      0.493,
+      0.688
+    ],
+    "offset": [
+      0.0,
+      0.2465,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1324,
+    "vertex_count": 1776,
+    "mesh_count": 4,
+    "primitive_count": 7,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 65180,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "coffee-table-deco-mirrored-octagon.glb",
+    "thumbnail": "coffee-table-deco-mirrored-octagon.webp"
+  },
+  "surface_zones": [
+    {
+      "id": "mirror-top",
+      "type": "tabletop",
+      "position": [
+        0.0,
+        0.493,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.75,
+        "depth": 0.418
+      },
+      "supported_categories": [
+        "decor",
+        "books"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Structural frame.006"
+    },
+    {
+      "id": "part-2",
+      "node": "Trim and hardware.003"
+    },
+    {
+      "id": "part-3",
+      "node": "tabletop.007"
+    },
+    {
+      "id": "part-4",
+      "node": "inset"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Support finish.008",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Weathered decorative metal.008",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Smoked polished mirror",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "coffee-tables",
+      "design_id": "CT-09",
+      "shape": "deco-mirrored-octagon",
+      "static": true
+    }
+  }
+}

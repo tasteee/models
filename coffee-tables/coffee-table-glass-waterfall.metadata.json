@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "52c52b28-05a4-5e1d-9443-b4d3c82d595a",
+  "name": "Coffee Table · Glass Waterfall",
+  "slug": "coffee-table-glass-waterfall",
+  "description": "Continuous bent glass with rounded shoulders and an unobstructed underside.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "coffee table",
+    "living room table",
+    "Glass Waterfall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.143,
+    "height": 0.455,
+    "depth": 0.622,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5715,
+      0.0,
+      -0.311
+    ],
+    "max": [
+      0.5715,
+      0.455,
+      0.311
+    ],
+    "center": [
+      0.0,
+      0.2275,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass"
+  ],
+  "colors": [
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.143,
+      0.455,
+      0.622
+    ],
+    "offset": [
+      0.0,
+      0.2275,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 732,
+    "vertex_count": 1360,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 38360,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "coffee-table-glass-waterfall.glb",
+    "thumbnail": "coffee-table-glass-waterfall.webp"
+  },
+  "surface_zones": [
+    {
+      "id": "top",
+      "type": "tabletop",
+      "position": [
+        0.0,
+        0.455,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.9,
+        "depth": 0.514
+      },
+      "supported_categories": [
+        "decor",
+        "books"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "tabletop.003"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Clear tempered glass",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "coffee-tables",
+      "design_id": "CT-04",
+      "shape": "glass-waterfall",
+      "static": true
+    }
+  }
+}

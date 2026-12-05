@@ -43,16 +43,16 @@
 
 ### Coffee tables
 
-- [ ] **CT-01 · Shaker rectangle.** Beveled oak top, tapered legs, low slatted shelf, visible top and shelf placement surfaces.
-- [ ] **CT-02 · Rounded triangle.** Asymmetric softened triangle top with three splayed walnut legs.
-- [ ] **CT-03 · Stone drum.** Round stone top with curved edge and a broad fluted cylindrical pedestal.
-- [ ] **CT-04 · Glass waterfall.** One bent clear-glass sheet with continuous sides, thick polished edge and open underside.
-- [ ] **CT-05 · Lift-top organizer.** Deep rectangular body, closed split lift lid, open cubby and shadow line around storage.
-- [ ] **CT-06 · Worn steamer trunk.** Low domed-to-flat trunk profile with metal corners, clasps, side handles and a usable flat top center.
-- [ ] **CT-07 · Offset nesting pair.** Oval high table and smaller round low table with clearance to overlap; separately placeable companion modules.
-- [ ] **CT-08 · Tree-slab trestle.** Asymmetric live edge, selective end-grain fissures, chunky cross-leg trestles.
-- [ ] **CT-09 · Deco mirrored octagon.** Chamfered corners, vertical metal ribs, dark inset glass and stepped base.
-- [ ] **CT-10 · Upholstered ottoman table.** Low square velvet base, bench tufting around the perimeter, removable hard-top tray insert.
+- [x] **CT-01 · Shaker rectangle.** Beveled oak top, tapered legs, low slatted shelf, visible top and shelf placement surfaces.
+- [x] **CT-02 · Rounded triangle.** Asymmetric softened triangle top with three splayed walnut legs.
+- [x] **CT-03 · Stone drum.** Round stone top with curved edge and a broad fluted cylindrical pedestal.
+- [x] **CT-04 · Glass waterfall.** One bent clear-glass sheet with continuous sides, thick polished edge and open underside.
+- [x] **CT-05 · Lift-top organizer.** Deep rectangular body, closed split lift lid, open cubby and shadow line around storage.
+- [x] **CT-06 · Worn steamer trunk.** Low domed-to-flat trunk profile with metal corners, clasps, side handles and a usable flat top center.
+- [x] **CT-07 · Offset nesting pair.** Oval high table and smaller round low table with clearance to overlap; separately placeable companion modules.
+- [x] **CT-08 · Tree-slab trestle.** Asymmetric live edge, selective end-grain fissures, chunky cross-leg trestles.
+- [x] **CT-09 · Deco mirrored octagon.** Chamfered corners, vertical metal ribs, dark inset glass and stepped base.
+- [x] **CT-10 · Upholstered ottoman table.** Low square velvet base, bench tufting around the perimeter, removable hard-top tray insert.
 
 ### Side tables
 

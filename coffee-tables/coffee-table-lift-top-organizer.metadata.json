@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "47b85398-8988-5a4b-bacf-934b0ef7414b",
+  "name": "Coffee Table · Lift-Top Organizer",
+  "slug": "coffee-table-lift-top-organizer",
+  "description": "Closed, split lift-top with a usable open storage cubby. No articulation.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "modern"
+  ],
+  "aliases": [
+    "coffee table",
+    "living room table",
+    "Lift-Top Organizer"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.262,
+    "height": 0.483,
+    "depth": 0.646199,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6265,
+      0.0,
+      -0.3225
+    ],
+    "max": [
+      0.6355,
+      0.483,
+      0.323699
+    ],
+    "center": [
+      0.0045,
+      0.2415,
+      0.0006
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "dark-brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.262,
+      0.483,
+      0.646199
+    ],
+    "offset": [
+      0.0045,
+      0.2415,
+      0.0006
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1904,
+    "vertex_count": 3854,
+    "mesh_count": 4,
+    "primitive_count": 7,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 136320,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "coffee-table-lift-top-organizer.glb",
+    "thumbnail": "coffee-table-lift-top-organizer.webp"
+  },
+  "surface_zones": [
+    {
+      "id": "left-lid",
+      "type": "tabletop",
+      "position": [
+        -0.312,
+        0.483,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.52,
+        "depth": 0.53
+      },
+      "supported_categories": [
+        "decor",
+        "books"
+      ]
+    },
+    {
+      "id": "right-lid",
+      "type": "tabletop",
+      "position": [
+        0.331,
+        0.483,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.502,
+        "depth": 0.53
+      },
+      "supported_categories": [
+        "decor",
+        "books"
+      ]
+    },
+    {
+      "id": "open-shelf",
+      "type": "shelf",
+      "position": [
+        0.308,
+        0.261,
+        0.071
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "shape": "rectangle",
+      "dimensions": {
+        "width": 0.427,
+        "depth": 0.384
+      },
+      "supported_categories": [
+        "decor",
+        "books"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Structural frame.003"
+    },
+    {
+      "id": "part-2",
+      "node": "shelf.001"
+    },
+    {
+      "id": "part-3",
+      "node": "tabletop.004"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Recess finish.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Support finish.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Primary finish.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Trim and exposed edge.004",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender furniture modeling with separate material groups",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "coffee-tables",
+      "design_id": "CT-05",
+      "shape": "lift-top-organizer",
+      "static": true
+    }
+  }
+}
