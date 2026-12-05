@@ -355,6 +355,41 @@ Minimize unnecessary draw calls, material slots, duplicate/unused geometry, tran
 
 Record triangle, vertex, mesh, primitive, material and texture counts, file size in bytes, transparency usage, animation and skinning presence, and required glTF extensions. Identify batching/instancing suitability when applicable. Do not report unmeasured performance statistics.
 
+### Optimize pass before publishing
+
+Run this glTF-Transform pass on every exported GLB as the last step before you measure statistics, write metadata and publish. It changes neither the look nor the parts of a model: it shares duplicate geometry, merges identical vertices, drops unused data, reorders triangles for the GPU and stores UVs as 16-bit values. On the vehicle collections it cut main GLB size by about 18%.
+
+```bash
+gt="npx -y -p @gltf-transform/cli@4.5.1 gltf-transform"
+$gt dedup  in.glb out.glb --materials false --textures false
+$gt weld   out.glb out.glb
+$gt prune  out.glb out.glb --keep-attributes true --keep-leaves true --keep-indices true
+$gt reorder out.glb out.glb
+$gt quantize out.glb out.glb --pattern "TEXCOORD_*" --quantize-texcoord 14
+```
+
+For LODs, simplify the exported LOD0, then run the same five commands on each result. These settings land in the §28 ranges for most models:
+
+```bash
+$gt simplify in.glb lod1.glb --ratio 0.6  --error 0.002 --lock-border false
+$gt simplify in.glb lod2.glb --ratio 0.27 --error 0.03  --lock-border false
+```
+
+Why these flags:
+
+- `--materials false` on dedup keeps every material and its name, even when two share a color. Code finds slots like `paint` by name.
+- `--keep-attributes true` on prune keeps UVs on untextured materials. Without it, prune deletes the UVs that runtime patterns and masks need.
+- `--keep-leaves true` keeps empty nodes used as attachment points, pivots and interaction points.
+- Only UVs are quantized. Quantizing positions moves each node's origin, which breaks wheel, door, ladder and boom pivots. Quantized normals need `KHR_mesh_quantization`, which this CLI does not declare, so the file would be invalid.
+- No `optimize`, `meshopt`, `draco` or `palette`. `optimize` flattens and joins the node tree, and `palette` merges materials. The `validate.py` in this kit reads GLBs with trimesh, which cannot read meshopt or Draco geometry.
+
+Check the result before publishing:
+
+- `$gt validate out.glb` reports no errors. Degenerate-triangle warnings from the source model are fine.
+- Every node, material and UV set from the source is still present, with the same node transforms.
+- `validate.py` passes on the re-measured package. Drawn triangles stay the same, but measured counts can drop when identical meshes are shared.
+- Render or open the model next to the source in a three.js-based viewer, such as this repo's viewer, and confirm it looks the same.
+
 ## 30. Lighting Metadata
 
 For lamps, streetlights, candles, televisions, neon signs, vehicle headlights and flashlights, support optional light identifier, node, type, local position/rotation, color, color temperature, intensity and unit, range, spot cone angles, default enabled state, shadow behavior and associated emissive material.
