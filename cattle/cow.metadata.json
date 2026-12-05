@@ -1,0 +1,686 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "941ae281-59fc-54ec-878b-1be96161640b",
+  "name": "Cow",
+  "slug": "cow",
+  "description": "A rigged, animated cow (dairy or beef build, horns can be hidden for polled breeds), stylized mid-poly with a fur-textured coat. Clips: eat, idle, jump, lie, run, walk. 9 coat presets (colors and patterns) on one model, plus coat masks for custom colors. Faces +Z, feet on the ground at y = 0. Measured at 0.733 m wide, 1.463 m tall and 2.552 m long.",
+  "category": "animals",
+  "subcategories": [
+    "mammals"
+  ],
+  "tags": [
+    "cow",
+    "livestock",
+    "farm",
+    "rigged",
+    "animated"
+  ],
+  "aliases": [
+    "dairy cow",
+    "beef cow",
+    "heifer",
+    "cattle"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.73295,
+    "height": 1.463481,
+    "depth": 2.551904
+  },
+  "bounds": {
+    "min": [
+      -0.366947,
+      0.000228,
+      -1.076904
+    ],
+    "max": [
+      0.366003,
+      1.463709,
+      1.475
+    ],
+    "center": [
+      -0.000472,
+      0.731968,
+      0.199048
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fur"
+  ],
+  "colors": [
+    "white",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.2
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.73295,
+      1.463481,
+      2.551904
+    ],
+    "offset": [
+      -0.000472,
+      0.731968,
+      0.199048
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 23526,
+    "vertex_count": 14087,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 1,
+    "file_size_bytes": 1403680,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "cow.glb",
+    "thumbnail": "cow.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "animations": [
+    {
+      "id": "eat",
+      "clip_name": "eat",
+      "duration_seconds": 2,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "idle",
+      "clip_name": "idle",
+      "duration_seconds": 3,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "jump",
+      "clip_name": "jump",
+      "duration_seconds": 1.2667,
+      "loop": false,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "lie",
+      "clip_name": "lie",
+      "duration_seconds": 3,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "run",
+      "clip_name": "run",
+      "duration_seconds": 0.7,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "walk",
+      "clip_name": "walk",
+      "duration_seconds": 1.2667,
+      "loop": true,
+      "playback_speed": 1.0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "coat",
+      "material": "coat",
+      "label": "Coat (fur color and pattern)",
+      "properties": [
+        "base-color",
+        "base-color-texture"
+      ]
+    },
+    {
+      "id": "iris",
+      "material": "iris",
+      "label": "Eye color",
+      "properties": [
+        "base-color"
+      ]
+    },
+    {
+      "id": "nose",
+      "material": "nose",
+      "label": "Nose",
+      "properties": [
+        "base-color"
+      ]
+    },
+    {
+      "id": "horn",
+      "material": "horn",
+      "label": "Horns (hide the primitive for polled coats)",
+      "properties": [
+        "base-color",
+        "visibility"
+      ]
+    },
+    {
+      "id": "hoof",
+      "material": "hoof",
+      "label": "Hooves",
+      "properties": [
+        "base-color"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "cattle"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "coat": "Holstein black and white"
+  },
+  "variants": [
+    {
+      "id": "holstein",
+      "attributes": {
+        "coat": "Holstein black and white",
+        "horns": "polled"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cow-coat-holstein.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#c08a80"
+        }
+      }
+    },
+    {
+      "id": "angus",
+      "attributes": {
+        "coat": "Black angus",
+        "horns": "polled"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cow-coat-angus.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#2a2422"
+        }
+      }
+    },
+    {
+      "id": "red-angus",
+      "attributes": {
+        "coat": "Red angus",
+        "horns": "polled"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cow-coat-red-angus.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#2a2422"
+        }
+      }
+    },
+    {
+      "id": "hereford",
+      "attributes": {
+        "coat": "Hereford",
+        "horns": "horned"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cow-coat-hereford.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#c08a80"
+        }
+      }
+    },
+    {
+      "id": "jersey",
+      "attributes": {
+        "coat": "Jersey",
+        "horns": "polled"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cow-coat-jersey.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#2a2422"
+        }
+      }
+    },
+    {
+      "id": "brown-swiss",
+      "attributes": {
+        "coat": "Brown Swiss",
+        "horns": "horned"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cow-coat-brown-swiss.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#2a2422"
+        }
+      }
+    },
+    {
+      "id": "belted",
+      "attributes": {
+        "coat": "Belted black and white",
+        "horns": "polled"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cow-coat-belted.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#2a2422"
+        }
+      }
+    },
+    {
+      "id": "red-and-white",
+      "attributes": {
+        "coat": "Red and white",
+        "horns": "polled"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cow-coat-red-and-white.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#c08a80"
+        }
+      }
+    },
+    {
+      "id": "roan",
+      "attributes": {
+        "coat": "Blue roan",
+        "horns": "horned"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "cow-coat-roan.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#2a2422"
+        }
+      }
+    }
+  ],
+  "lods": [
+    {
+      "level": 1,
+      "file": "cow-lod1.glb",
+      "triangle_count": 12938,
+      "screen_coverage_threshold": 0.2
+    },
+    {
+      "level": 2,
+      "file": "cow-lod2.glb",
+      "triangle_count": 6586,
+      "screen_coverage_threshold": 0.07
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": false
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural sculpt (signed-distance body) with an IK-baked rig in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "coat": {
+      "material": "coat",
+      "uv": "TEXCOORD_0",
+      "texture_size": 1024,
+      "masks": [
+        {
+          "file": "cow-coat-mask-a.png",
+          "channels": {
+            "r": "belly-light",
+            "g": "patches",
+            "b": "white-face"
+          }
+        },
+        {
+          "file": "cow-coat-mask-b.png",
+          "channels": {
+            "r": "muzzle-light",
+            "g": "speckle",
+            "b": "belt"
+          }
+        },
+        {
+          "file": "cow-coat-mask-c.png",
+          "channels": {
+            "r": "inner-ear",
+            "g": "shade"
+          }
+        }
+      ],
+      "layers": {
+        "belly-light": "Lighter belly, chest, throat and inner legs.",
+        "patches": "Large Holstein style patches, sparing socks, belly and tail switch.",
+        "white-face": "Hereford white face, crest, throat, belly, socks and switch.",
+        "muzzle-light": "Pale ring around the muzzle and eyes (Jersey, Brown Swiss).",
+        "speckle": "Small irregular flecks (roan, speckled longhorn).",
+        "belt": "White band around the middle (Belted Galloway).",
+        "inner-ear": "Pink inside of upright ears; always applied.",
+        "shade": "Fur grain; multiply the final color by it."
+      },
+      "compose": "color = base; for each preset layer in order: color = mix(color, layer.color, mask * layer.opacity); then color = mix(color, #c9958e, inner-ear * 0.85); then color *= shade. All in sRGB.",
+      "fixed_materials": [
+        "iris",
+        "pupil",
+        "sclera",
+        "nose",
+        "horn",
+        "hoof"
+      ],
+      "default_preset": "holstein",
+      "presets": {
+        "holstein": {
+          "label": "Holstein black and white",
+          "base": "#efebe4",
+          "layers": [
+            {
+              "layer": "patches",
+              "color": "#1c1b1b",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#c08a80",
+          "texture": "cow-coat-holstein.jpg",
+          "horns": false
+        },
+        "angus": {
+          "label": "Black angus",
+          "base": "#1d1c1b",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#262422",
+              "opacity": 0.5
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#2a2422",
+          "texture": "cow-coat-angus.jpg",
+          "horns": false
+        },
+        "red-angus": {
+          "label": "Red angus",
+          "base": "#6e2f1d",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#7e3c25",
+              "opacity": 0.4
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#2a2422",
+          "texture": "cow-coat-red-angus.jpg",
+          "horns": false
+        },
+        "hereford": {
+          "label": "Hereford",
+          "base": "#7d3520",
+          "layers": [
+            {
+              "layer": "white-face",
+              "color": "#efe9df",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#c08a80",
+          "texture": "cow-coat-hereford.jpg",
+          "horns": true
+        },
+        "jersey": {
+          "label": "Jersey",
+          "base": "#a87a4e",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#c39a6c",
+              "opacity": 0.5
+            },
+            {
+              "layer": "muzzle-light",
+              "color": "#ece1cc",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#2a2422",
+          "texture": "cow-coat-jersey.jpg",
+          "horns": false
+        },
+        "brown-swiss": {
+          "label": "Brown Swiss",
+          "base": "#7a6b5e",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#9a8b7d",
+              "opacity": 0.5
+            },
+            {
+              "layer": "muzzle-light",
+              "color": "#e2dbd0",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#2a2422",
+          "texture": "cow-coat-brown-swiss.jpg",
+          "horns": true
+        },
+        "belted": {
+          "label": "Belted black and white",
+          "base": "#1d1c1b",
+          "layers": [
+            {
+              "layer": "belt",
+              "color": "#efebe4",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#2a2422",
+          "texture": "cow-coat-belted.jpg",
+          "horns": false
+        },
+        "red-and-white": {
+          "label": "Red and white",
+          "base": "#efe9df",
+          "layers": [
+            {
+              "layer": "patches",
+              "color": "#8a3a22",
+              "opacity": 1.0
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#c08a80",
+          "texture": "cow-coat-red-and-white.jpg",
+          "horns": false
+        },
+        "roan": {
+          "label": "Blue roan",
+          "base": "#55575c",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#7a7c80",
+              "opacity": 0.4
+            },
+            {
+              "layer": "speckle",
+              "color": "#e8e4dc",
+              "opacity": 0.75
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#2a2422",
+          "texture": "cow-coat-roan.jpg",
+          "horns": true
+        }
+      }
+    },
+    "rig": {
+      "bones": [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "tail0",
+        "tail1",
+        "tail2",
+        "tail3",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "upperarm.L",
+        "forearm.L",
+        "hand.L",
+        "ear.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "upperarm.R",
+        "forearm.R",
+        "hand.R",
+        "ear.R"
+      ],
+      "forward_axis": "+Z",
+      "feet_on": "y = 0 in the rest pose",
+      "clips_in_place": true,
+      "clip_notes": {
+        "idle": "standing, breathing, looking around, ear twitch",
+        "walk": "four-beat walk in place",
+        "run": "gallop or bound in place",
+        "jump": "crouch, leap, land, recover (in place, not looping)",
+        "lie": "lying on the chest with legs folded, chewing cud",
+        "eat": "head down, nibbling or grazing"
+      },
+      "fps": 30
+    }
+  }
+}

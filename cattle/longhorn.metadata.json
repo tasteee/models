@@ -1,0 +1,597 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "c2148c53-1d32-5995-a954-5081f222eca2",
+  "name": "Texas Longhorn",
+  "slug": "longhorn",
+  "description": "A rigged, animated Texas Longhorn steer with wide horns, stylized mid-poly with a fur-textured coat. Clips: eat, idle, jump, lie, run, walk. 6 coat presets (colors and patterns) on one model, plus coat masks for custom colors. Faces +Z, feet on the ground at y = 0. Measured at 1.640 m wide, 1.618 m tall and 2.552 m long.",
+  "category": "animals",
+  "subcategories": [
+    "mammals"
+  ],
+  "tags": [
+    "cow",
+    "livestock",
+    "farm",
+    "ranch",
+    "rigged",
+    "animated"
+  ],
+  "aliases": [
+    "longhorn",
+    "texas longhorn",
+    "steer"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.640136,
+    "height": 1.618157,
+    "depth": 2.551904
+  },
+  "bounds": {
+    "min": [
+      -0.82009,
+      0.000226,
+      -1.076904
+    ],
+    "max": [
+      0.820046,
+      1.618383,
+      1.475
+    ],
+    "center": [
+      -2.2e-05,
+      0.809304,
+      0.199048
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fur"
+  ],
+  "colors": [
+    "white",
+    "red"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.2
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.640136,
+      1.618157,
+      2.551904
+    ],
+    "offset": [
+      -2.2e-05,
+      0.809304,
+      0.199048
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 24528,
+    "vertex_count": 14427,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 1,
+    "file_size_bytes": 1454516,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "longhorn.glb",
+    "thumbnail": "longhorn.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "animations": [
+    {
+      "id": "eat",
+      "clip_name": "eat",
+      "duration_seconds": 2,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "idle",
+      "clip_name": "idle",
+      "duration_seconds": 3,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "jump",
+      "clip_name": "jump",
+      "duration_seconds": 1.2667,
+      "loop": false,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "lie",
+      "clip_name": "lie",
+      "duration_seconds": 3,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "run",
+      "clip_name": "run",
+      "duration_seconds": 0.7,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "walk",
+      "clip_name": "walk",
+      "duration_seconds": 1.2667,
+      "loop": true,
+      "playback_speed": 1.0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "coat",
+      "material": "coat",
+      "label": "Coat (fur color and pattern)",
+      "properties": [
+        "base-color",
+        "base-color-texture"
+      ]
+    },
+    {
+      "id": "iris",
+      "material": "iris",
+      "label": "Eye color",
+      "properties": [
+        "base-color"
+      ]
+    },
+    {
+      "id": "nose",
+      "material": "nose",
+      "label": "Nose",
+      "properties": [
+        "base-color"
+      ]
+    },
+    {
+      "id": "horn",
+      "material": "horn",
+      "label": "Horns (hide the primitive for polled coats)",
+      "properties": [
+        "base-color",
+        "visibility"
+      ]
+    },
+    {
+      "id": "hoof",
+      "material": "hoof",
+      "label": "Hooves",
+      "properties": [
+        "base-color"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "cattle"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "coat": "Red and white"
+  },
+  "variants": [
+    {
+      "id": "red-and-white",
+      "attributes": {
+        "coat": "Red and white",
+        "horns": "horned"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "longhorn-coat-red-and-white.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#c08a80"
+        }
+      }
+    },
+    {
+      "id": "speckled",
+      "attributes": {
+        "coat": "Speckled",
+        "horns": "horned"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "longhorn-coat-speckled.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#c08a80"
+        }
+      }
+    },
+    {
+      "id": "tan",
+      "attributes": {
+        "coat": "Tan",
+        "horns": "horned"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "longhorn-coat-tan.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#2a2422"
+        }
+      }
+    },
+    {
+      "id": "black-and-white",
+      "attributes": {
+        "coat": "Black and white",
+        "horns": "horned"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "longhorn-coat-black-and-white.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#c08a80"
+        }
+      }
+    },
+    {
+      "id": "dark-red",
+      "attributes": {
+        "coat": "Dark red",
+        "horns": "horned"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "longhorn-coat-dark-red.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#2a2422"
+        }
+      }
+    },
+    {
+      "id": "white-face",
+      "attributes": {
+        "coat": "Red with white face",
+        "horns": "horned"
+      },
+      "material_overrides": {
+        "coat": {
+          "base_color_texture": "longhorn-coat-white-face.jpg"
+        },
+        "iris": {
+          "base_color": "#1a120d"
+        },
+        "nose": {
+          "base_color": "#c08a80"
+        }
+      }
+    }
+  ],
+  "lods": [
+    {
+      "level": 1,
+      "file": "longhorn-lod1.glb",
+      "triangle_count": 13490,
+      "screen_coverage_threshold": 0.2
+    },
+    {
+      "level": 2,
+      "file": "longhorn-lod2.glb",
+      "triangle_count": 6866,
+      "screen_coverage_threshold": 0.07
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": false
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural sculpt (signed-distance body) with an IK-baked rig in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  },
+  "extensions": {
+    "coat": {
+      "material": "coat",
+      "uv": "TEXCOORD_0",
+      "texture_size": 1024,
+      "masks": [
+        {
+          "file": "longhorn-coat-mask-a.png",
+          "channels": {
+            "r": "belly-light",
+            "g": "patches",
+            "b": "white-face"
+          }
+        },
+        {
+          "file": "longhorn-coat-mask-b.png",
+          "channels": {
+            "r": "muzzle-light",
+            "g": "speckle",
+            "b": "belt"
+          }
+        },
+        {
+          "file": "longhorn-coat-mask-c.png",
+          "channels": {
+            "r": "inner-ear",
+            "g": "shade"
+          }
+        }
+      ],
+      "layers": {
+        "belly-light": "Lighter belly, chest, throat and inner legs.",
+        "patches": "Large Holstein style patches, sparing socks, belly and tail switch.",
+        "white-face": "Hereford white face, crest, throat, belly, socks and switch.",
+        "muzzle-light": "Pale ring around the muzzle and eyes (Jersey, Brown Swiss).",
+        "speckle": "Small irregular flecks (roan, speckled longhorn).",
+        "belt": "White band around the middle (Belted Galloway).",
+        "inner-ear": "Pink inside of upright ears; always applied.",
+        "shade": "Fur grain; multiply the final color by it."
+      },
+      "compose": "color = base; for each preset layer in order: color = mix(color, layer.color, mask * layer.opacity); then color = mix(color, #c9958e, inner-ear * 0.85); then color *= shade. All in sRGB.",
+      "fixed_materials": [
+        "iris",
+        "pupil",
+        "sclera",
+        "nose",
+        "horn",
+        "hoof"
+      ],
+      "default_preset": "red-and-white",
+      "presets": {
+        "red-and-white": {
+          "label": "Red and white",
+          "base": "#ede4d4",
+          "layers": [
+            {
+              "layer": "patches",
+              "color": "#9a4a26",
+              "opacity": 1.0
+            },
+            {
+              "layer": "speckle",
+              "color": "#9a4a26",
+              "opacity": 0.55
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#c08a80",
+          "texture": "longhorn-coat-red-and-white.jpg",
+          "horns": true
+        },
+        "speckled": {
+          "label": "Speckled",
+          "base": "#e9dcc6",
+          "layers": [
+            {
+              "layer": "speckle",
+              "color": "#5a3220",
+              "opacity": 0.9
+            },
+            {
+              "layer": "muzzle-light",
+              "color": "#efe6d4",
+              "opacity": 0.6
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#c08a80",
+          "texture": "longhorn-coat-speckled.jpg",
+          "horns": true
+        },
+        "tan": {
+          "label": "Tan",
+          "base": "#c49a6c",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#e0c49c",
+              "opacity": 0.6
+            },
+            {
+              "layer": "muzzle-light",
+              "color": "#ecdcc0",
+              "opacity": 0.8
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#2a2422",
+          "texture": "longhorn-coat-tan.jpg",
+          "horns": true
+        },
+        "black-and-white": {
+          "label": "Black and white",
+          "base": "#ece8e0",
+          "layers": [
+            {
+              "layer": "patches",
+              "color": "#1c1b1b",
+              "opacity": 1.0
+            },
+            {
+              "layer": "speckle",
+              "color": "#1c1b1b",
+              "opacity": 0.5
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#c08a80",
+          "texture": "longhorn-coat-black-and-white.jpg",
+          "horns": true
+        },
+        "dark-red": {
+          "label": "Dark red",
+          "base": "#6e2c18",
+          "layers": [
+            {
+              "layer": "belly-light",
+              "color": "#8a4024",
+              "opacity": 0.5
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#2a2422",
+          "texture": "longhorn-coat-dark-red.jpg",
+          "horns": true
+        },
+        "white-face": {
+          "label": "Red with white face",
+          "base": "#8a3c20",
+          "layers": [
+            {
+              "layer": "white-face",
+              "color": "#ece4d4",
+              "opacity": 1.0
+            },
+            {
+              "layer": "speckle",
+              "color": "#ece4d4",
+              "opacity": 0.3
+            }
+          ],
+          "iris": "#1a120d",
+          "nose": "#c08a80",
+          "texture": "longhorn-coat-white-face.jpg",
+          "horns": true
+        }
+      }
+    },
+    "rig": {
+      "bones": [
+        "root",
+        "pelvis",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "tail0",
+        "tail1",
+        "tail2",
+        "tail3",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "upperarm.L",
+        "forearm.L",
+        "hand.L",
+        "ear.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R",
+        "upperarm.R",
+        "forearm.R",
+        "hand.R",
+        "ear.R"
+      ],
+      "forward_axis": "+Z",
+      "feet_on": "y = 0 in the rest pose",
+      "clips_in_place": true,
+      "clip_notes": {
+        "idle": "standing, breathing, looking around, ear twitch",
+        "walk": "four-beat walk in place",
+        "run": "gallop or bound in place",
+        "jump": "crouch, leap, land, recover (in place, not looping)",
+        "lie": "lying on the chest with legs folded, chewing cud",
+        "eat": "head down, nibbling or grazing"
+      },
+      "fps": 30
+    }
+  }
+}
