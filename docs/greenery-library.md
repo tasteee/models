@@ -379,11 +379,11 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] Old: twisted, drooping, many arms
 
 ### Prickly Pear
-- [ ] Full collection published
-- [ ] Small A, Small B
-- [ ] Medium A, Medium B
-- [ ] Large A, Large B
-- [ ] Flowering: small, medium, large
+- [x] Full collection published
+- [x] Small A, Small B
+- [x] Medium A, Medium B
+- [x] Large A, Large B
+- [x] Flowering: small, medium, large
 
 ### Barrel Cactus
 - [ ] Full collection published
