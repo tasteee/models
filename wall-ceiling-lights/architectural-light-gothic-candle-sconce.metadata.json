@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "4da0ea5f-edff-597e-8489-56125118e057",
+  "name": "Gothic Candle Sconce",
+  "slug": "architectural-light-gothic-candle-sconce",
+  "description": "Pointed iron backplate with curved arms and two flame-shaped bulbs.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps",
+    "wall-lights"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "light fixture",
+    "wall light",
+    "Gothic Candle Sconce"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.346,
+    "height": 0.427,
+    "depth": 0.227,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.173,
+      -0.211,
+      0.0
+    ],
+    "max": [
+      0.173,
+      0.216,
+      0.227
+    ],
+    "center": [
+      0.0,
+      0.0025,
+      0.1135
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-plane-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "dark-brown",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": false,
+    "rotation_axes": [],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1304,
+    "vertex_count": 954,
+    "mesh_count": 4,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 37100,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "architectural-light-gothic-candle-sconce.glb",
+    "thumbnail": "architectural-light-gothic-candle-sconce.webp"
+  },
+  "lights": [
+    {
+      "id": "light-reference-1",
+      "position": [
+        -0.137,
+        0.058,
+        0.191
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "type": "point",
+      "intensity": 0,
+      "intensity_unit": "candela",
+      "enabled": false,
+      "casts_shadow": false,
+      "emissive_material": "Gothic flame tip glass"
+    },
+    {
+      "id": "light-reference-2",
+      "position": [
+        0.137,
+        0.058,
+        0.191
+      ],
+      "rotation": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "type": "point",
+      "intensity": 0,
+      "intensity_unit": "candela",
+      "enabled": false,
+      "casts_shadow": false,
+      "emissive_material": "Gothic flame tip glass"
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Mount hardware.007"
+    },
+    {
+      "id": "part-2",
+      "node": "Veneer and trim.006"
+    },
+    {
+      "id": "part-3",
+      "node": "Cabinet shell.006"
+    },
+    {
+      "id": "part-4",
+      "node": "Diffusers.007"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Mount finish.007",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Secondary finish.007",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Brass or dark metal detailing.007",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Primary finish.007",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Gothic flame tip glass",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender spun, woven, forged and molded profiles",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "wall-ceiling-lights",
+      "design_id": "ML-08",
+      "shape": "gothic-candle-sconce",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Z=0",
+        "facing_room_normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lighting": {
+        "mode": "emissive-mesh-and-disabled-reference-points",
+        "directions": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

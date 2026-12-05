@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "d02e3de1-d12d-5cb4-8505-18ccfdd15f5c",
+  "name": "Swing-Arm Reading Sconce",
+  "slug": "architectural-light-swing-arm-reading-sconce",
+  "description": "Two stationary hinged-looking wall-arm segments and a directional reading shade.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps",
+    "wall-lights"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "light fixture",
+    "wall light",
+    "Swing-Arm Reading Sconce"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.312315,
+    "height": 0.258563,
+    "depth": 0.508315,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.056,
+      -0.151063,
+      0.0
+    ],
+    "max": [
+      0.256315,
+      0.1075,
+      0.508315
+    ],
+    "center": [
+      0.100157,
+      -0.021782,
+      0.254157
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-plane-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": false,
+    "rotation_axes": [],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 3120,
+    "vertex_count": 2094,
+    "mesh_count": 4,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 86128,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "architectural-light-swing-arm-reading-sconce.glb",
+    "thumbnail": "architectural-light-swing-arm-reading-sconce.webp"
+  },
+  "lights": [
+    {
+      "id": "light-reference-1",
+      "position": [
+        0.165,
+        -0.103,
+        0.417
+      ],
+      "rotation": [
+        -0.70710678,
+        0,
+        0,
+        0.70710678
+      ],
+      "type": "spot",
+      "intensity": 0,
+      "intensity_unit": "candela",
+      "enabled": false,
+      "casts_shadow": false,
+      "emissive_material": "Recessed reading lens"
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Mount hardware.006"
+    },
+    {
+      "id": "part-2",
+      "node": "Veneer and trim.005"
+    },
+    {
+      "id": "part-3",
+      "node": "Cabinet shell.005"
+    },
+    {
+      "id": "part-4",
+      "node": "Diffusers.006"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Mount finish.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Brass or dark metal detailing.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Secondary finish.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Primary finish.006",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Recessed reading lens",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender spun, woven, forged and molded profiles",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "wall-ceiling-lights",
+      "design_id": "ML-07",
+      "shape": "swing-arm-reading-sconce",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Z=0",
+        "facing_room_normal": [
+          0,
+          0,
+          1
+        ]
+      },
+      "lighting": {
+        "mode": "emissive-mesh-and-disabled-reference-points",
+        "directions": [
+          [
+            0,
+            -1,
+            0
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -95,16 +95,16 @@
 
 ### Other lamps: wall and ceiling
 
-- [ ] **ML-01 · Schoolhouse pendant.** Single opal bell globe, dark cap, short stem, ceiling canopy.
-- [ ] **ML-02 · Woven dome pendant.** Shallow wicker dome with a readable open edge and compact downlight.
-- [ ] **ML-03 · Factory enamel pendant.** Deep spun-metal cone, rolled lip, suspended visible bulb.
-- [ ] **ML-04 · Deco stepped ceiling light.** Stacked frosted stepped glass, compact flush-mount ceiling plate.
-- [ ] **ML-05 · Rustic ring chandelier.** Iron ring, simple chain suspension and six upright candle-style sockets.
-- [ ] **ML-06 · Sculptural globe cluster.** Three unevenly dropped opal globes on one narrow ceiling canopy.
-- [ ] **ML-07 · Swing-arm reading sconce.** Wall bracket, two hinged-looking arm segments, directional metal shade.
-- [ ] **ML-08 · Gothic candle sconce.** Pointed backplate, two curved iron arms and short flame-shaped bulbs.
-- [ ] **ML-09 · Plaster uplight.** Wall-hugging half bowl, clean stucco surface and concealed light opening.
-- [ ] **ML-10 · Picture light.** Narrow horizontal brass shade with two mini mounting arms; directional wash below.
+- [x] **ML-01 · Schoolhouse pendant.** Single opal bell globe, dark cap, short stem, ceiling canopy.
+- [x] **ML-02 · Woven dome pendant.** Shallow wicker dome with a readable open edge and compact downlight.
+- [x] **ML-03 · Factory enamel pendant.** Deep spun-metal cone, rolled lip, suspended visible bulb.
+- [x] **ML-04 · Deco stepped ceiling light.** Stacked frosted stepped glass, compact flush-mount ceiling plate.
+- [x] **ML-05 · Rustic ring chandelier.** Iron ring, simple chain suspension and six upright candle-style sockets.
+- [x] **ML-06 · Sculptural globe cluster.** Three unevenly dropped opal globes on one narrow ceiling canopy.
+- [x] **ML-07 · Swing-arm reading sconce.** Wall bracket, two hinged-looking arm segments, directional metal shade.
+- [x] **ML-08 · Gothic candle sconce.** Pointed backplate, two curved iron arms and short flame-shaped bulbs.
+- [x] **ML-09 · Plaster uplight.** Wall-hugging half bowl, clean stucco surface and concealed light opening.
+- [x] **ML-10 · Picture light.** Narrow horizontal brass shade with two mini mounting arms; directional wash below.
 
 ### Floor lamps
 

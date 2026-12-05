@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "3f68a3f1-cf9a-5f5f-b5be-55443131099f",
+  "name": "Schoolhouse Pendant",
+  "slug": "architectural-light-schoolhouse-pendant",
+  "description": "Opal schoolhouse bell globe with a dark cap and rigid short pendant stem.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps",
+    "ceiling-lights"
+  ],
+  "tags": [
+    "indoor",
+    "vintage"
+  ],
+  "aliases": [
+    "light fixture",
+    "ceiling light",
+    "Schoolhouse Pendant"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.326,
+    "height": 0.603,
+    "depth": 0.326,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.163,
+      -0.603,
+      -0.163
+    ],
+    "max": [
+      0.163,
+      0.0,
+      0.163
+    ],
+    "center": [
+      0.0,
+      -0.3015,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ceiling-plane-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "black",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ceiling"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2544,
+    "vertex_count": 1590,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 59720,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "architectural-light-schoolhouse-pendant.glb",
+    "thumbnail": "architectural-light-schoolhouse-pendant.webp"
+  },
+  "lights": [
+    {
+      "id": "light-reference-1",
+      "position": [
+        0.0,
+        -0.494,
+        0.0
+      ],
+      "rotation": [
+        -0.70710678,
+        0,
+        0,
+        0.70710678
+      ],
+      "type": "spot",
+      "intensity": 0,
+      "intensity_unit": "candela",
+      "enabled": false,
+      "casts_shadow": false,
+      "emissive_material": "Schoolhouse opal diffuser"
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Mount hardware"
+    },
+    {
+      "id": "part-2",
+      "node": "Cabinet shell"
+    },
+    {
+      "id": "part-3",
+      "node": "Diffusers"
+    },
+    {
+      "id": "part-4",
+      "node": "Veneer and trim"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Primary finish",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Mount finish",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Schoolhouse opal diffuser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Brass or dark metal detailing",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Hand-directed Blender spun, woven, forged and molded profiles",
+    "references": [
+      "Home Interiors catalog; supplied stylized mid-poly art direction"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "wall-ceiling-lights",
+      "design_id": "ML-01",
+      "shape": "schoolhouse-pendant",
+      "static": true,
+      "mount": {
+        "anchor_m": [
+          0,
+          0,
+          0
+        ],
+        "plane": "Y=0",
+        "facing_room_normal": [
+          0,
+          -1,
+          0
+        ]
+      },
+      "lighting": {
+        "mode": "emissive-mesh-and-disabled-reference-points",
+        "directions": [
+          [
+            0,
+            -1,
+            0
+          ]
+        ]
+      }
+    }
+  }
+}
