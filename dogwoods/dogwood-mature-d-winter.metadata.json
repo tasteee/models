@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "0a99f2ae-b8d7-5724-b5b3-c92abec54481",
+  "name": "Dogwood Mature D — Bare Winter",
+  "slug": "dogwood-mature-d-winter",
+  "description": "Asymmetric shallow umbrella with an exposed leafless silhouette.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "outdoor",
+    "mature",
+    "winter"
+  ],
+  "aliases": [
+    "mature dogwood D",
+    "winter deciduous tree",
+    "flowering dogwood"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 7.695748,
+    "height": 5.998845,
+    "depth": 7.065277
+  },
+  "bounds": {
+    "min": [
+      -3.195043,
+      0.0,
+      -4.876325
+    ],
+    "max": [
+      4.500705,
+      5.998845,
+      2.188951
+    ],
+    "center": [
+      0.652831,
+      2.999422,
+      -1.343687
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "gray",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.636,
+      2.28,
+      0.636
+    ],
+    "offset": [
+      0,
+      1.14,
+      0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 4756,
+    "vertex_count": 9076,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 252420,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dogwood-mature-d-winter.glb",
+    "thumbnail": "dogwood-mature-d-winter.webp"
+  },
+  "variants": [
+    {
+      "id": "green",
+      "asset_id": "9ae5ddae-240a-5bdf-a06e-df1c0addac75",
+      "attributes": {
+        "season": "green"
+      }
+    },
+    {
+      "id": "autumn",
+      "asset_id": "d8f26f00-4022-5027-bd2e-64eee020ce19",
+      "attributes": {
+        "season": "autumn"
+      }
+    },
+    {
+      "id": "blossom",
+      "asset_id": "f7d5e287-95c4-5175-abec-b0856035213e",
+      "attributes": {
+        "season": "blossom"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "id": "trunk-and-branches",
+      "node": "Trunk and Branches.008"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "palette-1",
+      "material": "Dogwood bark · charcoal taupe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-2",
+      "material": "Dogwood bark · raised scale",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-3",
+      "material": "Dogwood bark · deep recess",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-4",
+      "material": "Dogwood bark · gray-brown twig",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-5",
+      "material": "Dogwood bark · rough foot",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-6",
+      "material": "Dogwood bark · square scars",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "palette-7",
+      "material": "Dogwood bark · pale scars",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed shapes and seasonal palettes",
+    "references": [
+      "Supplied stylized mid-poly asset art direction",
+      "NC State Extension Plant Toolbox: Cornus florida (understory habit, dimensions, bracts)",
+      "UF IFAS Extension ST185: Cornus florida (height and canopy spread)"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "dogwood_collection": {
+      "growth_stage": "mature",
+      "shape": "D",
+      "season": "winter",
+      "season_group": "dogwood-mature-d",
+      "placement_anchor": "trunk base",
+      "separate_foliage": false,
+      "separate_blossoms": false
+    }
+  }
+}
