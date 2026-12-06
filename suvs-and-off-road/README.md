@@ -1,6 +1,6 @@
 # SUVs and Off-Road Collection
 
-A luxury SUV, a wide military-style SUV, a classic boxy 4x4 with a removable-look top and a dune buggy with an exposed engine. The set has 12 models: 4 vehicles in two or three paints each. Each main GLB holds one vehicle in meter units, with +Y up, +Z forward and the origin on the ground under the center of the vehicle. Every model has two lower-detail LODs: `-lod1` keeps about 60% of the triangles and `-lod2` about 30%. All GLBs go through a glTF-Transform pass before publishing: identical meshes are shared (matching wheels use one mesh), and UVs are stored as 16-bit values. Positions and normals stay full floats, so wheel and part pivots are exact. The files are plain glTF 2.0 with no required extensions, so three.js, model-viewer and Blender load them with no decoder.
+A luxury SUV, a wide military-style SUV, a classic boxy 4x4 with a removable-look top and a dune buggy with an exposed engine. The set has 12 models: 4 vehicles in two or three paints each. Each main GLB holds one vehicle in meter units, with +Y up, +Z forward and the origin on the ground under the center of the vehicle. Every model has three lower-detail LODs: `-lod1` keeps about 60% of the triangles, `-lod2` about 30%, and `-lod3` is a far-distance version of 2,000 to 4,000 triangles. In `-lod3` the static parts are merged into one `body` node (one draw per material), tiny details are dropped, and wheels and moving parts keep their own nodes and pivots. Paint materials and UVs are kept, so the mask recolors it like the full model. All GLBs go through a glTF-Transform pass before publishing: identical meshes are shared (matching wheels use one mesh), and UVs are stored as 16-bit values. Positions and normals stay full floats, so wheel and part pivots are exact. The files are plain glTF 2.0 with no required extensions, so three.js, model-viewer and Blender load them with no decoder.
 
 | Vehicle | Paints | Length | Height |
 | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ The `paint` material keeps the solid color of the paint variant, so the models s
 
 ## Files
 
-Per model: `<slug>.glb`, `<slug>-lod1.glb`, `<slug>-lod2.glb`, `<slug>.webp`, `<slug>-mask.png` and `<slug>.metadata.json` (full asset-kit record, schema v1). `catalog.json` indexes the files for the viewer. `SUVs-and-Off-Road-all-12.jpg` shows every model and `SUVs-and-Off-Road-True-Scale.jpg` shows one of each vehicle beside a 1.75 m person.
+Per model: `<slug>.glb`, `<slug>-lod1.glb`, `<slug>-lod2.glb`, `<slug>-lod3.glb`, `<slug>.webp`, `<slug>-mask.png` and `<slug>.metadata.json` (full asset-kit record, schema v1). `catalog.json` indexes the files for the viewer. `SUVs-and-Off-Road-all-12.jpg` shows every model and `SUVs-and-Off-Road-True-Scale.jpg` shows one of each vehicle beside a 1.75 m person.
 
 ## Validation
 
