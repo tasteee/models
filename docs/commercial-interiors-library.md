@@ -91,6 +91,8 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 - [x] [Retail Display Fixtures](../retail-display-fixtures/README.md): wall shelving, pegboard panel and separate hook, promo bin, magazine rack, and shopping handbasket.
 
+- [x] [Drink & Dessert Service](../drink-dessert-service/README.md): brewer and removable glass pot, iced-tea urn, twin slush, soft-serve, and cup/lid/straw organizer.
+
 ## Recommended build order
 
 1. **Restaurant Read Kit:** double booth, pedestal dining table, tubular diner chair, soda fountain, condiment pump station, tabletop caddy, order/pickup counter, menu panel, and flat-top griddle. Put these in a single cutaway counter-service layout to check the silhouette from the entry.

@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4ce0a523-b9cd-52b1-a955-9d9a4ac2aaa4",
+  "slug": "service-coffee-carafe",
+  "name": "Glass coffee carafe",
+  "description": "Small glass coffee pot with a separate dark lid and believable open loop handle. No coffee baked into the model.",
+  "category": "kitchenware",
+  "subcategories": [
+    "cups"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "drink dessert service",
+    "drink machine",
+    "convenience store",
+    "quick service",
+    "vessel"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.153924,
+    "height": 0.14732,
+    "depth": 0.14639,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.076962,
+      0.0,
+      -0.073195
+    ],
+    "max": [
+      0.076962,
+      0.14732,
+      0.073195
+    ],
+    "center": [
+      0.0,
+      0.07366,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "plastic"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "grip",
+      "type": "attachment",
+      "node": "service-coffee-carafe::grip",
+      "position": [
+        0.05842,
+        0.09017,
+        0.051562
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "counter-mount",
+      "type": "wall-mount",
+      "node": "service-coffee-carafe::counter_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 260,
+    "vertex_count": 466,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 16908,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "service-coffee-carafe.glb",
+    "thumbnail": "service-coffee-carafe.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Countertop bottom center, +Z faces the customer.",
+      "surface": "tabletop"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; decorative drink counter equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

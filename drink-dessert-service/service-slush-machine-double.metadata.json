@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "6446b390-967b-50c2-8df7-7807732fb248",
+  "slug": "service-slush-machine-double",
+  "name": "Twin-tank slush machine",
+  "description": "Two visibly different slush colors in clear tanks with lever taps and drip shelf. Static display; no ice movement.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "drink dessert service",
+    "drink machine",
+    "convenience store",
+    "quick service",
+    "appliance"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6096,
+    "height": 0.564896,
+    "depth": 0.47244,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3048,
+      0.0,
+      -0.1905
+    ],
+    "max": [
+      0.3048,
+      0.564896,
+      0.28194
+    ],
+    "center": [
+      0.0,
+      0.282448,
+      0.04572
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "tap-left",
+      "type": "attachment",
+      "node": "service-slush-machine-double::tap_left",
+      "position": [
+        -0.1524,
+        0.25273,
+        0.178054
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tap-right",
+      "type": "attachment",
+      "node": "service-slush-machine-double::tap_right",
+      "position": [
+        0.1524,
+        0.25273,
+        0.178054
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "counter-mount",
+      "type": "wall-mount",
+      "node": "service-slush-machine-double::counter_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 256,
+    "vertex_count": 456,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 18140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "service-slush-machine-double.glb",
+    "thumbnail": "service-slush-machine-double.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Countertop bottom center, +Z faces the customer.",
+      "surface": "tabletop"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; decorative drink counter equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
