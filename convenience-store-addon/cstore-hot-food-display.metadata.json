@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "d3cefba3-d24e-5b9b-9e30-db72276c276d",
+  "slug": "cstore-hot-food-display",
+  "name": "Glass hot-food display case",
+  "description": "Compact heated-display silhouette with sloped front glass, three removable-looking trays, and a red header.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "convenience store",
+    "gas mart",
+    "retail",
+    "addon",
+    "appliance"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.762,
+    "height": 0.69088,
+    "depth": 0.561086,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.381,
+      0.0,
+      -0.2794
+    ],
+    "max": [
+      0.381,
+      0.69088,
+      0.281686
+    ],
+    "center": [
+      0.0,
+      0.34544,
+      0.001143
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "stock-3",
+      "type": "attachment",
+      "node": "cstore-hot-food-display::stock_3",
+      "position": [
+        0.0,
+        0.101346,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "stock-11",
+      "type": "attachment",
+      "node": "cstore-hot-food-display::stock_11",
+      "position": [
+        0.0,
+        0.295656,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "stock-19",
+      "type": "attachment",
+      "node": "cstore-hot-food-display::stock_19",
+      "position": [
+        0.0,
+        0.488696,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "counter-mount",
+      "type": "wall-mount",
+      "node": "cstore-hot-food-display::counter_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 132,
+    "vertex_count": 248,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 11428,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "cstore-hot-food-display.glb",
+    "thumbnail": "cstore-hot-food-display.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Countertop bottom center. Fill the stock anchors with separate food models.",
+      "surface": "tabletop",
+      "artwork_material": "hot-case-artwork"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative convenience-store equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

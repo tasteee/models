@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "8da83310-10b1-5c44-ac33-8a6d9206cf13",
+  "slug": "cstore-register-beige-led",
+  "name": "Beige register with raised LED",
+  "description": "Early electronic register with a wide cash drawer, molded keypad and separate elevated display.",
+  "category": "electronics",
+  "subcategories": [
+    "point-of-sale"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "convenience store",
+    "gas mart",
+    "retail",
+    "addon",
+    "pos"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.4572,
+    "height": 0.32893,
+    "depth": 0.38608,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2286,
+      0.0,
+      -0.19304
+    ],
+    "max": [
+      0.2286,
+      0.32893,
+      0.19304
+    ],
+    "center": [
+      0.0,
+      0.164465,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "counter-mount",
+      "type": "wall-mount",
+      "node": "cstore-register-beige-led::counter_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "screen-face",
+      "type": "attachment",
+      "node": "cstore-register-beige-led::screen_face",
+      "position": [
+        -0.058674,
+        0.29972,
+        -0.088646
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 146,
+    "vertex_count": 276,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 12588,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "cstore-register-beige-led.glb",
+    "thumbnail": "cstore-register-beige-led.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Countertop bottom center. Use the display-muted-green slot for an optional price graphic.",
+      "surface": "tabletop",
+      "artwork_material": "display-muted-green"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative convenience-store equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

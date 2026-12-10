@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "9c8e802c-0453-5386-8a70-e4e44bb46e09",
+  "slug": "cstore-vending-button-soda",
+  "name": "Button-style soda vending machine",
+  "description": "Old-school red soda cabinet with a brandable flat graphic, physical buttons and low retrieval pocket.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "convenience store",
+    "gas mart",
+    "retail",
+    "addon",
+    "vending"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.8382,
+    "height": 1.8034,
+    "depth": 0.81153,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4191,
+      0.0,
+      -0.381
+    ],
+    "max": [
+      0.4191,
+      1.8034,
+      0.43053
+    ],
+    "center": [
+      0.0,
+      0.9017,
+      0.024765
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "plastic"
+  ],
+  "colors": [
+    "red",
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "floor-mount",
+      "type": "wall-mount",
+      "node": "cstore-vending-button-soda::floor_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "select-panel",
+      "type": "attachment",
+      "node": "cstore-vending-button-soda::select_panel",
+      "position": [
+        0.2667,
+        1.0668,
+        0.425704
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "retrieval-slot",
+      "type": "attachment",
+      "node": "cstore-vending-button-soda::retrieval_slot",
+      "position": [
+        0.0,
+        0.127,
+        0.430276
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.8382,
+      1.8034,
+      0.81153
+    ],
+    "offset": [
+      0.0,
+      0.9017,
+      0.024765
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 214,
+    "vertex_count": 412,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 17752,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "cstore-vending-button-soda.glb",
+    "thumbnail": "cstore-vending-button-soda.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center. Select and retrieval points are present; no vending logic included.",
+      "surface": "floor",
+      "artwork_material": "soda-artwork"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative convenience-store equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

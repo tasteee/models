@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "6798149d-ed30-5308-bcd8-57261e8a94ba",
+  "slug": "cstore-pos-black-monitor",
+  "name": "Black touchscreen POS and cash drawer",
+  "description": "Thick late-2000s-style checkout screen on a tilt stand, with drawer and receipt printer.",
+  "category": "electronics",
+  "subcategories": [
+    "point-of-sale"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "convenience store",
+    "gas mart",
+    "retail",
+    "addon",
+    "pos"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.44196,
+    "height": 0.47752,
+    "depth": 0.384048,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.22098,
+      0.0,
+      -0.1905
+    ],
+    "max": [
+      0.22098,
+      0.47752,
+      0.193548
+    ],
+    "center": [
+      0.0,
+      0.23876,
+      0.001524
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "counter-mount",
+      "type": "wall-mount",
+      "node": "cstore-pos-black-monitor::counter_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "touch-panel",
+      "type": "attachment",
+      "node": "cstore-pos-black-monitor::touch_panel",
+      "position": [
+        0.0,
+        0.3302,
+        -0.00889
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 102,
+    "vertex_count": 196,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 10052,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "cstore-pos-black-monitor.glb",
+    "thumbnail": "cstore-pos-black-monitor.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Countertop bottom center. The screen uses the display-muted-green slot.",
+      "surface": "tabletop",
+      "artwork_material": "display-muted-green"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative convenience-store equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

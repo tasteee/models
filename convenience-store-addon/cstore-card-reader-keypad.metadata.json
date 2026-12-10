@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "87fd3933-cb2a-55d9-a3d1-4575344de392",
+  "slug": "cstore-card-reader-keypad",
+  "name": "Keypad card reader with swipe slot",
+  "description": "Small countertop terminal with physical keypad, monochrome display, and a molded side swipe channel.",
+  "category": "electronics",
+  "subcategories": [
+    "point-of-sale"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "convenience store",
+    "gas mart",
+    "retail",
+    "addon",
+    "pos"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.131826,
+    "height": 0.085852,
+    "depth": 0.1778,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.06223,
+      0.0,
+      -0.0889
+    ],
+    "max": [
+      0.069596,
+      0.085852,
+      0.0889
+    ],
+    "center": [
+      0.003683,
+      0.042926,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "counter-mount",
+      "type": "wall-mount",
+      "node": "cstore-card-reader-keypad::counter_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "swipe-slot",
+      "type": "attachment",
+      "node": "cstore-card-reader-keypad::swipe_slot",
+      "position": [
+        0.0635,
+        0.042926,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 78,
+    "vertex_count": 148,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 8576,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "cstore-card-reader-keypad.glb",
+    "thumbnail": "cstore-card-reader-keypad.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Countertop bottom center. Static prop with a swipe-slot marker.",
+      "surface": "tabletop",
+      "artwork_material": "display-muted-green"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative convenience-store equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
