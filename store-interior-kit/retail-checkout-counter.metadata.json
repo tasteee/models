@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "e26d9ae3-f729-5580-96b0-b6b135ca8381",
+  "slug": "retail-checkout-counter",
+  "name": "Checkout counter • 6 ft",
+  "description": "Olive laminate counter with a warm wood worktop, toe kick and room for bagging.",
+  "category": "furniture",
+  "subcategories": [
+    "cabinets"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly"
+  ],
+  "aliases": [
+    "store interior",
+    "convenience store",
+    "retail",
+    "checkout"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8288,
+    "height": 0.9144,
+    "depth": 0.6477,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9144,
+      0.0,
+      -0.32385
+    ],
+    "max": [
+      0.9144,
+      0.9144,
+      0.32385
+    ],
+    "center": [
+      0.0,
+      0.4572,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "floor-mount",
+      "type": "wall-mount",
+      "node": "retail-checkout-counter::floor_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "register-mount",
+      "type": "wall-mount",
+      "node": "retail-checkout-counter::register_mount",
+      "position": [
+        0.508,
+        0.9144,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "bagging-surface",
+      "type": "attachment",
+      "node": "retail-checkout-counter::bagging_surface",
+      "position": [
+        -0.5588,
+        0.9144,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.8288,
+      0.9144,
+      0.6477
+    ],
+    "offset": [
+      0.0,
+      0.4572,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 84,
+    "vertex_count": 168,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 7720,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "retail-checkout-counter.glb",
+    "thumbnail": "retail-checkout-counter.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; the worktop is 36 in above grade.",
+      "surface": "floor"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative convenience store shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

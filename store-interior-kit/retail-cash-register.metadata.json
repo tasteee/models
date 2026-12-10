@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "1873b06a-0cba-5e1a-9b04-2224289d0da8",
+  "slug": "retail-cash-register",
+  "name": "Compact cash register",
+  "description": "Period-neutral electronic register with visible keys, cash drawer and a muted display.",
+  "category": "electronics",
+  "subcategories": [
+    "point-of-sale"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly"
+  ],
+  "aliases": [
+    "store interior",
+    "convenience store",
+    "retail",
+    "register"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.43688,
+    "height": 0.157226,
+    "depth": 0.366014,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.21844,
+      0.0,
+      -0.18034
+    ],
+    "max": [
+      0.21844,
+      0.157226,
+      0.185674
+    ],
+    "center": [
+      0.0,
+      0.078613,
+      0.002667
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "tan",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "counter-mount",
+      "type": "wall-mount",
+      "node": "retail-cash-register::counter_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 300,
+    "vertex_count": 600,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 21588,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "retail-cash-register.glb",
+    "thumbnail": "retail-cash-register.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Tabletop bottom center. Matches the checkout counter register_mount.",
+      "surface": "tabletop"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative convenience store shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

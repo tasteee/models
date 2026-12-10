@@ -1,0 +1,199 @@
+{
+  "authoring_grid_inches": 0.25,
+  "wall_thickness_inches": 6,
+  "wall_midplane_to_exterior_m": 0.0762,
+  "axes": "glTF local +Y up, +Z exterior; meters",
+  "modules": {
+    "retail-checkout-counter": {
+      "mount_note": "Floor bottom center; the worktop is 36 in above grade.",
+      "related_opening": null,
+      "snap_nodes": {
+        "floor_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "register_mount": [
+          0.508,
+          0.9144,
+          -0.0
+        ],
+        "bagging_surface": [
+          -0.5588,
+          0.9144,
+          -0.0
+        ]
+      }
+    },
+    "retail-cash-register": {
+      "mount_note": "Tabletop bottom center. Matches the checkout counter register_mount.",
+      "related_opening": null,
+      "snap_nodes": {
+        "counter_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ]
+      }
+    },
+    "retail-gondola-shelf-double": {
+      "mount_note": "Floor bottom center. Snap adjacent bays using bay_left or bay_right; width 48 in.",
+      "related_opening": null,
+      "snap_nodes": {
+        "bay_left": [
+          -0.6096,
+          0.0,
+          -0.0
+        ],
+        "bay_right": [
+          0.6096,
+          0.0,
+          -0.0
+        ],
+        "stock_3": [
+          0.0,
+          0.10033,
+          0.1778
+        ],
+        "stock_16": [
+          0.0,
+          0.43053,
+          0.1778
+        ],
+        "stock_30": [
+          0.0,
+          0.78613,
+          0.1778
+        ],
+        "stock_44": [
+          0.0,
+          1.14173,
+          0.1778
+        ],
+        "stock_58": [
+          0.0,
+          1.49733,
+          0.1778
+        ],
+        "floor_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ]
+      }
+    },
+    "retail-gondola-endcap": {
+      "mount_note": "Floor bottom center. The rear mount mates to either aisle shelf end anchor; rotate to face outward.",
+      "related_opening": null,
+      "snap_nodes": {
+        "stock_3": [
+          0.0,
+          0.1016,
+          -0.0
+        ],
+        "stock_16": [
+          0.0,
+          0.4318,
+          -0.0
+        ],
+        "stock_29": [
+          0.0,
+          0.762,
+          -0.0
+        ],
+        "stock_42": [
+          0.0,
+          1.0922,
+          -0.0
+        ],
+        "stock_55": [
+          0.0,
+          1.4224,
+          -0.0
+        ],
+        "floor_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "gondola_end_mount": [
+          0.0,
+          0.0,
+          -0.22606
+        ]
+      }
+    },
+    "retail-drink-cooler-double": {
+      "mount_note": "Floor bottom center; front is +Z. Glass doors are visual, not animated.",
+      "related_opening": null,
+      "snap_nodes": {
+        "floor_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "stock_10": [
+          0.0,
+          0.27051,
+          -0.0
+        ],
+        "stock_22": [
+          0.0,
+          0.57531,
+          -0.0
+        ],
+        "stock_35": [
+          0.0,
+          0.90551,
+          -0.0
+        ],
+        "stock_48": [
+          0.0,
+          1.23571,
+          -0.0
+        ],
+        "stock_61": [
+          0.0,
+          1.56591,
+          -0.0
+        ]
+      }
+    },
+    "retail-snack-wire-rack": {
+      "mount_note": "Floor bottom center; optional product anchors at each tier.",
+      "related_opening": null,
+      "snap_nodes": {
+        "stock_7": [
+          0.0,
+          0.1778,
+          -0.0
+        ],
+        "stock_17": [
+          0.0,
+          0.4318,
+          -0.0
+        ],
+        "stock_27": [
+          0.0,
+          0.6858,
+          -0.0
+        ],
+        "stock_37": [
+          0.0,
+          0.9398,
+          -0.0
+        ],
+        "stock_47": [
+          0.0,
+          1.1938,
+          -0.0
+        ],
+        "floor_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "2ae448f2-2f28-5d0e-bfb4-410c5469ae0b",
+  "slug": "retail-drink-cooler-double",
+  "name": "Two-door drink cooler",
+  "description": "Merchandising refrigerator with clear stationary glazing, shelf tiers and a vented plinth.",
+  "category": "appliances",
+  "subcategories": [
+    "refrigerators"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly"
+  ],
+  "aliases": [
+    "store interior",
+    "convenience store",
+    "retail",
+    "cooler"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.3716,
+    "height": 2.032,
+    "depth": 0.80518,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6858,
+      0.0,
+      -0.3937
+    ],
+    "max": [
+      0.6858,
+      2.032,
+      0.41148
+    ],
+    "center": [
+      0.0,
+      1.016,
+      0.00889
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "plastic"
+  ],
+  "colors": [
+    "cream",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "floor-mount",
+      "type": "wall-mount",
+      "node": "retail-drink-cooler-double::floor_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "stock-10",
+      "type": "attachment",
+      "node": "retail-drink-cooler-double::stock_10",
+      "position": [
+        0.0,
+        0.27051,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "stock-22",
+      "type": "attachment",
+      "node": "retail-drink-cooler-double::stock_22",
+      "position": [
+        0.0,
+        0.57531,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "stock-35",
+      "type": "attachment",
+      "node": "retail-drink-cooler-double::stock_35",
+      "position": [
+        0.0,
+        0.90551,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "stock-48",
+      "type": "attachment",
+      "node": "retail-drink-cooler-double::stock_48",
+      "position": [
+        0.0,
+        1.23571,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "stock-61",
+      "type": "attachment",
+      "node": "retail-drink-cooler-double::stock_61",
+      "position": [
+        0.0,
+        1.56591,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.3716,
+      2.032,
+      0.80518
+    ],
+    "offset": [
+      0.0,
+      1.016,
+      0.00889
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 244,
+    "vertex_count": 480,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 19252,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "retail-drink-cooler-double.glb",
+    "thumbnail": "retail-drink-cooler-double.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; front is +Z. Glass doors are visual, not animated.",
+      "surface": "floor",
+      "stationary_glass": true
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative convenience store shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

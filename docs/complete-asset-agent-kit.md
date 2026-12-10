@@ -2940,7 +2940,7 @@ Apply the complete production standard to the requested asset. Preserve shared a
 
 ```json
 {
-  "version": 1,
+  "version": 2,
   "categories": {
     "architecture": [
       "walls",
@@ -2996,7 +2996,8 @@ Apply the complete production standard to the requested asset. Preserve shared a
       "computers",
       "televisions",
       "audio-equipment",
-      "phones"
+      "phones",
+      "point-of-sale"
     ],
     "appliances": [
       "refrigerators",
@@ -3183,7 +3184,8 @@ Apply the complete production standard to the requested asset. Preserve shared a
     "outdoor",
     "indoor",
     "modular",
-    "industrial"
+    "industrial",
+    "low-poly"
   ],
   "policy": "Starter vocabulary, not exhaustive. Register new terms centrally before use; preserve existing IDs and increment version for changes."
 }
@@ -3353,7 +3355,7 @@ def validate(folder):
         if not condition:
             errors.append(message)
     check(folder.name == meta['slug'], 'Directory must match slug')
-    check(meta['taxonomy_version'] == TAX['version'], 'Taxonomy version mismatch')
+    check(1 <= meta['taxonomy_version'] <= TAX['version'], 'Unsupported taxonomy version')
     for sub in meta['subcategories']:
         check(sub in TAX['categories'].get(meta['category'], []), f'Unregistered subcategory: {sub}')
     for key in ('tags', 'materials', 'colors'):

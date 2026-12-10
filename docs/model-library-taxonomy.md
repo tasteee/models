@@ -50,7 +50,7 @@ The group headings below organize this spec. Each table row is a primary categor
 
 | Category | Subcategory families | Model examples |
 | --- | --- | --- |
-| Electronics (`electronics`) | Televisions, game consoles, phones, computers, displays, audio equipment, cameras, networking, accessories | CRTs, flat-screen TVs, Xbox consoles, controllers, cell phones, speakers, routers |
+| Electronics (`electronics`) | Televisions, game consoles, phones, computers, displays, audio equipment, cameras, networking, point-of-sale devices, accessories | CRTs, flat-screen TVs, Xbox consoles, controllers, cell phones, speakers, routers |
 | Tools (`tools`) | Hand tools, power tools, measuring tools, gardening tools, workshop equipment | Hammers, drills, tape measures, rakes, clamps, sawhorses |
 | Machinery (`machinery`) | Engines, industrial equipment, agricultural equipment, mechanical systems | Standalone engines, shop presses, conveyors, pumps, stationary farm machinery |
 | Medical Equipment (`medical-equipment`, new) | Examination equipment, mobility aids, hospital equipment, first-aid equipment | Exam tables, wheelchairs, hospital beds, first-aid kits |
@@ -74,6 +74,8 @@ The group headings below organize this spec. Each table row is a primary categor
 Use `miscellaneous` as a legacy fallback. When a model lands there during planning, look for a suitable family in an existing category or review whether the missing family justifies a new category.
 
 ## Tags and common placement decisions
+
+- Use the exact `low-poly` tag for an asset intentionally authored and verified against its low-poly budget. Apply it to the primary mesh, not just to a lightweight LOD; there is no universal triangle cutoff across asset categories. The tag was added in taxonomy v2; unmodified v1 records remain valid.
 
 - Use tags for details such as form (`box-fan`, `flip-phone`), placement (`wall-mounted`, `countertop`), style or era (`mid-century`, `1990s`), setting (`laundromat`, `classroom`), or pose and presentation (`folded`, `hanging`, `rigged`). The metadata has dedicated fields for information such as materials and colors.
 - Use aliases for search terms such as `fridge`, `cell phone`, and `game system`. Use collections for themes such as Dorm Room, Music Studio, or Corner Store.
