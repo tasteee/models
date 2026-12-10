@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2d3d2cb1-a232-561d-af85-a75b884a5ef3",
+  "name": "Low-Poly L-Shaped Sectional, Right Return",
+  "slug": "low-poly-lounge-l-sectional-right",
+  "description": "L-shaped corner sectional with the return on the right, two arms, four seat cushions and a cushioned back on both runs.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "lounge-seating"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "lounge seat",
+    "lounger",
+    "floor seating",
+    "L-Shaped Sectional, Right Return"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4,
+    "height": 0.902536,
+    "depth": 2.0,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2,
+      0.0,
+      -1.0
+    ],
+    "max": [
+      1.2,
+      0.902536,
+      1.0
+    ],
+    "center": [
+      0.0,
+      0.451268,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.4,
+      0.902536,
+      2.0
+    ],
+    "offset": [
+      0.0,
+      0.451268,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1776,
+    "vertex_count": 1728,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 68816,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-lounge-l-sectional-right.glb",
+    "thumbnail": "low-poly-lounge-l-sectional-right.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-1",
+      "type": "seat-surface",
+      "position": [
+        -0.7,
+        0.45,
+        -0.34
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-2",
+      "type": "seat-surface",
+      "position": [
+        -0.07,
+        0.45,
+        -0.34
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-3",
+      "type": "seat-surface",
+      "position": [
+        0.55,
+        0.45,
+        -0.34
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-4",
+      "type": "seat-surface",
+      "position": [
+        0.55,
+        0.45,
+        0.43
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Legs and supports"
+    },
+    {
+      "id": "part-2",
+      "node": "Upholstered body"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Feet · L-Shaped Sectional",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Upholstery · L-Shaped Sectional",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the second low-poly seating set",
+      "tools/furniture.py and tools/furniture_specs.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "lounge-seating",
+      "design_id": "LG-03",
+      "shape": "l-sectional-right",
+      "seats": 4,
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-lounge-l-sectional-right-lod1.glb",
+      "triangle_count": 880,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-lounge-l-sectional-right-lod2.glb",
+      "triangle_count": 688,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-lounge-seating",
+    "collection_ids": [
+      "low-poly-lounge-seating"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

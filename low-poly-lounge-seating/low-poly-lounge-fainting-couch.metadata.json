@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "9ff86c6a-29c0-5e75-a544-573ac9ebd727",
+  "name": "Low-Poly Fainting Couch",
+  "slug": "low-poly-lounge-fainting-couch",
+  "description": "Velvet fainting couch: a scrolled high arm at one end, a sweeping half back and six turned legs under a show-wood rail.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "lounge-seating"
+  ],
+  "tags": [
+    "indoor",
+    "traditional",
+    "victorian",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "lounge seat",
+    "lounger",
+    "floor seating",
+    "Fainting Couch"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.73,
+    "height": 0.86,
+    "depth": 0.678,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.865,
+      0.0,
+      -0.339
+    ],
+    "max": [
+      0.865,
+      0.86,
+      0.339
+    ],
+    "center": [
+      0.0,
+      0.43,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.73,
+      0.86,
+      0.678
+    ],
+    "offset": [
+      0.0,
+      0.43,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1700,
+    "vertex_count": 1558,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 64360,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-lounge-fainting-couch.glb",
+    "thumbnail": "low-poly-lounge-fainting-couch.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-left",
+      "type": "seat-surface",
+      "position": [
+        -0.245,
+        0.46,
+        0.041
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-right",
+      "type": "seat-surface",
+      "position": [
+        0.455,
+        0.46,
+        0.041
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Legs and supports"
+    },
+    {
+      "id": "part-2",
+      "node": "Frame"
+    },
+    {
+      "id": "part-3",
+      "node": "Upholstered body"
+    },
+    {
+      "id": "part-4",
+      "node": "Seat and back cushions"
+    },
+    {
+      "id": "part-5",
+      "node": "Trim and hardware"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Show wood · Fainting Couch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Velvet · Fainting Couch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the second low-poly seating set",
+      "tools/furniture.py and tools/furniture_specs.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "lounge-seating",
+      "design_id": "LG-02",
+      "shape": "fainting-couch",
+      "seats": 2,
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-lounge-fainting-couch-lod1.glb",
+      "triangle_count": 1068,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-lounge-fainting-couch-lod2.glb",
+      "triangle_count": 780,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-lounge-seating",
+    "collection_ids": [
+      "low-poly-lounge-seating"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
