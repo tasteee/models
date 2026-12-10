@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "8c3fc949-6044-5f7b-a277-cd7d012b0622",
+  "name": "Privet Hedge Low End",
+  "slug": "privet-hedge-low-end",
+  "description": "A low trimmed privet hedge piece (end) for a 1.2 m grid, with dense, clipped green leaves.",
+  "category": "vegetation",
+  "subcategories": [
+    "shrubs",
+    "evergreens"
+  ],
+  "tags": [
+    "privet",
+    "hedge",
+    "shrub",
+    "trimmed",
+    "modular",
+    "garden",
+    "outdoor",
+    "dense-foliage",
+    "low",
+    "end",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "privet hedge",
+    "hedgerow",
+    "garden hedge"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.090212,
+    "height": 0.94713,
+    "depth": 0.706252
+  },
+  "bounds": {
+    "min": [
+      -0.601,
+      0.0,
+      -0.353126
+    ],
+    "max": [
+      0.489212,
+      0.94713,
+      0.353126
+    ],
+    "center": [
+      -0.055894,
+      0.473565,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "green",
+    "dark-green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 1.0,
+    "max_scale": 1.0,
+    "grid_snap": true,
+    "grid_increment_m": 1.2
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.09,
+      0.947,
+      0.706
+    ],
+    "offset": [
+      -0.056,
+      0.474,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 508,
+    "vertex_count": 1377,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 49980,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "privet-hedge-low-end.glb",
+    "thumbnail": "privet-hedge-low-end.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "privet-leaf-green",
+      "material": "Privet leaf · green",
+      "label": "Privet leaf · green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "privet-leaf-light-green",
+      "material": "Privet leaf · light green",
+      "label": "Privet leaf · light green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "privet-hedge-shaded-base",
+      "material": "Privet hedge · shaded base",
+      "label": "Privet hedge · shaded base",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "shrub-privet-hedge",
+    "collection_ids": [
+      "privet-hedges",
+      "shrubs-and-bushes",
+      "greenery"
+    ],
+    "variant_group_id": "privet-hedge-low-end",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "size": "low",
+    "shape": "End",
+    "shape_name": "End",
+    "variant": "trimmed"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "front-yard",
+      "property-line",
+      "park",
+      "path-edge"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0,
+    "preferred_spacing_m": 1.2,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "privet-hedge-low-end-lod1.glb",
+      "triangle_count": 196,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "privet-hedge-low-end-lod2.glb",
+      "triangle_count": 76,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 6103",
+      "tools/shrub.py and tools/shrub_species.py (low-poly shrub and hedge generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

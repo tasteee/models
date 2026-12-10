@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "aba440c0-1c45-59eb-9c09-c03d0abb6930",
+  "name": "Lavender Large A — Foliage",
+  "slug": "lavender-large-a-foliage",
+  "description": "A large lavender plant with a full mound form, with silver-green leaves and green, unopened flower spikes.",
+  "category": "vegetation",
+  "subcategories": [
+    "shrubs",
+    "flowers"
+  ],
+  "tags": [
+    "lavender",
+    "shrub",
+    "flowering",
+    "garden",
+    "outdoor",
+    "aromatic",
+    "mediterranean",
+    "large",
+    "budding",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "english lavender",
+    "lavandula"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.945465,
+    "height": 0.493953,
+    "depth": 0.951744
+  },
+  "bounds": {
+    "min": [
+      -0.45079,
+      0.019096,
+      -0.472315
+    ],
+    "max": [
+      0.494675,
+      0.513049,
+      0.479429
+    ],
+    "center": [
+      0.021942,
+      0.266072,
+      0.003557
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "green",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      1.0,
+      0.494,
+      1.0
+    ],
+    "offset": [
+      0,
+      0.247,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3070,
+    "vertex_count": 8464,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 260140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "lavender-large-a-foliage.glb",
+    "thumbnail": "lavender-large-a-foliage.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "lavender-leaf-silver-green",
+      "material": "Lavender leaf · silver green",
+      "label": "Lavender leaf · silver green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lavender-leaf-grey-green",
+      "material": "Lavender leaf · grey green",
+      "label": "Lavender leaf · grey green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lavender-bud-sage-green",
+      "material": "Lavender bud · sage green",
+      "label": "Lavender bud · sage green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lavender-bud-pale-sage",
+      "material": "Lavender bud · pale sage",
+      "label": "Lavender bud · pale sage",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "shrub-lavender",
+    "collection_ids": [
+      "lavenders",
+      "shrubs-and-bushes",
+      "greenery"
+    ],
+    "variant_group_id": "lavender-large-a",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "2ed588b0-f152-5acf-bb16-a622cfed8e62"
+    ]
+  },
+  "variant_attributes": {
+    "size": "large",
+    "shape": "A",
+    "shape_name": "Full mound",
+    "variant": "foliage"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "border",
+      "herb-garden",
+      "path-edge",
+      "field"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.48,
+    "preferred_spacing_m": 1.0,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "lavender-large-a-foliage-lod1.glb",
+      "triangle_count": 1771,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "lavender-large-a-foliage-lod2.glb",
+      "triangle_count": 1028,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 3301",
+      "tools/shrub.py and tools/shrub_species.py (low-poly shrub and hedge generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

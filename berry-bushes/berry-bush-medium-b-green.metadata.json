@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "93d9fb51-b1e2-54a7-bef3-8a943e1ca7e3",
+  "name": "Berry Bush Medium B — Green",
+  "slug": "berry-bush-medium-b-green",
+  "description": "A medium berry bush with a vase bush form, with mid-green leaves on red-brown stems.",
+  "category": "vegetation",
+  "subcategories": [
+    "shrubs",
+    "deciduous"
+  ],
+  "tags": [
+    "berry-bush",
+    "shrub",
+    "garden",
+    "outdoor",
+    "loose-foliage",
+    "edible",
+    "medium",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "blueberry bush",
+    "currant bush",
+    "fruit bush"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.933816,
+    "height": 1.156051,
+    "depth": 0.842802
+  },
+  "bounds": {
+    "min": [
+      -0.433872,
+      -0.026356,
+      -0.386414
+    ],
+    "max": [
+      0.499944,
+      1.129695,
+      0.456388
+    ],
+    "center": [
+      0.033036,
+      0.551669,
+      0.034987
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      1.0,
+      1.1,
+      1.0
+    ],
+    "offset": [
+      0,
+      0.55,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1280,
+    "vertex_count": 3840,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 118268,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "berry-bush-medium-b-green.glb",
+    "thumbnail": "berry-bush-medium-b-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate"
+    ],
+    "seasons": [
+      "spring",
+      "summer"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "berry-bush-leaf-mid-green",
+      "material": "Berry bush leaf · mid green",
+      "label": "Berry bush leaf · mid green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "berry-bush-leaf-yellow-green",
+      "material": "Berry bush leaf · yellow green",
+      "label": "Berry bush leaf · yellow green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "shrub-berry-bush",
+    "collection_ids": [
+      "berry-bushes",
+      "shrubs-and-bushes",
+      "greenery"
+    ],
+    "variant_group_id": "berry-bush-medium-b",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "b9c043fe-eca5-5d77-a7a3-e9cb9ece52c1"
+    ]
+  },
+  "variant_attributes": {
+    "size": "medium",
+    "shape": "B",
+    "shape_name": "Vase bush",
+    "variant": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "allotment",
+      "backyard",
+      "farm",
+      "woodland-edge"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.47,
+    "preferred_spacing_m": 0.98,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "berry-bush-medium-b-green-lod1.glb",
+      "triangle_count": 348,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "berry-bush-medium-b-green-lod2.glb",
+      "triangle_count": 168,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 5202",
+      "tools/shrub.py and tools/shrub_species.py (low-poly shrub and hedge generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

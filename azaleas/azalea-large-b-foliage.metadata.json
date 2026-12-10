@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b25ffa77-d03f-5e33-8067-72b64efc4e1f",
+  "name": "Azalea Large B — Foliage",
+  "slug": "azalea-large-b-foliage",
+  "description": "A large azalea shrub with a tiered mound form, with dense dark green leaves and no flowers.",
+  "category": "vegetation",
+  "subcategories": [
+    "shrubs",
+    "evergreens"
+  ],
+  "tags": [
+    "azalea",
+    "shrub",
+    "flowering",
+    "garden",
+    "outdoor",
+    "rounded",
+    "dense-foliage",
+    "large",
+    "evergreen",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "azalea bush",
+    "rhododendron"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.669077,
+    "height": 1.379216,
+    "depth": 1.460529
+  },
+  "bounds": {
+    "min": [
+      -0.801166,
+      -0.034588,
+      -0.706466
+    ],
+    "max": [
+      0.867911,
+      1.344628,
+      0.754063
+    ],
+    "center": [
+      0.033372,
+      0.65502,
+      0.023799
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "dark-green",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      2.0,
+      1.379,
+      2.0
+    ],
+    "offset": [
+      0,
+      0.69,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2100,
+    "vertex_count": 6298,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 191992,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "azalea-large-b-foliage.glb",
+    "thumbnail": "azalea-large-b-foliage.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate"
+    ],
+    "seasons": [
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "azalea-leaf-deep-green",
+      "material": "Azalea leaf · deep green",
+      "label": "Azalea leaf · deep green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "azalea-leaf-fresh-green",
+      "material": "Azalea leaf · fresh green",
+      "label": "Azalea leaf · fresh green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "shrub-azalea",
+    "collection_ids": [
+      "azaleas",
+      "shrubs-and-bushes",
+      "greenery"
+    ],
+    "variant_group_id": "azalea-large-b",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "989bc9dd-902e-5e97-b8bd-accea1b6b59a"
+    ]
+  },
+  "variant_attributes": {
+    "size": "large",
+    "shape": "B",
+    "shape_name": "Tiered mound",
+    "variant": "foliage"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "front-yard",
+      "foundation-planting",
+      "park",
+      "woodland-edge"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.83,
+    "preferred_spacing_m": 1.75,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "azalea-large-b-foliage-lod1.glb",
+      "triangle_count": 460,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "azalea-large-b-foliage-lod2.glb",
+      "triangle_count": 180,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 2302",
+      "tools/shrub.py and tools/shrub_species.py (low-poly shrub and hedge generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

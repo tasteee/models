@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "723dc284-3f2f-57cb-adc1-76b0c04833ff",
+  "name": "Azalea Small A — Foliage",
+  "slug": "azalea-small-a-foliage",
+  "description": "A small azalea shrub with a low dome form, with dense dark green leaves and no flowers.",
+  "category": "vegetation",
+  "subcategories": [
+    "shrubs",
+    "evergreens"
+  ],
+  "tags": [
+    "azalea",
+    "shrub",
+    "flowering",
+    "garden",
+    "outdoor",
+    "rounded",
+    "dense-foliage",
+    "small",
+    "evergreen",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "azalea bush",
+    "rhododendron"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.622309,
+    "height": 0.49042,
+    "depth": 0.605145
+  },
+  "bounds": {
+    "min": [
+      -0.287466,
+      -0.025668,
+      -0.296713
+    ],
+    "max": [
+      0.334843,
+      0.464752,
+      0.308432
+    ],
+    "center": [
+      0.023689,
+      0.219542,
+      0.005859
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "dark-green",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.64,
+      0.45,
+      0.64
+    ],
+    "offset": [
+      0,
+      0.225,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1180,
+    "vertex_count": 3540,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 109256,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "azalea-small-a-foliage.glb",
+    "thumbnail": "azalea-small-a-foliage.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate"
+    ],
+    "seasons": [
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "azalea-leaf-deep-green",
+      "material": "Azalea leaf · deep green",
+      "label": "Azalea leaf · deep green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "azalea-leaf-fresh-green",
+      "material": "Azalea leaf · fresh green",
+      "label": "Azalea leaf · fresh green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "shrub-azalea",
+    "collection_ids": [
+      "azaleas",
+      "shrubs-and-bushes",
+      "greenery"
+    ],
+    "variant_group_id": "azalea-small-a",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "188f4bb8-8167-5a6e-be36-bb4122cc718e"
+    ]
+  },
+  "variant_attributes": {
+    "size": "small",
+    "shape": "A",
+    "shape_name": "Low dome",
+    "variant": "foliage"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "front-yard",
+      "foundation-planting",
+      "park",
+      "woodland-edge"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.31,
+    "preferred_spacing_m": 0.65,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "azalea-small-a-foliage-lod1.glb",
+      "triangle_count": 208,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "azalea-small-a-foliage-lod2.glb",
+      "triangle_count": 92,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 2101",
+      "tools/shrub.py and tools/shrub_species.py (low-poly shrub and hedge generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

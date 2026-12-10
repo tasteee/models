@@ -278,37 +278,37 @@ Check off each requirement once its models and variants are published. “Full c
 - [x] In-bloom version of every shape
 
 ### Azalea
-- [ ] Full collection published
-- [ ] Small A, Small B
-- [ ] Medium A, Medium B
-- [ ] Large A, Large B
-- [ ] In-bloom version of every shape
+- [x] Full collection published
+- [x] Small A, Small B
+- [x] Medium A, Medium B
+- [x] Large A, Large B
+- [x] In-bloom version of every shape
 
 ### Lavender
-- [ ] Full collection published
-- [ ] Small A, Small B
-- [ ] Medium A, Medium B
-- [ ] Large A, Large B
-- [ ] In-bloom version of every shape
+- [x] Full collection published
+- [x] Small A, Small B
+- [x] Medium A, Medium B
+- [x] Large A, Large B
+- [x] In-bloom version of every shape
 
 ### Holly
-- [ ] Full collection published
-- [ ] Small A, Small B
-- [ ] Medium A, Medium B
-- [ ] Large A, Large B
-- [ ] Winter berry version of every shape
+- [x] Full collection published
+- [x] Small A, Small B
+- [x] Medium A, Medium B
+- [x] Large A, Large B
+- [x] Winter berry version of every shape
 
 ### Berry Bush
-- [ ] Full collection published
-- [ ] Small A, Small B
-- [ ] Medium A, Medium B
-- [ ] Large A, Large B
-- [ ] Fruiting version of every shape
+- [x] Full collection published
+- [x] Small A, Small B
+- [x] Medium A, Medium B
+- [x] Large A, Large B
+- [x] Fruiting version of every shape
 
 ### Privet Hedge
-- [ ] Full collection published
-- [ ] Low: straight, corner, end, T piece
-- [ ] Tall: straight, corner, end, T piece
+- [x] Full collection published
+- [x] Low: straight, corner, end, T piece
+- [x] Tall: straight, corner, end, T piece
 
 ## Flowers
 

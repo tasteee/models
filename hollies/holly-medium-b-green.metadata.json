@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "38600dd8-a22c-50a5-90fd-ff2cb5e38cad",
+  "name": "Holly Medium B — Green",
+  "slug": "holly-medium-b-green",
+  "description": "A medium holly shrub with a oval bush form, with spiky, glossy dark green leaves.",
+  "category": "vegetation",
+  "subcategories": [
+    "shrubs",
+    "evergreens"
+  ],
+  "tags": [
+    "holly",
+    "shrub",
+    "evergreen",
+    "garden",
+    "outdoor",
+    "spiky",
+    "dense-foliage",
+    "medium",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "holly bush",
+    "ilex",
+    "american holly"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.063196,
+    "height": 1.391621,
+    "depth": 0.907363
+  },
+  "bounds": {
+    "min": [
+      -0.538001,
+      -0.027141,
+      -0.460244
+    ],
+    "max": [
+      0.525195,
+      1.36448,
+      0.447119
+    ],
+    "center": [
+      -0.006403,
+      0.668669,
+      -0.006562
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "dark-green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      1.1,
+      1.392,
+      1.1
+    ],
+    "offset": [
+      0,
+      0.696,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1820,
+    "vertex_count": 5460,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 166860,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "holly-medium-b-green.glb",
+    "thumbnail": "holly-medium-b-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "holly-leaf-glossy-dark-green",
+      "material": "Holly leaf · glossy dark green",
+      "label": "Holly leaf · glossy dark green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "holly-leaf-dark-green",
+      "material": "Holly leaf · dark green",
+      "label": "Holly leaf · dark green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "shrub-holly",
+    "collection_ids": [
+      "hollies",
+      "shrubs-and-bushes",
+      "greenery"
+    ],
+    "variant_group_id": "holly-medium-b",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "68f4399f-63e7-5132-b2e9-8c29b8a605d8"
+    ]
+  },
+  "variant_attributes": {
+    "size": "medium",
+    "shape": "B",
+    "shape_name": "Oval bush",
+    "variant": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "front-yard",
+      "foundation-planting",
+      "hedge-row",
+      "woodland-edge"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.53,
+    "preferred_spacing_m": 1.12,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "holly-medium-b-green-lod1.glb",
+      "triangle_count": 368,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "holly-medium-b-green-lod2.glb",
+      "triangle_count": 116,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 4202",
+      "tools/shrub.py and tools/shrub_species.py (low-poly shrub and hedge generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

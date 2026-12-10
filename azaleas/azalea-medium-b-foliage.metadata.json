@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "0f223d1c-6417-53e6-870c-16a42acb20dc",
+  "name": "Azalea Medium B — Foliage",
+  "slug": "azalea-medium-b-foliage",
+  "description": "A medium azalea shrub with a staggered mound form, with dense dark green leaves and no flowers.",
+  "category": "vegetation",
+  "subcategories": [
+    "shrubs",
+    "evergreens"
+  ],
+  "tags": [
+    "azalea",
+    "shrub",
+    "flowering",
+    "garden",
+    "outdoor",
+    "rounded",
+    "dense-foliage",
+    "medium",
+    "evergreen",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "azalea bush",
+    "rhododendron"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.14728,
+    "height": 0.902286,
+    "depth": 0.869745
+  },
+  "bounds": {
+    "min": [
+      -0.569186,
+      -0.028795,
+      -0.51259
+    ],
+    "max": [
+      0.578094,
+      0.873491,
+      0.357155
+    ],
+    "center": [
+      0.004454,
+      0.422348,
+      -0.077717
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "dark-green",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      1.2,
+      0.9,
+      1.2
+    ],
+    "offset": [
+      0,
+      0.45,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2960,
+    "vertex_count": 8880,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 269452,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "azalea-medium-b-foliage.glb",
+    "thumbnail": "azalea-medium-b-foliage.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate"
+    ],
+    "seasons": [
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "azalea-leaf-deep-green",
+      "material": "Azalea leaf · deep green",
+      "label": "Azalea leaf · deep green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "azalea-leaf-fresh-green",
+      "material": "Azalea leaf · fresh green",
+      "label": "Azalea leaf · fresh green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "shrub-azalea",
+    "collection_ids": [
+      "azaleas",
+      "shrubs-and-bushes",
+      "greenery"
+    ],
+    "variant_group_id": "azalea-medium-b",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "85dc1b51-9fae-59fd-8aaa-a6a73686c5c9"
+    ]
+  },
+  "variant_attributes": {
+    "size": "medium",
+    "shape": "B",
+    "shape_name": "Staggered mound",
+    "variant": "foliage"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "front-yard",
+      "foundation-planting",
+      "park",
+      "woodland-edge"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.57,
+    "preferred_spacing_m": 1.2,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "azalea-medium-b-foliage-lod1.glb",
+      "triangle_count": 624,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "azalea-medium-b-foliage-lod2.glb",
+      "triangle_count": 176,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 2202",
+      "tools/shrub.py and tools/shrub_species.py (low-poly shrub and hedge generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

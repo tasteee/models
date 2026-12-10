@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6b032fba-8f36-5a8a-9744-9d80ff0f7877",
+  "name": "Lavender Small B — Foliage",
+  "slug": "lavender-small-b-foliage",
+  "description": "A small lavender plant with a loose tuft form, with silver-green leaves and green, unopened flower spikes.",
+  "category": "vegetation",
+  "subcategories": [
+    "shrubs",
+    "flowers"
+  ],
+  "tags": [
+    "lavender",
+    "shrub",
+    "flowering",
+    "garden",
+    "outdoor",
+    "aromatic",
+    "mediterranean",
+    "small",
+    "budding",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "english lavender",
+    "lavandula"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.381232,
+    "height": 0.259866,
+    "depth": 0.387127
+  },
+  "bounds": {
+    "min": [
+      -0.189849,
+      0.000224,
+      -0.195408
+    ],
+    "max": [
+      0.191383,
+      0.26009,
+      0.191719
+    ],
+    "center": [
+      0.000767,
+      0.130157,
+      -0.001844
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "green",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.44,
+      0.26,
+      0.44
+    ],
+    "offset": [
+      0,
+      0.13,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 862,
+    "vertex_count": 2390,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 76800,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "lavender-small-b-foliage.glb",
+    "thumbnail": "lavender-small-b-foliage.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "lavender-leaf-silver-green",
+      "material": "Lavender leaf · silver green",
+      "label": "Lavender leaf · silver green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lavender-leaf-grey-green",
+      "material": "Lavender leaf · grey green",
+      "label": "Lavender leaf · grey green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lavender-bud-sage-green",
+      "material": "Lavender bud · sage green",
+      "label": "Lavender bud · sage green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lavender-bud-pale-sage",
+      "material": "Lavender bud · pale sage",
+      "label": "Lavender bud · pale sage",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "shrub-lavender",
+    "collection_ids": [
+      "lavenders",
+      "shrubs-and-bushes",
+      "greenery"
+    ],
+    "variant_group_id": "lavender-small-b",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "aa5aca00-add4-52de-a1c4-4dbb9f68b5c5"
+    ]
+  },
+  "variant_attributes": {
+    "size": "small",
+    "shape": "B",
+    "shape_name": "Loose tuft",
+    "variant": "foliage"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "border",
+      "herb-garden",
+      "path-edge",
+      "field"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.19,
+    "preferred_spacing_m": 0.41,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "lavender-small-b-foliage-lod1.glb",
+      "triangle_count": 550,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "lavender-small-b-foliage-lod2.glb",
+      "triangle_count": 311,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 3102",
+      "tools/shrub.py and tools/shrub_species.py (low-poly shrub and hedge generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

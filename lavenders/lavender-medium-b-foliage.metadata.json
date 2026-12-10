@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "1ad503af-c99d-5fd4-91f3-64c2ebeb56ee",
+  "name": "Lavender Medium B — Foliage",
+  "slug": "lavender-medium-b-foliage",
+  "description": "A medium lavender plant with a fanned clump form, with silver-green leaves and green, unopened flower spikes.",
+  "category": "vegetation",
+  "subcategories": [
+    "shrubs",
+    "flowers"
+  ],
+  "tags": [
+    "lavender",
+    "shrub",
+    "flowering",
+    "garden",
+    "outdoor",
+    "aromatic",
+    "mediterranean",
+    "medium",
+    "budding",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "english lavender",
+    "lavandula"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.623016,
+    "height": 0.411415,
+    "depth": 0.638858
+  },
+  "bounds": {
+    "min": [
+      -0.312699,
+      0.010653,
+      -0.326783
+    ],
+    "max": [
+      0.310317,
+      0.422068,
+      0.312075
+    ],
+    "center": [
+      -0.001191,
+      0.216361,
+      -0.007354
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "green",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.76,
+      0.411,
+      0.76
+    ],
+    "offset": [
+      0,
+      0.206,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1736,
+    "vertex_count": 4788,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 143824,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "lavender-medium-b-foliage.glb",
+    "thumbnail": "lavender-medium-b-foliage.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate"
+    ],
+    "seasons": [
+      "spring",
+      "autumn",
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "lavender-leaf-silver-green",
+      "material": "Lavender leaf · silver green",
+      "label": "Lavender leaf · silver green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lavender-leaf-grey-green",
+      "material": "Lavender leaf · grey green",
+      "label": "Lavender leaf · grey green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lavender-bud-sage-green",
+      "material": "Lavender bud · sage green",
+      "label": "Lavender bud · sage green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "lavender-bud-pale-sage",
+      "material": "Lavender bud · pale sage",
+      "label": "Lavender bud · pale sage",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "shrub-lavender",
+    "collection_ids": [
+      "lavenders",
+      "shrubs-and-bushes",
+      "greenery"
+    ],
+    "variant_group_id": "lavender-medium-b",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "3427f0a4-591a-53b1-84f3-599914c5d935"
+    ]
+  },
+  "variant_attributes": {
+    "size": "medium",
+    "shape": "B",
+    "shape_name": "Fanned clump",
+    "variant": "foliage"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "garden",
+      "border",
+      "herb-garden",
+      "path-edge",
+      "field"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.32,
+    "preferred_spacing_m": 0.67,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "lavender-medium-b-foliage-lod1.glb",
+      "triangle_count": 1083,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "lavender-medium-b-foliage-lod2.glb",
+      "triangle_count": 596,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 3202",
+      "tools/shrub.py and tools/shrub_species.py (low-poly shrub and hedge generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
