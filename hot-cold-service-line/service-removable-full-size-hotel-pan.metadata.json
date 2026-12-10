@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "2640f618-98d8-56f3-a56c-2f36493dc2ed",
+  "slug": "service-removable-full-size-hotel-pan",
+  "name": "Removable full-size hotel pan",
+  "description": "Four-inch-deep hollow hotel pan with a wide support lip and chamfered corners.",
+  "category": "containers",
+  "subcategories": [
+    "baskets"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "hot cold service line",
+    "cafeteria",
+    "buffet",
+    "restaurant",
+    "tub"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.32766,
+    "height": 0.107442,
+    "depth": 0.52832,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.16383,
+      -0.1016,
+      -0.26416
+    ],
+    "max": [
+      0.16383,
+      0.005842,
+      0.26416
+    ],
+    "center": [
+      0.0,
+      -0.047879,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "pan-rim",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "contents-base",
+      "type": "attachment",
+      "node": "service-removable-full-size-hotel-pan::contents_base",
+      "position": [
+        0.0,
+        -0.09271,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "service-removable-full-size-hotel-pan::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 124,
+    "vertex_count": 208,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 8040,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "service-removable-full-size-hotel-pan.glb",
+    "thumbnail": "service-removable-full-size-hotel-pan.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Rim-level origin. Use any pan anchor on the hot or cold serving table.",
+      "surface": "attachment-point"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; decorative commercial kitchen equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

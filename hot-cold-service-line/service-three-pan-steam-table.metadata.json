@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "94da15ca-0bdb-5b1a-850c-d4403f1c4536",
+  "slug": "service-three-pan-steam-table",
+  "name": "Three-well steam serving table",
+  "description": "Cafeteria hot line with three separate pan seats, tray rail and simple physical controls.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "hot cold service line",
+    "cafeteria",
+    "buffet",
+    "restaurant",
+    "fixture"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.3208,
+    "height": 0.889,
+    "depth": 0.88138,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6604,
+      0.0,
+      -0.3683
+    ],
+    "max": [
+      0.6604,
+      0.889,
+      0.51308
+    ],
+    "center": [
+      0.0,
+      0.4445,
+      0.07239
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "pan-1",
+      "type": "attachment",
+      "node": "service-three-pan-steam-table::pan_1",
+      "position": [
+        -0.4064,
+        0.889,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "pan-2",
+      "type": "attachment",
+      "node": "service-three-pan-steam-table::pan_2",
+      "position": [
+        0.0,
+        0.889,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "pan-3",
+      "type": "attachment",
+      "node": "service-three-pan-steam-table::pan_3",
+      "position": [
+        0.4064,
+        0.889,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "service-three-pan-steam-table::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.3208,
+      0.889,
+      0.88138
+    ],
+    "offset": [
+      0.0,
+      0.4445,
+      0.07239
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 336,
+    "vertex_count": 612,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 23332,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "service-three-pan-steam-table.glb",
+    "thumbnail": "service-three-pan-steam-table.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "floor"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; decorative commercial kitchen equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

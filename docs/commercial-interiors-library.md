@@ -97,6 +97,8 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 - [x] [Dish Return & Clean-Up](../dish-return-service/README.md): return station, bussing tub, cafeteria tray, plate rack, and swing-lid bin.
 
+- [x] [Hot & Cold Service Line](../hot-cold-service-line/README.md): three-well steam table and guarded cold bar with a common removable hotel pan, heat-lamp pass, and warming cabinet.
+
 ## Recommended build order
 
 1. **Restaurant Read Kit:** double booth, pedestal dining table, tubular diner chair, soda fountain, condiment pump station, tabletop caddy, order/pickup counter, menu panel, and flat-top griddle. Put these in a single cutaway counter-service layout to check the silhouette from the entry.
