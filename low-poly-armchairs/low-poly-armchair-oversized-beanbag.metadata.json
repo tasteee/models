@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "0ff500a6-9829-5ba2-9b8e-8f36f4de7a41",
+  "name": "Low-Poly Armchair · Oversized Beanbag",
+  "slug": "low-poly-armchair-oversized-beanbag",
+  "description": "Low-poly rebuild of the Oversized Beanbag armchair: soft slumped beanbag with fabric panels, a depressed seat and a carry loop.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "armchairs"
+  ],
+  "tags": [
+    "indoor",
+    "upholstered",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "armchair",
+    "accent chair",
+    "lounge chair",
+    "Oversized Beanbag"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.160634,
+    "height": 0.93,
+    "depth": 1.128396,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.580317,
+      0.0,
+      -0.560198
+    ],
+    "max": [
+      0.580317,
+      0.93,
+      0.568198
+    ],
+    "center": [
+      0.0,
+      0.465,
+      0.004
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "purple",
+    "pink"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.160634,
+      0.93,
+      1.128396
+    ],
+    "offset": [
+      0.0,
+      0.465,
+      0.004
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 532,
+    "vertex_count": 436,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 19340,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-armchair-oversized-beanbag.glb",
+    "thumbnail": "low-poly-armchair-oversized-beanbag.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        -0.0103,
+        0.914,
+        0.164
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Upholstered body"
+    },
+    {
+      "id": "part-2",
+      "node": "Trim and hardware"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Carry loop · Oversized Beanbag",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Fabric · Oversized Beanbag",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "Rebuild of armchair-oversized-beanbag (91c24ad7-0c2d-57b4-b77d-c6ea7a05932e) at the same size, footprint and seat height",
+      "tools/furniture.py and tools/furniture_specs.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "armchairs",
+      "design_id": "AC-08",
+      "shape": "beanbag",
+      "seats": 1,
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-armchair-oversized-beanbag-lod1.glb",
+      "triangle_count": 212,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-armchair-oversized-beanbag-lod2.glb",
+      "triangle_count": 152,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-armchairs",
+    "collection_ids": [
+      "low-poly-armchairs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "91c24ad7-0c2d-57b4-b77d-c6ea7a05932e"
+    ]
+  }
+}

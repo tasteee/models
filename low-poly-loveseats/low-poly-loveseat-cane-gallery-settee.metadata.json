@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d9446014-d789-5689-9b57-f454ca58c3b3",
+  "name": "Low-Poly Loveseat · Cane Gallery Settee",
+  "slug": "low-poly-loveseat-cane-gallery-settee",
+  "description": "Low-poly rebuild of the Cane Gallery Settee loveseat: open diagonal canework, light timber, a tight bench seat, and paired back cushions.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "sofas"
+  ],
+  "tags": [
+    "indoor",
+    "upholstered",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "loveseat",
+    "two-seater",
+    "settee",
+    "Cane Gallery Settee"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.566,
+    "height": 0.863007,
+    "depth": 0.749,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.783,
+      0.0,
+      -0.3824
+    ],
+    "max": [
+      0.783,
+      0.863007,
+      0.3666
+    ],
+    "center": [
+      0.0,
+      0.431503,
+      -0.0079
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood",
+    "wicker"
+  ],
+  "colors": [
+    "cream",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.566,
+      0.863007,
+      0.749
+    ],
+    "offset": [
+      0.0,
+      0.431503,
+      -0.0079
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1256,
+    "vertex_count": 1732,
+    "mesh_count": 4,
+    "primitive_count": 5,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 67440,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-loveseat-cane-gallery-settee.glb",
+    "thumbnail": "low-poly-loveseat-cane-gallery-settee.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-left",
+      "type": "seat-surface",
+      "position": [
+        -0.365,
+        0.487,
+        0.0496
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-right",
+      "type": "seat-surface",
+      "position": [
+        0.365,
+        0.487,
+        0.0496
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Legs and supports"
+    },
+    {
+      "id": "part-2",
+      "node": "Frame"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Timber · Cane Gallery Settee",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cane panel · Cane Gallery Settee",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Upholstery · Cane Gallery Settee",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "Rebuild of loveseat-cane-gallery-settee (e46bfd52-91ae-53e6-9f00-1dc26fe1a74e) at the same size, footprint and seat height",
+      "tools/furniture.py and tools/furniture_specs.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "loveseats",
+      "design_id": "LS-05",
+      "shape": "cane",
+      "seats": 2,
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-loveseat-cane-gallery-settee-lod1.glb",
+      "triangle_count": 864,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-loveseat-cane-gallery-settee-lod2.glb",
+      "triangle_count": 552,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-loveseats",
+    "collection_ids": [
+      "low-poly-loveseats"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "e46bfd52-91ae-53e6-9f00-1dc26fe1a74e"
+    ]
+  }
+}

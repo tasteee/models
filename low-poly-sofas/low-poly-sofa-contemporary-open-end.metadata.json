@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "5e2aed6b-1c39-566b-affc-cc36d68c730a",
+  "name": "Low-Poly Sofa · Contemporary Open-End",
+  "slug": "low-poly-sofa-contemporary-open-end",
+  "description": "Low-poly rebuild of the Contemporary Open-End sofa: one elevated padded arm, one low open end, a long bench and an offset low back.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "sofas"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "sofa",
+    "couch",
+    "Contemporary Open-End"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.2,
+    "height": 0.835429,
+    "depth": 0.895,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.1,
+      0.0,
+      -0.445
+    ],
+    "max": [
+      1.1,
+      0.835429,
+      0.45
+    ],
+    "center": [
+      0.0,
+      0.417714,
+      0.0025
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "tan",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.2,
+      0.835429,
+      0.895
+    ],
+    "offset": [
+      0.0,
+      0.417714,
+      0.0025
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 888,
+    "vertex_count": 934,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 38132,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-sofa-contemporary-open-end.glb",
+    "thumbnail": "low-poly-sofa-contemporary-open-end.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-left",
+      "type": "seat-surface",
+      "position": [
+        -0.575,
+        0.5571,
+        0.1275
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        0.087,
+        0.5571,
+        0.1275
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-right",
+      "type": "seat-surface",
+      "position": [
+        0.749,
+        0.5571,
+        0.1275
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Legs and supports"
+    },
+    {
+      "id": "part-2",
+      "node": "Upholstered body"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Legs · Contemporary Open-End",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Upholstery · Contemporary Open-End",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "Rebuild of sofa-contemporary-open-end (508c3f0b-50c0-583d-942e-a3378f5cb662) at the same size, footprint and seat height",
+      "tools/furniture.py and tools/furniture_specs.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "sofas",
+      "design_id": "SF-10",
+      "shape": "open-end",
+      "seats": 3,
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-sofa-contemporary-open-end-lod1.glb",
+      "triangle_count": 416,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-sofa-contemporary-open-end-lod2.glb",
+      "triangle_count": 380,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-sofas",
+    "collection_ids": [
+      "low-poly-sofas"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "508c3f0b-50c0-583d-942e-a3378f5cb662"
+    ]
+  }
+}

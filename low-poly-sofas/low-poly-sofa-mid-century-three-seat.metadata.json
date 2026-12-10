@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f91fb10c-bbf4-544c-989d-9bd395c191db",
+  "name": "Low-Poly Sofa · Mid-Century Three-Seat",
+  "slug": "low-poly-sofa-mid-century-three-seat",
+  "description": "Low-poly rebuild of the Mid-Century Three-Seat sofa: a long bench cushion on a walnut-style platform with exposed angular arms.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "sofas"
+  ],
+  "tags": [
+    "indoor",
+    "vintage",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "sofa",
+    "couch",
+    "Mid-Century Three-Seat"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.02,
+    "height": 0.870825,
+    "depth": 0.823362,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.01,
+      0.0,
+      -0.420681
+    ],
+    "max": [
+      1.01,
+      0.870825,
+      0.402681
+    ],
+    "center": [
+      0.0,
+      0.435412,
+      -0.009
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "tan",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.02,
+      0.870825,
+      0.823362
+    ],
+    "offset": [
+      0.0,
+      0.435412,
+      -0.009
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1052,
+    "vertex_count": 1322,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 52452,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-sofa-mid-century-three-seat.glb",
+    "thumbnail": "low-poly-sofa-mid-century-three-seat.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-left",
+      "type": "seat-surface",
+      "position": [
+        -0.63,
+        0.5085,
+        0.0616
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        0.0,
+        0.5085,
+        0.0616
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-right",
+      "type": "seat-surface",
+      "position": [
+        0.63,
+        0.5085,
+        0.0616
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Legs and supports"
+    },
+    {
+      "id": "part-2",
+      "node": "Frame"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Walnut · Mid-Century Three-Seat",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Upholstery · Mid-Century Three-Seat",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Buttons · Mid-Century Three-Seat",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "Rebuild of sofa-mid-century-three-seat (37bac9f0-719a-5830-9813-99733b3a96d9) at the same size, footprint and seat height",
+      "tools/furniture.py and tools/furniture_specs.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "sofas",
+      "design_id": "SF-03",
+      "shape": "mid-century",
+      "seats": 3,
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-sofa-mid-century-three-seat-lod1.glb",
+      "triangle_count": 684,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-sofa-mid-century-three-seat-lod2.glb",
+      "triangle_count": 436,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-sofas",
+    "collection_ids": [
+      "low-poly-sofas"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "37bac9f0-719a-5830-9813-99733b3a96d9"
+    ]
+  }
+}

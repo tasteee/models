@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c485bd09-2afe-58c0-9b89-f5b1060fc970",
+  "name": "Low-Poly Sofa · Low Modular Cloud",
+  "slug": "low-poly-sofa-low-modular-cloud",
+  "description": "Low-poly rebuild of the Low Modular Cloud sofa: deep low modules with generous cushions and pillow-shaped backs and arms.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "sofas"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "sofa",
+    "couch",
+    "Low Modular Cloud"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.7,
+    "height": 0.763,
+    "depth": 1.12,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.35,
+      0.0,
+      -0.565
+    ],
+    "max": [
+      1.35,
+      0.763,
+      0.555
+    ],
+    "center": [
+      0.0,
+      0.3815,
+      -0.005
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "cream",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.7,
+      0.763,
+      1.12
+    ],
+    "offset": [
+      0.0,
+      0.3815,
+      -0.005
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1628,
+    "vertex_count": 1410,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 57804,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-sofa-low-modular-cloud.glb",
+    "thumbnail": "low-poly-sofa-low-modular-cloud.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-left",
+      "type": "seat-surface",
+      "position": [
+        -0.785,
+        0.544,
+        0.125
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        -0.0,
+        0.544,
+        0.125
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-right",
+      "type": "seat-surface",
+      "position": [
+        0.785,
+        0.544,
+        0.125
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Legs and supports"
+    },
+    {
+      "id": "part-2",
+      "node": "Upholstered body"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Plinth · Low Modular Cloud",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Boucle · Low Modular Cloud",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "Rebuild of sofa-low-modular-cloud (f955b596-ecaa-5428-9a57-9587045fe3f4) at the same size, footprint and seat height",
+      "tools/furniture.py and tools/furniture_specs.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "sofas",
+      "design_id": "SF-05",
+      "shape": "modular",
+      "seats": 3,
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-sofa-low-modular-cloud-lod1.glb",
+      "triangle_count": 956,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-sofa-low-modular-cloud-lod2.glb",
+      "triangle_count": 380,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-sofas",
+    "collection_ids": [
+      "low-poly-sofas"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "f955b596-ecaa-5428-9a57-9587045fe3f4"
+    ]
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "daac335e-ba53-5d1c-87fe-d354c0b9689a",
+  "name": "Low-Poly Loveseat · Apartment Tuxedo",
+  "slug": "low-poly-loveseat-apartment-tuxedo",
+  "description": "Low-poly rebuild of the Apartment Tuxedo loveseat: compact, straight tuxedo arms, tailored piping, and bent metal feet.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "sofas"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "loveseat",
+    "two-seater",
+    "settee",
+    "Apartment Tuxedo"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.48,
+    "height": 0.769777,
+    "depth": 0.865,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.74,
+      0.0,
+      -0.4282
+    ],
+    "max": [
+      0.74,
+      0.769777,
+      0.4368
+    ],
+    "center": [
+      0.0,
+      0.384889,
+      0.0043
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.48,
+      0.769777,
+      0.865
+    ],
+    "offset": [
+      0.0,
+      0.384889,
+      0.0043
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 840,
+    "vertex_count": 880,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 36140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-loveseat-apartment-tuxedo.glb",
+    "thumbnail": "low-poly-loveseat-apartment-tuxedo.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-left",
+      "type": "seat-surface",
+      "position": [
+        -0.293,
+        0.5108,
+        0.0843
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    },
+    {
+      "id": "seat-right",
+      "type": "seat-surface",
+      "position": [
+        0.293,
+        0.5108,
+        0.0843
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Legs and supports"
+    },
+    {
+      "id": "part-2",
+      "node": "Upholstered body"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Metal legs · Apartment Tuxedo",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Upholstery · Apartment Tuxedo",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "Rebuild of loveseat-apartment-tuxedo (01bdacfa-9640-5676-908d-44a4703b8a6d) at the same size, footprint and seat height",
+      "tools/furniture.py and tools/furniture_specs.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "loveseats",
+      "design_id": "LS-06",
+      "shape": "tuxedo",
+      "seats": 2,
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-loveseat-apartment-tuxedo-lod1.glb",
+      "triangle_count": 392,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-loveseat-apartment-tuxedo-lod2.glb",
+      "triangle_count": 264,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-loveseats",
+    "collection_ids": [
+      "low-poly-loveseats"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "01bdacfa-9640-5676-908d-44a4703b8a6d"
+    ]
+  }
+}

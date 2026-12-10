@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2f166b05-becd-5947-a4de-7c22c8677e1c",
+  "name": "Low-Poly Armchair · Upholstered Reading",
+  "slug": "low-poly-armchair-upholstered-reading",
+  "description": "Low-poly rebuild of the Upholstered Reading armchair: deep upholstered reading chair with broad padded arms, separate cushions and a lumbar roll.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "armchairs"
+  ],
+  "tags": [
+    "indoor",
+    "reading-chair",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "armchair",
+    "accent chair",
+    "lounge chair",
+    "Upholstered Reading"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.96,
+    "height": 0.976912,
+    "depth": 0.965,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.48,
+      0.0,
+      -0.4725
+    ],
+    "max": [
+      0.48,
+      0.976912,
+      0.4925
+    ],
+    "center": [
+      0.0,
+      0.488456,
+      0.01
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "beige",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.96,
+      0.976912,
+      0.965
+    ],
+    "offset": [
+      0.0,
+      0.488456,
+      0.01
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 984,
+    "vertex_count": 944,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 39044,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-armchair-upholstered-reading.glb",
+    "thumbnail": "low-poly-armchair-upholstered-reading.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        0.0,
+        0.54,
+        0.14
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Legs and supports"
+    },
+    {
+      "id": "part-2",
+      "node": "Upholstered body"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame finish · Upholstered Reading",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Upholstery · Upholstered Reading",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "Rebuild of armchair-upholstered-reading (98709e71-6368-5181-aa3c-1c201207aca6) at the same size, footprint and seat height",
+      "tools/furniture.py and tools/furniture_specs.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "armchairs",
+      "design_id": "AC-04",
+      "shape": "reading",
+      "seats": 1,
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-armchair-upholstered-reading-lod1.glb",
+      "triangle_count": 568,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-armchair-upholstered-reading-lod2.glb",
+      "triangle_count": 312,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-armchairs",
+    "collection_ids": [
+      "low-poly-armchairs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "98709e71-6368-5181-aa3c-1c201207aca6"
+    ]
+  }
+}
