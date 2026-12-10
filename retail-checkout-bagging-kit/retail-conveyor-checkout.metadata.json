@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c3b21d8f-bccf-5287-a070-23d8faf79eb8",
+  "slug": "retail-conveyor-checkout",
+  "name": "Conveyor checkout counter",
+  "description": "Distinct belt checkout with a flush scanner opening and anchors for a printer, shopper display, and adjacent bag rack.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Checkout and Bagging Kit",
+    "Comanche",
+    "restaurant",
+    "checkout"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.54,
+    "height": 0.915924,
+    "depth": 0.8636,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.27,
+      0.0,
+      -0.4318
+    ],
+    "max": [
+      1.27,
+      0.915924,
+      0.4318
+    ],
+    "center": [
+      0.0,
+      0.457962,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "scanner-mount",
+      "type": "attachment",
+      "node": "retail-conveyor-checkout::scanner_mount",
+      "position": [
+        0.6604,
+        0.889,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "printer-mount",
+      "type": "attachment",
+      "node": "retail-conveyor-checkout::printer_mount",
+      "position": [
+        1.0414,
+        0.889,
+        -0.24384
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "display-mount",
+      "type": "attachment",
+      "node": "retail-conveyor-checkout::display_mount",
+      "position": [
+        1.0922,
+        0.889,
+        0.254
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bag-rack-mount",
+      "type": "attachment",
+      "node": "retail-conveyor-checkout::bag_rack_mount",
+      "position": [
+        1.27,
+        0.0,
+        0.1016
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "retail-conveyor-checkout::mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 256,
+    "vertex_count": 464,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 21500,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "retail-conveyor-checkout.glb",
+    "thumbnail": "retail-conveyor-checkout.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

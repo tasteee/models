@@ -33,7 +33,7 @@ Published: [Gas Canopy & Service Kit](../gas-canopy-service-kit/README.md).
 - [x] Low roadside monument sign as an alternative to the pylon
 - [x] Pump number sign and blank swappable grade badges
 - [x] Service/out-of-order cover, maintenance cone, and removable caution sign
-- [ ] Pump-island breakaway marker and small shutoff placard as decorative props only
+- [x] Pump-island breakaway marker and small shutoff placard as decorative props only
 - [x] Outdoor bagged-ice freezer with usable graphics surface and static closed doors
 - [x] Propane-cylinder cage and separate closed decorative cylinder, with empty and stocked display options
 - [x] Windshield-fluid jug, automotive oil bottle, and funnel as separate retail props
@@ -68,8 +68,8 @@ Published: [Gas Parking & Wash Lot Kit](../gas-parking-wash-lot-kit/README.md).
 - [x] Second dumpster silhouette: small lidded bin or taller slanted-lid container
 - [x] Recycling bin and outdoor grease-bin silhouette for stores with kitchens
 - [x] Dumpster screen wall, posts, and service gates using the existing fence kit where possible
-- [ ] Delivery slab markings, dolly, and service-door bumper
-- [ ] Optional worn pavement decals: old wheel tracks, patched asphalt, and generic stains
+- [x] Delivery slab markings, dolly, and service-door bumper
+- [x] Optional worn pavement decals: old wheel tracks, patched asphalt, and generic stains
 
 ## Already available: reuse before modeling again
 
@@ -93,3 +93,7 @@ Published: [Gas Parking & Wash Lot Kit](../gas-parking-wash-lot-kit/README.md).
 - [Period Pump Extras](../gas-period-pump-extras/README.md) (6 models)
 - [Modern EV Chargers](../modern-ev-chargers/README.md) (4 models)
 - [EV Parking & Protection](../ev-parking-protection/README.md) (6 models)
+
+## Published in the retail and restaurant expansion
+
+- [Service-Lot Finishing Details](../service-lot-finishing-details/README.md) (7 models)

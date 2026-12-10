@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "32869846-b139-5719-8619-aeca47ce366b",
+  "slug": "kprep-wall-soap-dispenser",
+  "name": "Wall soap dispenser",
+  "description": "Teal push soap dispenser with separate dark level indicator.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "kitchen prep & wash",
+    "commercial kitchen",
+    "restaurant",
+    "back of house",
+    "wall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.143002,
+    "height": 0.225044,
+    "depth": 0.089027,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.071501,
+      0.000508,
+      0.0
+    ],
+    "max": [
+      0.071501,
+      0.225552,
+      0.089027
+    ],
+    "center": [
+      0.0,
+      0.11303,
+      0.044514
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-back",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "kprep-wall-soap-dispenser::wall_mount",
+      "position": [
+        0.0,
+        0.10922,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "kprep-wall-soap-dispenser::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 80,
+    "vertex_count": 144,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 7644,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "kprep-wall-soap-dispenser.glb",
+    "thumbnail": "kprep-wall-soap-dispenser.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Backplane at local +Z zero; use wall-mount node.",
+      "surface": "wall"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

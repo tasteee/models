@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f89bfb36-ed34-562d-91d0-cf20b04ae24f",
+  "slug": "kprep-ingredient-bin-lid",
+  "name": "Fitted ingredient-bin lid",
+  "description": "Separate cover with a rim that surrounds the open bin without passing through it.",
+  "category": "containers",
+  "subcategories": [
+    "boxes"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "kitchen prep & wash",
+    "commercial kitchen",
+    "restaurant",
+    "back of house",
+    "lid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.43434,
+    "height": 0.033528,
+    "depth": 0.359664,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.21717,
+      -0.005334,
+      -0.179832
+    ],
+    "max": [
+      0.21717,
+      0.028194,
+      0.179832
+    ],
+    "center": [
+      0.0,
+      0.01143,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "rim-seat",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "grip",
+      "type": "attachment",
+      "node": "kprep-ingredient-bin-lid::grip",
+      "position": [
+        0.0,
+        0.01778,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "kprep-ingredient-bin-lid::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 104,
+    "vertex_count": 192,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 8272,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "kprep-ingredient-bin-lid.glb",
+    "thumbnail": "kprep-ingredient-bin-lid.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Local origin is at underside seating plane; mount on the bin lid_seat node.",
+      "surface": "attachment-point"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

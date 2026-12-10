@@ -1,0 +1,3 @@
+# Service-Lot Finishing Details
+
+Seven individually placeable low-poly game props: two-wheel steel delivery dolly, decorative static forecourt marker, trench repair, irregular road patch, paired tire treads, dark oil discoloration and light weathered residue. The marker is not a controls or safety device; the dolly is not animated. Pavement assets are selectable thin geometry (about 0.6–1.4 mm), not real liquid and not intended to contribute collision. Move them above the surface or use a depth bias where appropriate. Thumbnails normalize size, while the Blender and GLB files retain meters, +Y up and +Z forward.

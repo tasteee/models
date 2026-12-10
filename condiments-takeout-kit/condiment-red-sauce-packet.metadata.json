@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3d897417-8557-5422-b818-ba421f185d61",
+  "slug": "condiment-red-sauce-packet",
+  "name": "Red sauce packet",
+  "description": "Small unbranded individually placeable foil sauce packet with a distinct material tint and embossed seams.",
+  "category": "containers",
+  "subcategories": [
+    "boxes"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "condiments takeout",
+    "countertop",
+    "quick service",
+    "self serve",
+    "paper"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.086614,
+    "height": 0.009906,
+    "depth": 0.040894,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.043307,
+      0.0,
+      -0.020447
+    ],
+    "max": [
+      0.043307,
+      0.009906,
+      0.020447
+    ],
+    "center": [
+      0.0,
+      0.004953,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper",
+    "plastic"
+  ],
+  "colors": [
+    "brown",
+    "red",
+    "yellow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "packet-stack",
+      "type": "attachment",
+      "node": "condiment-red-sauce-packet::packet_stack",
+      "position": [
+        0.0,
+        0.009804,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "condiment-red-sauce-packet::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 54,
+    "vertex_count": 100,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 5564,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "condiment-red-sauce-packet.glb",
+    "thumbnail": "condiment-red-sauce-packet.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ground or countertop pivot, local zero.",
+      "surface": "tabletop"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

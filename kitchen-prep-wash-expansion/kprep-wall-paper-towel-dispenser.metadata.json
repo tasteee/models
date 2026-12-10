@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "923da747-98f9-5a74-bb5e-92bc95d7eb3b",
+  "slug": "kprep-wall-paper-towel-dispenser",
+  "name": "Wall paper-towel dispenser",
+  "description": "Low-poly stainless roll cabinet, visible paper window and slot.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "kitchen prep & wash",
+    "commercial kitchen",
+    "restaurant",
+    "back of house",
+    "wall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.286512,
+    "height": 0.349504,
+    "depth": 0.10795,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.143256,
+      0.00508,
+      0.0
+    ],
+    "max": [
+      0.143256,
+      0.354584,
+      0.10795
+    ],
+    "center": [
+      0.0,
+      0.179832,
+      0.053975
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-back",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "kprep-wall-paper-towel-dispenser::wall_mount",
+      "position": [
+        0.0,
+        0.1778,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "kprep-wall-paper-towel-dispenser::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 68,
+    "vertex_count": 132,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 7236,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "kprep-wall-paper-towel-dispenser.glb",
+    "thumbnail": "kprep-wall-paper-towel-dispenser.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Backplane at local +Z zero; use wall-mount node.",
+      "surface": "wall"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

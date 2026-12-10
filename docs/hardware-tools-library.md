@@ -18,7 +18,7 @@ Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md)
 ## More hand tools and measuring tools
 
 - [ ] Ball-peen hammer
-- [ ] Rubber mallet
+- [x] Rubber mallet
 - [ ] Small hand sledge
 - [x] Combination wrench, open end and box end
 - [ ] Stubby combination wrench
@@ -31,18 +31,18 @@ Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md)
 - [ ] Tongue-and-groove pliers
 - [x] Locking pliers
 - [x] Diagonal cutters
-- [ ] Wire stripper
+- [x] Wire stripper
 - [ ] Multi-bit screwdriver with removable bit
 - [ ] Insulated screwdriver variant where the shaft and grip silhouette differ
-- [ ] Handsaw
-- [ ] Hacksaw
+- [x] Handsaw
+- [x] Hacksaw
 - [ ] Retractable utility cutter, default blade retracted
-- [ ] Wood chisel
+- [x] Wood chisel
 - [ ] Flat pry bar
-- [ ] Torpedo level
-- [ ] Long box level
-- [ ] Speed square
-- [ ] Chalk line reel
+- [x] Torpedo level
+- [x] Long box level
+- [x] Speed square
+- [x] Chalk line reel
 
 ## More power tools and accessories
 
@@ -68,18 +68,18 @@ Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md)
 ## Loose fasteners and building hardware
 
 - [x] Common nail and finishing nail
-- [ ] Wood screw, drywall screw, and machine screw
-- [ ] Lag screw and hex bolt
-- [ ] Hex nut, locknut, flat washer, and fender washer
+- [x] Wood screw, drywall screw, and machine screw
+- [x] Lag screw and hex bolt
+- [x] Hex nut, locknut, flat washer, and fender washer
 - [x] Drywall anchor and toggle bolt
 - [ ] L-bracket and heavy shelf bracket
 - [ ] Flat mending plate
-- [ ] Strap hinge and butt hinge
-- [ ] Barrel bolt and gate latch
+- [x] Strap hinge and butt hinge
+- [x] Barrel bolt and gate latch
 - [ ] Cabinet knob and drawer pull
 - [ ] U-bolt and hose clamp
 - [ ] Screw eye and open utility hook
-- [ ] Padlock
+- [x] Padlock
 - [ ] Chain link section, rope coil, and zip-tie bundle
 
 ## Workbench, storage, and jobsite support
@@ -126,3 +126,8 @@ Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md)
 - [Loose Fasteners & Fittings](../hardware-loose-fasteners-fittings/README.md) (14 models)
 - [Workshop & Jobsite](../hardware-workshop-jobsite/README.md) (11 models)
 - [Paint, Plumbing & Electrical Aisle](../hardware-paint-plumbing-electrical/README.md) (15 models)
+
+## Published in the retail and restaurant expansion
+
+- [Measuring & Finishing Tools](../hardware-measuring-finishing-tools/README.md) (9 models)
+- [Door, Gate & Cabinet Hardware](../door-gate-cabinet-hardware-kit/README.md) (8 models)

@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "945c1332-dfc1-5d73-812c-a5f2961a3788",
+  "slug": "kcook-stockpot-large",
+  "name": "Large commercial stockpot",
+  "description": "Open vessel with modeled interior, rolled rim, and two open lifting handles. Lid is a separate asset.",
+  "category": "kitchenware",
+  "subcategories": [
+    "cookware"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "commercial cookline",
+    "commercial kitchen",
+    "restaurant",
+    "back of house",
+    "cookware"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.436861,
+    "height": 0.231394,
+    "depth": 0.364744,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.218431,
+      0.0,
+      -0.182372
+    ],
+    "max": [
+      0.218431,
+      0.231394,
+      0.182372
+    ],
+    "center": [
+      0.0,
+      0.115697,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "resting-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "lid-seat",
+      "type": "attachment",
+      "node": "kcook-stockpot-large::lid_seat",
+      "position": [
+        0.0,
+        0.231394,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "kcook-stockpot-large::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 500,
+    "vertex_count": 928,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 31252,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "kcook-stockpot-large.glb",
+    "thumbnail": "kcook-stockpot-large.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Resting bottom center. Place the matching lid on lid_seat.",
+      "surface": "tabletop"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

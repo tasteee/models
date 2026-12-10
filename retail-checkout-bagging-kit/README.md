@@ -1,0 +1,4 @@
+# Checkout & Bagging
+Six original low-poly checkout props: a conveyor checkout counter, freestanding bag rack, thermal receipt printer with paper, cradled handheld barcode scanner, recessed barcode scanner, and a customer-facing pole display. Bring your existing point-of-sale register from the convenience-store set rather than duplicating it here. These are static game models, not working commercial equipment.
+
+The checkout surface is 35 in high. The in-counter scanner has a finished-surface origin and fits the 14 × 10 in recess at the counter's scanner mount, with its lens just proud of the trim. Printer and shopper-display mounts are on the finished counter. For the bag rack, align the rack's counter-edge point to the checkout's bag-rack mount. The example scene includes the related handheld scanner as well. Bag hooks, belt, and paper have separate source geometry but no animation.

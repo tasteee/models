@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "8f1f1ccb-024c-5b33-bc54-3d214f23da0e",
+  "slug": "kprep-countertop-food-scale",
+  "name": "Countertop digital ingredient scale",
+  "description": "Compact oblique readout and weighed-product anchor at the stainless platform, with physical buttons.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "kitchen prep & wash",
+    "commercial kitchen",
+    "restaurant",
+    "back of house",
+    "appliance"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.24003,
+    "height": 0.071882,
+    "depth": 0.243332,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.120015,
+      0.0,
+      -0.121666
+    ],
+    "max": [
+      0.120015,
+      0.071882,
+      0.121666
+    ],
+    "center": [
+      0.0,
+      0.035941,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "resting-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "weigh-platform",
+      "type": "attachment",
+      "node": "kprep-countertop-food-scale::weigh_platform",
+      "position": [
+        0.0,
+        0.071882,
+        -0.022606
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "kprep-countertop-food-scale::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 140,
+    "vertex_count": 246,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 11424,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "kprep-countertop-food-scale.glb",
+    "thumbnail": "kprep-countertop-food-scale.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ground or supported countertop, +Y up and +Z front.",
+      "surface": "tabletop"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

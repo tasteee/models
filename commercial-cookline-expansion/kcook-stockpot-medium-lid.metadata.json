@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "184ff604-8578-52cd-b024-b7050956f91a",
+  "slug": "kcook-stockpot-medium-lid",
+  "name": "Medium fitted stockpot lid",
+  "description": "Independent rolled-edge stockpot cover with low lift knob and a seating lip.",
+  "category": "kitchenware",
+  "subcategories": [
+    "cookware"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "commercial cookline",
+    "commercial kitchen",
+    "restaurant",
+    "back of house",
+    "lid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.291592,
+    "height": 0.045974,
+    "depth": 0.291592,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.145796,
+      -0.00635,
+      -0.145796
+    ],
+    "max": [
+      0.145796,
+      0.039624,
+      0.145796
+    ],
+    "center": [
+      0.0,
+      0.016637,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "rim-seat",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "grip",
+      "type": "attachment",
+      "node": "kcook-stockpot-medium-lid::grip",
+      "position": [
+        0.0,
+        0.02794,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "kcook-stockpot-medium-lid::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 348,
+    "vertex_count": 660,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 22844,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "kcook-stockpot-medium-lid.glb",
+    "thumbnail": "kcook-stockpot-medium-lid.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Local Y zero at stockpot mouth. Place on the matching lid_seat node.",
+      "surface": "attachment-point"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

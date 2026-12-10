@@ -4,6 +4,8 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 ## Related model checklists
 
+- [Retail and restaurant expansion: ten kits](ten-kit-retail-restaurant-pass.md)
+
 - [Ten-kit site and hardware pass](ten-kit-site-hardware-pass.md)
 
 - [Hardware tools, fasteners, and project supplies](hardware-tools-library.md)
@@ -24,7 +26,7 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 - [x] Six-foot checkout counter and compact electronic cash register (Store Interior Kit)
 - [ ] Standalone beige keypad register with raised customer-facing LED; black POS monitor with separate cash drawer; older wide mechanical/tall-key register for retro locations
-- [ ] Card reader with physical buttons and side swipe, receipt printer, handheld and in-counter barcode scanners, customer pole display
+- [x] Card reader with physical buttons and side swipe, receipt printer, handheld and in-counter barcode scanners, customer pole display
 - [ ] Checkout belt with bagging end, wall-mounted bag rack, wire impulse shelf, under-counter storage and return baskets
 - [ ] Fast-food order counter and separate pickup counter; straight, inside-corner and end pieces
 - [ ] Sandwich assembly counter with glass rail, ingredient pans and built-in cutting board
@@ -57,19 +59,19 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 - [x] Double-sided gondola, aisle endcap, wire snack rack and double glass-door cooler (Store Interior Kit)
 - [ ] Wall shelving, pegboard rail and hook modules, promotional cardboard pallet, checkout gum rack, magazine/news rack
-- [ ] Countertop hot-food case, roller grill with sneeze guard, heat-lamp rack, refrigerated sandwich case, chest novelty freezer, walk-in-style cooler door wall
+- [x] Countertop hot-food case, roller grill with sneeze guard, heat-lamp rack, refrigerated sandwich case, chest novelty freezer, walk-in-style cooler door wall
 - [ ] Stackable plastic handbasket, wire shopping cart, bag rack, utility stock cart, entry mat and umbrella bucket
-- [ ] Separate reusable merchandise: soda cans, drink bottles, water multipacks, milk jugs, chip bags, candy, gum, boxed pantry food, canned food, jerky sticks, ice bags
+- [x] Separate reusable merchandise: soda cans, drink bottles, water multipacks, milk jugs, chip bags, candy, gum, boxed pantry food, canned food, jerky sticks, ice bags
 - [ ] Optional store-specific stock: hardware blister packs, fastener drawers, paint cans and buckets; café beans and pastry trays; gas-mart automotive fluids and a bagged ice chest
-- [ ] Inexpensive stock strips for crowded shelves, plus standalone versions for close inspection and pickups
+- [x] Inexpensive stock strips for crowded shelves, plus standalone versions for close inspection and pickups
 
 ## 5. Kitchen and prep line
 
-- [ ] Flat-top griddle, open-burner range, charbroiler, double fryer with removable baskets, single convection oven, salamander or toaster
+- [x] Flat-top griddle, open-burner range, charbroiler, double fryer with removable baskets, single convection oven, salamander or toaster
 - [ ] Stainless prep table, cutting board, ingredient bins with lids, scale, under-counter refrigerator, commercial microwave
 - [ ] Fry dump station, heat-lamp pass, heated holding cabinet, steam table and cold salad bar wells
 - [ ] Overhead exhaust hood, baffle row, wall splashback, rounded corner guards, basic vent grilles
-- [ ] Three-compartment sink, handwash sink with soap/paper dispenser, spray wand, commercial dishwasher and dish racks
+- [x] Three-compartment sink, handwash sink with soap/paper dispenser, spray wand, commercial dishwasher and dish racks
 - [ ] Walk-in cooler/freezer door, wire utility shelving, ingredient bucket, sheet pans, hotel pans, milk crates and dry-goods sacks
 - [ ] Utensil rail with tongs and spatulas, stock pots and lids, mixing bowls, squeeze bottles used at prep stations
 - [ ] Mop sink, delivery cart, service-floor mat, cleaning closet shelf and lined trash can
@@ -83,6 +85,14 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 - [ ] Reusable surfaces: checkerboard or speckled tile, booth vinyl, laminate counters, stainless, rubber kickplates and period-colored trim
 
 ## Published starter kits
+
+- [x] [Checkout & Bagging Kit](../retail-checkout-bagging-kit/README.md): checkout conveyor, bag rack, receipt printer, scanners and customer display.
+- [x] [Cold Retail Displays Kit](../cold-retail-displays-kit/README.md): sandwich display, novelty freezer, cooler doorway and shelf pricing.
+- [x] [Grab-and-Go Stock Kit](../grab-and-go-stock-kit/README.md): portable packaged food and drinks with reusable shelf stock.
+- [x] [Condiments & Takeout Kit](../condiments-takeout-kit/README.md): self-serve counter, sauce accessories, and portable food packaging.
+- [x] [Dining Room & Lobby Kit](../fast-food-dining-lobby-kit/README.md): period fast-food seating, child seating, and queue pieces.
+- [x] [Kitchen Prep & Wash Expansion](../kitchen-prep-wash-expansion/README.md): countertop preparation equipment, dishwashing and sanitation fixtures.
+- [x] [Commercial Cookline Expansion](../commercial-cookline-expansion/README.md): new cookline appliances, stockpots with fitted lids, and utensils.
 
 - [x] [Restaurant Read Kit](../restaurant-read-kit/README.md): back-to-back booth, pedestal table, tubular chair, soda fountain, condiment pumps, table caddy, order/pickup counter, menu board, and flat-top griddle.
 

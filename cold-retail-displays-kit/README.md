@@ -1,0 +1,4 @@
+# Cold Retail Displays
+Five original low-poly props: upright refrigerated sandwich case, horizontal ice-cream chest freezer, walk-in cooler frame, independent cooler leaf, and four-foot shelf price rail. Existing double-door coolers and external ice merchandisers are not replaced. Refrigeration props are static. Shelf channels and graphics remain independently editable.
+
+The cooler doorway is an **approximate authored opening, not historically surveyed**: 36 in wide by 80 in high, with a 40 × 83 in external frame. Place the leaf origin on the frame's leaf-hinge-base node; local Y is up and the front is +Z. The separate GLB makes a future hinge swing possible; this package supplies only the visually checked closed assembly, not animation or collision. The three sandwich-case shelves have usable stock anchors. For price strips, align end-to-end on a 48 in shelf; rear rail plane is local Z=0.

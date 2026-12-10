@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ecc73408-bc8b-5fe3-a63b-3e0aba4aaa36",
+  "slug": "kcook-fry-dump-station",
+  "name": "Fry dump and drain station",
+  "description": "Steel fry cabinet with a shallow open slatted tray, tall splash edge and separate visual drawer.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "commercial cookline",
+    "commercial kitchen",
+    "restaurant",
+    "back of house",
+    "appliance"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.5842,
+    "height": 0.869696,
+    "depth": 0.728599,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2921,
+      0.0,
+      -0.34544
+    ],
+    "max": [
+      0.2921,
+      0.869696,
+      0.383159
+    ],
+    "center": [
+      0.0,
+      0.434848,
+      0.018859
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "resting-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "fry-rest",
+      "type": "attachment",
+      "node": "kcook-fry-dump-station::fry_rest",
+      "position": [
+        0.0,
+        0.69596,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "kcook-fry-dump-station::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.5842,
+      0.869696,
+      0.728599
+    ],
+    "offset": [
+      0.0,
+      0.434848,
+      0.018859
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 420,
+    "vertex_count": 800,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 29428,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "kcook-fry-dump-station.glb",
+    "thumbnail": "kcook-fry-dump-station.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Bottom center; intended to rest on the floor or supported kitchen counter according to model.",
+      "surface": "floor"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

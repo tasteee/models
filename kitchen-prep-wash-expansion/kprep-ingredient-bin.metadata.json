@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e4165f45-0fdd-5bb2-a5f7-fffed44c08ba",
+  "slug": "kprep-ingredient-bin",
+  "name": "Open commercial ingredient bin",
+  "description": "Molded open counter bin with real recessed contents volume and a defined lid seating point.",
+  "category": "containers",
+  "subcategories": [
+    "boxes"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "kitchen prep & wash",
+    "commercial kitchen",
+    "restaurant",
+    "back of house",
+    "container"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.412496,
+    "height": 0.2159,
+    "depth": 0.335788,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.206248,
+      0.0,
+      -0.167894
+    ],
+    "max": [
+      0.206248,
+      0.2159,
+      0.167894
+    ],
+    "center": [
+      0.0,
+      0.10795,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "resting-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "green",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "lid-seat",
+      "type": "attachment",
+      "node": "kprep-ingredient-bin::lid_seat",
+      "position": [
+        0.0,
+        0.2159,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "kprep-ingredient-bin::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 126,
+    "vertex_count": 244,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 9836,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "kprep-ingredient-bin.glb",
+    "thumbnail": "kprep-ingredient-bin.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ground or supported countertop, +Y up and +Z front.",
+      "surface": "tabletop"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
