@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "1f0920af-93c8-532f-9dd1-42ec856dbbaf",
+  "slug": "kitchen-wall-exhaust-hood",
+  "name": "Wall-mounted commercial hood • 80 in",
+  "description": "Folded steel kitchen hood with visible dark baffle inserts. No ductwork or active ventilation.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "kitchen cook wash",
+    "commercial kitchen",
+    "restaurant",
+    "back of house",
+    "hood"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.03708,
+    "height": 0.5334,
+    "depth": 0.86614,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.01854,
+      0.1016,
+      0.0
+    ],
+    "max": [
+      1.01854,
+      0.635,
+      0.86614
+    ],
+    "center": [
+      0.0,
+      0.3683,
+      0.43307
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-face-mount",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "underside",
+      "type": "attachment",
+      "node": "kitchen-wall-exhaust-hood::underside",
+      "position": [
+        0.0,
+        0.1016,
+        0.5334
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "wall-mount",
+      "node": "kitchen-wall-exhaust-hood::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 168,
+    "vertex_count": 324,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 13192,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "kitchen-wall-exhaust-hood.glb",
+    "thumbnail": "kitchen-wall-exhaust-hood.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall lower center; separate clearance from appliances below.",
+      "surface": "wall"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; decorative commercial kitchen equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

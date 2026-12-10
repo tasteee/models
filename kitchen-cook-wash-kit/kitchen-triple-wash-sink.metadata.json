@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "eba0de23-55ed-5e72-ac35-91b8bba46e02",
+  "slug": "kitchen-triple-wash-sink",
+  "name": "Three-compartment wash sink",
+  "description": "Open three-basin commercial wash sink with separate drain faces and a tall faucet.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "kitchen cook wash",
+    "commercial kitchen",
+    "restaurant",
+    "back of house",
+    "wash"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.7272,
+    "height": 1.203931,
+    "depth": 0.6604,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.8636,
+      0.0,
+      -0.3302
+    ],
+    "max": [
+      0.8636,
+      1.203931,
+      0.3302
+    ],
+    "center": [
+      0.0,
+      0.601965,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "basin-1",
+      "type": "attachment",
+      "node": "kitchen-triple-wash-sink::basin_1",
+      "position": [
+        -0.5588,
+        0.89535,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "basin-2",
+      "type": "attachment",
+      "node": "kitchen-triple-wash-sink::basin_2",
+      "position": [
+        0.0,
+        0.89535,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "basin-3",
+      "type": "attachment",
+      "node": "kitchen-triple-wash-sink::basin_3",
+      "position": [
+        0.5588,
+        0.89535,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "wall-mount",
+      "node": "kitchen-triple-wash-sink::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.7272,
+      1.203931,
+      0.6604
+    ],
+    "offset": [
+      0.0,
+      0.601965,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 548,
+    "vertex_count": 992,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 35252,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "kitchen-triple-wash-sink.glb",
+    "thumbnail": "kitchen-triple-wash-sink.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "floor"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; decorative commercial kitchen equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

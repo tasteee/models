@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "bde686b7-7ce0-5c05-b0e0-ed5131d34c04",
+  "slug": "kitchen-wall-handwash-sink",
+  "name": "Wall handwash sink",
+  "description": "Compact stainless handwash sink with a real recessed basin and an open gooseneck faucet.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "kitchen cook wash",
+    "commercial kitchen",
+    "restaurant",
+    "back of house",
+    "wash"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.48768,
+    "height": 0.344932,
+    "depth": 0.33528,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.24384,
+      -0.090932,
+      0.0
+    ],
+    "max": [
+      0.24384,
+      0.254,
+      0.33528
+    ],
+    "center": [
+      0.0,
+      0.081534,
+      0.16764
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-face-mount",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "water-spout",
+      "type": "attachment",
+      "node": "kitchen-wall-handwash-sink::water_spout",
+      "position": [
+        0.0,
+        0.174244,
+        0.158242
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "wall-mount",
+      "node": "kitchen-wall-handwash-sink::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 192,
+    "vertex_count": 348,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 14024,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "kitchen-wall-handwash-sink.glb",
+    "thumbnail": "kitchen-wall-handwash-sink.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall bottom-center mounting datum; the bowl hangs below this anchor.",
+      "surface": "wall"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; decorative commercial kitchen equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
