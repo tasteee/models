@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "8d78b5f2-42d3-56dc-8135-ba971a159a46",
+  "slug": "public-restroom-wall-basin",
+  "name": "Wall-hung public lavatory",
+  "description": "Wide, shallow public lavatory with a continuous recessed bowl, push faucet, and covered waste trap.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "wash basin",
+    "wall sink",
+    "lavatory",
+    "public restroom"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.61976,
+    "height": 0.348613,
+    "depth": 0.4318,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.30988,
+      0.586866,
+      0.0
+    ],
+    "max": [
+      0.30988,
+      0.935479,
+      0.4318
+    ],
+    "center": [
+      0.0,
+      0.761173,
+      0.2159
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "orange",
+    "black",
+    "white",
+    "gray"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount-left",
+      "type": "wall-mount",
+      "node": "public-restroom-wall-basin::wall-mount-left",
+      "position": [
+        -0.18796,
+        0.75565,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-mount-right",
+      "type": "wall-mount",
+      "node": "public-restroom-wall-basin::wall-mount-right",
+      "position": [
+        0.18796,
+        0.75565,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 300,
+    "vertex_count": 534,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 23848,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "public-restroom-wall-basin.glb",
+    "thumbnail": "public-restroom-wall-basin.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor projection at wall face; basin lip 33 in high. Illustrative game fixture, not an accessibility compliance specification."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

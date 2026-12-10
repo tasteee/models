@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "01bd00a0-6763-5a9d-987e-f270cc95b82f",
+  "slug": "public-restroom-flushometer-toilet",
+  "name": "Commercial flushometer toilet",
+  "description": "Open vitreous-china bowl with a separate seat material and exposed chrome flushometer.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "toilet",
+    "public bathroom",
+    "flushometer",
+    "commercial restroom"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.381,
+    "height": 0.68326,
+    "depth": 0.65278,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1905,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.1905,
+      0.68326,
+      0.65278
+    ],
+    "center": [
+      0.0,
+      0.34163,
+      0.32639
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "orange",
+    "green",
+    "white",
+    "gray"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-inlet",
+      "type": "wall-mount",
+      "node": "public-restroom-flushometer-toilet::wall-inlet",
+      "position": [
+        0.0,
+        0.635,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 664,
+    "vertex_count": 1164,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 46432,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "public-restroom-flushometer-toilet.glb",
+    "thumbnail": "public-restroom-flushometer-toilet.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor center at wall reference; +Z faces user; water inlet anchor marks wall."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

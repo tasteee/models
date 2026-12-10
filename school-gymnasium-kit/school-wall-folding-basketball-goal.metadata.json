@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f4c63496-e00b-58ae-9ae9-8cd0d1d607f9",
+  "slug": "school-wall-folding-basketball-goal",
+  "name": "Wall-mounted folding basketball goal",
+  "description": "Full-size ivory school backboard with a connected linked wall frame, a warm orange rim and tapered net.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "sports-equipment"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "School Gym",
+    "school sports"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8288,
+    "height": 1.611925,
+    "depth": 1.8034,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9144,
+      -0.397805,
+      -0.008636
+    ],
+    "max": [
+      0.9144,
+      1.21412,
+      1.794764
+    ],
+    "center": [
+      0.0,
+      0.408158,
+      0.893064
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "fabric",
+    "plastic"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "school-wall-folding-basketball-goal::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "rim-center",
+      "type": "attachment",
+      "node": "school-wall-folding-basketball-goal::rim-center",
+      "position": [
+        0.0,
+        0.0,
+        1.5494
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "pivot-left",
+      "type": "attachment",
+      "node": "school-wall-folding-basketball-goal::pivot-left",
+      "position": [
+        -0.4318,
+        0.7874,
+        0.0254
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "pivot-right",
+      "type": "attachment",
+      "node": "school-wall-folding-basketball-goal::pivot-right",
+      "position": [
+        0.4318,
+        0.7874,
+        0.0254
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 928,
+    "vertex_count": 1736,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 67436,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "school-wall-folding-basketball-goal.glb",
+    "thumbnail": "school-wall-folding-basketball-goal.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Static extended pose. Wall origin at rim height, nominally 10 ft above finished floor; two folding hinge locators included. No operating mechanism.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

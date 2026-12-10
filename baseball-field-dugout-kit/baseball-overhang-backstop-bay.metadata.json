@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "146f5a4e-c3d2-57d5-9271-a7c8bd3d09e1",
+  "slug": "baseball-overhang-backstop-bay",
+  "name": "Angled chain-link backstop bay",
+  "description": "Tall framed diamond mesh with a deliberate field-facing overhead break.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Baseball Field and Dugout",
+    "baseball field"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.434336,
+    "height": 3.702138,
+    "depth": 0.535474,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.217168,
+      0.0,
+      -0.0508
+    ],
+    "max": [
+      1.217168,
+      3.702138,
+      0.484674
+    ],
+    "center": [
+      0.0,
+      1.851069,
+      0.216937
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-left",
+      "type": "attachment",
+      "node": "baseball-overhang-backstop-bay::join-left",
+      "position": [
+        -1.2192,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-right",
+      "type": "attachment",
+      "node": "baseball-overhang-backstop-bay::join-right",
+      "position": [
+        1.2192,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 768,
+    "vertex_count": 1504,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 56148,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "baseball-overhang-backstop-bay.glb",
+    "thumbnail": "baseball-overhang-backstop-bay.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Join-left and join-right at an 8 ft repeat. Paired adjacent posts at the splice do not overlap. Overhang points toward authored front (+Z). Existing ordinary chain-link fence asset is not required.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

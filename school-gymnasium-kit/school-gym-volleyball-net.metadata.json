@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "1bbc5c7c-fd33-5443-ba5d-cfde5a318ef9",
+  "slug": "school-gym-volleyball-net",
+  "name": "School volleyball net and padded uprights",
+  "description": "Full court-width net with two weighted-looking padded floor posts, contrast white tape and antennae.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "sports-equipment"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "School Gym",
+    "school sports"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 9.958222,
+    "height": 3.048,
+    "depth": 0.204622,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -4.979111,
+      0.0,
+      -0.102311
+    ],
+    "max": [
+      4.979111,
+      3.048,
+      0.102311
+    ],
+    "center": [
+      0.0,
+      1.524,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "red",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "floor-left-floor-socket",
+      "type": "attachment",
+      "node": "school-gym-volleyball-net::floor-left-floor-socket",
+      "position": [
+        -4.8768,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "floor-right-floor-socket",
+      "type": "attachment",
+      "node": "school-gym-volleyball-net::floor-right-floor-socket",
+      "position": [
+        4.8768,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1144,
+    "vertex_count": 2160,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 83160,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "school-gym-volleyball-net.glb",
+    "thumbnail": "school-gym-volleyball-net.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Post sockets on floor at both ends; centered floor datum. This is a narrow sideline prop. Nominal installed demo top band is 8 ft.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

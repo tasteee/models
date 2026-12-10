@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "aa3aa57f-b688-5ebd-8bf1-9d0f4e87f90f",
+  "slug": "public-restroom-stall-partition",
+  "name": "Laminate stall partition with pilaster",
+  "description": "Full-depth privacy partition with steel shoe, front pilaster and rear wall mounting angles.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "privacy screen",
+    "toilet stall",
+    "bathroom partition"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.070612,
+    "height": 1.6256,
+    "depth": 1.52654,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.035306,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.035306,
+      1.6256,
+      1.52654
+    ],
+    "center": [
+      0.0,
+      0.8128,
+      0.76327
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "partition-join",
+      "type": "attachment",
+      "node": "public-restroom-stall-partition::partition-join",
+      "position": [
+        0.0,
+        0.0,
+        1.524
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 60,
+    "vertex_count": 120,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 6496,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "public-restroom-stall-partition.glb",
+    "thumbnail": "public-restroom-stall-partition.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Side-wall datum at rear; 60 in to pilaster front; floor at Y=0."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

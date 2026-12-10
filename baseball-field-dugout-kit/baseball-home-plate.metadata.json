@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4ca1a68e-a83d-5cd2-abae-8847b969f29f",
+  "slug": "baseball-home-plate",
+  "name": "Pentagonal home plate",
+  "description": "White rubber face and quiet dark edge; tip faces the catcher.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "sports-equipment"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Baseball Field and Dugout",
+    "baseball field"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.4318,
+    "height": 0.022352,
+    "depth": 0.4318,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2159,
+      0.0,
+      -0.32385
+    ],
+    "max": [
+      0.2159,
+      0.022352,
+      0.10795
+    ],
+    "center": [
+      0.0,
+      0.011176,
+      -0.10795
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "rubber"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "home-point",
+      "type": "attachment",
+      "node": "baseball-home-plate::home-point",
+      "position": [
+        0.0,
+        0.0,
+        -0.32385
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 32,
+    "vertex_count": 60,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 4168,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "baseball-home-plate.glb",
+    "thumbnail": "baseball-home-plate.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ground center in the plate working datum; bury the lower dark edge as desired.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

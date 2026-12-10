@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "62a146cd-8769-5b27-9a73-bc9c8119c382",
+  "slug": "public-restroom-stall-door-leaf",
+  "name": "32-inch stall door leaf",
+  "description": "Independent hinged laminate stall door with hinge knuckles, pull and visible latch.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "toilet stall door",
+    "cubicle door",
+    "public bathroom"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.829333,
+    "height": 1.1684,
+    "depth": 0.063614,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.009421,
+      0.3048,
+      -0.01905
+    ],
+    "max": [
+      0.819912,
+      1.4732,
+      0.044564
+    ],
+    "center": [
+      0.405245,
+      0.889,
+      0.012757
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "door-hinge",
+      "type": "attachment",
+      "node": "public-restroom-stall-door-leaf::door-hinge",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 192,
+    "vertex_count": 352,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 15696,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "public-restroom-stall-door-leaf.glb",
+    "thumbnail": "public-restroom-stall-door-leaf.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Left-edge hinge pivot at origin, opens around +Y; closed from +X to +32 in; clearance above floor is 12 in."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
