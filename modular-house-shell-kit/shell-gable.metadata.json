@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a7ddaa1e-02ac-5d04-95ab-289cbd0a568e",
+  "slug": "shell-gable",
+  "name": "Gable-end wall infill",
+  "description": "Triangular infill follows the same span, rise and plane as the roof.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "indoor"
+  ],
+  "aliases": [
+    "House Shell",
+    "Comanche",
+    "gable roof",
+    "building blocks",
+    "walls"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 5.4864,
+    "height": 0.9144,
+    "depth": 0.1524,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -0.1524
+    ],
+    "max": [
+      5.4864,
+      0.9144,
+      0.0
+    ],
+    "center": [
+      2.7432,
+      0.4572,
+      -0.0762
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "white",
+    "gray"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "reference-datum",
+      "type": "attachment",
+      "node": "reference-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "front-ridge",
+      "type": "attachment",
+      "node": "front-ridge",
+      "position": [
+        2.7432,
+        0.9144,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2,
+    "vertex_count": 6,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 3,
+    "file_size_bytes": 54280,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "shell-gable.glb",
+    "thumbnail": "shell-gable.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Triangular infill follows the same span, rise and plane as the roof.",
+      "recipe": "build_house_shell.py",
+      "datumBlenderMeters": [
+        0,
+        0,
+        2.5145999999999997
+      ],
+      "quadTicksM": 0.00635
+    },
+    "finishSlots": [
+      {
+        "id": "siding",
+        "material": "finish-siding",
+        "label": "Cream sage lap siding",
+        "properties": [
+          "base-color",
+          "base-color-texture",
+          "normal-texture",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "id": "interior",
+        "material": "finish-interior",
+        "label": "Warm painted drywall",
+        "properties": [
+          "base-color",
+          "base-color-texture",
+          "normal-texture",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original parametric Blender game art."
+  },
+  "material_slots": [
+    {
+      "id": "siding",
+      "material": "finish-siding",
+      "label": "Cream sage lap siding",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "normal-texture",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "interior",
+      "material": "finish-interior",
+      "label": "Warm painted drywall",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "normal-texture",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}

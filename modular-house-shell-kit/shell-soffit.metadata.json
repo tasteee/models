@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "45af0a16-2136-549c-866a-632e93c6813c",
+  "slug": "shell-soffit",
+  "name": "Matched eave soffit / left side",
+  "description": "Closes the underside under the left eave from the same wall-plate datum.",
+  "category": "architecture",
+  "subcategories": [
+    "ceilings"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "indoor"
+  ],
+  "aliases": [
+    "House Shell",
+    "Comanche",
+    "gable roof",
+    "building blocks",
+    "ceilings"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.9972,
+    "height": 0.999067,
+    "depth": 5.08,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.254,
+      -0.084667,
+      -4.826
+    ],
+    "max": [
+      2.7432,
+      0.9144,
+      0.254
+    ],
+    "center": [
+      1.2446,
+      0.414867,
+      -2.286
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "concrete",
+    "stone"
+  ],
+  "colors": [
+    "white",
+    "gray"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "reference-datum",
+      "type": "attachment",
+      "node": "reference-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 14,
+    "vertex_count": 16,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 1,
+    "file_size_bytes": 15756,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "shell-soffit.glb",
+    "thumbnail": "shell-soffit.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Closes the underside under the left eave from the same wall-plate datum.",
+      "recipe": "build_house_shell.py",
+      "datumBlenderMeters": [
+        0,
+        0,
+        2.5145999999999997
+      ],
+      "quadTicksM": 0.00635
+    },
+    "finishSlots": [
+      {
+        "id": "soffit",
+        "material": "finish-soffit",
+        "label": "Soft ivory vented soffit",
+        "properties": [
+          "base-color",
+          "base-color-texture",
+          "normal-texture",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original parametric Blender game art."
+  },
+  "material_slots": [
+    {
+      "id": "soffit",
+      "material": "finish-soffit",
+      "label": "Soft ivory vented soffit",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "normal-texture",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}

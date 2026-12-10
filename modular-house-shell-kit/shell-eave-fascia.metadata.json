@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "1f1e6018-9df3-5684-a751-2148c726289f",
+  "slug": "shell-eave-fascia",
+  "name": "Matched eave fascia / left side",
+  "description": "Long eave fascia, snapped from the left wall-plate datum.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "indoor"
+  ],
+  "aliases": [
+    "House Shell",
+    "Comanche",
+    "gable roof",
+    "building blocks",
+    "trim"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.0254,
+    "height": 0.12192,
+    "depth": 5.08,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.254,
+      -0.130387,
+      -4.826
+    ],
+    "max": [
+      -0.2286,
+      -0.008467,
+      0.254
+    ],
+    "center": [
+      -0.2413,
+      -0.069427,
+      -2.286
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "white",
+    "gray"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "reference-datum",
+      "type": "attachment",
+      "node": "reference-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 14,
+    "vertex_count": 20,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 2,
+    "file_size_bytes": 9876,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "shell-eave-fascia.glb",
+    "thumbnail": "shell-eave-fascia.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Long eave fascia, snapped from the left wall-plate datum.",
+      "recipe": "build_house_shell.py",
+      "datumBlenderMeters": [
+        0,
+        0,
+        2.5145999999999997
+      ],
+      "quadTicksM": 0.00635
+    },
+    "finishSlots": [
+      {
+        "id": "trim",
+        "material": "finish-trim",
+        "label": "Soft ivory fascia and trim",
+        "properties": [
+          "base-color",
+          "base-color-texture",
+          "normal-texture",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "id": "edge",
+        "material": "finish-edge",
+        "label": "Painted off-white edge",
+        "properties": [
+          "base-color",
+          "base-color-texture",
+          "normal-texture",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original parametric Blender game art."
+  },
+  "material_slots": [
+    {
+      "id": "trim",
+      "material": "finish-trim",
+      "label": "Soft ivory fascia and trim",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "normal-texture",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "edge",
+      "material": "finish-edge",
+      "label": "Painted off-white edge",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "normal-texture",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}

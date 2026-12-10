@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f74ca63d-b0a4-527d-9330-9939c39a53b2",
+  "slug": "shell-ceiling",
+  "name": "Independent flat ceiling panel",
+  "description": "A lightweight ceiling when there is no floor above. Locates to the clear room span.",
+  "category": "architecture",
+  "subcategories": [
+    "ceilings"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "indoor"
+  ],
+  "aliases": [
+    "House Shell",
+    "Comanche",
+    "gable roof",
+    "building blocks",
+    "ceilings"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 5.1816,
+    "height": 0.0381,
+    "depth": 4.2672,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -4.2672
+    ],
+    "max": [
+      5.1816,
+      0.0381,
+      0.0
+    ],
+    "center": [
+      2.5908,
+      0.01905,
+      -2.1336
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "concrete",
+    "stone"
+  ],
+  "colors": [
+    "white",
+    "gray"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "inside-corner-a",
+      "type": "attachment",
+      "node": "inside-corner-a",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "inside-corner-b",
+      "type": "attachment",
+      "node": "inside-corner-b",
+      "position": [
+        5.1816,
+        0.0,
+        -4.2672
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 12,
+    "vertex_count": 24,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 3,
+    "file_size_bytes": 24612,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "shell-ceiling.glb",
+    "thumbnail": "shell-ceiling.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "A lightweight ceiling when there is no floor above. Locates to the clear room span.",
+      "recipe": "build_house_shell.py",
+      "datumBlenderMeters": [
+        0.15239999999999998,
+        0.15239999999999998,
+        2.5145999999999997
+      ],
+      "quadTicksM": 0.00635
+    },
+    "finishSlots": [
+      {
+        "id": "ceiling",
+        "material": "finish-ceiling",
+        "label": "Soft light plaster ceiling",
+        "properties": [
+          "base-color",
+          "base-color-texture",
+          "normal-texture",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "id": "edge",
+        "material": "finish-edge",
+        "label": "Painted off-white edge",
+        "properties": [
+          "base-color",
+          "base-color-texture",
+          "normal-texture",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "id": "roof-under",
+        "material": "finish-roof-under",
+        "label": "Painted roof underside",
+        "properties": [
+          "base-color",
+          "base-color-texture",
+          "normal-texture",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original parametric Blender game art."
+  },
+  "material_slots": [
+    {
+      "id": "ceiling",
+      "material": "finish-ceiling",
+      "label": "Soft light plaster ceiling",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "normal-texture",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "edge",
+      "material": "finish-edge",
+      "label": "Painted off-white edge",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "normal-texture",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "roof-under",
+      "material": "finish-roof-under",
+      "label": "Painted roof underside",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "normal-texture",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}

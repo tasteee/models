@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4b0ef3ea-c4ae-5a2c-a87d-85c8f3dd68e1",
+  "slug": "shell-floor",
+  "name": "Six-inch floor slab with independent underside",
+  "description": "Walkable face at z=0 in Blender. Switch top and underside separately; use one slab between stories.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "indoor"
+  ],
+  "aliases": [
+    "House Shell",
+    "Comanche",
+    "gable roof",
+    "building blocks",
+    "floors"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 5.4864,
+    "height": 0.1524,
+    "depth": 4.572,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.1524,
+      -4.572
+    ],
+    "max": [
+      5.4864,
+      0.0,
+      0.0
+    ],
+    "center": [
+      2.7432,
+      -0.0762,
+      -2.286
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "concrete",
+    "stone"
+  ],
+  "colors": [
+    "green",
+    "brown",
+    "gray"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "finished-floor-origin",
+      "type": "attachment",
+      "node": "finished-floor-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "opposite-floor-corner",
+      "type": "attachment",
+      "node": "opposite-floor-corner",
+      "position": [
+        5.4864,
+        0.0,
+        -4.572
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 12,
+    "vertex_count": 24,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 4,
+    "file_size_bytes": 119832,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "shell-floor.glb",
+    "thumbnail": "shell-floor.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Walkable face at z=0 in Blender. Switch top and underside separately; use one slab between stories.",
+      "recipe": "build_house_shell.py",
+      "datumBlenderMeters": [
+        0,
+        0,
+        0
+      ],
+      "quadTicksM": 0.00635
+    },
+    "finishSlots": [
+      {
+        "id": "ceiling",
+        "material": "finish-ceiling",
+        "label": "Soft light plaster ceiling",
+        "properties": [
+          "base-color",
+          "base-color-texture",
+          "normal-texture",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "id": "slab-edge",
+        "material": "finish-slab-edge",
+        "label": "Cut slab edge",
+        "properties": [
+          "base-color",
+          "base-color-texture",
+          "normal-texture",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "id": "floor",
+        "material": "finish-floor",
+        "label": "Honey oak floor",
+        "properties": [
+          "base-color",
+          "base-color-texture",
+          "normal-texture",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original parametric Blender game art."
+  },
+  "material_slots": [
+    {
+      "id": "ceiling",
+      "material": "finish-ceiling",
+      "label": "Soft light plaster ceiling",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "normal-texture",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "slab-edge",
+      "material": "finish-slab-edge",
+      "label": "Cut slab edge",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "normal-texture",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "floor",
+      "material": "finish-floor",
+      "label": "Honey oak floor",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "normal-texture",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}
