@@ -116,6 +116,8 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 - [x] [Gas Canopy & Service Kit](../gas-canopy-service-kit/README.md): single and double roof bays, fascia and corner trim, supports, light, tire-air machine, and dumpster with separate lid.
 
+- [x] [Gas Roadside & Storefront Kit](../gas-roadside-storefront-kit/README.md): two roadside price signs, canopy number sign, blank grade badge, bagged-ice freezer, cage, and separate cylinders.
+
 ## Recommended build order
 
 1. **Restaurant Read Kit:** double booth, pedestal dining table, tubular diner chair, soda fountain, condiment pump station, tabletop caddy, order/pickup counter, menu panel, and flat-top griddle. Put these in a single cutaway counter-service layout to check the silhouette from the entry.

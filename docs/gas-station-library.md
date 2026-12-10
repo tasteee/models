@@ -20,18 +20,20 @@ Published: [Period Gas Station Starter](../period-gas-station-starter/README.md)
 
 ## Pump island, canopy, and retail exterior
 
+Published: [Gas Roadside & Storefront Kit](../gas-roadside-storefront-kit/README.md).
+
 Published: [Gas Canopy & Service Kit](../gas-canopy-service-kit/README.md).
 
 - [x] Single-bay and double-bay canopy modules with fascia segments and corner pieces
 - [x] Square canopy column and optional protective base
 - [x] Recessed canopy light panel with a separate in-game light origin
-- [ ] Tall roadside price pylon with swappable changeable-number face
-- [ ] Low roadside monument sign as an alternative to the pylon
-- [ ] Pump number sign and blank swappable grade badges
+- [x] Tall roadside price pylon with swappable changeable-number face
+- [x] Low roadside monument sign as an alternative to the pylon
+- [x] Pump number sign and blank swappable grade badges
 - [ ] Service/out-of-order cover, maintenance cone, and removable caution sign
 - [ ] Pump-island breakaway marker and small shutoff placard as decorative props only
-- [ ] Outdoor bagged-ice freezer with usable graphics surface and static closed doors
-- [ ] Propane-cylinder cage and separate closed decorative cylinder, with empty and stocked display options
+- [x] Outdoor bagged-ice freezer with usable graphics surface and static closed doors
+- [x] Propane-cylinder cage and separate closed decorative cylinder, with empty and stocked display options
 - [ ] Windshield-fluid jug, automotive oil bottle, and funnel as separate retail props
 - [ ] Storefront water/ice refill machine
 - [ ] Covered firewood bundle rack
