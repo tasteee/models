@@ -79,6 +79,8 @@ Use `miscellaneous` as a legacy fallback. When a model lands there during planni
 
 - Use the exact `low-poly` tag for an asset intentionally authored and verified against its low-poly budget. Apply it to the primary mesh, not just to a lightweight LOD; there is no universal triangle cutoff across asset categories. The tag was added in taxonomy v2; unmodified v1 records remain valid.
 
+- Use the exact `claude` tag on every asset that Claude (Anthropic) built, so the library shows who made what. Leave it off assets made by other agents or by hand. The tag was added in taxonomy v4; records on older taxonomy versions remain valid.
+
 - Use tags for details such as form (`box-fan`, `flip-phone`), placement (`wall-mounted`, `countertop`), style or era (`mid-century`, `1990s`), setting (`laundromat`, `classroom`), or pose and presentation (`folded`, `hanging`, `rigged`). The metadata has dedicated fields for information such as materials and colors.
 - Use aliases for search terms such as `fridge`, `cell phone`, and `game system`. Use collections for themes such as Dorm Room, Music Studio, or Corner Store.
 - Put a TV stand under Furniture, a TV under Electronics, and a box fan under Appliances. A room collection can carry all three.
