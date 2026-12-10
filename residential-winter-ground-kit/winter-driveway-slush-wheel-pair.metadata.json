@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "391e8ad8-b499-5036-a4a7-34d561128134",
+  "slug": "winter-driveway-slush-wheel-pair",
+  "name": "Driveway Slush Wheel Pair",
+  "description": "Two sparse narrow slush strips centered at X ±0.762 m and approximately 2.44 m long along Z. No connecting mesh or collision.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "residential",
+    "Winter Ground Details",
+    "Comanche",
+    "late 2000s residential"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.021551,
+    "height": 0.01966,
+    "depth": 2.338627,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.010776,
+      0.0,
+      -1.169314
+    ],
+    "max": [
+      1.010776,
+      0.01966,
+      1.169314
+    ],
+    "center": [
+      0.0,
+      0.00983,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "snow",
+    "water"
+  ],
+  "colors": [
+    "white",
+    "gray",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "left-tire-center",
+      "type": "attachment",
+      "node": "winter-driveway-slush-wheel-pair::left-tire-center",
+      "position": [
+        -0.766131,
+        -0.0008,
+        -0.015541
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "right-tire-center",
+      "type": "attachment",
+      "node": "winter-driveway-slush-wheel-pair::right-tire-center",
+      "position": [
+        0.757869,
+        -0.0008,
+        -0.015541
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1600,
+    "vertex_count": 2800,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 80532,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-driveway-slush-wheel-pair.glb",
+    "thumbnail": "winter-driveway-slush-wheel-pair.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Bottom center datum, Y=0 is support surface. Front faces +Z. Thin overlay that follows the base pavement grade. No collider or background slab. If the receiving terrain is uneven, adjust grade or use separate matching patches. The Z axis is the lane travel direction. Nominal wheel track centers are 1.524 m apart.",
+      "surface": "ground"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  }
+}

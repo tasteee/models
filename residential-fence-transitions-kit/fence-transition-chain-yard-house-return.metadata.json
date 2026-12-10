@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "5a847b74-3efa-59d6-ba8f-30075e01dbc8",
+  "slug": "fence-transition-chain-yard-house-return",
+  "name": "Chain-link fence-to-house end",
+  "description": "A short exterior chain yard panel with a steel house jamb and flush galvanized siding-mount plates.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Fence Transitions",
+    "chain link wall end",
+    "house connection",
+    "side-yard fence termination"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6,
+    "height": 1.181705,
+    "depth": 0.1,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.077295,
+      -0.05
+    ],
+    "max": [
+      0.6,
+      1.259,
+      0.05
+    ],
+    "center": [
+      0.3,
+      0.668148,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "snap-start",
+      "type": "attachment",
+      "node": "fence-transition-chain-yard-house-return::snap-start",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "snap-end",
+      "type": "attachment",
+      "node": "fence-transition-chain-yard-house-return::snap-end",
+      "position": [
+        0.6,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-anchor",
+      "type": "wall-mount",
+      "node": "fence-transition-chain-yard-house-return::wall-anchor",
+      "position": [
+        0.6,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1104,
+    "vertex_count": 2094,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 77164,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fence-transition-chain-yard-house-return.glb",
+    "thumbnail": "fence-transition-chain-yard-house-return.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Connect existing post center at X=0. Wall plane is X=+0.600 m, +Y up, same rails and mesh elevations as chain-yard.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    },
+    "fence_kit": {
+      "system": "chain-yard",
+      "role": "wall-end",
+      "reference_height_m": 1.22,
+      "alignment": "Panel plane X–Y, +Y up. Ground is Y=0 at start. Match anchors instead of AABBs.",
+      "nominal_span_m": 0.6,
+      "anchors": {
+        "snap_start": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "snap_end": [
+          0.6,
+          0.0,
+          0.0
+        ],
+        "wall_anchor": [
+          0.6,
+          0.0,
+          0.0
+        ]
+      },
+      "includes_end_posts": false,
+      "includes_step_post": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

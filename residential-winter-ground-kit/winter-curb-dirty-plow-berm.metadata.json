@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "9a9b7956-de83-59f3-ab5b-3b723fc39c0f",
+  "slug": "winter-curb-dirty-plow-berm",
+  "name": "Dirty Curbside Plow Berm",
+  "description": "8-foot curb-parallel dirty remnant with cut chunks and a gray slush skirt. Visual-only on top of existing terrain.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "residential",
+    "Winter Ground Details",
+    "Comanche",
+    "late 2000s residential"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.172,
+    "depth": 0.420381,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2192,
+      0.0,
+      -0.21019
+    ],
+    "max": [
+      1.2192,
+      0.172,
+      0.21019
+    ],
+    "center": [
+      0.0,
+      0.086,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "snow",
+    "soil",
+    "water"
+  ],
+  "colors": [
+    "white",
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "edge-left",
+      "type": "attachment",
+      "node": "winter-curb-dirty-plow-berm::edge-left",
+      "position": [
+        -1.2192,
+        0.0,
+        0.009915
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "edge-right",
+      "type": "attachment",
+      "node": "winter-curb-dirty-plow-berm::edge-right",
+      "position": [
+        1.2192,
+        0.0,
+        0.009915
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 152,
+    "vertex_count": 398,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 14892,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-curb-dirty-plow-berm.glb",
+    "thumbnail": "winter-curb-dirty-plow-berm.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Bottom center datum, Y=0 is support surface. Front faces +Z. Thin overlay that follows the base pavement grade. No collider or background slab. If the receiving terrain is uneven, adjust grade or use separate matching patches. X is the edge direction; use the GLB extent to set spacing while leaving small real-world breaks.",
+      "surface": "ground"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  }
+}

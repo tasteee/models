@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f341ee7a-cd6b-5bb4-956a-49c50d67ae02",
+  "slug": "fence-transition-cedar-house-return",
+  "name": "Cedar privacy fence-to-house end",
+  "description": "Dog-ear privacy panel ends in a continuous narrow cedar wall batten and small metal tabs, preserving the original rear rail heights.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Fence Transitions",
+    "cedar privacy wall end",
+    "siding batten",
+    "side yard termination"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6,
+    "height": 1.788,
+    "depth": 0.14,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.046,
+      -0.079
+    ],
+    "max": [
+      0.6,
+      1.834,
+      0.061
+    ],
+    "center": [
+      0.3,
+      0.94,
+      -0.009
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "snap-start",
+      "type": "attachment",
+      "node": "fence-transition-cedar-house-return::snap-start",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "snap-end",
+      "type": "attachment",
+      "node": "fence-transition-cedar-house-return::snap-end",
+      "position": [
+        0.6,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-anchor",
+      "type": "wall-mount",
+      "node": "fence-transition-cedar-house-return::wall-anchor",
+      "position": [
+        0.6,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 568,
+    "vertex_count": 1032,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 42960,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fence-transition-cedar-house-return.glb",
+    "thumbnail": "fence-transition-cedar-house-return.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Connect existing post center at X=0 and siding plane at +0.600 m. Wall fastener motif is visual, not structural guidance.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    },
+    "fence_kit": {
+      "system": "privacy-wood",
+      "role": "wall-end",
+      "reference_height_m": 1.83,
+      "alignment": "Panel plane X–Y, +Y up. Ground is Y=0 at start. Match anchors instead of AABBs.",
+      "nominal_span_m": 0.6,
+      "anchors": {
+        "snap_start": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "snap_end": [
+          0.6,
+          0.0,
+          0.0
+        ],
+        "wall_anchor": [
+          0.6,
+          0.0,
+          0.0
+        ]
+      },
+      "includes_end_posts": false,
+      "includes_step_post": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

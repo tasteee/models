@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7292bb4e-c857-55d8-87a3-15aebf46bd05",
+  "slug": "patio-umbrella-stand",
+  "name": "Weighted patio umbrella stand",
+  "description": "Low cast-iron deck base with open steel socket and separate clamp knob.",
+  "category": "furniture",
+  "subcategories": [
+    "storage"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Patios and Cookouts",
+    "Comanche",
+    "residential exterior",
+    "outdoor furniture utility"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.464,
+    "height": 0.232,
+    "depth": 0.464,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.232,
+      0.0,
+      -0.232
+    ],
+    "max": [
+      0.232,
+      0.232,
+      0.232
+    ],
+    "center": [
+      0.0,
+      0.116,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "umbrella-pole-center",
+      "type": "attachment",
+      "node": "Weighted patio umbrella stand::umbrella-pole-center",
+      "position": [
+        0.0,
+        0.231,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "umbrella-pole-stop",
+      "type": "attachment",
+      "node": "Weighted patio umbrella stand::umbrella-pole-stop",
+      "position": [
+        0.0,
+        0.072,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 604,
+    "vertex_count": 1104,
+    "mesh_count": 12,
+    "primitive_count": 12,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 39404,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "patio-umbrella-stand.glb",
+    "thumbnail": "patio-umbrella-stand.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Set bottom center on floor. Open socket accepts a visually compatible pole: nominal 56 mm bore, do not assume real product certification.",
+      "socketNominalBoreMeters": 0.056,
+      "shaftStopHeightMeters": 0.072
+    },
+    "authoredColorSlots": [
+      {
+        "id": "socket-paint",
+        "material": "patio forest paint",
+        "label": "Socket color",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.13500000536441803,
+            0.2840000092983246,
+            0.2280000001192093,
+            1
+          ]
+        }
+      },
+      {
+        "id": "ballast-finish",
+        "material": "hammered iron metal",
+        "label": "Weighted cast base",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.1679999977350235,
+            0.20000000298023224,
+            0.1809999942779541,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "socket-paint",
+      "material": "patio forest paint",
+      "label": "Socket color",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.13500000536441803,
+          0.2840000092983246,
+          0.2280000001192093,
+          1
+        ]
+      }
+    },
+    {
+      "id": "ballast-finish",
+      "material": "hammered iron metal",
+      "label": "Weighted cast base",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.1679999977350235,
+          0.20000000298023224,
+          0.1809999942779541,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

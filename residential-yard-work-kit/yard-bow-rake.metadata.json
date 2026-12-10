@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "97e67f60-74bc-5b0d-9e4a-3e6382f9a3d0",
+  "slug": "yard-bow-rake",
+  "name": "Twelve-tooth bow rake",
+  "description": "Low-profile steel rake with twelve connected teeth, a continuous bow, and a hardwood shaft with rubber sleeve.",
+  "category": "tools",
+  "subcategories": [
+    "gardening-tools"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Yard Work",
+    "Comanche",
+    "residential exterior",
+    "outdoor yard tool"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.443,
+    "height": 0.194934,
+    "depth": 1.391739,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2215,
+      0.0,
+      -0.682811
+    ],
+    "max": [
+      0.2215,
+      0.194934,
+      0.708928
+    ],
+    "center": [
+      0.0,
+      0.097467,
+      0.013059
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber",
+    "wood"
+  ],
+  "colors": [
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "handle-grip-center",
+      "type": "attachment",
+      "node": "Twelve-tooth bow rake::handle-grip-center",
+      "position": [
+        0.0,
+        0.159,
+        -0.528
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tooth-center",
+      "type": "attachment",
+      "node": "Twelve-tooth bow rake::tooth-center",
+      "position": [
+        0.0,
+        0.048,
+        0.665
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 872,
+    "vertex_count": 1660,
+    "mesh_count": 18,
+    "primitive_count": 18,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 52888,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "yard-bow-rake.glb",
+    "thumbnail": "yard-bow-rake.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Bottom origin at floor in meters; GLB +Z faces front."
+    },
+    "authoredColorSlots": [
+      {
+        "id": "handle-finish",
+        "material": "warm handle wood",
+        "label": "Hardwood shaft",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.6000000238418579,
+            0.4259999990463257,
+            0.26899999380111694,
+            1
+          ]
+        }
+      },
+      {
+        "id": "metal-head",
+        "material": "body charcoal metal",
+        "label": "Steel bow and tine color",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.09300000220537186,
+            0.1120000034570694,
+            0.10100000351667404,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "handle-finish",
+      "material": "warm handle wood",
+      "label": "Hardwood shaft",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.6000000238418579,
+          0.4259999990463257,
+          0.26899999380111694,
+          1
+        ]
+      }
+    },
+    {
+      "id": "metal-head",
+      "material": "body charcoal metal",
+      "label": "Steel bow and tine color",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.09300000220537186,
+          0.1120000034570694,
+          0.10100000351667404,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

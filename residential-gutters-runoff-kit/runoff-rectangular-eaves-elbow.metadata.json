@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "58c1f0f3-9a57-5f51-837b-4d01a2114cf5",
+  "slug": "runoff-rectangular-eaves-elbow",
+  "name": "Rectangular eaves-to-leader offset elbow",
+  "description": "Short hollow galvanized jog with an inward offset. Seats between the open gutter outlet bridge and the existing eight-foot rectangular rainwater leader.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Gutters and Runoff",
+    "Comanche",
+    "civic recreation",
+    "wall fascia drain adapter"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.08382,
+    "height": 0.12065,
+    "depth": 0.08001,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.04191,
+      -0.12065,
+      -0.04572
+    ],
+    "max": [
+      0.04191,
+      0.0,
+      0.03429
+    ],
+    "center": [
+      0.0,
+      -0.060325,
+      -0.005715
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "inlet",
+      "type": "attachment",
+      "node": "runoff-rectangular-eaves-elbow::inlet",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "leader-top",
+      "type": "attachment",
+      "node": "runoff-rectangular-eaves-elbow::leader-top",
+      "position": [
+        0.0,
+        -0.12065,
+        -0.01143
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 80,
+    "vertex_count": 120,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 5804,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "runoff-rectangular-eaves-elbow.glb",
+    "thumbnail": "runoff-rectangular-eaves-elbow.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Inlet at outlet bridge leader-seat; leader-top is 4.75 in lower and 0.45 in closer to wall. Match existing gutter_top, without resizing."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

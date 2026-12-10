@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "dae99ba0-5945-5b05-888a-433815a31bed",
+  "slug": "runoff-k-style-outside-corner",
+  "name": "Open K-style gutter outside corner",
+  "description": "A seam-free outside quarter sweep with the same open cross-section as the straight gutter.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Gutters and Runoff",
+    "Comanche",
+    "civic recreation",
+    "wall fascia drain"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.4318,
+    "height": 0.096774,
+    "depth": 0.4318,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.096012,
+      -0.3048
+    ],
+    "max": [
+      0.4318,
+      0.000762,
+      0.127
+    ],
+    "center": [
+      0.2159,
+      -0.047625,
+      -0.0889
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "inlet",
+      "type": "attachment",
+      "node": "runoff-k-style-outside-corner::inlet",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "outlet",
+      "type": "attachment",
+      "node": "runoff-k-style-outside-corner::outlet",
+      "position": [
+        0.3048,
+        0.0,
+        -0.3048
+      ],
+      "rotation": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 248,
+    "vertex_count": 428,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 16704,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "runoff-k-style-outside-corner.glb",
+    "thumbnail": "runoff-k-style-outside-corner.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Tangent entry along +X; centerline radius 12 in, endpoint (+12,0,-12) in, exit yaw 90° glTF."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

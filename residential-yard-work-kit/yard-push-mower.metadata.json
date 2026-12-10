@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b0ef65c2-8795-5c07-bc3b-cba8ee1040e1",
+  "slug": "yard-push-mower",
+  "name": "Push lawn mower",
+  "description": "Stamped green push mower with four individually editable wheels, stamped deck, molded motor cover, joined handle, and safety bail silhouette.",
+  "category": "tools",
+  "subcategories": [
+    "power-tools"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Yard Work",
+    "Comanche",
+    "residential exterior",
+    "outdoor yard machinery"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.594,
+    "height": 1.086,
+    "depth": 1.191,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.297,
+      0.0,
+      -0.747
+    ],
+    "max": [
+      0.297,
+      1.086,
+      0.444
+    ],
+    "center": [
+      0.0,
+      0.543,
+      -0.1515
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "green",
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "rear-wheel-axis",
+      "type": "attachment",
+      "node": "Push lawn mower::rear-wheel-axis",
+      "position": [
+        0.0,
+        0.107,
+        -0.199
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "front-wheel-axis",
+      "type": "attachment",
+      "node": "Push lawn mower::front-wheel-axis",
+      "position": [
+        0.0,
+        0.078,
+        0.296
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "handle-fold-axis-center",
+      "type": "attachment",
+      "node": "Push lawn mower::handle-fold-axis-center",
+      "position": [
+        0.0,
+        0.243,
+        -0.176
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1418,
+    "vertex_count": 2530,
+    "mesh_count": 37,
+    "primitive_count": 37,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 91064,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "yard-push-mower.glb",
+    "thumbnail": "yard-push-mower.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ground datum; paired wheel axes and handle pivot provided. No engine or wheel animation bundled."
+    },
+    "authoredColorSlots": [
+      {
+        "id": "deck-paint",
+        "material": "mower deck paint",
+        "label": "Deck and wheel hubs",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.27900001406669617,
+            0.41999998688697815,
+            0.19099999964237213,
+            1
+          ]
+        }
+      },
+      {
+        "id": "cowling-plastic",
+        "material": "mower shell plastic",
+        "label": "Motor cowl",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.1899999976158142,
+            0.23499999940395355,
+            0.17000000178813934,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "deck-paint",
+      "material": "mower deck paint",
+      "label": "Deck and wheel hubs",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.27900001406669617,
+          0.41999998688697815,
+          0.19099999964237213,
+          1
+        ]
+      }
+    },
+    {
+      "id": "cowling-plastic",
+      "material": "mower shell plastic",
+      "label": "Motor cowl",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.1899999976158142,
+          0.23499999940395355,
+          0.17000000178813934,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

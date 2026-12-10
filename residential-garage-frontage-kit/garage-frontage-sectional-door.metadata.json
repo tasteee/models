@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "498caffa-b121-563f-9129-05476cef4c87",
+  "slug": "garage-frontage-sectional-door",
+  "name": "Animated four-section overhead garage door",
+  "description": "Four stamped-panel sections follow an independent vertical-to-horizontal guide path with true per-section motion and supported roller silhouettes. Fixed trim, seals and tracks are separate companion assets.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "garage door",
+    "animated overhead door",
+    "four-segment garage door"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.829052,
+    "height": 2.171285,
+    "depth": 0.099687,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.414526,
+      -0.018842,
+      -0.225806
+    ],
+    "max": [
+      1.414526,
+      2.152442,
+      -0.126119
+    ],
+    "center": [
+      0.0,
+      1.0668,
+      -0.175963
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber",
+    "wood"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "brown"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "mount-sill",
+      "type": "attachment",
+      "node": "garage-frontage-sectional-door::mount-sill",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "outside-face",
+      "type": "attachment",
+      "node": "garage-frontage-sectional-door::outside-face",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "clear-left",
+      "type": "attachment",
+      "node": "garage-frontage-sectional-door::clear-left",
+      "position": [
+        -1.3716,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "clear-right",
+      "type": "attachment",
+      "node": "garage-frontage-sectional-door::clear-right",
+      "position": [
+        1.3716,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2112,
+    "vertex_count": 3952,
+    "mesh_count": 4,
+    "primitive_count": 17,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 129084,
+    "has_animations": true,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "garage-frontage-sectional-door.glb",
+    "thumbnail": "garage-frontage-sectional-door.webp"
+  },
+  "extensions": {
+    "authored_animation": {
+      "clip": "Garage_OpenHoldClose",
+      "duration_seconds": 5.5,
+      "open_hold_seconds": [
+        2.5,
+        3.0
+      ],
+      "moving_nodes": [
+        "GarageSection_01",
+        "GarageSection_02",
+        "GarageSection_03",
+        "GarageSection_04"
+      ],
+      "collision": "not provided"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

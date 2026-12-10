@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0a3f74de-2518-56bd-a23c-5e7678f97fe6",
+  "slug": "yard-steel-wheelbarrow",
+  "name": "Steel garden wheelbarrow",
+  "description": "Wheelbarrow with formed open metal tray, connected timber rails, rubber grip, welded resting trestle and a single tire.",
+  "category": "tools",
+  "subcategories": [
+    "gardening-tools"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Yard Work",
+    "Comanche",
+    "residential exterior",
+    "outdoor yard utility"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.705797,
+    "height": 0.624,
+    "depth": 1.487079,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.352899,
+      0.0,
+      -0.787079
+    ],
+    "max": [
+      0.352899,
+      0.624,
+      0.7
+    ],
+    "center": [
+      0.0,
+      0.312,
+      -0.04354
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber",
+    "wood"
+  ],
+  "colors": [
+    "green",
+    "orange",
+    "black",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wheel-axis",
+      "type": "attachment",
+      "node": "Steel garden wheelbarrow::wheel-axis",
+      "position": [
+        0.0,
+        0.174,
+        0.527
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tray-load-center",
+      "type": "attachment",
+      "node": "Steel garden wheelbarrow::tray-load-center",
+      "position": [
+        0.0,
+        0.466,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1064,
+    "vertex_count": 1950,
+    "mesh_count": 19,
+    "primitive_count": 19,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 67284,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "yard-steel-wheelbarrow.glb",
+    "thumbnail": "yard-steel-wheelbarrow.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ground datum; wheel axis and tray load-center empty anchors available."
+    },
+    "authoredColorSlots": [
+      {
+        "id": "tray-paint",
+        "material": "barrow enamel",
+        "label": "Steel basin",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.2800000011920929,
+            0.37299999594688416,
+            0.23999999463558197,
+            1
+          ]
+        }
+      },
+      {
+        "id": "handle-finish",
+        "material": "warm handle wood",
+        "label": "Timber handles",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.6000000238418579,
+            0.4259999990463257,
+            0.26899999380111694,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "tray-paint",
+      "material": "barrow enamel",
+      "label": "Steel basin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.2800000011920929,
+          0.37299999594688416,
+          0.23999999463558197,
+          1
+        ]
+      }
+    },
+    {
+      "id": "handle-finish",
+      "material": "warm handle wood",
+      "label": "Timber handles",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.6000000238418579,
+          0.4259999990463257,
+          0.26899999380111694,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

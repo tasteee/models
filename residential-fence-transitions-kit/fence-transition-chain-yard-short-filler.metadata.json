@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7a3e50c9-b3d5-588d-a6ef-1c3d6c3c9fec",
+  "slug": "fence-transition-chain-yard-short-filler",
+  "name": "Residential chain-link 0.60 m gap filler",
+  "description": "Short matching chain-yard filler with brushed zinc diamond wires, top rail and clipped tension ends.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Fence Transitions",
+    "chain link short filler",
+    "zinc infill",
+    "residential fence gap"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6,
+    "height": 1.138628,
+    "depth": 0.044,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.077295,
+      -0.022
+    ],
+    "max": [
+      0.6,
+      1.215923,
+      0.022
+    ],
+    "center": [
+      0.3,
+      0.646609,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "snap-start",
+      "type": "attachment",
+      "node": "fence-transition-chain-yard-short-filler::snap-start",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "snap-end",
+      "type": "attachment",
+      "node": "fence-transition-chain-yard-short-filler::snap-end",
+      "position": [
+        0.6,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 756,
+    "vertex_count": 1470,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 54996,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fence-transition-chain-yard-short-filler.glb",
+    "thumbnail": "fence-transition-chain-yard-short-filler.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Planar span starts at X=0 and ends at +0.600 m. Existing posts are reused, not included.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    },
+    "fence_kit": {
+      "system": "chain-yard",
+      "role": "short-filler",
+      "reference_height_m": 1.22,
+      "alignment": "Panel plane X–Y, +Y up. Ground is Y=0 at start. Match anchors instead of AABBs.",
+      "nominal_span_m": 0.6,
+      "anchors": {
+        "snap_start": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "snap_end": [
+          0.6,
+          0.0,
+          0.0
+        ]
+      },
+      "includes_end_posts": false,
+      "includes_step_post": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

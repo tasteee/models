@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "82ae663f-1199-5ed6-8b3a-909e91e8d6b6",
+  "slug": "backyard-covered-side-entry-canopy",
+  "name": "Covered side-entry canopy",
+  "description": "Sheet-metal awning with standing seams, connected wall braces and a folded drip lip.",
+  "category": "architecture",
+  "subcategories": [
+    "roofs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Rear Entries and Stoops",
+    "back entrance"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2192,
+    "height": 0.686817,
+    "depth": 1.245362,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6096,
+      -0.62992,
+      -0.02286
+    ],
+    "max": [
+      0.6096,
+      0.056897,
+      1.222502
+    ],
+    "center": [
+      0.0,
+      -0.286511,
+      0.599821
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "backyard-covered-side-entry-canopy::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "eave-front",
+      "type": "attachment",
+      "node": "backyard-covered-side-entry-canopy::eave-front",
+      "position": [
+        0.0,
+        -0.308356,
+        1.2192
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 384,
+    "vertex_count": 684,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 27640,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "backyard-covered-side-entry-canopy.glb",
+    "thumbnail": "backyard-covered-side-entry-canopy.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Place rear eave at chosen elevation (example +84 in above local grade). 48 in wide and projects 48 in. No door geometry or mandated door opening.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

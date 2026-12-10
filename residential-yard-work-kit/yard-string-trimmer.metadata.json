@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7ac36bdd-d858-54c2-a7fa-0f8d45b81ee5",
+  "slug": "yard-string-trimmer",
+  "name": "Curved-shaft string trimmer",
+  "description": "Low-poly curved-shaft trimmer with an uninterrupted shaft, color-separated housing, D-grip, spool head and crescent guard.",
+  "category": "tools",
+  "subcategories": [
+    "power-tools"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Yard Work",
+    "Comanche",
+    "residential exterior",
+    "outdoor yard tool"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.319573,
+    "height": 0.456097,
+    "depth": 1.511628,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.156663,
+      -0.0,
+      -0.89232
+    ],
+    "max": [
+      0.16291,
+      0.456097,
+      0.619308
+    ],
+    "center": [
+      0.003124,
+      0.228048,
+      -0.136506
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "trimmer-head-axis",
+      "type": "attachment",
+      "node": "Curved-shaft string trimmer::trimmer-head-axis",
+      "position": [
+        0.0,
+        0.107734,
+        0.535496
+      ],
+      "rotation": [
+        -0.096744,
+        0.0,
+        0.0,
+        0.995309
+      ]
+    },
+    {
+      "id": "front-grip",
+      "type": "attachment",
+      "node": "Curved-shaft string trimmer::front-grip",
+      "position": [
+        0.0,
+        0.417355,
+        -0.104104
+      ],
+      "rotation": [
+        -0.096744,
+        0.0,
+        0.0,
+        0.995309
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 756,
+    "vertex_count": 1410,
+    "mesh_count": 23,
+    "primitive_count": 23,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 54936,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "yard-string-trimmer.glb",
+    "thumbnail": "yard-string-trimmer.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor display datum with guard and heel resting on ground. Head and handle anchors are positioning only."
+    },
+    "authoredColorSlots": [
+      {
+        "id": "body-color",
+        "material": "enamel red plastic",
+        "label": "Shroud and guard",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.6899999976158142,
+            0.1720000058412552,
+            0.09799999743700027,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "body-color",
+      "material": "enamel red plastic",
+      "label": "Shroud and guard",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.6899999976158142,
+          0.1720000058412552,
+          0.09799999743700027,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

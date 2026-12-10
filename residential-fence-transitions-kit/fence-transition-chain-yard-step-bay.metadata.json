@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "2f34def1-5a08-557c-8a16-2457bb109d2a",
+  "slug": "fence-transition-chain-yard-step-bay",
+  "name": "Residential chain-link stepped bay",
+  "description": "Two level zinc chain-link half bays with a built-in galvanized center post, transitioning onto a higher adjacent yard tier.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Fence Transitions",
+    "stepped yard fence",
+    "fence grade break",
+    "raised yard tier"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2,
+    "height": 1.633,
+    "depth": 0.0756,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.15,
+      -0.0378
+    ],
+    "max": [
+      1.2,
+      1.483,
+      0.0378
+    ],
+    "center": [
+      0.6,
+      0.6665,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "snap-start",
+      "type": "attachment",
+      "node": "fence-transition-chain-yard-step-bay::snap-start",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "snap-end",
+      "type": "attachment",
+      "node": "fence-transition-chain-yard-step-bay::snap-end",
+      "position": [
+        1.2,
+        0.2,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "built-in-step-post",
+      "type": "attachment",
+      "node": "fence-transition-chain-yard-step-bay::built-in-step-post",
+      "position": [
+        0.6,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1628,
+    "vertex_count": 3132,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 113536,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fence-transition-chain-yard-step-bay.glb",
+    "thumbnail": "fence-transition-chain-yard-step-bay.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "X=0 at lower grade, end [1.2,0.20,0] m on upper grade, for an exact 20 cm rise. Center post included, end posts not included.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    },
+    "fence_kit": {
+      "system": "chain-yard",
+      "role": "stepped-transition",
+      "reference_height_m": 1.22,
+      "alignment": "Panel plane X–Y, +Y up. Ground is Y=0 at start. Match anchors instead of AABBs.",
+      "nominal_span_m": 1.2,
+      "anchors": {
+        "snap_start": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "snap_end": [
+          1.2,
+          0.2,
+          0.0
+        ],
+        "built_in_step_post": [
+          0.6,
+          0.0,
+          0.0
+        ]
+      },
+      "includes_end_posts": false,
+      "includes_step_post": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

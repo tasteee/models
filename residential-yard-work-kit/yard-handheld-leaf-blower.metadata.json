@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "26a684f4-df87-52ab-88ae-f70d6b4f2f84",
+  "slug": "yard-handheld-leaf-blower",
+  "name": "Handheld leaf blower",
+  "description": "Rounded red yard blower with hollow tapered nozzle lip, raised intake grilles and an integral carrying handle.",
+  "category": "tools",
+  "subcategories": [
+    "power-tools"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Yard Work",
+    "Comanche",
+    "residential exterior",
+    "outdoor yard tool"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.305,
+    "height": 0.438,
+    "depth": 0.72,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1525,
+      0.0,
+      -0.205
+    ],
+    "max": [
+      0.1525,
+      0.438,
+      0.515
+    ],
+    "center": [
+      0.0,
+      0.219,
+      0.155
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "carry-grip",
+      "type": "attachment",
+      "node": "Handheld leaf blower::carry-grip",
+      "position": [
+        0.0,
+        0.404,
+        -0.05
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 816,
+    "vertex_count": 1496,
+    "mesh_count": 21,
+    "primitive_count": 21,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 53876,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "yard-handheld-leaf-blower.glb",
+    "thumbnail": "yard-handheld-leaf-blower.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Bottom origin at floor in meters; GLB +Z faces front."
+    },
+    "authoredColorSlots": [
+      {
+        "id": "shell-color",
+        "material": "enamel red plastic",
+        "label": "Blower shell",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.6899999976158142,
+            0.1720000058412552,
+            0.09799999743700027,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "shell-color",
+      "material": "enamel red plastic",
+      "label": "Blower shell",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.6899999976158142,
+          0.1720000058412552,
+          0.09799999743700027,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "153ea457-c815-54a0-b359-19a55d850741",
+  "slug": "runoff-tapered-splash-block",
+  "name": "Tapered concrete runoff splash block",
+  "description": "Open concrete splash block with a gentle fall and two tapering side ribs. The widened appearance is geometric, not a rectangular texture.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Gutters and Runoff",
+    "Comanche",
+    "civic recreation",
+    "ground runoff trough"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.302768,
+    "height": 0.06858,
+    "depth": 0.6604,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.151384,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.151384,
+      0.06858,
+      0.6604
+    ],
+    "center": [
+      0.0,
+      0.03429,
+      0.3302
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground-center-at-upstream-edge",
+      "type": "attachment",
+      "node": "runoff-tapered-splash-block::ground-center-at-upstream-edge",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "shoe-center",
+      "type": "attachment",
+      "node": "runoff-tapered-splash-block::shoe-center",
+      "position": [
+        0.0,
+        0.05588,
+        0.03302
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 36,
+    "vertex_count": 72,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 3964,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "runoff-tapered-splash-block.glb",
+    "thumbnail": "runoff-tapered-splash-block.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Place at grade and +Z downhill. With the original 8-ft leader align shoe-center to its outlet; origin ends up Z=8.75 in from wall."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

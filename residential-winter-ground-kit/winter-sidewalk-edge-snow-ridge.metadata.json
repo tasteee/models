@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "49671a92-e458-5933-b848-7e5a6d767a00",
+  "slug": "winter-sidewalk-edge-snow-ridge",
+  "name": "Sidewalk Edge Snow Ridge",
+  "description": "Thin continuous shaped snow ridge for the edge of an existing sidewalk, 6-foot length axis along X. Visual only; no ground slab or collider.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "residential",
+    "Winter Ground Details",
+    "Comanche",
+    "late 2000s residential"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8288,
+    "height": 0.106,
+    "depth": 0.33191,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9144,
+      0.0,
+      -0.165955
+    ],
+    "max": [
+      0.9144,
+      0.106,
+      0.165955
+    ],
+    "center": [
+      0.0,
+      0.053,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "snow",
+    "water"
+  ],
+  "colors": [
+    "gray",
+    "white",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "edge-left",
+      "type": "attachment",
+      "node": "winter-sidewalk-edge-snow-ridge::edge-left",
+      "position": [
+        -0.9144,
+        0.0,
+        0.00522
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "edge-right",
+      "type": "attachment",
+      "node": "winter-sidewalk-edge-snow-ridge::edge-right",
+      "position": [
+        0.9144,
+        0.0,
+        0.00522
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 128,
+    "vertex_count": 334,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 12472,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-sidewalk-edge-snow-ridge.glb",
+    "thumbnail": "winter-sidewalk-edge-snow-ridge.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Bottom center datum, Y=0 is support surface. Front faces +Z. Thin overlay that follows the base pavement grade. No collider or background slab. If the receiving terrain is uneven, adjust grade or use separate matching patches. X is the edge direction; use the GLB extent to set spacing while leaving small real-world breaks.",
+      "surface": "ground"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  }
+}
