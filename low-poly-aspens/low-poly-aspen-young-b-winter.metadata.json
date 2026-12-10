@@ -1,0 +1,250 @@
+{
+  "date_added": "2026-12-10T22:40:06Z",
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2930dc55-e168-5e74-bd53-e2eda6f8516d",
+  "name": "Low-Poly Aspen Young B — Bare Winter",
+  "slug": "low-poly-aspen-young-b-winter",
+  "description": "A young low-poly aspen with a forked leader form, bare in winter, showing its pale stems and fine twigs.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "aspen",
+    "quaking-aspen",
+    "broadleaf",
+    "tree",
+    "young",
+    "winter",
+    "bare",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "aspen",
+    "quaking aspen",
+    "trembling aspen",
+    "low-poly aspen",
+    "deciduous tree"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.310546,
+    "height": 7.120087,
+    "depth": 3.723538
+  },
+  "bounds": {
+    "min": [
+      -1.167242,
+      0.0,
+      -2.002635
+    ],
+    "max": [
+      1.143304,
+      7.120087,
+      1.720903
+    ],
+    "center": [
+      -0.011969,
+      3.560043,
+      -0.140866
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "white",
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.23,
+      6.546,
+      0.23
+    ],
+    "offset": [
+      0,
+      3.273,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2009,
+    "vertex_count": 4371,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 153992,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-aspen-young-b-winter.glb",
+    "thumbnail": "low-poly-aspen-young-b-winter.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-deciduous-forest",
+      "temperate-woodland",
+      "temperate-grassland"
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "aspen",
+    "collection_ids": [
+      "low-poly-aspens",
+      "greenery-broadleaf-trees"
+    ],
+    "variant_group_id": "low-poly-aspen-young-b",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "aeca56b4-3b41-5ce9-b9bf-c9044b239733",
+      "b2c26a56-8dcf-54bc-bc87-e3464a66fc1f"
+    ]
+  },
+  "variant_attributes": {
+    "growth_stage": "young",
+    "shape": "B",
+    "shape_name": "Forked leader",
+    "variant": "winter"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "mountain-slope",
+      "forest-edge",
+      "meadow",
+      "park",
+      "riverbank"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 1.86,
+    "preferred_spacing_m": 3.91,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-aspen-young-b-winter-lod1.glb",
+      "triangle_count": 1128,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-aspen-young-b-winter-lod2.glb",
+      "triangle_count": 414,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 2222",
+      "tools/tree.py and tools/tree_species.py (low-poly tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
