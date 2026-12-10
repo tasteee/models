@@ -1,0 +1,368 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4abb3672-e722-5894-bd23-d14b65e1c4a2",
+  "name": "Low-Poly Pine Mature C",
+  "slug": "low-poly-pine-mature-c",
+  "description": "A mature pine with broad layered needle tiers and a tall bark trunk. Low-poly stylized pine, about 3.58 m wide, 6.05 m tall. Prototype low-poly version; not the main Pine collection.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "conifers",
+    "evergreens"
+  ],
+  "tags": [
+    "pine",
+    "low-poly",
+    "evergreen",
+    "conifer",
+    "tree",
+    "outdoor",
+    "mature",
+    "forest",
+    "garden",
+    "prototype"
+  ],
+  "aliases": [
+    "mature pine c",
+    "pine tree c",
+    "evergreen pine",
+    "low-poly pine mature c"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 3.5828,
+    "height": 6.052,
+    "depth": 3.8356
+  },
+  "bounds": {
+    "min": [
+      -1.7363,
+      0.0,
+      -1.9872
+    ],
+    "max": [
+      1.8465,
+      6.052,
+      1.8484
+    ],
+    "center": [
+      0.0551,
+      3.026,
+      -0.0694
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage",
+    "bark"
+  ],
+  "colors": [
+    "green",
+    "dark-green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      3.61,
+      5.51,
+      3.61
+    ],
+    "offset": [
+      0,
+      3.026,
+      0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1812,
+    "vertex_count": 4762,
+    "mesh_count": 2,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 129808,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-pine-mature-c.glb",
+    "thumbnail": "low-poly-pine-mature-c.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate",
+      "boreal"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -1.7363,
+        -1.9872
+      ],
+      [
+        1.8465,
+        -1.9872
+      ],
+      [
+        1.8465,
+        1.8484
+      ],
+      [
+        -1.7363,
+        1.8484
+      ]
+    ],
+    "area_m2": 13.7422
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "foliage",
+      "node": "Foliage",
+      "parent_part": null
+    },
+    {
+      "id": "trunk",
+      "node": "Trunk",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "foliage-mid",
+      "material": "PineFoliageMid",
+      "label": "Foliage (mid)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage-light",
+      "material": "PineFoliageLight",
+      "label": "Foliage (light)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage-dark",
+      "material": "PineFoliageDark",
+      "label": "Foliage (dark)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "bark",
+      "material": "PineBark",
+      "label": "Trunk bark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "d85b82bd-3b8b-5b70-b7af-900f6239cf80",
+    "collection_ids": [
+      "low-poly-pines"
+    ],
+    "variant_group_id": "4abb3672-e722-5894-bd23-d14b65e1c4a2",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "4c6b99b0-a365-56de-89e7-ea6e874bbcdb",
+      "86450af5-1a67-5d14-9a30-42eed2d97733",
+      "bf76e173-fe10-5209-853d-b0ac17b47e30",
+      "40fce021-4347-5acf-9761-d450275b9c49",
+      "efcc6f54-aca4-5353-91fc-8ef5871c8bd9",
+      "f9ca7452-ac9c-5a44-93bb-5ab2c589bc3e",
+      "f004f6fd-bd78-53d3-a5ee-8d26ef9582ac",
+      "cd8e4733-a3f5-5240-a0f3-590420740c08",
+      "5065716f-214e-57aa-87f7-fe33ffa00a26",
+      "c69b95c5-86ce-56c2-b060-23b600b5fa7c",
+      "6b4b59fb-84d9-5dd8-b741-a808eac29ffa",
+      "66840147-699a-5e78-9fa8-962935d64847",
+      "cb0bf939-8471-5759-8318-f7f71b201cb4",
+      "b7d01e0e-9cac-50f7-b0a0-2480759c62d4",
+      "c84ae2b0-5001-56e2-a447-ee238c0ee4df"
+    ]
+  },
+  "variant_attributes": {
+    "stage": "mature",
+    "shape": "c",
+    "species": "pine",
+    "snow": false
+  },
+  "variants": [
+    {
+      "id": "snow",
+      "asset_id": "efcc6f54-aca4-5353-91fc-8ef5871c8bd9",
+      "attributes": {
+        "snow": true
+      }
+    }
+  ],
+  "extensions": {
+    "pine_collection": {
+      "stage": "mature",
+      "shape": "c",
+      "species": "pine",
+      "snow": false,
+      "low_poly": true,
+      "prototype": true,
+      "collection": "low-poly-pines"
+    }
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "forest",
+      "garden",
+      "park",
+      "mountain"
+    ],
+    "companion_categories": [
+      "vegetation",
+      "terrain"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 4.603,
+    "preferred_spacing_m": 7.671,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-pine-mature-c-lod1.glb",
+      "triangle_count": 1041,
+      "screen_coverage_threshold": 0.15
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed low-poly pine shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "timestamps": {
+    "created_at": "2026-12-10T12:00:00Z",
+    "updated_at": "2026-12-10T18:22:57Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build (low-poly)",
+      "Renamed to low-poly-pine-mature-c prototype collection; new UUIDv5 ID; added prototype tag"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "bb41335081510a9d5c24674a26112b4d2a65a3299f5cd7d36d25e37594d86897"
+  }
+}

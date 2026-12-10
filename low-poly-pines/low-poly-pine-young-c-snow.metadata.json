@@ -1,0 +1,387 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c84ae2b0-5001-56e2-a447-ee238c0ee4df",
+  "name": "Low-Poly Pine Young C \u2014 Snow",
+  "slug": "low-poly-pine-young-c-snow",
+  "description": "A young pine with layered conical needle tiers and a visible bark trunk. Low-poly stylized pine, about 1.12 m wide, 2.04 m tall. Snow caps cover the upper slope of each needle tier; green foliage stays visible below. Prototype low-poly version; not the main Pine collection.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "conifers",
+    "evergreens"
+  ],
+  "tags": [
+    "pine",
+    "low-poly",
+    "evergreen",
+    "conifer",
+    "tree",
+    "outdoor",
+    "young",
+    "snow-covered",
+    "winter",
+    "snow",
+    "prototype"
+  ],
+  "aliases": [
+    "young pine c",
+    "pine tree c",
+    "evergreen pine",
+    "low-poly pine young c snow"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.1224,
+    "height": 2.04,
+    "depth": 1.1429
+  },
+  "bounds": {
+    "min": [
+      -0.541,
+      0.0,
+      -0.5481
+    ],
+    "max": [
+      0.5813,
+      2.04,
+      0.5948
+    ],
+    "center": [
+      0.0202,
+      1.02,
+      0.0233
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage",
+    "bark",
+    "snow"
+  ],
+  "colors": [
+    "green",
+    "dark-green",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      1.045,
+      1.805,
+      1.045
+    ],
+    "offset": [
+      0,
+      1.02,
+      0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 826,
+    "vertex_count": 2109,
+    "mesh_count": 3,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 61196,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-pine-young-c-snow.glb",
+    "thumbnail": "low-poly-pine-young-c-snow.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate",
+      "boreal"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [
+      "snow"
+    ],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -0.541,
+        -0.5481
+      ],
+      [
+        0.5813,
+        -0.5481
+      ],
+      [
+        0.5813,
+        0.5948
+      ],
+      [
+        -0.541,
+        0.5948
+      ]
+    ],
+    "area_m2": 1.2828
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "foliage",
+      "node": "Foliage",
+      "parent_part": null
+    },
+    {
+      "id": "trunk",
+      "node": "Trunk",
+      "parent_part": null
+    },
+    {
+      "id": "snow-caps",
+      "node": "SnowCaps",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "foliage-mid",
+      "material": "PineFoliageMid",
+      "label": "Foliage (mid)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage-light",
+      "material": "PineFoliageLight",
+      "label": "Foliage (light)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage-dark",
+      "material": "PineFoliageDark",
+      "label": "Foliage (dark)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "bark",
+      "material": "PineBark",
+      "label": "Trunk bark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "snow",
+      "material": "PineSnow",
+      "label": "Snow caps",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "d85b82bd-3b8b-5b70-b7af-900f6239cf80",
+    "collection_ids": [
+      "low-poly-pines"
+    ],
+    "variant_group_id": "b7d01e0e-9cac-50f7-b0a0-2480759c62d4",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "4c6b99b0-a365-56de-89e7-ea6e874bbcdb",
+      "86450af5-1a67-5d14-9a30-42eed2d97733",
+      "bf76e173-fe10-5209-853d-b0ac17b47e30",
+      "40fce021-4347-5acf-9761-d450275b9c49",
+      "4abb3672-e722-5894-bd23-d14b65e1c4a2",
+      "efcc6f54-aca4-5353-91fc-8ef5871c8bd9",
+      "f9ca7452-ac9c-5a44-93bb-5ab2c589bc3e",
+      "f004f6fd-bd78-53d3-a5ee-8d26ef9582ac",
+      "cd8e4733-a3f5-5240-a0f3-590420740c08",
+      "5065716f-214e-57aa-87f7-fe33ffa00a26",
+      "c69b95c5-86ce-56c2-b060-23b600b5fa7c",
+      "6b4b59fb-84d9-5dd8-b741-a808eac29ffa",
+      "66840147-699a-5e78-9fa8-962935d64847",
+      "cb0bf939-8471-5759-8318-f7f71b201cb4",
+      "b7d01e0e-9cac-50f7-b0a0-2480759c62d4"
+    ]
+  },
+  "variant_attributes": {
+    "stage": "young",
+    "shape": "c",
+    "species": "pine",
+    "snow": true
+  },
+  "variants": [
+    {
+      "id": "green",
+      "asset_id": "b7d01e0e-9cac-50f7-b0a0-2480759c62d4",
+      "attributes": {
+        "snow": false
+      }
+    }
+  ],
+  "extensions": {
+    "pine_collection": {
+      "stage": "young",
+      "shape": "c",
+      "species": "pine",
+      "snow": true,
+      "low_poly": true,
+      "prototype": true,
+      "collection": "low-poly-pines"
+    }
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "forest",
+      "garden",
+      "park",
+      "mountain"
+    ],
+    "companion_categories": [
+      "vegetation",
+      "terrain"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 1.371,
+    "preferred_spacing_m": 2.286,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-pine-young-c-snow-lod1.glb",
+      "triangle_count": 492,
+      "screen_coverage_threshold": 0.15
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed low-poly pine shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "timestamps": {
+    "created_at": "2026-12-10T12:00:00Z",
+    "updated_at": "2026-12-10T18:22:57Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build (low-poly)",
+      "Renamed to low-poly-pine-young-c-snow prototype collection; new UUIDv5 ID; added prototype tag"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "3fb683db26d6ddaa460ba0dad74fd32496b47aa2a353233b8f3f85a0f8eaf9be"
+  }
+}
