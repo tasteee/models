@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "cddfd6a8-1203-581c-9ab1-cd3e37f1349a",
+  "slug": "tableware-coffee-mug",
+  "name": "Ceramic coffee mug",
+  "description": "Low ceramic mug with an open cavity and a loop handle that joins the cup at both ends.",
+  "category": "kitchenware",
+  "subcategories": [
+    "cups"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "modular tableware",
+    "place setting",
+    "restaurant",
+    "dinnerware",
+    "cup"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.117051,
+    "height": 0.097028,
+    "depth": 0.084836,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.042418,
+      0.0,
+      -0.042418
+    ],
+    "max": [
+      0.074633,
+      0.097028,
+      0.042418
+    ],
+    "center": [
+      0.016107,
+      0.048514,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "liquid-surface",
+      "type": "attachment",
+      "node": "tableware-coffee-mug::liquid_surface",
+      "position": [
+        0.0,
+        0.082042,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tabletop-mount",
+      "type": "wall-mount",
+      "node": "tableware-coffee-mug::tabletop_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 280,
+    "vertex_count": 484,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 16612,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "tableware-coffee-mug.glb",
+    "thumbnail": "tableware-coffee-mug.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Tabletop bottom center.",
+      "surface": "tabletop"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; standalone, authored Blender tableware, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

@@ -2,6 +2,11 @@
 
 A production checklist for Comanche. The goal is to recognize the type of business from the doorway, even without its name on the wall. The 2008–2010 period matters: start with printed or backlit menus, chunky POS equipment, mechanical vending buttons, and counter service. Treat these as plausible period cues, not evidence about a particular location.
 
+## Related model checklists
+
+- [Hardware tools, fasteners, and project supplies](hardware-tools-library.md)
+- [Gas station, parking lot, and EV charging](gas-station-library.md)
+
 ## What has to read first
 
 | Location | Three things you should see from the entrance |
@@ -80,6 +85,42 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 - [x] [Restaurant Read Kit](../restaurant-read-kit/README.md): back-to-back booth, pedestal table, tubular chair, soda fountain, condiment pumps, table caddy, order/pickup counter, menu board, and flat-top griddle.
 
 - [x] [Convenience Store Add-On](../convenience-store-addon/README.md): two POS silhouettes, swipe reader, soda and snack vending, checkout candy rack, roller grill, and glass hot-food case.
+
+- [x] [Sandwich Line & Prep Kit](../sandwich-line-kit/README.md): 60 in ingredient counter, removable pan, three-tier bread cabinet, toaster oven, under-counter fridge, and stainless prep table.
+
+- [x] [Sit-Down & Table Service Kit](../sit-down-table-service-kit/README.md): host podium, corner booth, two-top, ladder-back chair, server station, and place setting. Pantry and shelf stock are separate.
+
+- [x] [Modular Tableware](../modular-tableware/README.md): individual dinner plate, tumbler, napkin, fork, table knife, soup spoon, bowl, and mug. The composite setting is retained.
+
+- [x] [Pantry & Shelf Stock](../pantry-shelf-stock/README.md): ten generic packaged goods fit the existing gondola. More display fixtures and specialty stock remain.
+
+- [x] [Retail Display Fixtures](../retail-display-fixtures/README.md): wall shelving, pegboard panel and separate hook, promo bin, magazine rack, and shopping handbasket.
+
+- [x] [Drink & Dessert Service](../drink-dessert-service/README.md): brewer and removable glass pot, iced-tea urn, twin slush, soft-serve, and cup/lid/straw organizer.
+
+- [x] [Kitchen Cook & Wash Kit](../kitchen-cook-wash-kit/README.md): double fryer, separate basket, convection oven, exhaust hood, three-compartment sink, and wall handwash basin.
+
+- [x] [Dish Return & Clean-Up](../dish-return-service/README.md): return station, bussing tub, cafeteria tray, plate rack, and swing-lid bin.
+
+- [x] [Hot & Cold Service Line](../hot-cold-service-line/README.md): three-well steam table and guarded cold bar with a common removable hotel pan, heat-lamp pass, and warming cabinet.
+
+- [x] [Hardware Store Stock](../hardware-store-stock/README.md): two peg-hook blister packs, fastener drawer organizer, quart and gallon paint tins, and utility pail.
+
+- [x] [Commercial Signs & Lighting](../commercial-signs-lighting/README.md): neon-style OPEN, hours, aisle blade, EXIT, two-panel troffer, and diner pendant.
+
+- [x] [Commercial Back-Room Utility](../commercial-back-room-utility/README.md): two-tray cart, open milk crate, four-tier wire shelf, and mop sink.
+
+- [x] [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md): drill/driver, impact driver, corded saw, claw hammer, adjustable wrench, two screwdrivers, and tape measure.
+
+- [x] [Period Gas Station Starter](../period-gas-station-starter/README.md): three period-inspired pumps, straight island with interchangeable ends, two guards, bucket, squeegee, and trash bin.
+
+- [x] [Gas Canopy & Service Kit](../gas-canopy-service-kit/README.md): single and double roof bays, fascia and corner trim, supports, light, tire-air machine, and dumpster with separate lid.
+
+- [x] [Gas Roadside & Storefront Kit](../gas-roadside-storefront-kit/README.md): two roadside price signs, canopy number sign, blank grade badge, bagged-ice freezer, cage, and separate cylinders.
+
+- [x] [Gas Storefront Supplies Kit](../gas-storefront-supplies-kit/README.md): refill cabinet and jug, covered rack and loose firewood, washer-fluid jug, oil bottle, funnel, and rubber wheel stop.
+
+- [x] [Gas Parking & Wash Lot Kit](../gas-parking-wash-lot-kit/README.md): air/water station, vacuum, wash pay kiosk, hose hanger, wayfinding, drainage, and four lot markings.
 
 ## Recommended build order
 

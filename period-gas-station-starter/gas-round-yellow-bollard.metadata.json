@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "cd47719a-b443-54f7-a442-d4b1790795c1",
+  "slug": "gas-round-yellow-bollard",
+  "name": "Round yellow pump bollard",
+  "description": "Static rounded protective yellow post for dressing the corners of fuel islands.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "outdoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "period gas station starter",
+    "gas station",
+    "forecourt",
+    "fuel island",
+    "guard"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.167165,
+    "height": 1.0922,
+    "depth": 0.175768,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.083583,
+      0.0,
+      -0.087884
+    ],
+    "max": [
+      0.083583,
+      1.0922,
+      0.087884
+    ],
+    "center": [
+      0.0,
+      0.5461,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "yellow",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "gas-round-yellow-bollard::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.167165,
+      1.0922,
+      0.175768
+    ],
+    "offset": [
+      0.0,
+      0.5461,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 92,
+    "vertex_count": 160,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 7152,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "gas-round-yellow-bollard.glb",
+    "thumbnail": "gas-round-yellow-bollard.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "ground"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; period-inspired but unbranded nonfunctional gas-station game scenery, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

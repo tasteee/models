@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "891cb4e6-a14a-59ca-9e4b-1dbba2b8dc9d",
+  "slug": "service-heat-lamp-pass",
+  "name": "Double heat-lamp pass station",
+  "description": "Freestanding stainless plate pass with two shielded amber fixtures. Light origins are separate nodes.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "hot cold service line",
+    "cafeteria",
+    "buffet",
+    "restaurant",
+    "fixture"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2192,
+    "height": 1.50876,
+    "depth": 0.6604,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6096,
+      0.0,
+      -0.3302
+    ],
+    "max": [
+      0.6096,
+      1.50876,
+      0.3302
+    ],
+    "center": [
+      0.0,
+      0.75438,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "lamp-left",
+      "type": "attachment",
+      "node": "service-heat-lamp-pass::lamp_left",
+      "position": [
+        -0.3048,
+        1.40716,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "lamp-right",
+      "type": "attachment",
+      "node": "service-heat-lamp-pass::lamp_right",
+      "position": [
+        0.3048,
+        1.40716,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "service-heat-lamp-pass::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.2192,
+      1.50876,
+      0.6604
+    ],
+    "offset": [
+      0.0,
+      0.75438,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 172,
+    "vertex_count": 336,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 13664,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "service-heat-lamp-pass.glb",
+    "thumbnail": "service-heat-lamp-pass.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "floor"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; decorative commercial kitchen equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

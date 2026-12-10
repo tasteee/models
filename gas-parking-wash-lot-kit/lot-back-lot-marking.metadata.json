@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e6c819b0-d02d-5d9b-82bf-19e8ab783ac1",
+  "slug": "lot-back-lot-marking",
+  "name": "Back-lot loading zone stripe panel",
+  "description": "Short repeatable hatched pavement overlay for game dressing. No collider or baked asphalt.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "outdoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "gas parking wash lot kit",
+    "gas station",
+    "forecourt",
+    "parking lot",
+    "mark"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.3208,
+    "height": 0.00066,
+    "depth": 2.4384,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6604,
+      0.000305,
+      -1.2192
+    ],
+    "max": [
+      0.6604,
+      0.000965,
+      1.2192
+    ],
+    "center": [
+      0.0,
+      0.000635,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "pavement-surface",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "yellow"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "lot-back-lot-marking::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 96,
+    "vertex_count": 192,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 7248,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "lot-back-lot-marking.glb",
+    "thumbnail": "lot-back-lot-marking.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "ground"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; unbranded period-inspired gas-station exterior scenery, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

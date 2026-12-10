@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b431159a-3305-58d3-ad3d-423f81c511b4",
+  "slug": "gas-gasoline-diesel-pump",
+  "name": "Tall gasoline and diesel fuel pump",
+  "description": "Unbranded period-inspired static pump with bold replaceable panels and posed hoses; nonfunctional game scenery.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "outdoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "period gas station starter",
+    "gas station",
+    "forecourt",
+    "fuel island",
+    "pump"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.259489,
+    "height": 1.95707,
+    "depth": 0.658774,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.629873,
+      0.0,
+      -0.328625
+    ],
+    "max": [
+      0.629616,
+      1.95707,
+      0.330149
+    ],
+    "center": [
+      -0.000128,
+      0.978535,
+      0.000762
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "red",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "island-mount",
+      "type": "attachment",
+      "node": "gas-gasoline-diesel-pump::island_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "customer-front",
+      "type": "attachment",
+      "node": "gas-gasoline-diesel-pump::customer_front",
+      "position": [
+        0.0,
+        0.0,
+        0.8382
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "customer-back",
+      "type": "attachment",
+      "node": "gas-gasoline-diesel-pump::customer_back",
+      "position": [
+        0.0,
+        0.0,
+        -0.8382
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "nozzle-dock",
+      "type": "attachment",
+      "node": "gas-gasoline-diesel-pump::nozzle_dock",
+      "position": [
+        -0.51943,
+        1.31572,
+        0.30734
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "gas-gasoline-diesel-pump::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.259489,
+      1.95707,
+      0.658774
+    ],
+    "offset": [
+      -0.000128,
+      0.978535,
+      0.000762
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 796,
+    "vertex_count": 1556,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 53420,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "gas-gasoline-diesel-pump.glb",
+    "thumbnail": "gas-gasoline-diesel-pump.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "ground"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; period-inspired but unbranded nonfunctional gas-station game scenery, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

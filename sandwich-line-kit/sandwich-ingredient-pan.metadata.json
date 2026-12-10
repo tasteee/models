@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "92ea07cf-a386-5144-9a8b-0d21b5135ef5",
+  "slug": "sandwich-ingredient-pan",
+  "name": "Removable stainless ingredient pan",
+  "description": "Tapered stainless pan with a genuinely open cavity and a supporting rim, made for the sandwich line wells.",
+  "category": "kitchenware",
+  "subcategories": [
+    "cookware"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "sandwich line",
+    "sandwich prep",
+    "deli",
+    "restaurant",
+    "pan"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.17145,
+    "height": 0.088392,
+    "depth": 0.1778,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.085725,
+      -0.08255,
+      -0.0889
+    ],
+    "max": [
+      0.085725,
+      0.005842,
+      0.0889
+    ],
+    "center": [
+      0.0,
+      -0.038354,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "rim-seat",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "rim-mount",
+      "type": "wall-mount",
+      "node": "sandwich-ingredient-pan::rim_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "fill-surface",
+      "type": "attachment",
+      "node": "sandwich-ingredient-pan::fill_surface",
+      "position": [
+        0.0,
+        -0.018796,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 124,
+    "vertex_count": 208,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 7984,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "sandwich-ingredient-pan.glb",
+    "thumbnail": "sandwich-ingredient-pan.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Pivot is the rim seat plane, not the bottom. Align rim_mount to any of the counter pan anchors.",
+      "surface": "attachment-point",
+      "rim_width_in": 6.75,
+      "rim_depth_in": 7.0,
+      "body_depth_in": 3.25
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative sandwich shop equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

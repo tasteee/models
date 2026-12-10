@@ -1,0 +1,154 @@
+{
+  "authoring_grid_inches": 0.25,
+  "tabletop_height_inches": 30,
+  "chair_seat_height_inches": 18.35,
+  "axes": "glTF local +Y up, +Z exterior; meters",
+  "modules": {
+    "table-service-host-stand": {
+      "mount_note": "Floor bottom center; +Z faces the guest queue.",
+      "related_opening": null,
+      "snap_nodes": {
+        "floor_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "guest_stand": [
+          0.0,
+          0.0,
+          0.6096
+        ],
+        "staff_stand": [
+          0.0,
+          0.0,
+          -0.6096
+        ]
+      }
+    },
+    "table-service-corner-booth": {
+      "mount_note": "Floor origin at center of the 72 in footprint. Align a two-top to table_center.",
+      "related_opening": null,
+      "snap_nodes": {
+        "floor_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "seat_rear": [
+          0.127,
+          0.465328,
+          -0.55118
+        ],
+        "seat_return": [
+          -0.55118,
+          0.465328,
+          0.127
+        ],
+        "table_center": [
+          0.1778,
+          0.0,
+          0.1778
+        ]
+      }
+    },
+    "table-service-two-top": {
+      "mount_note": "Floor bottom center, 30 in high. Named chair and tabletop positions are included.",
+      "related_opening": null,
+      "snap_nodes": {
+        "floor_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "tabletop_center": [
+          0.0,
+          0.762,
+          -0.0
+        ],
+        "setting_near": [
+          0.0,
+          0.762,
+          0.15621
+        ],
+        "setting_far": [
+          0.0,
+          0.762,
+          -0.15621
+        ],
+        "chair_front": [
+          0.0,
+          0.0,
+          0.508
+        ],
+        "chair_rear": [
+          0.0,
+          0.0,
+          -0.508
+        ]
+      }
+    },
+    "table-service-ladderback-chair": {
+      "mount_note": "Floor bottom center. +Z faces the table.",
+      "related_opening": null,
+      "snap_nodes": {
+        "floor_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "seat_mount": [
+          0.0,
+          0.46609,
+          0.001524
+        ]
+      }
+    },
+    "table-service-server-station": {
+      "mount_note": "Floor bottom center. Stock and worktop anchors are included; drawers are static.",
+      "related_opening": null,
+      "snap_nodes": {
+        "shelf_left": [
+          -0.33782,
+          0.41656,
+          0.08128
+        ],
+        "shelf_right": [
+          0.33782,
+          0.41656,
+          0.08128
+        ],
+        "floor_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "worktop": [
+          0.0,
+          0.86741,
+          -0.0
+        ]
+      }
+    },
+    "table-service-place-setting": {
+      "mount_note": "Tabletop origin at plate center. Duplicate or rotate as needed; no tabletop collision.",
+      "related_opening": null,
+      "snap_nodes": {
+        "tabletop_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "plate_center": [
+          0.0,
+          0.005842,
+          -0.0
+        ],
+        "glass_base": [
+          0.13589,
+          0.0,
+          -0.103124
+        ]
+      }
+    }
+  }
+}

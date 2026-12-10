@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f0f249bb-e9bc-52c7-8a15-a8d2d82e24d1",
+  "slug": "gas-rubber-parking-wheel-stop",
+  "name": "Rubber parking wheel stop",
+  "description": "Low black parking stop with ochre reflectance inserts; a rubber alternative to the existing concrete model.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "outdoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "gas storefront supplies kit",
+    "gas station",
+    "forecourt",
+    "convenience store",
+    "stop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.82118,
+    "height": 0.100076,
+    "depth": 0.197104,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.91059,
+      0.0,
+      -0.098552
+    ],
+    "max": [
+      0.91059,
+      0.100076,
+      0.098552
+    ],
+    "center": [
+      0.0,
+      0.050038,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "yellow"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "bay-center",
+      "type": "attachment",
+      "node": "gas-rubber-parking-wheel-stop::bay_center",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "gas-rubber-parking-wheel-stop::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.82118,
+      0.100076,
+      0.197104
+    ],
+    "offset": [
+      0.0,
+      0.050038,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 172,
+    "vertex_count": 324,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 13180,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "gas-rubber-parking-wheel-stop.glb",
+    "thumbnail": "gas-rubber-parking-wheel-stop.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "ground"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; unbranded period-inspired gas-station exterior scenery, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

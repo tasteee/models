@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "1b6c7896-51c4-553a-b431-88d1ab6943be",
+  "slug": "hardware-adjustable-wrench",
+  "name": "Adjustable wrench",
+  "description": "Adjustable wrench with a genuinely open jaw gap, raised grip patch and a separate-looking worm adjuster.",
+  "category": "tools",
+  "subcategories": [
+    "hand-tools"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "hardware tool wall starter",
+    "tool",
+    "workshop",
+    "hardware store",
+    "hand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.084582,
+    "height": 0.014732,
+    "depth": 0.253746,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.041148,
+      0.0,
+      -0.12573
+    ],
+    "max": [
+      0.043434,
+      0.014732,
+      0.128016
+    ],
+    "center": [
+      0.001143,
+      0.007366,
+      0.001143
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "resting-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "red",
+    "blue",
+    "yellow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "grip",
+      "type": "attachment",
+      "node": "hardware-adjustable-wrench::grip",
+      "position": [
+        0.0,
+        0.00889,
+        -0.07239
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "jaw-slide",
+      "type": "attachment",
+      "node": "hardware-adjustable-wrench::jaw_slide",
+      "position": [
+        -0.023368,
+        0.00762,
+        0.073914
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "hardware-adjustable-wrench::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 152,
+    "vertex_count": 282,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 11724,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "hardware-adjustable-wrench.glb",
+    "thumbnail": "hardware-adjustable-wrench.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "tabletop"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; unbranded tabletop game tools, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

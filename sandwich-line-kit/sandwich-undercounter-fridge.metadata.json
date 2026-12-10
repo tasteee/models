@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f322cae7-fb5d-5d5a-8231-29bf0981d525",
+  "slug": "sandwich-undercounter-fridge",
+  "name": "Two-door under-counter fridge",
+  "description": "Wide under-counter refrigerator with a vented kick plate and two visual door panels.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "sandwich line",
+    "sandwich prep",
+    "deli",
+    "restaurant",
+    "appliance"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.22428,
+    "height": 0.8636,
+    "depth": 0.642112,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.61214,
+      0.0,
+      -0.30734
+    ],
+    "max": [
+      0.61214,
+      0.8636,
+      0.334772
+    ],
+    "center": [
+      0.0,
+      0.4318,
+      0.013716
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "floor-mount",
+      "type": "wall-mount",
+      "node": "sandwich-undercounter-fridge::floor_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "counter-mount",
+      "type": "wall-mount",
+      "node": "sandwich-undercounter-fridge::counter_mount",
+      "position": [
+        0.0,
+        0.8636,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.22428,
+      0.8636,
+      0.642112
+    ],
+    "offset": [
+      0.0,
+      0.4318,
+      0.013716
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 184,
+    "vertex_count": 336,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 13640,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "sandwich-undercounter-fridge.glb",
+    "thumbnail": "sandwich-undercounter-fridge.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center. The 34 in top can be used as a support surface.",
+      "surface": "floor"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative sandwich shop equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

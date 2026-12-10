@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "1e0adadd-56e0-599a-b1ca-7bdb15394331",
+  "slug": "hardware-flathead-screwdriver",
+  "name": "Flathead screwdriver",
+  "description": "Colored driver with a readable tip shape, separate grip material and a correctly oriented pickup anchor.",
+  "category": "tools",
+  "subcategories": [
+    "hand-tools"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "hardware tool wall starter",
+    "tool",
+    "workshop",
+    "hardware store",
+    "hand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.040132,
+    "height": 0.038168,
+    "depth": 0.200914,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.020066,
+      0.000982,
+      -0.104648
+    ],
+    "max": [
+      0.020066,
+      0.03915,
+      0.096266
+    ],
+    "center": [
+      0.0,
+      0.020066,
+      -0.004191
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "resting-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "red",
+    "blue",
+    "yellow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "grip",
+      "type": "attachment",
+      "node": "hardware-flathead-screwdriver::grip",
+      "position": [
+        0.0,
+        0.020066,
+        -0.05969
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tip",
+      "type": "attachment",
+      "node": "hardware-flathead-screwdriver::tip",
+      "position": [
+        0.0,
+        0.020066,
+        0.096266
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "hardware-flathead-screwdriver::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 216,
+    "vertex_count": 396,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 16536,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "hardware-flathead-screwdriver.glb",
+    "thumbnail": "hardware-flathead-screwdriver.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "tabletop"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; unbranded tabletop game tools, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

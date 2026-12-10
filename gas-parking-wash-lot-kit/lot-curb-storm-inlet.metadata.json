@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b4fd8e8e-4e5c-5239-a9ae-9d8e285120de",
+  "slug": "lot-curb-storm-inlet",
+  "name": "Curbside storm inlet",
+  "description": "Curb-height storm inlet with a recessed mouth, visible grille and curb alignment nodes. Decorative streetscape geometry.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "outdoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "gas parking wash lot kit",
+    "gas station",
+    "forecourt",
+    "parking lot",
+    "fixture"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.0668,
+    "height": 0.1524,
+    "depth": 0.3556,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5334,
+      0.0,
+      -0.1778
+    ],
+    "max": [
+      0.5334,
+      0.1524,
+      0.1778
+    ],
+    "center": [
+      0.0,
+      0.0762,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "curb-join-left",
+      "type": "attachment",
+      "node": "lot-curb-storm-inlet::curb_join_left",
+      "position": [
+        -0.5334,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "curb-join-right",
+      "type": "attachment",
+      "node": "lot-curb-storm-inlet::curb_join_right",
+      "position": [
+        0.5334,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "lot-curb-storm-inlet::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.0668,
+      0.1524,
+      0.3556
+    ],
+    "offset": [
+      0.0,
+      0.0762,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 132,
+    "vertex_count": 256,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 10256,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "lot-curb-storm-inlet.glb",
+    "thumbnail": "lot-curb-storm-inlet.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "ground"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; unbranded period-inspired gas-station exterior scenery, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

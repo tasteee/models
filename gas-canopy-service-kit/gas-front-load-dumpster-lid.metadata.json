@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "863e7f4a-78d5-5bb6-a983-f49e19023945",
+  "slug": "gas-front-load-dumpster-lid",
+  "name": "Front-load dumpster lid leaf",
+  "description": "Reuse twice on the dumpster hinge nodes. Static closed pose; the mesh origin is on its local X hinge axis.",
+  "category": "containers",
+  "subcategories": [
+    "boxes"
+  ],
+  "tags": [
+    "outdoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "gas canopy service kit",
+    "gas station",
+    "canopy",
+    "forecourt",
+    "lid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.900684,
+    "height": 0.272271,
+    "depth": 1.428242,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.450342,
+      -0.235458,
+      -0.021082
+    ],
+    "max": [
+      0.450342,
+      0.036813,
+      1.40716
+    ],
+    "center": [
+      0.0,
+      -0.099323,
+      0.693039
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "hinge",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "gas-front-load-dumpster-lid::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 112,
+    "vertex_count": 216,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 8888,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "gas-front-load-dumpster-lid.glb",
+    "thumbnail": "gas-front-load-dumpster-lid.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Hinge origin at rear center; local X is the swing axis.",
+      "surface": "attachment-point"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; unbranded decorative forecourt equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

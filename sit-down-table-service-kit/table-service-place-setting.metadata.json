@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "2fbcd8c9-1102-52a9-9583-9dcd95e88613",
+  "slug": "table-service-place-setting",
+  "name": "Five-piece table place setting",
+  "description": "Open tumbler, dished plate, folded napkin, fork and dining knife as one lightweight tabletop asset.",
+  "category": "kitchenware",
+  "subcategories": [
+    "plates",
+    "cups",
+    "utensils"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "sit down",
+    "table service",
+    "restaurant",
+    "dining room",
+    "tabletop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.383286,
+    "height": 0.121666,
+    "depth": 0.264048,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.208788,
+      0.0,
+      -0.139842
+    ],
+    "max": [
+      0.174498,
+      0.121666,
+      0.124206
+    ],
+    "center": [
+      -0.017145,
+      0.060833,
+      -0.007818
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic",
+    "metal",
+    "glass",
+    "fabric"
+  ],
+  "colors": [
+    "cream",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "tabletop-mount",
+      "type": "wall-mount",
+      "node": "table-service-place-setting::tabletop_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "plate-center",
+      "type": "attachment",
+      "node": "table-service-place-setting::plate_center",
+      "position": [
+        0.0,
+        0.005842,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "glass-base",
+      "type": "attachment",
+      "node": "table-service-place-setting::glass_base",
+      "position": [
+        0.13589,
+        0.0,
+        -0.103124
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 368,
+    "vertex_count": 638,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 24200,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "table-service-place-setting.glb",
+    "thumbnail": "table-service-place-setting.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Tabletop origin at plate center. Duplicate or rotate as needed; no tabletop collision.",
+      "surface": "tabletop"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative dining-room equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a8b03c21-ddce-5a03-b763-c5a95a632e1a",
+  "slug": "lot-wash-bay-pay-station",
+  "name": "Car-wash bay pay station",
+  "description": "Retro self-service pay cabinet with old-style buttons, card bezel, receipt slot and backdrop for replaceable signage.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "outdoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "gas parking wash lot kit",
+    "gas station",
+    "forecourt",
+    "parking lot",
+    "machine"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.635,
+    "height": 1.52146,
+    "depth": 0.5334,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3175,
+      0.0,
+      -0.2667
+    ],
+    "max": [
+      0.3175,
+      1.52146,
+      0.2667
+    ],
+    "center": [
+      0.0,
+      0.76073,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "green",
+    "gray",
+    "red"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "approach",
+      "type": "attachment",
+      "node": "lot-wash-bay-pay-station::approach",
+      "position": [
+        0.0,
+        0.0,
+        0.762
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "lot-wash-bay-pay-station::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.635,
+      1.52146,
+      0.5334
+    ],
+    "offset": [
+      0.0,
+      0.76073,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 218,
+    "vertex_count": 412,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 1,
+    "file_size_bytes": 26488,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "lot-wash-bay-pay-station.glb",
+    "thumbnail": "lot-wash-bay-pay-station.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "ground"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; unbranded period-inspired gas-station exterior scenery, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

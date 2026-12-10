@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3b18a3dd-7df9-5343-9f07-62b53e8f83e5",
+  "slug": "gas-dual-face-multigrade-pump",
+  "name": "Two-sided multi-grade fuel pump",
+  "description": "Unbranded period-inspired static pump with bold replaceable panels and posed hoses; nonfunctional game scenery.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "outdoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "period gas station starter",
+    "gas station",
+    "forecourt",
+    "fuel island",
+    "pump"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.106835,
+    "height": 1.807718,
+    "depth": 0.65725,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.553671,
+      0.0,
+      -0.328625
+    ],
+    "max": [
+      0.553163,
+      1.807718,
+      0.328625
+    ],
+    "center": [
+      -0.000254,
+      0.903859,
+      -0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "red",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "island-mount",
+      "type": "attachment",
+      "node": "gas-dual-face-multigrade-pump::island_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "customer-front",
+      "type": "attachment",
+      "node": "gas-dual-face-multigrade-pump::customer_front",
+      "position": [
+        0.0,
+        0.0,
+        0.8382
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "customer-back",
+      "type": "attachment",
+      "node": "gas-dual-face-multigrade-pump::customer_back",
+      "position": [
+        0.0,
+        0.0,
+        -0.8382
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "nozzle-dock",
+      "type": "attachment",
+      "node": "gas-dual-face-multigrade-pump::nozzle_dock",
+      "position": [
+        -0.44323,
+        1.16332,
+        0.30734
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "gas-dual-face-multigrade-pump::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.106835,
+      1.807718,
+      0.65725
+    ],
+    "offset": [
+      -0.000254,
+      0.903859,
+      -0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 680,
+    "vertex_count": 1328,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 45528,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "gas-dual-face-multigrade-pump.glb",
+    "thumbnail": "gas-dual-face-multigrade-pump.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "ground"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; period-inspired but unbranded nonfunctional gas-station game scenery, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

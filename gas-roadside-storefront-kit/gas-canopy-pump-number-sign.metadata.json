@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4ebb88c6-feee-5c88-bf5a-27e8d9578eb5",
+  "slug": "gas-canopy-pump-number-sign",
+  "name": "Swappable canopy pump-number sign",
+  "description": "Double-sided pump identifier with an editable number texture and short upper mounting tabs.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "outdoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "gas roadside storefront kit",
+    "gas station",
+    "forecourt",
+    "roadside signage",
+    "hang"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.3937,
+    "height": 0.484124,
+    "depth": 0.0889,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.19685,
+      -0.484124,
+      -0.04445
+    ],
+    "max": [
+      0.19685,
+      0.0,
+      0.04445
+    ],
+    "center": [
+      0.0,
+      -0.242062,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "snap-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "overhead-mount",
+      "type": "attachment",
+      "node": "gas-canopy-pump-number-sign::overhead_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "gas-canopy-pump-number-sign::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 52,
+    "vertex_count": 104,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 1,
+    "file_size_bytes": 13108,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "gas-canopy-pump-number-sign.glb",
+    "thumbnail": "gas-canopy-pump-number-sign.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Top-center ceiling or canopy mount; sign hangs below origin.",
+      "surface": "attachment-point"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; unbranded period-inspired gas-station exterior scenery, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f9186f4e-40cb-5da8-abd2-e2dba36460f6",
+  "slug": "tableware-water-tumbler",
+  "name": "Clear water tumbler",
+  "description": "The open, tapered water glass from the dining place setting. Liquid is separate.",
+  "category": "kitchenware",
+  "subcategories": [
+    "cups"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "modular tableware",
+    "place setting",
+    "restaurant",
+    "dinnerware",
+    "glass"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.077216,
+    "height": 0.121666,
+    "depth": 0.073437,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.038608,
+      0.0,
+      -0.036718
+    ],
+    "max": [
+      0.038608,
+      0.121666,
+      0.036718
+    ],
+    "center": [
+      -0.0,
+      0.060833,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "inner-floor",
+      "type": "attachment",
+      "node": "tableware-water-tumbler::inner_floor",
+      "position": [
+        0.0,
+        0.008636,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tabletop-mount",
+      "type": "wall-mount",
+      "node": "tableware-water-tumbler::tabletop_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 96,
+    "vertex_count": 160,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 6480,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "tableware-water-tumbler.glb",
+    "thumbnail": "tableware-water-tumbler.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Tabletop bottom center.",
+      "surface": "tabletop"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; standalone, authored Blender tableware, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

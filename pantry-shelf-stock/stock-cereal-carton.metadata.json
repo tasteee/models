@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4fc2c5c8-45c2-5e49-8e3f-e0f34b2daf31",
+  "slug": "stock-cereal-carton",
+  "name": "Cereal carton",
+  "description": "Tall yellow pantry carton with generic graphic panels suitable for a cereal shelf.",
+  "category": "containers",
+  "subcategories": [
+    "boxes"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "pantry shelf stock",
+    "grocery",
+    "convenience store",
+    "packaged goods",
+    "box"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.2032,
+    "height": 0.29845,
+    "depth": 0.068936,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1016,
+      0.0,
+      -0.034163
+    ],
+    "max": [
+      0.1016,
+      0.29845,
+      0.034773
+    ],
+    "center": [
+      0.0,
+      0.149225,
+      0.000305
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper"
+  ],
+  "colors": [
+    "yellow",
+    "red",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "stock-base",
+      "type": "attachment",
+      "node": "stock-cereal-carton::stock_base",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 66,
+    "vertex_count": 124,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 5980,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "stock-cereal-carton.glb",
+    "thumbnail": "stock-cereal-carton.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Bottom center at shelf or counter level, +Z faces the aisle.",
+      "surface": "tabletop"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; original Blender grocery models, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

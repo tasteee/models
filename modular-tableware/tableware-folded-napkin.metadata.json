@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "fd1e1339-662d-5c54-98b3-fed8132714bb",
+  "slug": "tableware-folded-napkin",
+  "name": "Folded cloth napkin",
+  "description": "The folded rust-colored napkin from the dining place setting, with its own tabletop pivot.",
+  "category": "kitchenware",
+  "subcategories": [
+    "utensils"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "modular tableware",
+    "place setting",
+    "restaurant",
+    "dinnerware",
+    "napkin"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.067818,
+    "height": 0.008128,
+    "depth": 0.17145,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.033909,
+      0.0,
+      -0.085725
+    ],
+    "max": [
+      0.033909,
+      0.008128,
+      0.085725
+    ],
+    "center": [
+      0.0,
+      0.004064,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "cutlery-rest",
+      "type": "attachment",
+      "node": "tableware-folded-napkin::cutlery_rest",
+      "position": [
+        0.0,
+        0.006096,
+        0.000635
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tabletop-mount",
+      "type": "wall-mount",
+      "node": "tableware-folded-napkin::tabletop_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 16,
+    "vertex_count": 30,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 2332,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "tableware-folded-napkin.glb",
+    "thumbnail": "tableware-folded-napkin.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Tabletop bottom center.",
+      "surface": "tabletop"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; standalone, authored Blender tableware, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

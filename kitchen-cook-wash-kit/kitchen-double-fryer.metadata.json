@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "d3207967-6e8a-5eba-8943-d642bc8242fc",
+  "slug": "kitchen-double-fryer",
+  "name": "Double-well commercial fryer",
+  "description": "Two genuinely open basket-sized wells with a shared steel cabinet and rear shield. Static game prop; not functional.",
+  "category": "appliances",
+  "subcategories": [
+    "ovens"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "kitchen cook wash",
+    "commercial kitchen",
+    "restaurant",
+    "back of house",
+    "range"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.889,
+    "height": 1.0541,
+    "depth": 0.733552,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4445,
+      0.0,
+      -0.3556
+    ],
+    "max": [
+      0.4445,
+      1.0541,
+      0.377952
+    ],
+    "center": [
+      0.0,
+      0.52705,
+      0.011176
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "basket-left",
+      "type": "attachment",
+      "node": "kitchen-double-fryer::basket_left",
+      "position": [
+        -0.22225,
+        0.91313,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "basket-right",
+      "type": "attachment",
+      "node": "kitchen-double-fryer::basket_right",
+      "position": [
+        0.22225,
+        0.91313,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "wall-mount",
+      "node": "kitchen-double-fryer::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.889,
+      1.0541,
+      0.733552
+    ],
+    "offset": [
+      0.0,
+      0.52705,
+      0.011176
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 388,
+    "vertex_count": 724,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 25824,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "kitchen-double-fryer.glb",
+    "thumbnail": "kitchen-double-fryer.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "floor",
+      "well_clear_width_in": 13.0,
+      "well_clear_depth_in": 18.2,
+      "basket_rim_height_in": 35.95
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; decorative commercial kitchen equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

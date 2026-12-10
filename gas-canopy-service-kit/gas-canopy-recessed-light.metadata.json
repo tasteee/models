@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c16083ab-9349-561f-9438-bba475ad11ba",
+  "slug": "gas-canopy-recessed-light",
+  "name": "Recessed forecourt canopy light",
+  "description": "Shallow opal-lens ceiling fixture with a separate in-game light origin beneath the actual mesh.",
+  "category": "lighting",
+  "subcategories": [
+    "ceiling-lights"
+  ],
+  "tags": [
+    "outdoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "gas canopy service kit",
+    "gas station",
+    "canopy",
+    "forecourt",
+    "light"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.5334,
+    "height": 0.060198,
+    "depth": 0.5334,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2667,
+      -0.060198,
+      -0.2667
+    ],
+    "max": [
+      0.2667,
+      0.0,
+      0.2667
+    ],
+    "center": [
+      0.0,
+      -0.030099,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "snap-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "light-origin",
+      "type": "attachment",
+      "node": "gas-canopy-recessed-light::light_origin",
+      "position": [
+        0.0,
+        -0.065786,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "gas-canopy-recessed-light::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 56,
+    "vertex_count": 96,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 4156,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "gas-canopy-recessed-light.glb",
+    "thumbnail": "gas-canopy-recessed-light.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Mount at underside plane, light sits below local zero; default unanimated.",
+      "surface": "attachment-point"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; unbranded decorative forecourt equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

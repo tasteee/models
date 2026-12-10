@@ -1,0 +1,120 @@
+# Hardware store: tools, hardware, and project supplies
+
+Model the things people buy or use, not just the shelves and packaging. Every line below is a separately placeable game asset unless noted. Use the [existing hardware stock](../hardware-store-stock/README.md) and [retail fixtures](../retail-display-fixtures/README.md) to stage displays. The bracket and fastener packs are already published; standalone tools, brackets, and fasteners are still separate deliverables.
+
+## First batch: the recognizable tool wall
+
+Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md).
+
+- [x] Cordless drill/driver with battery and keyless chuck
+- [x] Cordless impact driver with short nose and hex collet
+- [x] Corded circular saw with guard, base plate, and restrained blade detail
+- [x] Claw hammer with curved claw and separate grip material
+- [x] Adjustable wrench with an obvious movable jaw silhouette
+- [x] Phillips screwdriver with cross-shaped tip
+- [x] Flathead screwdriver with blade-shaped tip
+- [x] Tape measure with belt clip and short tape tab
+
+## More hand tools and measuring tools
+
+- [ ] Ball-peen hammer
+- [ ] Rubber mallet
+- [ ] Small hand sledge
+- [ ] Combination wrench, open end and box end
+- [ ] Stubby combination wrench
+- [ ] Pipe wrench
+- [ ] Ratchet handle and separate socket
+- [ ] Socket rail with loaded and empty configurations
+- [ ] Folding hex-key set
+- [ ] Needle-nose pliers
+- [ ] Slip-joint pliers
+- [ ] Tongue-and-groove pliers
+- [ ] Locking pliers
+- [ ] Diagonal cutters
+- [ ] Wire stripper
+- [ ] Multi-bit screwdriver with removable bit
+- [ ] Insulated screwdriver variant where the shaft and grip silhouette differ
+- [ ] Handsaw
+- [ ] Hacksaw
+- [ ] Retractable utility cutter, default blade retracted
+- [ ] Wood chisel
+- [ ] Flat pry bar
+- [ ] Torpedo level
+- [ ] Long box level
+- [ ] Speed square
+- [ ] Chalk line reel
+
+## More power tools and accessories
+
+- [ ] Corded drill with pistol grip
+- [ ] Hammer drill or rotary hammer with side handle
+- [ ] Jigsaw
+- [ ] Reciprocating saw
+- [ ] Random-orbit sander
+- [ ] Belt sander
+- [ ] Angle grinder with side handle and guard
+- [ ] Oscillating multi-tool
+- [ ] Compact router
+- [ ] Bench grinder
+- [ ] Shop vacuum with separate hose
+- [ ] Compact air compressor
+- [ ] Cordless-tool battery pack and compatible charger dock
+- [ ] Drill bit, driver bit, and masonry bit as visibly distinct shapes
+- [ ] Drill/driver bit case with optional stocked insert
+- [ ] Circular-saw blade, jigsaw blade, and reciprocating-saw blade as distinct shapes
+- [ ] Sanding disc, sanding belt, and sanding block
+- [ ] Molded power-tool carry case
+
+## Loose fasteners and building hardware
+
+- [ ] Common nail and finishing nail
+- [ ] Wood screw, drywall screw, and machine screw
+- [ ] Lag screw and hex bolt
+- [ ] Hex nut, locknut, flat washer, and fender washer
+- [ ] Drywall anchor and toggle bolt
+- [ ] L-bracket and heavy shelf bracket
+- [ ] Flat mending plate
+- [ ] Strap hinge and butt hinge
+- [ ] Barrel bolt and gate latch
+- [ ] Cabinet knob and drawer pull
+- [ ] U-bolt and hose clamp
+- [ ] Screw eye and open utility hook
+- [ ] Padlock
+- [ ] Chain link section, rope coil, and zip-tie bundle
+
+## Workbench, storage, and jobsite support
+
+- [ ] Bench vise
+- [ ] C-clamp and quick-grip bar clamp
+- [ ] Spring clamp
+- [ ] Folding sawhorse
+- [ ] Steel toolbox
+- [ ] Open tool tote
+- [ ] Tool belt and separate leather pouch
+- [ ] Rolling tool chest
+- [ ] Compact workbench with peg-accessory mounting rail
+- [ ] Folding step ladder
+- [ ] Extension ladder
+- [ ] Extension-cord coil and reel
+- [ ] Caged trouble light and portable stand work light
+- [ ] Safety glasses, work gloves, and ear defenders
+
+## Paint, plumbing, and electrical goods
+
+- [ ] Paint brush in narrow and wide silhouettes
+- [ ] Paint roller with separate refill sleeve
+- [ ] Paint tray and putty knife
+- [ ] Caulk gun and cartridge
+- [ ] Painter's tape roll and stacked refill sleeves
+- [ ] PVC elbow, tee, straight coupling, and short pipe section
+- [ ] Brass shutoff valve and hose bib
+- [ ] Outlet, toggle switch, faceplate, and metal junction box
+- [ ] Wire spool, wire-nut set, and electrical tape roll
+
+## How to build and mark complete
+
+- Make one primary GLB per distinct silhouette. Reuse materials for handle colors, tool brands, packaging art, and finish variants. Make a separate mesh only when the shape or function reads differently from the aisle.
+- Author real-scale dimensions and bottom or display anchors. For close-up or pick-up props add a grip anchor where useful. Add interchangeable bit, blade, battery, or jaw pivots only where the game needs that movement; ordinary shelf dressing stays static.
+- Check a tabletop and pegboard display at game-camera distance. Use cheaper stocked rows or tray inserts for repeated tiny parts, and keep standalone fasteners for inspection, workbenches, and pickups. Do not bake merchandise into the shelf mesh.
+- Use original, unbranded designs. Favor silhouettes, colors, and packaging plausibly found in a 2008–2010 hardware aisle. Do not label them as exact models sold by a real shop.
+- Ship individually browsable GLBs, previews, metadata, and catalog entries with `low-poly` and `ChatGPT` where applicable. Keep editable Blender source. Check off a line only after all named models on it are published and verified.

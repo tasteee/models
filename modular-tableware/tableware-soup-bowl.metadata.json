@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "8c76f2cf-76f8-5822-bb91-9ea23f8d0626",
+  "slug": "tableware-soup-bowl",
+  "name": "Ceramic soup bowl",
+  "description": "Glazed shallow soup bowl with an open cavity, foot, and rolled rim.",
+  "category": "kitchenware",
+  "subcategories": [
+    "bowls"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "modular tableware",
+    "place setting",
+    "restaurant",
+    "dinnerware",
+    "bowl"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.176784,
+    "height": 0.056896,
+    "depth": 0.176784,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.088392,
+      0.0,
+      -0.088392
+    ],
+    "max": [
+      0.088392,
+      0.056896,
+      0.088392
+    ],
+    "center": [
+      0.0,
+      0.028448,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "food-surface",
+      "type": "attachment",
+      "node": "tableware-soup-bowl::food_surface",
+      "position": [
+        0.0,
+        0.009144,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tabletop-mount",
+      "type": "wall-mount",
+      "node": "tableware-soup-bowl::tabletop_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 236,
+    "vertex_count": 456,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 15556,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "tableware-soup-bowl.glb",
+    "thumbnail": "tableware-soup-bowl.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Tabletop bottom center.",
+      "surface": "tabletop"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; standalone, authored Blender tableware, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

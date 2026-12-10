@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "1134ea33-4ddf-5b37-a88c-e92e534308ef",
+  "slug": "kitchen-removable-fry-basket",
+  "name": "Removable wire fryer basket",
+  "description": "Separate empty basket with a long grippy handle and a rim-level pivot.",
+  "category": "containers",
+  "subcategories": [
+    "baskets"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "kitchen cook wash",
+    "commercial kitchen",
+    "restaurant",
+    "back of house",
+    "basket"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.361696,
+    "height": 0.189992,
+    "depth": 0.696976,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.180848,
+      -0.14224,
+      -0.209296
+    ],
+    "max": [
+      0.180848,
+      0.047752,
+      0.48768
+    ],
+    "center": [
+      0.0,
+      -0.047244,
+      0.139192
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "rim-seat",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "grip",
+      "type": "attachment",
+      "node": "kitchen-removable-fry-basket::grip",
+      "position": [
+        0.0,
+        0.037084,
+        0.41402
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "wall-mount",
+      "node": "kitchen-removable-fry-basket::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 348,
+    "vertex_count": 696,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 24744,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "kitchen-removable-fry-basket.glb",
+    "thumbnail": "kitchen-removable-fry-basket.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin is at top lip; hang on either named basket anchor. The basket drops below the anchor.",
+      "surface": "attachment-point"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; decorative commercial kitchen equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
