@@ -87,6 +87,8 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 - [x] [Modular Tableware](../modular-tableware/README.md): individual dinner plate, tumbler, napkin, fork, table knife, soup spoon, bowl, and mug. The composite setting is retained.
 
+- [x] [Pantry & Shelf Stock](../pantry-shelf-stock/README.md): ten generic packaged goods fit the existing gondola. More display fixtures and specialty stock remain.
+
 ## Recommended build order
 
 1. **Restaurant Read Kit:** double booth, pedestal dining table, tubular diner chair, soda fountain, condiment pump station, tabletop caddy, order/pickup counter, menu panel, and flat-top griddle. Put these in a single cutaway counter-service layout to check the silhouette from the entry.
