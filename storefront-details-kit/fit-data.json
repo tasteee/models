@@ -1,0 +1,99 @@
+{
+  "authoring_grid_inches": 0.25,
+  "wall_thickness_inches": 6,
+  "wall_midplane_to_exterior_m": 0.0762,
+  "axes": "glTF local +Y up, +Z exterior; meters",
+  "modules": {
+    "shop-detail-gooseneck-sign-light": {
+      "mount_note": "Mount at wall rosette center. Optional game spot light points local −Y from light_origin.",
+      "related_opening": null,
+      "snap_nodes": {
+        "wall_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "light_origin": [
+          0.0,
+          -0.10668,
+          0.41656
+        ]
+      }
+    },
+    "shop-detail-caged-bulkhead": {
+      "mount_note": "Mount at base center. Optional game point light at light_origin.",
+      "related_opening": null,
+      "snap_nodes": {
+        "wall_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "light_origin": [
+          0.0,
+          0.0,
+          0.101092
+        ]
+      }
+    },
+    "shop-detail-electric-meter": {
+      "mount_note": "Wall exterior at bottom center of meter enclosure, not at the conduit end.",
+      "related_opening": null,
+      "snap_nodes": {
+        "wall_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "conduit_end": [
+          0.0,
+          -0.4572,
+          0.04826
+        ]
+      }
+    },
+    "shop-detail-wall-exhaust-hood": {
+      "mount_note": "Wall exterior at flange bottom center.",
+      "related_opening": null,
+      "snap_nodes": {
+        "wall_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ]
+      }
+    },
+    "shop-detail-downspout-8ft": {
+      "mount_note": "Wall exterior at grade. The gutter-top anchor is 8 ft above the placement origin.",
+      "related_opening": null,
+      "snap_nodes": {
+        "wall_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "gutter_top": [
+          0.0,
+          2.4384,
+          0.05715
+        ],
+        "outlet": [
+          0.0,
+          0.05588,
+          0.25527
+        ]
+      }
+    },
+    "shop-detail-sidewalk-a-frame": {
+      "mount_note": "Ground-level bottom center. Keep the required pedestrian clearance; no collider is included.",
+      "related_opening": null,
+      "snap_nodes": {
+        "ground_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ]
+      }
+    }
+  }
+}

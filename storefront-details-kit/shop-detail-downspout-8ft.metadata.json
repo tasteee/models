@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "d6f77788-d7cc-5b17-9d82-5f2b443de1b0",
+  "slug": "shop-detail-downspout-8ft",
+  "name": "Rectangular downspout • 8 ft",
+  "description": "Simple straight rainwater leader with two fixing straps and an outward-turned shoe.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "storefront",
+    "details",
+    "shopfront",
+    "utility"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.090424,
+    "height": 2.413,
+    "depth": 0.255016,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.045212,
+      0.0254,
+      0.0
+    ],
+    "max": [
+      0.045212,
+      2.4384,
+      0.255016
+    ],
+    "center": [
+      0.0,
+      1.2319,
+      0.127508
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-face-mount",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "shop-detail-downspout-8ft::wall_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "gutter-top",
+      "type": "attachment",
+      "node": "shop-detail-downspout-8ft::gutter_top",
+      "position": [
+        0.0,
+        2.4384,
+        0.05715
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "outlet",
+      "type": "attachment",
+      "node": "shop-detail-downspout-8ft::outlet",
+      "position": [
+        0.0,
+        0.05588,
+        0.25527
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 72,
+    "vertex_count": 138,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 7172,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "shop-detail-downspout-8ft.glb",
+    "thumbnail": "shop-detail-downspout-8ft.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall exterior at grade. The gutter-top anchor is 8 ft above the placement origin.",
+      "surface": "wall"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative commercial storefront shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

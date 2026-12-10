@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "fce81b24-803a-5077-a75f-3b9439d49e7b",
+  "slug": "shop-detail-electric-meter",
+  "name": "Electric meter and conduit",
+  "description": "Compact surface-mount service box with a round meter and an 18-inch lower conduit.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "storefront",
+    "details",
+    "shopfront",
+    "utility"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.27432,
+    "height": 0.8128,
+    "depth": 0.152654,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.13716,
+      -0.4572,
+      0.0
+    ],
+    "max": [
+      0.13716,
+      0.3556,
+      0.152654
+    ],
+    "center": [
+      0.0,
+      -0.0508,
+      0.076327
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-face-mount",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "shop-detail-electric-meter::wall_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "conduit-end",
+      "type": "attachment",
+      "node": "shop-detail-electric-meter::conduit_end",
+      "position": [
+        0.0,
+        -0.4572,
+        0.04826
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 140,
+    "vertex_count": 252,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 11944,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "shop-detail-electric-meter.glb",
+    "thumbnail": "shop-detail-electric-meter.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall exterior at bottom center of meter enclosure, not at the conduit end.",
+      "surface": "wall"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative commercial storefront shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "892928c2-15f2-59f1-bab4-f5d88385b47e",
+  "slug": "shop-detail-caged-bulkhead",
+  "name": "Caged bulkhead light",
+  "description": "Warm molded lens with an olive-black protective cage for a back or side entrance.",
+  "category": "lighting",
+  "subcategories": [
+    "wall-lights"
+  ],
+  "tags": [
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "storefront",
+    "details",
+    "shopfront",
+    "lighting"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.2286,
+    "height": 0.3048,
+    "depth": 0.09779,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1143,
+      -0.1524,
+      0.0
+    ],
+    "max": [
+      0.1143,
+      0.1524,
+      0.09779
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.048895
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-face-mount",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "brown",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "shop-detail-caged-bulkhead::wall_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "light-origin",
+      "type": "attachment",
+      "node": "shop-detail-caged-bulkhead::light_origin",
+      "position": [
+        0.0,
+        0.0,
+        0.101092
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 100,
+    "vertex_count": 192,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 8948,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "shop-detail-caged-bulkhead.glb",
+    "thumbnail": "shop-detail-caged-bulkhead.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Mount at base center. Optional game point light at light_origin.",
+      "surface": "wall",
+      "game_light": {
+        "node": "shop-detail-caged-bulkhead::light_origin",
+        "type": "point",
+        "direction": null,
+        "color_temperature_kelvin": 2900,
+        "baked": false
+      }
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative commercial storefront shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

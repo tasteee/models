@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "b34311f2-6c8f-5419-803f-19b0a07dd4d0",
+  "slug": "shop-detail-gooseneck-sign-light",
+  "name": "Gooseneck sign light",
+  "description": "Downward-facing enamel storefront light with an angular bent arm and warm lens.",
+  "category": "lighting",
+  "subcategories": [
+    "wall-lights"
+  ],
+  "tags": [
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "storefront",
+    "details",
+    "shopfront",
+    "lighting"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.280219,
+    "height": 0.249862,
+    "depth": 0.56388,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.14011,
+      -0.106426,
+      0.0
+    ],
+    "max": [
+      0.14011,
+      0.143436,
+      0.56388
+    ],
+    "center": [
+      0.0,
+      0.018505,
+      0.28194
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-face-mount",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "brown",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "shop-detail-gooseneck-sign-light::wall_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "light-origin",
+      "type": "attachment",
+      "node": "shop-detail-gooseneck-sign-light::light_origin",
+      "position": [
+        0.0,
+        -0.10668,
+        0.41656
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 184,
+    "vertex_count": 316,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 13464,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "shop-detail-gooseneck-sign-light.glb",
+    "thumbnail": "shop-detail-gooseneck-sign-light.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Mount at wall rosette center. Optional game spot light points local −Y from light_origin.",
+      "surface": "wall",
+      "game_light": {
+        "node": "shop-detail-gooseneck-sign-light::light_origin",
+        "type": "spot",
+        "direction": [
+          0,
+          -1,
+          0
+        ],
+        "color_temperature_kelvin": 2900,
+        "baked": false
+      }
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative commercial storefront shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
