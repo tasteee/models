@@ -745,7 +745,7 @@ Apply the complete production standard to the requested asset. Preserve shared a
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+        "pattern": "^(?:ChatGPT|[a-z0-9]+(?:-[a-z0-9]+)*)$"
       },
       "uniqueItems": true
     },

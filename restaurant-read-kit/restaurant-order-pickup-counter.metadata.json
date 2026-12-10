@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "06829bd3-7556-5371-8a0a-11a99b5365f2",
+  "slug": "restaurant-order-pickup-counter",
+  "name": "Order and pickup counter • 8 ft",
+  "description": "Eight-foot counter with a recessed kick plate, metal divider trims and a warm laminate top.",
+  "category": "furniture",
+  "subcategories": [
+    "cabinets"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "restaurant",
+    "restaurant read",
+    "diner",
+    "counter service",
+    "counter"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.9144,
+    "depth": 0.7112,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2192,
+      0.0,
+      -0.3556
+    ],
+    "max": [
+      1.2192,
+      0.9144,
+      0.3556
+    ],
+    "center": [
+      0.0,
+      0.4572,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "station-order",
+      "type": "attachment",
+      "node": "restaurant-order-pickup-counter::station_order",
+      "position": [
+        -0.9398,
+        0.9144,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "station-pickup",
+      "type": "attachment",
+      "node": "restaurant-order-pickup-counter::station_pickup",
+      "position": [
+        0.6604,
+        0.9144,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "floor-mount",
+      "type": "wall-mount",
+      "node": "restaurant-order-pickup-counter::floor_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.4384,
+      0.9144,
+      0.7112
+    ],
+    "offset": [
+      0.0,
+      0.4572,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 72,
+    "vertex_count": 144,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 7140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "restaurant-order-pickup-counter.glb",
+    "thumbnail": "restaurant-order-pickup-counter.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center. Two work slots sit 36 in above the floor.",
+      "surface": "floor"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative counter-service restaurant shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

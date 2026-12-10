@@ -75,6 +75,10 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 - [ ] Fluorescent ceiling troffer, hanging diner pendant, accent light and emergency exit fixture. Keep light origins separate from the meshes.
 - [ ] Reusable surfaces: checkerboard or speckled tile, booth vinyl, laminate counters, stainless, rubber kickplates and period-colored trim
 
+## Published starter kits
+
+- [x] [Restaurant Read Kit](../restaurant-read-kit/README.md): back-to-back booth, pedestal table, tubular chair, soda fountain, condiment pumps, table caddy, order/pickup counter, menu board, and flat-top griddle.
+
 ## Recommended build order
 
 1. **Restaurant Read Kit:** double booth, pedestal dining table, tubular diner chair, soda fountain, condiment pump station, tabletop caddy, order/pickup counter, menu panel, and flat-top griddle. Put these in a single cutaway counter-service layout to check the silhouette from the entry.

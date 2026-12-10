@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ff055a4f-bee6-59d0-b50c-5a70fe768c8c",
+  "slug": "dining-booth-back-to-back",
+  "name": "Back-to-back vinyl booth",
+  "description": "Double diner booth with dished oxblood cushions and a shared padded divider.",
+  "category": "furniture",
+  "subcategories": [
+    "seating"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "restaurant",
+    "restaurant read",
+    "diner",
+    "counter service",
+    "seating"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.3716,
+    "height": 1.0922,
+    "depth": 1.451864,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6858,
+      0.0,
+      -0.725932
+    ],
+    "max": [
+      0.6858,
+      1.0922,
+      0.725932
+    ],
+    "center": [
+      0.0,
+      0.5461,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "fabric"
+  ],
+  "colors": [
+    "red",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "seat-rear",
+      "type": "attachment",
+      "node": "dining-booth-back-to-back::seat_rear",
+      "position": [
+        0.0,
+        0.4572,
+        -0.4064
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "seat-front",
+      "type": "attachment",
+      "node": "dining-booth-back-to-back::seat_front",
+      "position": [
+        0.0,
+        0.4572,
+        0.4064
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "floor-mount",
+      "type": "wall-mount",
+      "node": "dining-booth-back-to-back::floor_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.3716,
+      1.0922,
+      1.451864
+    ],
+    "offset": [
+      0.0,
+      0.5461,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 156,
+    "vertex_count": 300,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 12660,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dining-booth-back-to-back.glb",
+    "thumbnail": "dining-booth-back-to-back.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center. Seat anchors mark the two facing positions.",
+      "surface": "floor"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative counter-service restaurant shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

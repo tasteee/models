@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "33203b10-168f-50a7-bdb0-101fc4c8896e",
+  "slug": "restaurant-condiment-pumps",
+  "name": "Ketchup and mustard pump station",
+  "description": "Reusable red and mustard condiment hoppers with separate push heads and a shared drip tray.",
+  "category": "kitchenware",
+  "subcategories": [
+    "utensils"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "restaurant",
+    "restaurant read",
+    "diner",
+    "counter service",
+    "tabletop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.381,
+    "height": 0.32639,
+    "depth": 0.254,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1905,
+      0.0,
+      -0.127
+    ],
+    "max": [
+      0.1905,
+      0.32639,
+      0.127
+    ],
+    "center": [
+      0.0,
+      0.163195,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "cream",
+    "yellow",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "spout-ketchup",
+      "type": "attachment",
+      "node": "restaurant-condiment-pumps::spout_ketchup",
+      "position": [
+        -0.0889,
+        0.2794,
+        0.094488
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "spout-mustard",
+      "type": "attachment",
+      "node": "restaurant-condiment-pumps::spout_mustard",
+      "position": [
+        0.0889,
+        0.2794,
+        0.094488
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "counter-mount",
+      "type": "wall-mount",
+      "node": "restaurant-condiment-pumps::counter_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 252,
+    "vertex_count": 456,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 17220,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "restaurant-condiment-pumps.glb",
+    "thumbnail": "restaurant-condiment-pumps.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Countertop bottom center. Both spout anchors are named.",
+      "surface": "tabletop"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative counter-service restaurant shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

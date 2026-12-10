@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "acb84674-bb67-58bb-b62f-62b2c7a9b0a8",
+  "slug": "restaurant-backlit-menu-board",
+  "name": "Three-panel menu board",
+  "description": "Period-neutral shallow menu cabinet with three backlit-style, UV-mapped panels.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "restaurant",
+    "restaurant read",
+    "diner",
+    "counter service",
+    "menu"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.6096,
+    "depth": 0.10541,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2192,
+      0.0,
+      0.0
+    ],
+    "max": [
+      1.2192,
+      0.6096,
+      0.10541
+    ],
+    "center": [
+      0.0,
+      0.3048,
+      0.052705
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "cream",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "restaurant-backlit-menu-board::wall_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "graphic-plane",
+      "type": "attachment",
+      "node": "restaurant-backlit-menu-board::graphic_plane",
+      "position": [
+        0.0,
+        0.3048,
+        0.10541
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 54,
+    "vertex_count": 108,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 6448,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "restaurant-backlit-menu-board.glb",
+    "thumbnail": "restaurant-backlit-menu-board.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Exterior surface of the interior wall. The menu-artwork material uses a three-column atlas.",
+      "surface": "wall",
+      "artwork_material": "menu-artwork"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative counter-service restaurant shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
