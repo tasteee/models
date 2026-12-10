@@ -85,6 +85,8 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 - [x] [Sit-Down & Table Service Kit](../sit-down-table-service-kit/README.md): host podium, corner booth, two-top, ladder-back chair, server station, and place setting. Pantry and shelf stock are separate.
 
+- [x] [Modular Tableware](../modular-tableware/README.md): individual dinner plate, tumbler, napkin, fork, table knife, soup spoon, bowl, and mug. The composite setting is retained.
+
 ## Recommended build order
 
 1. **Restaurant Read Kit:** double booth, pedestal dining table, tubular diner chair, soda fountain, condiment pump station, tabletop caddy, order/pickup counter, menu panel, and flat-top griddle. Put these in a single cutaway counter-service layout to check the silhouette from the entry.

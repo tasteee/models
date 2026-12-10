@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "2338f75c-18bf-5d78-998d-9f3cbd4ad64f",
+  "slug": "tableware-dinner-plate",
+  "name": "Ceramic dinner plate",
+  "description": "The dished dinner plate from the dining kit, split out as a standalone floor-aligned prop.",
+  "category": "kitchenware",
+  "subcategories": [
+    "plates"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "modular tableware",
+    "place setting",
+    "restaurant",
+    "dinnerware",
+    "plate"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.25908,
+    "height": 0.014732,
+    "depth": 0.2464,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.12954,
+      0.0,
+      -0.1232
+    ],
+    "max": [
+      0.12954,
+      0.014732,
+      0.1232
+    ],
+    "center": [
+      0.0,
+      0.007366,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "food-surface",
+      "type": "attachment",
+      "node": "tableware-dinner-plate::food_surface",
+      "position": [
+        0.0,
+        0.005334,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tabletop-mount",
+      "type": "wall-mount",
+      "node": "tableware-dinner-plate::tabletop_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 156,
+    "vertex_count": 250,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 9316,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "tableware-dinner-plate.glb",
+    "thumbnail": "tableware-dinner-plate.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Tabletop bottom center.",
+      "surface": "tabletop"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; standalone, authored Blender tableware, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
