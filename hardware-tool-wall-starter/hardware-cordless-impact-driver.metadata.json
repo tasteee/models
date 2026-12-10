@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "86f9f896-4166-5317-bc41-13bda7b35cf8",
+  "slug": "hardware-cordless-impact-driver",
+  "name": "Cordless impact driver",
+  "description": "Unbranded compact cordless power tool with a distinct nose, battery pack, grip insert and bit anchor. Static mesh.",
+  "category": "tools",
+  "subcategories": [
+    "power-tools"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "hardware tool wall starter",
+    "tool",
+    "workshop",
+    "hardware store",
+    "power"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.070104,
+    "height": 0.170665,
+    "depth": 0.115316,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.035052,
+      0.0,
+      -0.06731
+    ],
+    "max": [
+      0.035052,
+      0.170665,
+      0.048006
+    ],
+    "center": [
+      0.0,
+      0.085333,
+      -0.009652
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "resting-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "green",
+    "yellow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "grip",
+      "type": "attachment",
+      "node": "hardware-cordless-impact-driver::grip",
+      "position": [
+        0.0,
+        0.083058,
+        -0.01905
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "battery-datum",
+      "type": "attachment",
+      "node": "hardware-cordless-impact-driver::battery_datum",
+      "position": [
+        0.0,
+        0.032258,
+        -0.011684
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "bit-axis",
+      "type": "attachment",
+      "node": "hardware-cordless-impact-driver::bit_axis",
+      "position": [
+        0.0,
+        0.145542,
+        0.048006
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "hardware-cordless-impact-driver::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 368,
+    "vertex_count": 678,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 26308,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "hardware-cordless-impact-driver.glb",
+    "thumbnail": "hardware-cordless-impact-driver.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "tabletop"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; unbranded tabletop game tools, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

@@ -4,14 +4,16 @@ Model the things people buy or use, not just the shelves and packaging. Every li
 
 ## First batch: the recognizable tool wall
 
-- [ ] Cordless drill/driver with battery and keyless chuck
-- [ ] Cordless impact driver with short nose and hex collet
-- [ ] Corded circular saw with guard, base plate, and restrained blade detail
-- [ ] Claw hammer with curved claw and separate grip material
-- [ ] Adjustable wrench with an obvious movable jaw silhouette
-- [ ] Phillips screwdriver with cross-shaped tip
-- [ ] Flathead screwdriver with blade-shaped tip
-- [ ] Tape measure with belt clip and short tape tab
+Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md).
+
+- [x] Cordless drill/driver with battery and keyless chuck
+- [x] Cordless impact driver with short nose and hex collet
+- [x] Corded circular saw with guard, base plate, and restrained blade detail
+- [x] Claw hammer with curved claw and separate grip material
+- [x] Adjustable wrench with an obvious movable jaw silhouette
+- [x] Phillips screwdriver with cross-shaped tip
+- [x] Flathead screwdriver with blade-shaped tip
+- [x] Tape measure with belt clip and short tape tab
 
 ## More hand tools and measuring tools
 
