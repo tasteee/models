@@ -1,0 +1,5 @@
+# Reusable Commercial Finishes
+
+Six original, UV-mapped, low-poly material samples: checker tile, speckled flooring, booth vinyl, woodgrain laminate, brushed stainless, and ribbed rubber kickplate. Includes six matched tileable sRGB albedo PNGs. Use the source materials on other meshes, rather than shipping a duplicate mesh for each color. Changing a material on one instance in your game should not affect other instances unless explicitly shared.
+
+Each stable material name and UV repeat in meters is recorded in `material-scale.json`; divide world-space tile lengths by those values to author UV repetition. Checker faces contain four cells per 1 m repeat, yielding nominal 25 cm visual squares. Material data includes roughness and metallic values; color detail PNGs are albedo only, not roughness/normal maps. Extend using whole UV repeats when a visible tile joint must align. The Blender source stores packed maps, the GLBs embed them, and the individual PNGs can also be imported separately. Decorative finishes, not product specifications.

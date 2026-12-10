@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "fe135281-69cc-57b7-be6f-92ff387a8534",
+  "slug": "impulse-swappable-vending-price-card",
+  "name": "Swappable vending price card",
+  "description": "Independent textured price card usable on both machines. Sample printed number is illustrative.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "vending & impulse buys",
+    "general store",
+    "retail",
+    "shopping",
+    "card"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.09779,
+    "height": 0.048768,
+    "depth": 0.00193,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.048895,
+      -0.024384,
+      -0.000952
+    ],
+    "max": [
+      0.048895,
+      0.024384,
+      0.000978
+    ],
+    "center": [
+      0.0,
+      0.0,
+      1.3e-05
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "face-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper"
+  ],
+  "colors": [
+    "green",
+    "orange",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "impulse-swappable-vending-price-card::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 30,
+    "vertex_count": 52,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 1,
+    "file_size_bytes": 8120,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "impulse-swappable-vending-price-card.glb",
+    "thumbnail": "impulse-swappable-vending-price-card.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center origin on the flat face; snap to a price_card_slot.",
+      "surface": "attachment-point"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

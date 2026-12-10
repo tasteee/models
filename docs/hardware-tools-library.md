@@ -24,7 +24,7 @@ Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md)
 - [ ] Stubby combination wrench
 - [x] Pipe wrench
 - [x] Ratchet handle and separate socket
-- [ ] Socket rail with loaded and empty configurations
+- [x] Socket rail with loaded and empty configurations
 - [x] Folding hex-key set
 - [x] Needle-nose pliers
 - [x] Slip-joint pliers
@@ -59,11 +59,11 @@ Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md)
 - [ ] Shop vacuum with separate hose
 - [ ] Compact air compressor
 - [ ] Cordless-tool battery pack and compatible charger dock
-- [ ] Drill bit, driver bit, and masonry bit as visibly distinct shapes
+- [x] Drill bit, driver bit, and masonry bit as visibly distinct shapes
 - [ ] Drill/driver bit case with optional stocked insert
 - [ ] Circular-saw blade, jigsaw blade, and reciprocating-saw blade as distinct shapes
-- [ ] Sanding disc, sanding belt, and sanding block
-- [ ] Molded power-tool carry case
+- [x] Sanding disc, sanding belt, and sanding block
+- [x] Molded power-tool carry case
 
 ## Loose fasteners and building hardware
 
@@ -131,3 +131,7 @@ Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md)
 
 - [Measuring & Finishing Tools](../hardware-measuring-finishing-tools/README.md) (9 models)
 - [Door, Gate & Cabinet Hardware](../door-gate-cabinet-hardware-kit/README.md) (8 models)
+
+## Published in the business-identity pass
+
+- [Hardware Counter Accessories](../hardware-counter-accessories-kit/README.md) (9 models)
