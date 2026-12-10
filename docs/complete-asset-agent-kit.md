@@ -1,5 +1,7 @@
 # Complete 3D Asset Production Agent Kit
 
+For published library timestamps and the viewer sort, see [Model date added](model-date-added.md). Do not set a model's added date from an edit or rebuild.
+
 For this GitHub repo, follow the [model-set publishing checklist](publishing-model-sets.md) after producing and validating assets. It specifies the flat GitHub layout and how to publish and verify a complete collection.
 
 ## Start here — instructions for the agent
@@ -675,6 +677,11 @@ Apply the complete production standard to the requested asset. Preserve shared a
   "title": "World asset metadata v1",
   "type": "object",
   "properties": {
+    "date_added": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Optional published UTC date derived from the primary model history."
+    },
     "schema_version": {
       "const": 1
     },

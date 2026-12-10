@@ -1,5 +1,7 @@
 <script>
+  import { dateAddedDetails } from './model-dates.js';
   let {record, tagSuggestions, onsave, onsearch}=$props();
+  const dateAdded=$derived(dateAddedDetails(record));
   const groups=[['category','Category'],['subcategories','Subcategories'],['tags','Tags'],['aliases','Aliases']];
   let draft=$state(null), error=$state('');
   let tagInput, aliasInput;
@@ -63,6 +65,9 @@
     </form>
   {:else}
     {#if record.description}<p>{record.description}</p>{/if}
+    {#if dateAdded}
+      <div class="term-group"><h4>Date added</h4><time datetime={dateAdded.iso}>{dateAdded.label}</time></div>
+    {/if}
     {#each groups as [key,label]}
       {#if terms(key).length}
         <div class="term-group"><h4>{label}</h4><div class="term-list">

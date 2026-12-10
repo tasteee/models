@@ -3,6 +3,11 @@
   "title": "Published world asset sidecar v1",
   "type": "object",
   "properties": {
+    "date_added": {
+      "type": "string",
+      "format": "date-time",
+      "description": "UTC timestamp of the first main-branch commit that added this primary model."
+    },
     "schema_version": {
       "const": 1
     },

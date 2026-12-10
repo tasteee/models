@@ -2,16 +2,17 @@
   import { onMount, tick } from 'svelte';
   import bundledCatalogUrl from '../catalog.json?url';
   import { metadataSearchText, modelSearchText, normalizeSearch } from './model-search.js';
+  import { sortByDateAdded } from './model-dates.js';
   import PreviewMetadata from './PreviewMetadata.svelte';
   const customEndpoint=import.meta.env.VITE_CATALOG_URL;
   const endpoint=customEndpoint || 'https://raw.githubusercontent.com/tasteee/models/main/catalog.json';
   const STORE='tasteee.models.preferences.v1';
   const sizes=new Intl.NumberFormat(undefined,{maximumFractionDigits:2});
   const ints=new Intl.NumberFormat();
-  const formats=[{label:'Name',value:'name'},{label:'Height',value:'height'},{label:'Triangle count',value:'triangles'}];
+  const formats=[{label:'Name',value:'name'},{label:'Height',value:'height'},{label:'Triangle count',value:'triangles'},{label:'Date added',value:'dateAdded'}];
   const favorite='favorites', pageSizes=[5,20,50,100,250];
   let perPage=$state(50);
-  let assets=$state([]), q=$state(''), selected=$state(null), order=$state(1), sort=$state('name'), active=$state('all'), page=$state(1), search=$state();
+  let assets=$state([]), q=$state(''), selected=$state(null), order=$state(1), dateOrder=$state(-1), sort=$state('name'), active=$state('all'), page=$state(1), search=$state();
   let lists=$state([]), saved=$state({}), editing=$state(false), warmed=$state(false), listDialog=$state(null), draft=$state(''), draftDesc=$state(''), formError=$state(''), viewer=$state(), previewError=$state(''), previewLoaded=$state(false), failure=$state(''), loading=$state(true), ready=$state(false);
   const editStore=STORE+'.metadata.'+endpoint;
   let overrides=$state({});
@@ -33,9 +34,23 @@
     selectedTags=selectedTags.includes(value) ? selectedTags.filter(tag=>tag!==value) : [value,...selectedTags];
     page=1;
   }
+  const direction=$derived(sort==='dateAdded'?dateOrder:order);
+  function selectSort(value){
+    const next=value||'name';
+    if(next==='dateAdded'&&sort!==next)dateOrder=-1;
+    sort=next;
+    page=1;
+  }
+  function flipSort(){
+    if(sort==='dateAdded')dateOrder=-dateOrder;
+    else order=-order;
+    page=1;
+  }
   const filtered=$derived.by(()=>{
     const tokens=normalizeSearch(q).split(' ').filter(Boolean);
-    return inCategory.filter(a=>selectedTags.every(tag=>fields(a).tags?.includes(tag)) && tokens.every(t=>(overrides[a.id]?.searchText ?? a.searchText).includes(t))).toSorted((a,b)=>{
+    const results=inCategory.filter(a=>selectedTags.every(tag=>fields(a).tags?.includes(tag)) && tokens.every(t=>(overrides[a.id]?.searchText ?? a.searchText).includes(t)));
+    if(sort==='dateAdded')return sortByDateAdded(results,dateOrder);
+    return results.toSorted((a,b)=>{
       const delta=sort==='height'?(a.dimensions.height-b.dimensions.height):sort==='triangles'?((a.triangles||0)-(b.triangles||0)):a.name.localeCompare(b.name,undefined,{numeric:true});
       return order*(delta||a.name.localeCompare(b.name,undefined,{numeric:true}));
     });
@@ -211,8 +226,8 @@
             {#each pageSizes as size}<option value={size}>{size}</option>{/each}
           </select>
         </label>
-        <z-select label="Sort models" size="sm" kind="outline" options={formats} value={sort} onchange={(e)=>{sort=get(e)||'name';page=1;}}></z-select>
-        <z-button kind="outline" size="sm" aria-label={order===1?'Sort descending':'Sort ascending'} onclick={()=>{order=-order;page=1;}}>{order===1?'↑':'↓'}</z-button>
+        <z-select aria-label="Sort models" size="sm" kind="outline" options={formats} value={sort} onchange={(e)=>selectSort(get(e))}></z-select>
+        <z-button kind="outline" size="sm" aria-label={direction===1?'Sort descending':'Sort ascending'} onclick={flipSort}>{direction===1?'↑':'↓'}</z-button>
       </div>
     </div>
     {#if loading}<div class="empty"><z-spinner></z-spinner></div>

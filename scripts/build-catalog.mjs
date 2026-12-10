@@ -1,6 +1,7 @@
 // Rebuild the viewer index from the public collection catalogs.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { metadataSearchText } from '../src/model-search.js';
+import { parseDateAdded } from '../src/model-dates.js';
 const root = new URL('../', import.meta.url);
 const { collections: names } = JSON.parse(readFileSync(new URL('collections.json', root), 'utf8'));
 const assets = names.flatMap((collection) => {
@@ -11,8 +12,10 @@ const assets = names.flatMap((collection) => {
     const metadata = asset.metadata ? prefix(asset.metadata)
       : existsSync(new URL(conventionalMetadata, root)) ? conventionalMetadata : undefined;
     const sidecar = metadata && JSON.parse(readFileSync(new URL(metadata, root), 'utf8'));
+    const dateAdded = [sidecar?.date_added, asset.dateAdded].find((candidate) => parseDateAdded(candidate) !== null);
+    const { dateAdded: ignoredPreviousDate, ...base } = asset;
     return {
-      ...asset, collection, model: prefix(asset.model), thumbnail: prefix(asset.thumbnail),
+      ...base, ...(dateAdded ? { dateAdded } : {}), collection, model: prefix(asset.model), thumbnail: prefix(asset.thumbnail),
       ...(metadata ? { metadata } : {}),
       lods: (asset.lods ?? []).map((lod) => ({ ...lod, model: prefix(lod.model) })),
       category: sidecar?.category ?? asset.category,
