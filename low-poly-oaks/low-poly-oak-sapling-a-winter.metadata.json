@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "bb255be4-0097-5ecc-8236-f0a20998fd6b",
+  "name": "Low-Poly Oak Sapling A — Bare Winter",
+  "slug": "low-poly-oak-sapling-a-winter",
+  "description": "A sapling low-poly oak with a straight whip form, bare in winter, showing its full branch structure with fine twigs and grey-brown bark.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "oak",
+    "broadleaf",
+    "tree",
+    "shade-tree",
+    "sapling",
+    "winter",
+    "bare",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "oak",
+    "oak tree",
+    "low-poly oak",
+    "broadleaf tree",
+    "deciduous tree"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.067514,
+    "height": 2.819134,
+    "depth": 1.01585
+  },
+  "bounds": {
+    "min": [
+      -0.378459,
+      0.0,
+      -0.510555
+    ],
+    "max": [
+      0.689055,
+      2.819134,
+      0.505295
+    ],
+    "center": [
+      0.155298,
+      1.409567,
+      -0.00263
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "dark-brown",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.092,
+      2.4,
+      0.092
+    ],
+    "offset": [
+      0,
+      1.2,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 827,
+    "vertex_count": 1811,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 64992,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-oak-sapling-a-winter.glb",
+    "thumbnail": "low-poly-oak-sapling-a-winter.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-deciduous-forest",
+      "temperate-woodland",
+      "temperate-grassland"
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "oak",
+    "collection_ids": [
+      "low-poly-oaks",
+      "greenery-broadleaf-trees"
+    ],
+    "variant_group_id": "low-poly-oak-sapling-a",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "ba259e66-fc75-5844-a80d-2b37e517ded2",
+      "62e385db-96e4-5fea-b87b-96e2e6d3f0c5"
+    ]
+  },
+  "variant_attributes": {
+    "growth_stage": "sapling",
+    "shape": "A",
+    "shape_name": "Straight whip",
+    "variant": "winter"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "park",
+      "forest-edge",
+      "meadow",
+      "backyard",
+      "roadside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.53,
+    "preferred_spacing_m": 1.12,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-oak-sapling-a-winter-lod1.glb",
+      "triangle_count": 365,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-oak-sapling-a-winter-lod2.glb",
+      "triangle_count": 111,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 1101",
+      "tools/oak.py and tools/oak_species.py (low-poly oak generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
