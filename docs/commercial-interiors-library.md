@@ -2,6 +2,11 @@
 
 A production checklist for Comanche. The goal is to recognize the type of business from the doorway, even without its name on the wall. The 2008–2010 period matters: start with printed or backlit menus, chunky POS equipment, mechanical vending buttons, and counter service. Treat these as plausible period cues, not evidence about a particular location.
 
+## Related model checklists
+
+- [Hardware tools, fasteners, and project supplies](hardware-tools-library.md)
+- [Gas station, parking lot, and EV charging](gas-station-library.md)
+
 ## What has to read first
 
 | Location | Three things you should see from the entrance |
