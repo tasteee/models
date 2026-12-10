@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "576b8f84-6cde-5cdc-8976-22726bfdc23e",
+  "name": "Low-Poly Maple Sapling B — Bare Winter",
+  "slug": "low-poly-maple-sapling-b-winter",
+  "description": "A sapling low-poly maple with a leaning fork form, bare in winter, showing its full branch structure with fine twigs and grey-brown bark.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "deciduous"
+  ],
+  "tags": [
+    "maple",
+    "broadleaf",
+    "tree",
+    "shade-tree",
+    "sapling",
+    "winter",
+    "bare",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "maple",
+    "maple tree",
+    "low-poly maple",
+    "broadleaf tree",
+    "deciduous tree"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.612182,
+    "height": 3.38347,
+    "depth": 1.478745
+  },
+  "bounds": {
+    "min": [
+      -0.245456,
+      0.0,
+      -0.794768
+    ],
+    "max": [
+      1.366726,
+      3.38347,
+      0.683977
+    ],
+    "center": [
+      0.560635,
+      1.691735,
+      -0.055396
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark"
+  ],
+  "colors": [
+    "dark-brown",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.1,
+      2.058,
+      0.1
+    ],
+    "offset": [
+      0,
+      1.029,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1023,
+    "vertex_count": 2239,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 79856,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-maple-sapling-b-winter.glb",
+    "thumbnail": "low-poly-maple-sapling-b-winter.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-deciduous-forest",
+      "temperate-woodland",
+      "temperate-grassland"
+    ],
+    "seasons": [
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "maple",
+    "collection_ids": [
+      "low-poly-maples",
+      "greenery-broadleaf-trees"
+    ],
+    "variant_group_id": "low-poly-maple-sapling-b",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "d31d3b6a-1d91-5cc3-9f65-8dc21c46b00b",
+      "ec8ce59e-6de1-57e2-b7f5-1f6b2ce802fb"
+    ]
+  },
+  "variant_attributes": {
+    "growth_stage": "sapling",
+    "shape": "B",
+    "shape_name": "Leaning fork",
+    "variant": "winter"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "park",
+      "forest-edge",
+      "meadow",
+      "backyard",
+      "roadside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.81,
+    "preferred_spacing_m": 1.69,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-maple-sapling-b-winter-lod1.glb",
+      "triangle_count": 544,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-maple-sapling-b-winter-lod2.glb",
+      "triangle_count": 165,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 2102",
+      "tools/tree.py and tools/tree_species.py (low-poly tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
