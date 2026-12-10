@@ -75,6 +75,8 @@ Use `miscellaneous` as a legacy fallback. When a model lands there during planni
 
 ## Tags and common placement decisions
 
+- Use the exact `ChatGPT` tag for models authored by ChatGPT, including their published metadata copies. Do not add it to third-party assets or models made by other agents. This creator tag was added in taxonomy v3; older taxonomy versions remain valid for unchanged assets.
+
 - Use the exact `low-poly` tag for an asset intentionally authored and verified against its low-poly budget. Apply it to the primary mesh, not just to a lightweight LOD; there is no universal triangle cutoff across asset categories. The tag was added in taxonomy v2; unmodified v1 records remain valid.
 
 - Use tags for details such as form (`box-fan`, `flip-phone`), placement (`wall-mounted`, `countertop`), style or era (`mid-century`, `1990s`), setting (`laundromat`, `classroom`), or pose and presentation (`folded`, `hanging`, `rigged`). The metadata has dedicated fields for information such as materials and colors.

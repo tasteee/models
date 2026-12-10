@@ -2940,7 +2940,7 @@ Apply the complete production standard to the requested asset. Preserve shared a
 
 ```json
 {
-  "version": 2,
+  "version": 3,
   "categories": {
     "architecture": [
       "walls",
@@ -3185,7 +3185,8 @@ Apply the complete production standard to the requested asset. Preserve shared a
     "indoor",
     "modular",
     "industrial",
-    "low-poly"
+    "low-poly",
+    "ChatGPT"
   ],
   "policy": "Starter vocabulary, not exhaustive. Register new terms centrally before use; preserve existing IDs and increment version for changes."
 }
