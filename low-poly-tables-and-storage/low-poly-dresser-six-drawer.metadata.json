@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "0919d0ec-e114-5cdd-b8b6-2baf39c10e11",
+  "name": "Low-Poly Six-Drawer Dresser",
+  "slug": "low-poly-dresser-six-drawer",
+  "description": "Painted six-drawer dresser in two columns with a wood top, brass bar pulls and block feet.",
+  "category": "furniture",
+  "subcategories": [
+    "dressers"
+  ],
+  "tags": [
+    "indoor",
+    "farmhouse",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "dresser",
+    "chest of drawers",
+    "bureau",
+    "Six-Drawer Dresser"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.26,
+    "height": 0.85,
+    "depth": 0.53,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.63,
+      0.0,
+      -0.255
+    ],
+    "max": [
+      0.63,
+      0.85,
+      0.275
+    ],
+    "center": [
+      0.0,
+      0.425,
+      0.01
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "blue",
+    "brown",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.26,
+      0.85,
+      0.53
+    ],
+    "offset": [
+      0.0,
+      0.425,
+      0.01
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 496,
+    "vertex_count": 1000,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 35896,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-dresser-six-drawer.glb",
+    "thumbnail": "low-poly-dresser-six-drawer.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Case"
+    },
+    {
+      "id": "part-2",
+      "node": "Drawer fronts"
+    },
+    {
+      "id": "part-3",
+      "node": "Legs and supports"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware"
+    },
+    {
+      "id": "part-5",
+      "node": "Top"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Case · Six-Drawer Dresser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Drawers · Six-Drawer Dresser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Feet · Six-Drawer Dresser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pulls · Six-Drawer Dresser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Top · Six-Drawer Dresser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Sculta trial set for hard-surface furniture",
+      "sculta-trial/src/dresser.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "dressers",
+      "design_id": "TS-06",
+      "shape": "six-drawer",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.85,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-dresser-six-drawer-lod1.glb",
+      "triangle_count": 216,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-dresser-six-drawer-lod2.glb",
+      "triangle_count": 216,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-tables-and-storage",
+    "collection_ids": [
+      "low-poly-tables-and-storage"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
