@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "aa565b82-ba4a-5084-bfcd-1782c2e01db1",
+  "slug": "garden-wire-tomato-cage",
+  "name": "Tapered wire tomato cage",
+  "description": "Four complete wire hoops welded visually to three tapered uprights. Designed for garden scale.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Garden Edges and Beds",
+    "Comanche",
+    "residential exterior",
+    "outdoor garden utility"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.746,
+    "height": 1.242559,
+    "depth": 0.748038,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.373,
+      4.4e-05,
+      -0.373
+    ],
+    "max": [
+      0.373,
+      1.242603,
+      0.375038
+    ],
+    "center": [
+      0.0,
+      0.621324,
+      0.001019
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "root-center",
+      "type": "attachment",
+      "node": "Tapered wire tomato cage::root-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "top-hoop-center",
+      "type": "attachment",
+      "node": "Tapered wire tomato cage::top-hoop-center",
+      "position": [
+        0.0,
+        1.236,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1392,
+    "vertex_count": 2374,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 69252,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "garden-wire-tomato-cage.glb",
+    "thumbnail": "garden-wire-tomato-cage.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Lower root-center datum seats at soil surface; can sink lower if desired."
+    },
+    "authoredColorSlots": [
+      {
+        "id": "hoops",
+        "material": "powder sage steel",
+        "label": "Hoop powder coat",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.20499999821186066,
+            0.35499998927116394,
+            0.27399998903274536,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "hoops",
+      "material": "powder sage steel",
+      "label": "Hoop powder coat",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.20499999821186066,
+          0.35499998927116394,
+          0.27399998903274536,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

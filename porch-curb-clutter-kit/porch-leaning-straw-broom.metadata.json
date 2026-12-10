@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "5338bb4a-f74a-5723-882e-206ff708dcda",
+  "slug": "porch-leaning-straw-broom",
+  "name": "Leaning Porch Broom",
+  "description": "Flared straw broom planted at the foot and tipped toward a wall at the rear cap. Static leaning pose.",
+  "category": "tools",
+  "subcategories": [
+    "hand-tools"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "residential",
+    "Porch & Curb Clutter",
+    "Comanche",
+    "late 2000s residential"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.273,
+    "height": 1.367912,
+    "depth": 0.41312,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1365,
+      0.0,
+      -0.20656
+    ],
+    "max": [
+      0.1365,
+      1.367912,
+      0.20656
+    ],
+    "center": [
+      0.0,
+      0.683956,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "red",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-lean-contact",
+      "type": "wall-mount",
+      "node": "porch-leaning-straw-broom::wall-lean-contact",
+      "position": [
+        0.091,
+        1.3583,
+        -0.20656
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 592,
+    "vertex_count": 1080,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 34824,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "porch-leaning-straw-broom.glb",
+    "thumbnail": "porch-leaning-straw-broom.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Bottom center datum, Y=0 is support surface. Front faces +Z. Position a nearby wall at the wall-lean-contact marker; the bristles are the floor pivot.",
+      "surface": "ground"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  }
+}

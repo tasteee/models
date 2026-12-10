@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "908c4be8-5bac-5dc3-a0ca-27f354e6be2d",
+  "slug": "yard-rolling-hose-reel",
+  "name": "Rolling backyard hose reel",
+  "description": "Tubular steel crank reel with a thick visible hose coil, rolling tires, crank handle and brass tail end.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Backyard Chores",
+    "Comanche",
+    "residential exterior",
+    "outdoor garden utility"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.957,
+    "height": 0.949,
+    "depth": 0.74492,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.423,
+      0.0,
+      -0.391
+    ],
+    "max": [
+      0.534,
+      0.949,
+      0.35392
+    ],
+    "center": [
+      0.0555,
+      0.4745,
+      -0.01854
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "green",
+    "black",
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "reel-axis",
+      "type": "attachment",
+      "node": "Rolling backyard hose reel::reel-axis",
+      "position": [
+        0.0,
+        0.509,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "hose-coupler",
+      "type": "attachment",
+      "node": "Rolling backyard hose reel::hose-coupler",
+      "position": [
+        0.286,
+        0.096,
+        0.335
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2380,
+    "vertex_count": 4512,
+    "mesh_count": 26,
+    "primitive_count": 26,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 136880,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "yard-rolling-hose-reel.glb",
+    "thumbnail": "yard-rolling-hose-reel.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Base origin at ground, meters; GLB +Z faces front."
+    },
+    "authoredColorSlots": [
+      {
+        "id": "frame",
+        "material": "powder sage steel",
+        "label": "Reel frame and hubs",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.20499999821186066,
+            0.35499998927116394,
+            0.27399998903274536,
+            1
+          ]
+        }
+      },
+      {
+        "id": "hose",
+        "material": "olive hose rubber",
+        "label": "Hose",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.1899999976158142,
+            0.3190000057220459,
+            0.10700000077486038,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "frame",
+      "material": "powder sage steel",
+      "label": "Reel frame and hubs",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.20499999821186066,
+          0.35499998927116394,
+          0.27399998903274536,
+          1
+        ]
+      }
+    },
+    {
+      "id": "hose",
+      "material": "olive hose rubber",
+      "label": "Hose",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.1899999976158142,
+          0.3190000057220459,
+          0.10700000077486038,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

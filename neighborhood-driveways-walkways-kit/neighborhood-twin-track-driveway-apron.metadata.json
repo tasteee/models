@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "cae57060-3a3c-52ed-91b3-1d630a9eb165",
+  "slug": "neighborhood-twin-track-driveway-apron",
+  "name": "Twin-track driveway apron transition",
+  "description": "Yard-side concrete fork converts a full-width curb apron to two narrow wheel strips.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Driveways and Walkways",
+    "ribbon driveway"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.6576,
+    "height": 0.1524,
+    "depth": 1.524,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.8288,
+      0.0,
+      -1.524
+    ],
+    "max": [
+      1.8288,
+      0.1524,
+      0.0
+    ],
+    "center": [
+      0.0,
+      0.0762,
+      -0.762
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "left-wheel-out",
+      "type": "attachment",
+      "node": "neighborhood-twin-track-driveway-apron::left-wheel-out",
+      "position": [
+        -0.762,
+        0.1524,
+        -1.524
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "right-wheel-out",
+      "type": "attachment",
+      "node": "neighborhood-twin-track-driveway-apron::right-wheel-out",
+      "position": [
+        0.762,
+        0.1524,
+        -1.524
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "street-apron-walk-out",
+      "type": "attachment",
+      "node": "neighborhood-twin-track-driveway-apron::street-apron-walk-out",
+      "position": [
+        0.0,
+        0.1524,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "twin-track-out",
+      "type": "attachment",
+      "node": "neighborhood-twin-track-driveway-apron::twin-track-out",
+      "position": [
+        0.0,
+        0.1524,
+        -1.524
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 52,
+    "vertex_count": 84,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 4816,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "neighborhood-twin-track-driveway-apron.glb",
+    "thumbnail": "neighborhood-twin-track-driveway-apron.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use alongside existing street-driveway-apron-12ft, not as a duplicate. Snap top at its walk_out centered 6 in above road datum; matching rear endpoints on the wheel strips. Both models share road-base elevation.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

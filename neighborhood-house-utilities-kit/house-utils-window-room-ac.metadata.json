@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "78f35558-9f09-5e7e-bbe7-402a6b7867c1",
+  "slug": "house-utils-window-room-ac",
+  "name": "24-inch sill-mounted window air conditioner",
+  "description": "Window-pass-through AC, not a separate outdoor condenser. Weathered metal outdoor fins visible through modeled grille cells; cream indoor filter, directional louvers and two knobs.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "window air conditioner",
+    "sill AC",
+    "room air conditioning"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.59309,
+    "height": 0.381508,
+    "depth": 0.574421,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.296418,
+      0.0,
+      -0.324866
+    ],
+    "max": [
+      0.296672,
+      0.381508,
+      0.249555
+    ],
+    "center": [
+      0.000127,
+      0.190754,
+      -0.037655
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "mount-sill",
+      "type": "attachment",
+      "node": "house-utils-window-room-ac::mount-sill",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "sash-center",
+      "type": "attachment",
+      "node": "house-utils-window-room-ac::sash-center",
+      "position": [
+        0.0,
+        0.381508,
+        0.01397
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "outside-grille",
+      "type": "attachment",
+      "node": "house-utils-window-room-ac::outside-grille",
+      "position": [
+        0.0,
+        0.184658,
+        0.245364
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "inside-controls",
+      "type": "attachment",
+      "node": "house-utils-window-room-ac::inside-controls",
+      "position": [
+        0.20193,
+        0.148082,
+        -0.324866
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1244,
+    "vertex_count": 2448,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 93252,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "house-utils-window-room-ac.glb",
+    "thumbnail": "house-utils-window-room-ac.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Sill origin at bottom face, +Z outdoors, −Z inside. Requires 24 in clear width; shell fits 15.02 in vertical space. Add side filler/rail fit in the window kit."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

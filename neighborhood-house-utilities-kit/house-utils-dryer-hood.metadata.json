@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "383e6d6a-3852-5b11-b156-72390f486a6d",
+  "slug": "house-utils-dryer-hood",
+  "name": "Hooded exterior dryer exhaust",
+  "description": "Original folded metal hood with deep overhang, visible round rear lip and dark angled flap.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "hooded utility outlet",
+    "dryer exhaust",
+    "siding vent"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.163576,
+    "height": 0.168148,
+    "depth": 0.143256,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.081788,
+      -0.084074,
+      -0.01905
+    ],
+    "max": [
+      0.081788,
+      0.084074,
+      0.124206
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.052578
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "orange",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "house-utils-dryer-hood::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "duct-center",
+      "type": "attachment",
+      "node": "house-utils-dryer-hood::duct-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 204,
+    "vertex_count": 372,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 16436,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "house-utils-dryer-hood.glb",
+    "thumbnail": "house-utils-dryer-hood.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall-center mount, +Z exterior. Nominal 4 in collar behind wall and 6.44 in siding plate."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

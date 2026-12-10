@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "d21ea25e-dec8-5a93-8583-282c74873761",
+  "slug": "porch-square-trimmed-post",
+  "name": "Square trimmed porch post",
+  "description": "Eased square support with a common porch-kit cap and short foot plinth.",
+  "category": "architecture",
+  "subcategories": [
+    "columns"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Porch Builders",
+    "Comanche",
+    "civic recreation",
+    "ground porch column"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.1905,
+    "height": 2.4384,
+    "depth": 0.1905,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.09525,
+      0.0,
+      -0.09525
+    ],
+    "max": [
+      0.09525,
+      2.4384,
+      0.09525
+    ],
+    "center": [
+      0.0,
+      1.2192,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "grade-center",
+      "type": "attachment",
+      "node": "porch-square-trimmed-post::grade-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "beam-seat",
+      "type": "attachment",
+      "node": "porch-square-trimmed-post::beam-seat",
+      "position": [
+        0.0,
+        2.4384,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "upper-rail-center",
+      "type": "attachment",
+      "node": "porch-square-trimmed-post::upper-rail-center",
+      "position": [
+        0.0,
+        0.87376,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lower-rail-center",
+      "type": "attachment",
+      "node": "porch-square-trimmed-post::lower-rail-center",
+      "position": [
+        0.0,
+        0.16637,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 168,
+    "vertex_count": 288,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 13428,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "porch-square-trimmed-post.glb",
+    "thumbnail": "porch-square-trimmed-post.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "8 ft from grade-center to beam-seat; rail handrail and bottom-rail datums shared with turned post."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

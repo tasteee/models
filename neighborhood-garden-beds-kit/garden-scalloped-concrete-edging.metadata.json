@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a3b68418-3cb6-5453-8624-a87f9edaef6d",
+  "slug": "garden-scalloped-concrete-edging",
+  "name": "Scalloped concrete garden edge · 1 m",
+  "description": "One closed concrete strip with three molded scallops and an understated cast bead. Identical flat mating profiles.",
+  "category": "infrastructure",
+  "subcategories": [
+    "sidewalks"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Garden Edges and Beds",
+    "Comanche",
+    "residential exterior",
+    "outdoor repeatable garden terrain"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.0,
+    "height": 0.257,
+    "depth": 0.118755,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5,
+      0.0,
+      -0.056
+    ],
+    "max": [
+      0.5,
+      0.257,
+      0.062755
+    ],
+    "center": [
+      0.0,
+      0.1285,
+      0.003378
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "left-edging-seam",
+      "type": "attachment",
+      "node": "Scalloped concrete garden edge · 1 m::left-edging-seam",
+      "position": [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "right-edging-seam",
+      "type": "attachment",
+      "node": "Scalloped concrete garden edge · 1 m::right-edging-seam",
+      "position": [
+        0.5,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 338,
+    "vertex_count": 636,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 19584,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "garden-scalloped-concrete-edging.glb",
+    "thumbnail": "garden-scalloped-concrete-edging.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Repeat local X by exactly 1.00 m. Both edges are signed by seam markers and have the same height and section.",
+      "repeatableAxis": "x",
+      "seamLengthMeters": 1.0
+    },
+    "authoredColorSlots": [
+      {
+        "id": "body",
+        "material": "clay concrete",
+        "label": "Cast edging body",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.5899999737739563,
+            0.34200000762939453,
+            0.22300000488758087,
+            1
+          ]
+        }
+      },
+      {
+        "id": "bead",
+        "material": "red concrete",
+        "label": "Dressing bead",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.5600000023841858,
+            0.28999999165534973,
+            0.15800000727176666,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "body",
+      "material": "clay concrete",
+      "label": "Cast edging body",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.5899999737739563,
+          0.34200000762939453,
+          0.22300000488758087,
+          1
+        ]
+      }
+    },
+    {
+      "id": "bead",
+      "material": "red concrete",
+      "label": "Dressing bead",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.5600000023841858,
+          0.28999999165534973,
+          0.15800000727176666,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

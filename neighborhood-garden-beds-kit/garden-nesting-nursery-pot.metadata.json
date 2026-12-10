@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "856ccec7-1344-5441-850b-c204cc6cca85",
+  "slug": "garden-nesting-nursery-pot",
+  "name": "Stackable tapered nursery pot",
+  "description": "Open molded nursery pot with reinforced side ribs, ringed lip and a real central drain opening. One pot rather than a stack mesh.",
+  "category": "containers",
+  "subcategories": [
+    "boxes"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Garden Edges and Beds",
+    "Comanche",
+    "residential exterior",
+    "outdoor garden container"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.276,
+    "height": 0.192,
+    "depth": 0.276,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.138,
+      0.0,
+      -0.138
+    ],
+    "max": [
+      0.138,
+      0.192,
+      0.138
+    ],
+    "center": [
+      0.0,
+      0.096,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": true,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "pot-ground-datum",
+      "type": "attachment",
+      "node": "Stackable tapered nursery pot::pot-ground-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "nested-pot-origin",
+      "type": "attachment",
+      "node": "Stackable tapered nursery pot::nested-pot-origin",
+      "position": [
+        0.0,
+        0.065,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 656,
+    "vertex_count": 1248,
+    "mesh_count": 13,
+    "primitive_count": 13,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 43228,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "garden-nesting-nursery-pot.glb",
+    "thumbnail": "garden-nesting-nursery-pot.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use the nested-pot-origin marker to place an identical pot inside this one, +0.065 m in height. Bottom center is ground origin.",
+      "nestedRiseMeters": 0.065,
+      "supportingStops": 4
+    },
+    "authoredColorSlots": [
+      {
+        "id": "pot",
+        "material": "nursery charcoal plastic",
+        "label": "Pot shell",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.06800000369548798,
+            0.10199999809265137,
+            0.08799999952316284,
+            1
+          ]
+        }
+      },
+      {
+        "id": "ribs",
+        "material": "nursery gray plastic",
+        "label": "Molded external ribs",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.1120000034570694,
+            0.15700000524520874,
+            0.13699999451637268,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "pot",
+      "material": "nursery charcoal plastic",
+      "label": "Pot shell",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.06800000369548798,
+          0.10199999809265137,
+          0.08799999952316284,
+          1
+        ]
+      }
+    },
+    {
+      "id": "ribs",
+      "material": "nursery gray plastic",
+      "label": "Molded external ribs",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.1120000034570694,
+          0.15700000524520874,
+          0.13699999451637268,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

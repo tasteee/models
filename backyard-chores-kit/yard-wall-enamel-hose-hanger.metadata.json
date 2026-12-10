@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a3f2fb48-6d6e-5a7d-975c-57f3221917c0",
+  "slug": "yard-wall-enamel-hose-hanger",
+  "name": "Wall-mounted enamel hose hanger",
+  "description": "Compact unloaded house-wall hose saddle with an enamel plate, four simulated mounting fasteners and joined cradle arms. Residential mesh distinct from the existing forecourt wash hanger.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Backyard Chores",
+    "Comanche",
+    "residential exterior",
+    "outdoor wall mounting garden utility"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.244,
+    "height": 0.352,
+    "depth": 0.306,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.122,
+      -0.176,
+      0.0
+    ],
+    "max": [
+      0.122,
+      0.176,
+      0.306
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.153
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "Wall-mounted enamel hose hanger::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "hose-saddle",
+      "type": "attachment",
+      "node": "Wall-mounted enamel hose hanger::hose-saddle",
+      "position": [
+        0.0,
+        -0.045,
+        0.181
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 432,
+    "vertex_count": 784,
+    "mesh_count": 12,
+    "primitive_count": 12,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 27916,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "yard-wall-enamel-hose-hanger.glb",
+    "thumbnail": "yard-wall-enamel-hose-hanger.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Exact rear wall plane at GLB local +Z=0, floor not the datum; depth extends outward +Z. Mount node centered on rear plate."
+    },
+    "authoredColorSlots": [
+      {
+        "id": "body",
+        "material": "powder sage steel",
+        "label": "Cradle enamel",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.20499999821186066,
+            0.35499998927116394,
+            0.27399998903274536,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "body",
+      "material": "powder sage steel",
+      "label": "Cradle enamel",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.20499999821186066,
+          0.35499998927116394,
+          0.27399998903274536,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

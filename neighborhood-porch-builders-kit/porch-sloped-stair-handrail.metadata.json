@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "fcd4a7b0-cd14-5aff-9c93-8e6f68222456",
+  "slug": "porch-sloped-stair-handrail",
+  "name": "Sloped reversible porch stair handrail",
+  "description": "One rounded connected handrail, a lower guard member and three tread-mounted posts for an unrailed four-rise stair. Symmetric side-to-side; no model mirroring needed.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Porch Builders",
+    "Comanche",
+    "civic recreation",
+    "ground porch stair railing"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.06223,
+    "height": 1.341298,
+    "depth": 1.117338,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.031115,
+      0.14986,
+      0.020003
+    ],
+    "max": [
+      0.031115,
+      1.491158,
+      1.137341
+    ],
+    "center": [
+      0.0,
+      0.820509,
+      0.578672
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "stair-origin-grade-at-landing-edge",
+      "type": "attachment",
+      "node": "porch-sloped-stair-handrail::stair-origin-grade-at-landing-edge",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lower-post-tread",
+      "type": "attachment",
+      "node": "porch-sloped-stair-handrail::lower-post-tread",
+      "position": [
+        0.0,
+        0.1524,
+        1.0668
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "middle-post-tread",
+      "type": "attachment",
+      "node": "porch-sloped-stair-handrail::middle-post-tread",
+      "position": [
+        0.0,
+        0.4572,
+        0.4572
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "upper-post-tread",
+      "type": "attachment",
+      "node": "porch-sloped-stair-handrail::upper-post-tread",
+      "position": [
+        0.0,
+        0.6096,
+        0.0762
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "landing-top",
+      "type": "attachment",
+      "node": "porch-sloped-stair-handrail::landing-top",
+      "position": [
+        0.0,
+        0.6096,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "walk-bottom",
+      "type": "attachment",
+      "node": "porch-sloped-stair-handrail::walk-bottom",
+      "position": [
+        0.0,
+        0.0,
+        1.2192
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 404,
+    "vertex_count": 712,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 28072,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "porch-sloped-stair-handrail.glb",
+    "thumbnail": "porch-sloped-stair-handrail.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "48 in run, 24 in rise, 42 in-wide stair assumed. Offset X ±20 in on matching naked stairs; +Z faces approach. Do not double over stairs with baked rails."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

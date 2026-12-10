@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "185648a4-7b3b-5f93-a454-8798bfd923f7",
+  "slug": "entry-aluminum-screen-assembly",
+  "name": "Aluminum screen-door and frame assembly",
+  "description": "Complete period aluminum screen-door assembly with sage jamb, porous inset, centered push bar and kick guard. Separate swinging leaf shares no geometry with fixed jamb.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Front Entry Details",
+    "Comanche",
+    "civic recreation",
+    "wall-mounted hinged exterior door"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.9652,
+    "height": 2.1336,
+    "depth": 0.120624,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4826,
+      0.0,
+      -0.020066
+    ],
+    "max": [
+      0.4826,
+      2.1336,
+      0.100558
+    ],
+    "center": [
+      0.0,
+      1.0668,
+      0.040246
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "white",
+    "brown",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "opening-floor-center",
+      "type": "attachment",
+      "node": "entry-aluminum-screen-assembly::opening-floor-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "rough-opening-top",
+      "type": "attachment",
+      "node": "entry-aluminum-screen-assembly::rough-opening-top",
+      "position": [
+        0.0,
+        2.1336,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 434,
+    "vertex_count": 812,
+    "mesh_count": 2,
+    "primitive_count": 8,
+    "material_count": 6,
+    "texture_count": 1,
+    "file_size_bytes": 37244,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": [
+      "KHR_texture_transform"
+    ]
+  },
+  "files": {
+    "model": "entry-aluminum-screen-assembly.glb",
+    "thumbnail": "entry-aluminum-screen-assembly.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Fits verified 38 × 84 in rough opening. Ground center pivot, +Z porchward. Rotate HingePivot about glTF Y; fixed frame stays put."
+    },
+    "rough_opening": {
+      "width_m": 0.9652,
+      "height_m": 2.1336,
+      "axis": "glTF +Y up/+Z exterior",
+      "hinge_node": "HingePivot",
+      "stationary_mesh": "Fixed_Jamb",
+      "swinging_mesh": "Swinging_Leaf"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

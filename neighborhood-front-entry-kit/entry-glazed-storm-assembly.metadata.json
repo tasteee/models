@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "daa3cc03-4a13-5e41-8759-a1afaa1d69eb",
+  "slug": "entry-glazed-storm-assembly",
+  "name": "Glazed storm-door and frame assembly",
+  "description": "Complete painted storm door with two transparent glazed sashes, lower pressed panel, aired jamb and latch hardware.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Front Entry Details",
+    "Comanche",
+    "civic recreation",
+    "wall-mounted hinged exterior door"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.9652,
+    "height": 2.1336,
+    "depth": 0.120624,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4826,
+      0.0,
+      -0.020066
+    ],
+    "max": [
+      0.4826,
+      2.1336,
+      0.100558
+    ],
+    "center": [
+      0.0,
+      1.0668,
+      0.040246
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "green",
+    "brown",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "opening-floor-center",
+      "type": "attachment",
+      "node": "entry-glazed-storm-assembly::opening-floor-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "rough-opening-top",
+      "type": "attachment",
+      "node": "entry-glazed-storm-assembly::rough-opening-top",
+      "position": [
+        0.0,
+        2.1336,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 472,
+    "vertex_count": 888,
+    "mesh_count": 2,
+    "primitive_count": 7,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 38236,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "entry-glazed-storm-assembly.glb",
+    "thumbnail": "entry-glazed-storm-assembly.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Fits verified 38 × 84 in rough opening. Ground center pivot, +Z porchward. Rotate HingePivot about glTF Y; fixed frame stays put."
+    },
+    "rough_opening": {
+      "width_m": 0.9652,
+      "height_m": 2.1336,
+      "axis": "glTF +Y up/+Z exterior",
+      "hinge_node": "HingePivot",
+      "stationary_mesh": "Fixed_Jamb",
+      "swinging_mesh": "Swinging_Leaf"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

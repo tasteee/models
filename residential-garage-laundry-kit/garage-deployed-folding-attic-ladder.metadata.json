@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "8d83a2cd-b012-52ef-b198-872443d76359",
+  "slug": "garage-deployed-folding-attic-ladder",
+  "name": "Deployed Folding Attic Ladder",
+  "description": "Three-section wood pull-down ladder, trapdoor and rectangular ceiling rim, in static open pose. Unlike a freestanding step ladder.",
+  "category": "architecture",
+  "subcategories": [
+    "stairs"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "modular"
+  ],
+  "aliases": [
+    "residential",
+    "Garage & Laundry Corners",
+    "Comanche",
+    "late 2000s residential"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.664,
+    "height": 2.548,
+    "depth": 1.8465,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.332,
+      0.0,
+      -0.92325
+    ],
+    "max": [
+      0.332,
+      2.548,
+      0.92325
+    ],
+    "center": [
+      0.0,
+      1.274,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ceiling-opening-center",
+      "type": "attachment",
+      "node": "garage-deployed-folding-attic-ladder::ceiling-opening-center",
+      "position": [
+        0.0,
+        2.505,
+        -0.50625
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1380,
+    "vertex_count": 2496,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 73404,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "garage-deployed-folding-attic-ladder.glb",
+    "thumbnail": "garage-deployed-folding-attic-ladder.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Bottom center datum, Y=0 is support surface. Front faces +Z. Static open pose. Optional ceiling-opening-center marker locates the hatch. No climb/collision behavior implemented.",
+      "surface": "floor"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  }
+}
