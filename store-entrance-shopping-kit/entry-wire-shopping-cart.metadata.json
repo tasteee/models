@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b1b521ec-7479-5819-9a2f-5c1aab2eb7bf",
+  "slug": "entry-wire-shopping-cart",
+  "name": "Open-wire retail shopping cart",
+  "description": "Full open frame with separate caster shapes, welded cargo lattice and molded push sleeve.",
+  "category": "furniture",
+  "subcategories": [
+    "storage"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "store entrance & shopping",
+    "general store",
+    "retail",
+    "shopping",
+    "cart"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.562863,
+    "height": 0.935501,
+    "depth": 0.8269,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.281431,
+      0.0,
+      -0.45936
+    ],
+    "max": [
+      0.281431,
+      0.935501,
+      0.36754
+    ],
+    "center": [
+      0.0,
+      0.46775,
+      -0.04591
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "push-grip",
+      "type": "attachment",
+      "node": "entry-wire-shopping-cart::push_grip",
+      "position": [
+        0.0,
+        0.92202,
+        -0.4445
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "cargo-base",
+      "type": "attachment",
+      "node": "entry-wire-shopping-cart::cargo_base",
+      "position": [
+        0.0,
+        0.552729,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "entry-wire-shopping-cart::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.562863,
+      0.935501,
+      0.8269
+    ],
+    "offset": [
+      0.0,
+      0.46775,
+      -0.04591
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1536,
+    "vertex_count": 2954,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 96040,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "entry-wire-shopping-cart.glb",
+    "thumbnail": "entry-wire-shopping-cart.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "floor"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

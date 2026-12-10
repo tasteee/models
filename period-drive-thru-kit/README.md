@@ -1,0 +1,4 @@
+# Drive-Thru Kit
+Seven original low-poly props: three-panel menu pylon with swappable generic artwork, speaker pedestal, service-window frame with fixed glazing, separate glazed sliding leaf, clearance bar, and straight and turn pavement arrows.
+
+The window uses a **generic approximate 52 × 43 in recess, not a historical or surveyed opening**. Use the frame's active-leaf closed point or preview open point when assembling; the glaze and leaf travel are static art, with no mechanism or collision integration. The example clearance sign conservatively rounds down the lowest visible clearance plate; it is world dressing, not real clearance/safety advice. For the paint arrows, use the road surface datum and no collision. The menu and clearance art are embedded and independently replaceable; no restaurant or historical location brand is present.

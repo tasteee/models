@@ -4,6 +4,8 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 ## Related model checklists
 
+- [Business-identity pass: ten kits](ten-kit-business-identity-pass.md)
+
 - [Retail and restaurant expansion: ten kits](ten-kit-retail-restaurant-pass.md)
 
 - [Ten-kit site and hardware pass](ten-kit-site-hardware-pass.md)
@@ -28,7 +30,7 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 - [ ] Standalone beige keypad register with raised customer-facing LED; black POS monitor with separate cash drawer; older wide mechanical/tall-key register for retro locations
 - [x] Card reader with physical buttons and side swipe, receipt printer, handheld and in-counter barcode scanners, customer pole display
 - [ ] Checkout belt with bagging end, wall-mounted bag rack, wire impulse shelf, under-counter storage and return baskets
-- [ ] Fast-food order counter and separate pickup counter; straight, inside-corner and end pieces
+- [x] Fast-food order counter and separate pickup counter; straight, inside-corner and end pieces
 - [ ] Sandwich assembly counter with glass rail, ingredient pans and built-in cutting board
 - [ ] Host stand, waiting bench, server station, push-through kitchen door, kitchen pass shelf
 - [ ] Queue rails and belt stanchions, tray-return shelf, sample display stand and tip jar
@@ -38,10 +40,10 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 - [ ] Countertop soda fountain with six or eight nozzles, ice lever and drip grate; separate wall or countertop cabinet
 - [ ] Cold cup organizer with cups, lids and straws; water dispenser, tea urn, coffee brewer with glass pot, insulated coffee urn
 - [ ] Slush machine with two or three clear tanks, chilled juice dispenser, coffee creamer station
-- [ ] Soft-serve machine with pull handles, shake mixer, cone dispenser, topping wells and sundae cups
+- [x] Soft-serve machine with pull handles, shake mixer, cone dispenser, topping wells and sundae cups
 - [ ] Ketchup and mustard pump station, squeeze bottles, relish and pickle tubs, hot sauce bottles, portion-cup organizer and sauce-packet bins
 - [ ] Napkin and utensil dispensers, takeout tray stack, self-service condiment counter
-- [ ] Button-style soda vending machine, glass-front spiral snack machine, combined drink/snack machine, coin-operated candy or capsule dispenser
+- [x] Button-style soda vending machine, glass-front spiral snack machine, combined drink/snack machine, coin-operated candy or capsule dispenser
 - [ ] Separate vending face, labels and stocked inserts, with screen or price art kept swappable
 
 ## 3. Seating, tabletop service, and dining room
@@ -60,7 +62,7 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 - [x] Double-sided gondola, aisle endcap, wire snack rack and double glass-door cooler (Store Interior Kit)
 - [ ] Wall shelving, pegboard rail and hook modules, promotional cardboard pallet, checkout gum rack, magazine/news rack
 - [x] Countertop hot-food case, roller grill with sneeze guard, heat-lamp rack, refrigerated sandwich case, chest novelty freezer, walk-in-style cooler door wall
-- [ ] Stackable plastic handbasket, wire shopping cart, bag rack, utility stock cart, entry mat and umbrella bucket
+- [x] Stackable plastic handbasket, wire shopping cart, bag rack, utility stock cart, entry mat and umbrella bucket
 - [x] Separate reusable merchandise: soda cans, drink bottles, water multipacks, milk jugs, chip bags, candy, gum, boxed pantry food, canned food, jerky sticks, ice bags
 - [ ] Optional store-specific stock: hardware blister packs, fastener drawers, paint cans and buckets; café beans and pastry trays; gas-mart automotive fluids and a bagged ice chest
 - [x] Inexpensive stock strips for crowded shelves, plus standalone versions for close inspection and pickups
@@ -73,18 +75,28 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 - [ ] Overhead exhaust hood, baffle row, wall splashback, rounded corner guards, basic vent grilles
 - [x] Three-compartment sink, handwash sink with soap/paper dispenser, spray wand, commercial dishwasher and dish racks
 - [ ] Walk-in cooler/freezer door, wire utility shelving, ingredient bucket, sheet pans, hotel pans, milk crates and dry-goods sacks
-- [ ] Utensil rail with tongs and spatulas, stock pots and lids, mixing bowls, squeeze bottles used at prep stations
+- [x] Utensil rail with tongs and spatulas, stock pots and lids, mixing bowls, squeeze bottles used at prep stations
 - [ ] Mop sink, delivery cart, service-floor mat, cleaning closet shelf and lined trash can
 
 ## 6. Signs, lighting, and room identity
 
-- [ ] Printed/backlit menu board in interchangeable two-, three- and four-panel widths; erasable specials board and takeaway menu holder
+- [x] Printed/backlit menu board in interchangeable two-, three- and four-panel widths; erasable specials board and takeaway menu holder
 - [ ] Register lane sign, aisle blades, cooler price rails, shelf tags, restroom signs, pickup/order labels and staff-only decals
 - [ ] Neon-style OPEN sign, hanging hours sign, promo poster frame, store-branded graphic panel, paper notices
 - [ ] Fluorescent ceiling troffer, hanging diner pendant, accent light and emergency exit fixture. Keep light origins separate from the meshes.
-- [ ] Reusable surfaces: checkerboard or speckled tile, booth vinyl, laminate counters, stainless, rubber kickplates and period-colored trim
+- [x] Reusable surfaces: checkerboard or speckled tile, booth vinyl, laminate counters, stainless, rubber kickplates and period-colored trim
 
 ## Published starter kits
+
+- [x] [Order & Pickup Counters](../modular-order-pickup-counters/README.md): matching order-counter modules, pickup shelf, and signs.
+- [x] [Period Drive-Thru Kit](../period-drive-thru-kit/README.md): menu and speaker, exterior service window, clearance bar, and lane markings.
+- [x] [Indoor Menus & Wayfinding](../indoor-menu-wayfinding-kit/README.md): modular illuminated menu sizes, specials board, and interior wayfinding.
+- [x] [Diner Table Details](../diner-table-details-kit/README.md): bottles, sugar and sweetener service, table number, and check presenter.
+- [x] [Dessert & Drink Extras](../dessert-drink-extras-kit/README.md): hard-to-miss dessert counter fixtures, chilled drinks, and countertop serving pieces.
+- [x] [Store Entrance & Shopping](../store-entrance-shopping-kit/README.md): wire cart, corral, entry fixtures, and a stand for the existing basket.
+- [x] [Vending & Impulse Buys](../vending-impulse-extras-kit/README.md): new combination and capsule vending, change station, and replaceable merchandising cards.
+- [x] [Kitchen Finishing Details](../kitchen-finishing-details-kit/README.md): backsplash, protections, workbench accessories, and standing mats.
+- [x] [Reusable Commercial Finishes](../reusable-commercial-finishes/README.md): swappable surface materials and trim for repeatable interior construction.
 
 - [x] [Checkout & Bagging Kit](../retail-checkout-bagging-kit/README.md): checkout conveyor, bag rack, receipt printer, scanners and customer display.
 - [x] [Cold Retail Displays Kit](../cold-retail-displays-kit/README.md): sandwich display, novelty freezer, cooler doorway and shelf pricing.

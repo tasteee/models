@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "15357263-268e-539c-b139-d9f8e9872d80",
+  "slug": "impulse-combo-snack-drink-vending-machine",
+  "name": "Combined snack and cold drink vending machine",
+  "description": "Hybrid glass-front machine with visible drink rows below and packaged food rows above, a pay column and removable card mounting nodes. Cards are exported independently; stock is static.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "vending & impulse buys",
+    "general store",
+    "retail",
+    "shopping",
+    "machine"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.911606,
+    "height": 1.755648,
+    "depth": 0.715899,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.455803,
+      0.0,
+      -0.353187
+    ],
+    "max": [
+      0.455803,
+      1.755648,
+      0.362712
+    ],
+    "center": [
+      0.0,
+      0.877824,
+      0.004763
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "plastic"
+  ],
+  "colors": [
+    "green",
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "product-card-slot",
+      "type": "attachment",
+      "node": "impulse-combo-snack-drink-vending-machine::product_card_slot",
+      "position": [
+        -0.05969,
+        1.62052,
+        0.346456
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "price-card-slot",
+      "type": "attachment",
+      "node": "impulse-combo-snack-drink-vending-machine::price_card_slot",
+      "position": [
+        0.34544,
+        1.44018,
+        0.346964
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "impulse-combo-snack-drink-vending-machine::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.911606,
+      1.755648,
+      0.715899
+    ],
+    "offset": [
+      0.0,
+      0.877824,
+      0.004763
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1432,
+    "vertex_count": 2688,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 90756,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "impulse-combo-snack-drink-vending-machine.glb",
+    "thumbnail": "impulse-combo-snack-drink-vending-machine.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "floor"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "fa8d2c3d-891f-52b9-aa26-09870db84bac",
+  "slug": "restaurant-menu-lightbox-2-panel",
+  "name": "Backlit restaurant menu · 2 panels",
+  "description": "Generic period-style backlit overhead menu with independent UV and texture material per panel. No brand or implied current pricing.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "indoor menus signs",
+    "quick service",
+    "restroom",
+    "restaurant wayfinding",
+    "menu"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.4224,
+    "height": 0.56388,
+    "depth": 0.107442,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.7112,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.7112,
+      0.56388,
+      0.107442
+    ],
+    "center": [
+      0.0,
+      0.28194,
+      0.053721
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-back",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "cream",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "panel-1",
+      "type": "attachment",
+      "node": "restaurant-menu-lightbox-2-panel::panel_1",
+      "position": [
+        -0.3556,
+        0.282194,
+        0.107442
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "panel-2",
+      "type": "attachment",
+      "node": "restaurant-menu-lightbox-2-panel::panel_2",
+      "position": [
+        0.3556,
+        0.282194,
+        0.107442
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "join-l",
+      "type": "attachment",
+      "node": "restaurant-menu-lightbox-2-panel::join_l",
+      "position": [
+        -0.7112,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "join-r",
+      "type": "attachment",
+      "node": "restaurant-menu-lightbox-2-panel::join_r",
+      "position": [
+        0.7112,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "restaurant-menu-lightbox-2-panel::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 68,
+    "vertex_count": 128,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 2,
+    "file_size_bytes": 23328,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "restaurant-menu-lightbox-2-panel.glb",
+    "thumbnail": "restaurant-menu-lightbox-2-panel.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Rear center at lower edge; +Z faces guests.",
+      "surface": "wall"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
