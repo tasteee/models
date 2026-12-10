@@ -95,6 +95,8 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 - [x] [Kitchen Cook & Wash Kit](../kitchen-cook-wash-kit/README.md): double fryer, separate basket, convection oven, exhaust hood, three-compartment sink, and wall handwash basin.
 
+- [x] [Dish Return & Clean-Up](../dish-return-service/README.md): return station, bussing tub, cafeteria tray, plate rack, and swing-lid bin.
+
 ## Recommended build order
 
 1. **Restaurant Read Kit:** double booth, pedestal dining table, tubular diner chair, soda fountain, condiment pump station, tabletop caddy, order/pickup counter, menu panel, and flat-top griddle. Put these in a single cutaway counter-service layout to check the silhouette from the entry.
