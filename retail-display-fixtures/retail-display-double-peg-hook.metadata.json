@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "9a8b2dc8-6175-5f4a-91d2-3a91ecfec31b",
+  "slug": "retail-display-double-peg-hook",
+  "name": "Double-arm pegboard hook",
+  "description": "Static twin-wire merchandise support with an upturned lip and hanger anchor.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "retail display fixtures",
+    "shop shelf",
+    "grocery fixtures",
+    "peg"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.039624,
+    "height": 0.041402,
+    "depth": 0.155836,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.019812,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.019812,
+      0.041402,
+      0.155836
+    ],
+    "center": [
+      0.0,
+      0.020701,
+      0.077918
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "hang-point",
+      "type": "attachment",
+      "node": "retail-display-double-peg-hook::hang_point",
+      "position": [
+        0.0,
+        0.018288,
+        0.12446
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "base-mount",
+      "type": "wall-mount",
+      "node": "retail-display-double-peg-hook::base_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 60,
+    "vertex_count": 120,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 6016,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "retail-display-double-peg-hook.glb",
+    "thumbnail": "retail-display-double-peg-hook.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Backplate lower center; align to a pegboard point.",
+      "surface": "wall"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; original retail fixtures, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

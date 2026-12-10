@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e46eb96b-b976-5a8b-9ae8-c22af6827af5",
+  "slug": "retail-display-handbasket",
+  "name": "Plastic handbasket with raised handle",
+  "description": "Open molded shopping basket with slatted faces and a raised handle.",
+  "category": "containers",
+  "subcategories": [
+    "boxes"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "retail display fixtures",
+    "shop shelf",
+    "grocery fixtures",
+    "basket"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.40132,
+    "height": 0.334772,
+    "depth": 0.334264,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.20066,
+      0.0,
+      -0.167132
+    ],
+    "max": [
+      0.20066,
+      0.334772,
+      0.167132
+    ],
+    "center": [
+      0.0,
+      0.167386,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "handle-grip",
+      "type": "attachment",
+      "node": "retail-display-handbasket::handle_grip",
+      "position": [
+        0.0,
+        0.327152,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "base-mount",
+      "type": "wall-mount",
+      "node": "retail-display-handbasket::base_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 280,
+    "vertex_count": 552,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 19384,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "retail-display-handbasket.glb",
+    "thumbnail": "retail-display-handbasket.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Bottom center. Static shape; no stacking or handle motion is included.",
+      "surface": "floor"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; original retail fixtures, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
