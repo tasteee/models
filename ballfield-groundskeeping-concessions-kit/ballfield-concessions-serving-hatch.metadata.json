@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "fb1a357d-d5be-50ad-94d9-95ab0bac1729",
+  "slug": "ballfield-concessions-serving-hatch",
+  "name": "Concession serving hatch fitting",
+  "description": "An open concession pass-through with deep jamb liner and an exterior serving ledge.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Ballfield Concessions and Groundskeeping",
+    "baseball field"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0828,
+    "height": 1.4732,
+    "depth": 0.52705,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.0414,
+      -0.3048,
+      -0.24765
+    ],
+    "max": [
+      1.0414,
+      1.1684,
+      0.2794
+    ],
+    "center": [
+      0.0,
+      0.4318,
+      0.015875
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "ballfield-concessions-serving-hatch::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "awning-pivot-center",
+      "type": "attachment",
+      "node": "ballfield-concessions-serving-hatch::awning-pivot-center",
+      "position": [
+        0.0,
+        1.1684,
+        0.00635
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 148,
+    "vertex_count": 288,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 13516,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "ballfield-concessions-serving-hatch.glb",
+    "thumbnail": "ballfield-concessions-serving-hatch.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin at finished exterior wall face, center of shelf top. Nominal 72 × 42 in clear passage; 78 × 46 in perimeter frame fits a custom cutout. No glass or shutter included.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

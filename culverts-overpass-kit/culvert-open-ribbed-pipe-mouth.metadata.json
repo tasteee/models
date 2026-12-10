@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "025d862c-8c56-5569-89fb-719ef0c55b93",
+  "slug": "culvert-open-ribbed-pipe-mouth",
+  "name": "Open ribbed culvert mouth",
+  "description": "Open bore, formed outer zinc ribs and a thickened visible lip. Set the rear into hidden terrain and keep both ends unobstructed.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Culverts and Overpass Details",
+    "Comanche",
+    "civic recreation",
+    "ground drainage sleeve"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.3843,
+    "height": 1.3843,
+    "depth": 1.9812,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.69215,
+      0.04445,
+      -1.8288
+    ],
+    "max": [
+      0.69215,
+      1.42875,
+      0.1524
+    ],
+    "center": [
+      0.0,
+      0.7366,
+      -0.8382
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "headwall-face",
+      "type": "wall-mount",
+      "node": "culvert-open-ribbed-pipe-mouth::headwall-face",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bore-center",
+      "type": "attachment",
+      "node": "culvert-open-ribbed-pipe-mouth::bore-center",
+      "position": [
+        0.0,
+        0.7366,
+        0.1524
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "pipe-rear",
+      "type": "attachment",
+      "node": "culvert-open-ribbed-pipe-mouth::pipe-rear",
+      "position": [
+        0.0,
+        0.7366,
+        -1.8288
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1024,
+    "vertex_count": 1984,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 71260,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "culvert-open-ribbed-pipe-mouth.glb",
+    "thumbnail": "culvert-open-ribbed-pipe-mouth.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor center at headwall front, projects +6 in; invert +5.25 in. Align headwall-face anchors with zero yaw."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

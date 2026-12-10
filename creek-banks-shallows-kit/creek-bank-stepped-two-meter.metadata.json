@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "878c6055-3cfc-5193-a962-081e66450d0d",
+  "slug": "creek-bank-stepped-two-meter",
+  "name": "Stepped creek bank · 2 m",
+  "description": "Faceted, damp river toe with a low terrace, cut silt face, and grass lip. Straight end profiles accept the transition and rooted bank.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Creek Banks and Shallows",
+    "Comanche",
+    "civic recreation",
+    "outdoor creek bank"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0,
+    "height": 0.912,
+    "depth": 2.0,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.0,
+      -0.303,
+      -1.0
+    ],
+    "max": [
+      1.0,
+      0.609,
+      1.0
+    ],
+    "center": [
+      0.0,
+      0.153,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "bank-left-waterline",
+      "type": "attachment",
+      "node": "Stepped creek bank · 2 m::bank-left-waterline",
+      "position": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bank-right-waterline",
+      "type": "attachment",
+      "node": "Stepped creek bank · 2 m::bank-right-waterline",
+      "position": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bank-left-upland",
+      "type": "attachment",
+      "node": "Stepped creek bank · 2 m::bank-left-upland",
+      "position": [
+        -1.0,
+        0.6,
+        -1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bank-right-upland",
+      "type": "attachment",
+      "node": "Stepped creek bank · 2 m::bank-right-upland",
+      "position": [
+        1.0,
+        0.6,
+        -1.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 384,
+    "vertex_count": 666,
+    "mesh_count": 4,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 26088,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "creek-bank-stepped-two-meter.glb",
+    "thumbnail": "creek-bank-stepped-two-meter.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Meters. Waterline origin Z=0 in Blender / +Y height in GLB. Dry side is Blender +Y / glTF −Z. 2 m left to right; both end cross-sections match at mount points exactly. Foot below waterline; not a full terrain collider.",
+      "repeatableAxis": "x",
+      "seamLengthMeters": 2.0,
+      "datum": "waterline"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

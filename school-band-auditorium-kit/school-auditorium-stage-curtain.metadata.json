@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0bec7f9d-6888-5554-a499-2ea29e2c2dfe",
+  "slug": "school-auditorium-stage-curtain",
+  "name": "Pleated stage curtain panel",
+  "description": "An eight-foot fixed oxblood velvet stage curtain with deep accordion folds, heavier lower hem and a concealed track.",
+  "category": "textiles",
+  "subcategories": [
+    "curtains"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "School Band and Auditorium",
+    "stage drape",
+    "auditorium curtain",
+    "pleated velvet"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 3.37693,
+    "depth": 0.05842,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2192,
+      0.02159,
+      -0.024638
+    ],
+    "max": [
+      1.2192,
+      3.39852,
+      0.033782
+    ],
+    "center": [
+      0.0,
+      1.710055,
+      0.004572
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "fabric"
+  ],
+  "colors": [
+    "red",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "panel-left",
+      "type": "attachment",
+      "node": "school-auditorium-stage-curtain::panel-left",
+      "position": [
+        -1.2192,
+        3.39852,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "panel-right",
+      "type": "attachment",
+      "node": "school-auditorium-stage-curtain::panel-right",
+      "position": [
+        1.2192,
+        3.39852,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "overhead-track-center",
+      "type": "attachment",
+      "node": "school-auditorium-stage-curtain::overhead-track-center",
+      "position": [
+        0.0,
+        3.39852,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 800,
+    "vertex_count": 1490,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 56100,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "school-auditorium-stage-curtain.glb",
+    "thumbnail": "school-auditorium-stage-curtain.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin floor center; drop to stage. Repeat at 96 in along X; reposition panels to represent a static opening. No live rigging or cloth physics.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

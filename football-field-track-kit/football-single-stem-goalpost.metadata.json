@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b6b73794-e6bf-5f02-94ba-e1355db76973",
+  "slug": "football-single-stem-goalpost",
+  "name": "Single-stem football goalpost",
+  "description": "A continuous yellow gooseneck, full crossbar, and raised uprights.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "sports-equipment"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Football Field and Track",
+    "school athletics"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 5.740259,
+    "height": 8.5344,
+    "depth": 1.887728,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.870129,
+      0.0,
+      -1.8161
+    ],
+    "max": [
+      2.870129,
+      8.5344,
+      0.071628
+    ],
+    "center": [
+      0.0,
+      4.2672,
+      -0.872236
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "yellow"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground-sleeve",
+      "type": "attachment",
+      "node": "football-single-stem-goalpost::ground-sleeve",
+      "position": [
+        0.0,
+        0.0,
+        -1.651
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "crossbar-datum",
+      "type": "attachment",
+      "node": "football-single-stem-goalpost::crossbar-datum",
+      "position": [
+        0.0,
+        3.048,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 228,
+    "vertex_count": 396,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 16468,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "football-single-stem-goalpost.glb",
+    "thumbnail": "football-single-stem-goalpost.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Place crossbar center on field datum, depth offset sleeve is 65 in behind it. Decorative period-compatible post; not a survey or regulation claim.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

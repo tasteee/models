@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "1c7b1766-b520-53f6-86ea-8c958beee8dc",
+  "slug": "trail-four-rise-timber-gravel-steps",
+  "name": "Timber and gravel trail steps · 4 rises",
+  "description": "Four timber risers and captive gravel treads, with checked start and end positions for repeated grades.",
+  "category": "architecture",
+  "subcategories": [
+    "stairs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Park Trails and Wayfinding",
+    "Comanche",
+    "civic recreation",
+    "outdoor steps"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2,
+    "height": 0.59,
+    "depth": 1.2,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6,
+      0.0,
+      -0.6
+    ],
+    "max": [
+      0.6,
+      0.59,
+      0.6
+    ],
+    "center": [
+      0.0,
+      0.295,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "orange",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "steps-low-landing",
+      "type": "attachment",
+      "node": "Timber and gravel trail steps · 4 rises::steps-low-landing",
+      "position": [
+        0.0,
+        0.0,
+        0.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "steps-high-landing",
+      "type": "attachment",
+      "node": "Timber and gravel trail steps · 4 rises::steps-high-landing",
+      "position": [
+        0.0,
+        0.56,
+        -0.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 860,
+    "vertex_count": 1624,
+    "mesh_count": 33,
+    "primitive_count": 33,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 63688,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "trail-four-rise-timber-gravel-steps.glb",
+    "thumbnail": "trail-four-rise-timber-gravel-steps.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Width 1.20 m; first tread toward Blender -Y/+Z in glTF. Snap start at (0, -0.60 m depth, 0 rise) in Blender; opposite landing 0.56 m higher.",
+      "footprintMeters": [
+        1.2,
+        1.2
+      ],
+      "riseMeters": 0.56
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

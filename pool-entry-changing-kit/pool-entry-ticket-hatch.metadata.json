@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "57d54c27-319b-5e1f-a51b-7362aa15e5b4",
+  "slug": "pool-entry-ticket-hatch",
+  "name": "Pool admission ticket hatch",
+  "description": "Wide-open right-hand admission hatch, contrasting blue rain ledge, short aluminum frame, payment tray, and fixed glass at left.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "pool admission",
+    "ticket booth",
+    "pay window",
+    "ticket hatch"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.10109,
+    "height": 0.84074,
+    "depth": 0.37846,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.550545,
+      -0.12573,
+      -0.12192
+    ],
+    "max": [
+      0.550545,
+      0.71501,
+      0.25654
+    ],
+    "center": [
+      0.0,
+      0.29464,
+      0.06731
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "paper",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "green",
+    "black",
+    "orange"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "pool-entry-ticket-hatch::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ticket-tray",
+      "type": "attachment",
+      "node": "pool-entry-ticket-hatch::ticket-tray",
+      "position": [
+        0.316992,
+        0.042672,
+        0.19939
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "hatch-opening-center",
+      "type": "attachment",
+      "node": "pool-entry-ticket-hatch::hatch-opening-center",
+      "position": [
+        0.27305,
+        0.338582,
+        0.015494
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 257,
+    "vertex_count": 455,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 23056,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "pool-entry-ticket-hatch.glb",
+    "thumbnail": "pool-entry-ticket-hatch.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall center at sill bottom; outer opening frame 42.08 × 28.15 in. Ledge projects past jambs."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

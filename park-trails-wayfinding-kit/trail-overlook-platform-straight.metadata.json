@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0842009e-eea3-5965-ac40-865ed56896bd",
+  "slug": "trail-overlook-platform-straight",
+  "name": "Creek overlook straight platform bay",
+  "description": "Repeatable timber decking bay with embedded rail and clear ends. No return/end rails included.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Park Trails and Wayfinding",
+    "Comanche",
+    "civic recreation",
+    "outdoor overlook"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8,
+    "height": 1.248,
+    "depth": 1.609,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9,
+      0.0,
+      -0.8085
+    ],
+    "max": [
+      0.9,
+      1.248,
+      0.8005
+    ],
+    "center": [
+      0.0,
+      0.624,
+      -0.004
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "deck-left-module-seam",
+      "type": "attachment",
+      "node": "Creek overlook straight platform bay::deck-left-module-seam",
+      "position": [
+        -0.9,
+        0.153,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "deck-right-module-seam",
+      "type": "attachment",
+      "node": "Creek overlook straight platform bay::deck-right-module-seam",
+      "position": [
+        0.9,
+        0.153,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "deck-land-approach",
+      "type": "attachment",
+      "node": "Creek overlook straight platform bay::deck-land-approach",
+      "position": [
+        0.0,
+        0.153,
+        -0.801
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 288,
+    "vertex_count": 576,
+    "mesh_count": 24,
+    "primitive_count": 24,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 28600,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "trail-overlook-platform-straight.glb",
+    "thumbnail": "trail-overlook-platform-straight.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Width 1.80 m. Repeat left/right bay centers at 1.80 m spacing using deck markers. Surface is 0.153 m above base. Guard side faces creek (+Z in glTF).",
+      "repeatableAxis": "x",
+      "seamLengthMeters": 1.8,
+      "deckHeightMeters": 0.153
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

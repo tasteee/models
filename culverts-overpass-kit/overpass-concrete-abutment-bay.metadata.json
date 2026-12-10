@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4331c968-93ab-5f6f-a764-e2a21dd3d7d6",
+  "slug": "overpass-concrete-abutment-bay",
+  "name": "Stepped overpass abutment bay",
+  "description": "Repeatable abutment wall bay with a distinct footing, bearing shelf, shadow reveal, and casting plug detail.",
+  "category": "infrastructure",
+  "subcategories": [
+    "bridges"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Culverts and Overpass Details",
+    "Comanche",
+    "civic recreation",
+    "ground bridge support"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.6576,
+    "height": 3.1242,
+    "depth": 1.0287,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -0.6096
+    ],
+    "max": [
+      3.6576,
+      3.1242,
+      0.4191
+    ],
+    "center": [
+      1.8288,
+      1.5621,
+      -0.09525
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-left",
+      "type": "attachment",
+      "node": "overpass-concrete-abutment-bay::join-left",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-right",
+      "type": "attachment",
+      "node": "overpass-concrete-abutment-bay::join-right",
+      "position": [
+        3.6576,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bearing-seat-datum",
+      "type": "attachment",
+      "node": "overpass-concrete-abutment-bay::bearing-seat-datum",
+      "position": [
+        1.8288,
+        3.0734,
+        0.0254
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 140,
+    "vertex_count": 246,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 12136,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "overpass-concrete-abutment-bay.glb",
+    "thumbnail": "overpass-concrete-abutment-bay.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Datum at left bottom. Repeat on +X by exactly 144 in; bearing-seat datum at 121 in above base."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

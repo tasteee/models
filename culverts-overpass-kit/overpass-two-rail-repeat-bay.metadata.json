@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "93f375d1-4ad2-55fa-bdf8-c0d6ae2d3a41",
+  "slug": "overpass-two-rail-repeat-bay",
+  "name": "Two-beam bridge rail repeat bay",
+  "description": "Two softened steel rails over late-century concrete piers. Anchor datums remain exact, and all posts are inside each repeat bay.",
+  "category": "infrastructure",
+  "subcategories": [
+    "bridges"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Culverts and Overpass Details",
+    "Comanche",
+    "civic recreation",
+    "ground bridge railing"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.048,
+    "height": 1.1303,
+    "depth": 0.28575,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -0.142875
+    ],
+    "max": [
+      3.048,
+      1.1303,
+      0.142875
+    ],
+    "center": [
+      1.524,
+      0.56515,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-left",
+      "type": "attachment",
+      "node": "overpass-two-rail-repeat-bay::join-left",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-right",
+      "type": "attachment",
+      "node": "overpass-two-rail-repeat-bay::join-right",
+      "position": [
+        3.048,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 272,
+    "vertex_count": 480,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 21792,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "overpass-two-rail-repeat-bay.glb",
+    "thumbnail": "overpass-two-rail-repeat-bay.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Left splice at origin; place successive modules +120 in on X. Endpoint attaches to the same splice datum."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

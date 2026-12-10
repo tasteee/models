@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c1aa4fd8-3c52-57b5-9c08-c43150c40f93",
+  "slug": "overpass-steel-bearing-pad",
+  "name": "Laminated steel bridge bearing pad",
+  "description": "One upper and lower plate with compressed dark laminations and four bolt heads. Hides cleanly in the bridge shadow line.",
+  "category": "infrastructure",
+  "subcategories": [
+    "bridges"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Culverts and Overpass Details",
+    "Comanche",
+    "civic recreation",
+    "ground bridge bearing"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.635,
+    "height": 0.20701,
+    "depth": 0.5588,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3175,
+      0.0,
+      -0.2794
+    ],
+    "max": [
+      0.3175,
+      0.20701,
+      0.2794
+    ],
+    "center": [
+      0.0,
+      0.103505,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "seat-bottom",
+      "type": "attachment",
+      "node": "overpass-steel-bearing-pad::seat-bottom",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "deck-soffit",
+      "type": "attachment",
+      "node": "overpass-steel-bearing-pad::deck-soffit",
+      "position": [
+        0.0,
+        0.20701,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 332,
+    "vertex_count": 576,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 23968,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "overpass-steel-bearing-pad.glb",
+    "thumbnail": "overpass-steel-bearing-pad.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Place centered on a bearing-seat anchor; deck underside rests at +8.15 in local Y."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

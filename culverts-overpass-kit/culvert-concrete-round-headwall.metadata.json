@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "2d41f73f-8d71-532a-9585-5f0bd9ddc800",
+  "slug": "culvert-concrete-round-headwall",
+  "name": "Round-bore concrete headwall",
+  "description": "Cast concrete wall with a genuine open circular aperture, coping, and a darker splash toe. Matches the ribbed mouth.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Culverts and Overpass Details",
+    "Comanche",
+    "civic recreation",
+    "ground drainage wall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.6162,
+    "height": 1.8288,
+    "depth": 0.3302,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.3081,
+      0.0,
+      -0.2921
+    ],
+    "max": [
+      1.3081,
+      1.8288,
+      0.0381
+    ],
+    "center": [
+      0.0,
+      0.9144,
+      -0.127
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "headwall-face",
+      "type": "wall-mount",
+      "node": "culvert-concrete-round-headwall::headwall-face",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bore-center",
+      "type": "attachment",
+      "node": "culvert-concrete-round-headwall::bore-center",
+      "position": [
+        0.0,
+        0.7366,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wingwall-left",
+      "type": "wall-mount",
+      "node": "culvert-concrete-round-headwall::wingwall-left",
+      "position": [
+        -1.1811,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wingwall-right",
+      "type": "wall-mount",
+      "node": "culvert-concrete-round-headwall::wingwall-right",
+      "position": [
+        1.1811,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 200,
+    "vertex_count": 280,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 13668,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "culvert-concrete-round-headwall.glb",
+    "thumbnail": "culvert-concrete-round-headwall.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Face at +Z=0; align sleeve and place wingwalls on left/right anchors without rescaling."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "2c35f286-cc4f-5536-846a-22e25adbfc63",
+  "slug": "school-auditorium-choral-riser",
+  "name": "Three-tier school choral riser",
+  "description": "A 6 ft straight audience-facing choir riser with three dark carpet treads, pale nosings and warm wood fascias. Repeat modules side by side.",
+  "category": "architecture",
+  "subcategories": [
+    "stairs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "School Band and Auditorium",
+    "choir stage",
+    "choral riser",
+    "platform steps"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8288,
+    "height": 0.612394,
+    "depth": 1.577086,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9144,
+      0.0,
+      -0.7874
+    ],
+    "max": [
+      0.9144,
+      0.612394,
+      0.789686
+    ],
+    "center": [
+      0.0,
+      0.306197,
+      0.001143
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "repeat-right",
+      "type": "attachment",
+      "node": "school-auditorium-choral-riser::repeat-right",
+      "position": [
+        0.9144,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "repeat-left",
+      "type": "attachment",
+      "node": "school-auditorium-choral-riser::repeat-left",
+      "position": [
+        -0.9144,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 136,
+    "vertex_count": 264,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 12884,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "school-auditorium-choral-riser.glb",
+    "thumbnail": "school-auditorium-choral-riser.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin at floor center. End helpers define a 72 in x-axis repeat. Visual stage prop; physical support and rails are not included.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}
