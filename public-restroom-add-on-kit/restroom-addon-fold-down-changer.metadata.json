@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "527a6f6d-b3fd-52dc-82c5-334ea52f75f4",
+  "slug": "restroom-addon-fold-down-changer",
+  "name": "Fold-down baby changing station",
+  "description": "Early-style molded public baby changing station with a lined trough, distinct strap/buckle, hinge and one open–closed–open tray animation.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "public restroom",
+    "baby change",
+    "changing station",
+    "fold down"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.88392,
+    "height": 0.523748,
+    "depth": 0.579374,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.44196,
+      -0.018288,
+      0.0
+    ],
+    "max": [
+      0.44196,
+      0.50546,
+      0.579374
+    ],
+    "center": [
+      0.0,
+      0.243586,
+      0.289687
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "paper"
+  ],
+  "colors": [
+    "orange",
+    "black",
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "restroom-addon-fold-down-changer::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tray-hinge",
+      "type": "attachment",
+      "node": "restroom-addon-fold-down-changer::tray-hinge",
+      "position": [
+        0.0,
+        0.0,
+        0.126492
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 734,
+    "vertex_count": 1074,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 39272,
+    "has_animations": true,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "restroom-addon-fold-down-changer.glb",
+    "thumbnail": "restroom-addon-fold-down-changer.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin on wall at hinge-height center. TrayHinge is 4.98 in forward of wall and turns around glTF +X; animate collision separately."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ffcb54fc-199f-520c-90b5-1d823897e595",
+  "slug": "restroom-addon-wall-urinal",
+  "name": "Wall urinal with flushometer",
+  "description": "Wall-mounted vitreous china with a recessed wash area, drain insert and exposed flushometer.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "restroom",
+    "urinal",
+    "washout",
+    "flushometer"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.39624,
+    "height": 0.758363,
+    "depth": 0.342392,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.19812,
+      -0.291003,
+      0.00127
+    ],
+    "max": [
+      0.19812,
+      0.46736,
+      0.343662
+    ],
+    "center": [
+      0.0,
+      0.088179,
+      0.172466
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "orange",
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "restroom-addon-wall-urinal::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-inlet",
+      "type": "wall-mount",
+      "node": "restroom-addon-wall-urinal::wall-inlet",
+      "position": [
+        0.0,
+        0.43688,
+        0.00127
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 448,
+    "vertex_count": 836,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 32840,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "restroom-addon-wall-urinal.glb",
+    "thumbnail": "restroom-addon-wall-urinal.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall center at bowl centerline; recommended datum 25 in above finished floor. +Z toward room."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

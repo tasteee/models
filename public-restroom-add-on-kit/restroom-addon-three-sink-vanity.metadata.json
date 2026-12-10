@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4cb84950-d0f6-5cd5-8249-ba776bf02e60",
+  "slug": "restroom-addon-three-sink-vanity",
+  "name": "Three-sink public restroom vanity",
+  "description": "One shared backsplash and countertop with three genuinely recessed porcelain basins, drains, faucets and privacy-green cabinet bays.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "lavatory",
+    "bathroom sinks",
+    "three sinks",
+    "public vanity"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4257,
+    "height": 0.978552,
+    "depth": 0.591058,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.21285,
+      0.0,
+      -0.000508
+    ],
+    "max": [
+      1.21285,
+      0.978552,
+      0.59055
+    ],
+    "center": [
+      0.0,
+      0.489276,
+      0.295021
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "white",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "basin-1",
+      "type": "attachment",
+      "node": "restroom-addon-three-sink-vanity::basin-1",
+      "position": [
+        -0.8001,
+        0.863346,
+        0.3302
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "basin-2",
+      "type": "attachment",
+      "node": "restroom-addon-three-sink-vanity::basin-2",
+      "position": [
+        0.0,
+        0.863346,
+        0.3302
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "basin-3",
+      "type": "attachment",
+      "node": "restroom-addon-three-sink-vanity::basin-3",
+      "position": [
+        0.8001,
+        0.863346,
+        0.3302
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-datum",
+      "type": "wall-mount",
+      "node": "restroom-addon-three-sink-vanity::wall-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1296,
+    "vertex_count": 2232,
+    "mesh_count": 1,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 87564,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "restroom-addon-three-sink-vanity.glb",
+    "thumbnail": "restroom-addon-three-sink-vanity.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor datum at back wall; 95.5 in end-to-end and 34 in counter, before faucets and backsplash."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

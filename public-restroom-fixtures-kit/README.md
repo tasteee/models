@@ -10,3 +10,5 @@ Seven original low-poly prefabs for park buildings, schools, and other public fa
 The GLBs use meters, +Y up and +Z toward the user. The Blender file retains editable meshes and fixture instances.
 
 ![Assembled props](Public-Restroom-Assembled.jpg)
+
+See also: [Public restroom add-on](../public-restroom-add-on-kit/README.md) for urinal rows, a changing station, a shared vanity, and other fixtures.

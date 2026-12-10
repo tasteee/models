@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "72329611-133a-51c0-9dd7-3d841e46bd26",
+  "slug": "restroom-addon-urinal-divider",
+  "name": "Urinal privacy divider",
+  "description": "Narrow angled-edge privacy screen and two stainless wall cleats; independent of urinal and full stall panels.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "bathroom screen",
+    "privacy partition",
+    "urinal screen"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.047752,
+    "height": 1.016,
+    "depth": 0.458978,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.023876,
+      -0.508,
+      0.0
+    ],
+    "max": [
+      0.023876,
+      0.508,
+      0.458978
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.229489
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "black",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "restroom-addon-urinal-divider::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-mount-upper",
+      "type": "wall-mount",
+      "node": "restroom-addon-urinal-divider::wall-mount-upper",
+      "position": [
+        0.0,
+        0.3683,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-mount-lower",
+      "type": "wall-mount",
+      "node": "restroom-addon-urinal-divider::wall-mount-lower",
+      "position": [
+        0.0,
+        -0.3683,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 168,
+    "vertex_count": 300,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 14984,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "restroom-addon-urinal-divider.glb",
+    "thumbnail": "restroom-addon-urinal-divider.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall datum at panel-height center. Hang adjacent to, not as part of, a fixture."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
