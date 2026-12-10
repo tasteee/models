@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "2f89106f-5d50-52cf-936e-27b873b1b7be",
+  "slug": "gas-coin-operated-air-machine",
+  "name": "Coin-operated forecourt air machine",
+  "description": "Unbranded decorative air cabinet with a physical coin-slot face, gauge bezel, buttons and a coiled hose.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "outdoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "gas canopy service kit",
+    "gas station",
+    "canopy",
+    "forecourt",
+    "air"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.579449,
+    "height": 1.268476,
+    "depth": 0.402232,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.254,
+      0.0,
+      -0.1778
+    ],
+    "max": [
+      0.325449,
+      1.268476,
+      0.224432
+    ],
+    "center": [
+      0.035724,
+      0.634238,
+      0.023316
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber",
+    "plastic"
+  ],
+  "colors": [
+    "green",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "user-approach",
+      "type": "attachment",
+      "node": "gas-coin-operated-air-machine::user_approach",
+      "position": [
+        0.0,
+        0.0,
+        0.5588
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "gas-coin-operated-air-machine::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.579449,
+      1.268476,
+      0.402232
+    ],
+    "offset": [
+      0.035724,
+      0.634238,
+      0.023316
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 664,
+    "vertex_count": 1260,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 43640,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "gas-coin-operated-air-machine.glb",
+    "thumbnail": "gas-coin-operated-air-machine.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "ground"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; unbranded decorative forecourt equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

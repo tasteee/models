@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "03ecd9ea-6e8d-54ae-9f6c-d70e484d1576",
+  "slug": "gas-canopy-fascia-straight",
+  "name": "Forecourt canopy fascia · 8 ft",
+  "description": "Straight 96-inch decorative trim. Reuse the same segment on the front, rear and sides.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "outdoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "gas canopy service kit",
+    "gas station",
+    "canopy",
+    "forecourt",
+    "trim"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.4572,
+    "depth": 0.04191,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2192,
+      0.0,
+      0.0
+    ],
+    "max": [
+      1.2192,
+      0.4572,
+      0.04191
+    ],
+    "center": [
+      0.0,
+      0.2286,
+      0.020955
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "snap-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "yellow",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "trim-join-left",
+      "type": "attachment",
+      "node": "gas-canopy-fascia-straight::trim_join_left",
+      "position": [
+        -1.2192,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "trim-join-right",
+      "type": "attachment",
+      "node": "gas-canopy-fascia-straight::trim_join_right",
+      "position": [
+        1.2192,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "gas-canopy-fascia-straight::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 38,
+    "vertex_count": 76,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 4824,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "gas-canopy-fascia-straight.glb",
+    "thumbnail": "gas-canopy-fascia-straight.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Moves outward from the roof edge along +Z.",
+      "surface": "attachment-point"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; unbranded decorative forecourt equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

@@ -15,14 +15,16 @@ Published: [Period Gas Station Starter](../period-gas-station-starter/README.md)
 - [x] Yellow round bollard and squared U-shaped pump guard
 - [x] Standalone squeegee bucket with removable squeegee and paper-towel insert
 - [x] Tall swing-top forecourt trash bin with a swappable lid or side panel
-- [ ] Coin-operated tire-air machine with coiled hose, gauge bezel, and physical buttons
-- [ ] Generic front-load dumpster with two closed lid leaves; retain independent lid pivots
+- [x] Coin-operated tire-air machine with coiled hose, gauge bezel, and physical buttons
+- [x] Generic front-load dumpster with two closed lid leaves; retain independent lid pivots
 
 ## Pump island, canopy, and retail exterior
 
-- [ ] Single-bay and double-bay canopy modules with fascia segments and corner pieces
-- [ ] Square canopy column and optional protective base
-- [ ] Recessed canopy light panel with a separate in-game light origin
+Published: [Gas Canopy & Service Kit](../gas-canopy-service-kit/README.md).
+
+- [x] Single-bay and double-bay canopy modules with fascia segments and corner pieces
+- [x] Square canopy column and optional protective base
+- [x] Recessed canopy light panel with a separate in-game light origin
 - [ ] Tall roadside price pylon with swappable changeable-number face
 - [ ] Low roadside monument sign as an alternative to the pylon
 - [ ] Pump number sign and blank swappable grade badges
