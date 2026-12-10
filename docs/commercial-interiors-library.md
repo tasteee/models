@@ -81,6 +81,8 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 - [x] [Convenience Store Add-On](../convenience-store-addon/README.md): two POS silhouettes, swipe reader, soda and snack vending, checkout candy rack, roller grill, and glass hot-food case.
 
+- [x] [Sandwich Line & Prep Kit](../sandwich-line-kit/README.md): 60 in ingredient counter, removable pan, three-tier bread cabinet, toaster oven, under-counter fridge, and stainless prep table.
+
 ## Recommended build order
 
 1. **Restaurant Read Kit:** double booth, pedestal dining table, tubular diner chair, soda fountain, condiment pump station, tabletop caddy, order/pickup counter, menu panel, and flat-top griddle. Put these in a single cutaway counter-service layout to check the silhouette from the entry.
