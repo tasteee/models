@@ -118,6 +118,8 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 - [x] [Gas Roadside & Storefront Kit](../gas-roadside-storefront-kit/README.md): two roadside price signs, canopy number sign, blank grade badge, bagged-ice freezer, cage, and separate cylinders.
 
+- [x] [Gas Storefront Supplies Kit](../gas-storefront-supplies-kit/README.md): refill cabinet and jug, covered rack and loose firewood, washer-fluid jug, oil bottle, funnel, and rubber wheel stop.
+
 ## Recommended build order
 
 1. **Restaurant Read Kit:** double booth, pedestal dining table, tubular diner chair, soda fountain, condiment pump station, tabletop caddy, order/pickup counter, menu panel, and flat-top griddle. Put these in a single cutaway counter-service layout to check the silhouette from the entry.

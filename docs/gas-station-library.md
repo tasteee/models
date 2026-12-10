@@ -20,6 +20,8 @@ Published: [Period Gas Station Starter](../period-gas-station-starter/README.md)
 
 ## Pump island, canopy, and retail exterior
 
+Published: [Gas Storefront Supplies Kit](../gas-storefront-supplies-kit/README.md).
+
 Published: [Gas Roadside & Storefront Kit](../gas-roadside-storefront-kit/README.md).
 
 Published: [Gas Canopy & Service Kit](../gas-canopy-service-kit/README.md).
@@ -34,9 +36,9 @@ Published: [Gas Canopy & Service Kit](../gas-canopy-service-kit/README.md).
 - [ ] Pump-island breakaway marker and small shutoff placard as decorative props only
 - [x] Outdoor bagged-ice freezer with usable graphics surface and static closed doors
 - [x] Propane-cylinder cage and separate closed decorative cylinder, with empty and stocked display options
-- [ ] Windshield-fluid jug, automotive oil bottle, and funnel as separate retail props
-- [ ] Storefront water/ice refill machine
-- [ ] Covered firewood bundle rack
+- [x] Windshield-fluid jug, automotive oil bottle, and funnel as separate retail props
+- [x] Storefront water/ice refill machine
+- [x] Covered firewood bundle rack
 
 ## Modern retrofit and EV charging
 
@@ -53,7 +55,7 @@ Treat these as modern alternatives, not default additions to the 2008–2010 Com
 
 ## Parking, service corner, and back lot
 
-- [ ] Short rubber parking wheel stop as an alternate to the existing concrete model
+- [x] Short rubber parking wheel stop as an alternate to the existing concrete model
 - [ ] Tapered end piece and rounded return for the existing curb kit
 - [ ] Standard-space, accessible-space, no-parking, and back-lot striping decals
 - [ ] Standalone air/water service pedestal as a variant of the single-purpose machine
