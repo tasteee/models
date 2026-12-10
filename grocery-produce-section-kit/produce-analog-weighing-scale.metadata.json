@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7e139e61-0c0b-53e0-928f-55b90ae10a14",
+  "slug": "produce-analog-weighing-scale",
+  "name": "Analog produce weighing scale",
+  "description": "Vintage green dial-body produce scale with shallow formed weighing pan and analog dial detail.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Grocery Produce Section",
+    "Comanche",
+    "public facility",
+    "retail tabletop scale"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.492,
+    "height": 0.434,
+    "depth": 0.372,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.246,
+      0.0,
+      -0.186
+    ],
+    "max": [
+      0.246,
+      0.434,
+      0.186
+    ],
+    "center": [
+      0.0,
+      0.217,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "green",
+    "white",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "weigh-pan-top-center",
+      "type": "attachment",
+      "node": "Analog produce weighing scale::weigh-pan-top-center",
+      "position": [
+        0.0,
+        0.41,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "dial-needle-pivot",
+      "type": "attachment",
+      "node": "Analog produce weighing scale::dial-needle-pivot",
+      "position": [
+        0.0,
+        0.206,
+        0.154
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 812,
+    "vertex_count": 1504,
+    "mesh_count": 27,
+    "primitive_count": 27,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 60076,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "produce-analog-weighing-scale.glb",
+    "thumbnail": "produce-analog-weighing-scale.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Countertop base datum. Pan-top and needle-pivot markers provided; needle is not preanimated."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

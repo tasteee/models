@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "bfefc7df-8e9a-5cd2-bfd0-363ab61da99d",
+  "slug": "auto-drive-on-alignment-rack",
+  "name": "Low drive-on alignment rack",
+  "description": "Parallel level service tracks with steering test plates, connected cross beams and short access ramps.",
+  "category": "machinery",
+  "subcategories": [
+    "industrial-equipment"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Tire and Auto-Service Bay",
+    "auto repair shop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.10312,
+    "height": 0.5334,
+    "depth": 5.00888,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.05156,
+      0.0,
+      -1.9304
+    ],
+    "max": [
+      1.05156,
+      0.5334,
+      3.07848
+    ],
+    "center": [
+      0.0,
+      0.2667,
+      0.57404
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "black",
+    "blue",
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "left-steer-plate",
+      "type": "attachment",
+      "node": "auto-drive-on-alignment-rack::left-steer-plate",
+      "position": [
+        -0.8128,
+        0.45974,
+        -1.0668
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "right-steer-plate",
+      "type": "attachment",
+      "node": "auto-drive-on-alignment-rack::right-steer-plate",
+      "position": [
+        0.8128,
+        0.45974,
+        -1.0668
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 424,
+    "vertex_count": 804,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 33676,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "auto-drive-on-alignment-rack.glb",
+    "thumbnail": "auto-drive-on-alignment-rack.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Vehicle enters from +Z. Asset includes both rails with 64 in spacing, distinct from the independent angled sales display channels. Static visual hardware only.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

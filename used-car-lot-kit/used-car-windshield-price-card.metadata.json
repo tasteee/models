@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "fba4171b-2a53-5f12-b7d8-7dcc464c8e66",
+  "slug": "used-car-windshield-price-card",
+  "name": "Windshield price card",
+  "description": "Clip-frame sales card with a normalized UV replaceable panel and removable generic sample digits.",
+  "category": "signage",
+  "subcategories": [
+    "labels"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Used-Car Lot",
+    "used car lot"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.5461,
+    "height": 0.27432,
+    "depth": 0.009246,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.27305,
+      -0.13335,
+      -0.004826
+    ],
+    "max": [
+      0.27305,
+      0.14097,
+      0.00442
+    ],
+    "center": [
+      0.0,
+      0.00381,
+      -0.000203
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber",
+    "paper"
+  ],
+  "colors": [
+    "black",
+    "red",
+    "white",
+    "yellow"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "graphic-face-center",
+      "type": "attachment",
+      "node": "used-car-windshield-price-card::graphic-face-center",
+      "position": [
+        0.0,
+        0.0,
+        0.003607
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "windshield-contact",
+      "type": "attachment",
+      "node": "used-car-windshield-price-card::windshield-contact",
+      "position": [
+        0.0,
+        0.0,
+        -0.004826
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 362,
+    "vertex_count": 724,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 31452,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "used-car-windshield-price-card.glb",
+    "thumbnail": "used-car-windshield-price-card.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center on an appropriate windshield transform. The asset is not baked to any glass angle. Sample mesh digits use their own material; hide that material or swap them when applying graphics.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "9a53bf3b-6f39-5329-8310-8c330b4f2663",
+  "slug": "produce-slanted-twin-bin",
+  "name": "Slanted twin produce bin",
+  "description": "Warm wood 1.20 m market island bay with two tilted insert surfaces, center divider and shelf price rail.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Grocery Produce Section",
+    "Comanche",
+    "public facility",
+    "outdoor-style retail furniture table"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2,
+    "height": 1.079,
+    "depth": 0.8895,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6,
+      0.0,
+      -0.4205
+    ],
+    "max": [
+      0.6,
+      1.079,
+      0.469
+    ],
+    "center": [
+      0.0,
+      0.5395,
+      0.02425
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "wood",
+    "paper"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "brown",
+    "green",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "bin-left-seam",
+      "type": "attachment",
+      "node": "Slanted twin produce bin::bin-left-seam",
+      "position": [
+        -0.6,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bin-right-seam",
+      "type": "attachment",
+      "node": "Slanted twin produce bin::bin-right-seam",
+      "position": [
+        0.6,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "fruit-tray-left",
+      "type": "attachment",
+      "node": "Slanted twin produce bin::fruit-tray-left",
+      "position": [
+        -0.295,
+        0.831,
+        0.047
+      ],
+      "rotation": [
+        0.146946,
+        0.0,
+        0.0,
+        0.989145
+      ]
+    },
+    {
+      "id": "fruit-tray-right",
+      "type": "attachment",
+      "node": "Slanted twin produce bin::fruit-tray-right",
+      "position": [
+        0.295,
+        0.831,
+        0.047
+      ],
+      "rotation": [
+        0.146946,
+        0.0,
+        0.0,
+        0.989145
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 228,
+    "vertex_count": 456,
+    "mesh_count": 19,
+    "primitive_count": 19,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 24208,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "produce-slanted-twin-bin.glb",
+    "thumbnail": "produce-slanted-twin-bin.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor dock; side markers mark 1.20 m repeated bay spacing. Two front-biased insert nodes carry the 16.9° shelf pitch.",
+      "repeatableAxis": "x",
+      "seamLengthMeters": 1.2,
+      "insertPitchDegrees": 16.9,
+      "compatibleInsert": "produce-fruit-crate-tray-insert"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

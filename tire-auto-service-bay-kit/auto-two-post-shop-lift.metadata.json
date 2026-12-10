@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "d6954725-587b-5712-b38f-174fd0200562",
+  "slug": "auto-two-post-shop-lift",
+  "name": "Two-post shop lift",
+  "description": "An overhead auto lift with extended arms, connected posts and contrasting contact pads.",
+  "category": "machinery",
+  "subcategories": [
+    "industrial-equipment"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Tire and Auto-Service Bay",
+    "auto repair shop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.4925,
+    "height": 3.0607,
+    "depth": 1.48082,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.7526,
+      0.0,
+      -0.74041
+    ],
+    "max": [
+      1.7399,
+      3.0607,
+      0.74041
+    ],
+    "center": [
+      -0.00635,
+      1.53035,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "red",
+    "yellow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "left-pad-front",
+      "type": "attachment",
+      "node": "auto-two-post-shop-lift::left-pad-front",
+      "position": [
+        -0.6731,
+        0.498348,
+        0.6604
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "left-pad-rear",
+      "type": "attachment",
+      "node": "auto-two-post-shop-lift::left-pad-rear",
+      "position": [
+        -0.6731,
+        0.498348,
+        -0.6604
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "right-pad-front",
+      "type": "attachment",
+      "node": "auto-two-post-shop-lift::right-pad-front",
+      "position": [
+        0.6731,
+        0.498348,
+        0.6604
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "right-pad-rear",
+      "type": "attachment",
+      "node": "auto-two-post-shop-lift::right-pad-rear",
+      "position": [
+        0.6731,
+        0.498348,
+        -0.6604
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 740,
+    "vertex_count": 1296,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 52492,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "auto-two-post-shop-lift.glb",
+    "thumbnail": "auto-two-post-shop-lift.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Centerline at floor origin; all four lift pad attachment positions are exported. Static low service height. Decorative, no lifting physics or functional configuration.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

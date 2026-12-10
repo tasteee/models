@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "1e725f62-7fc4-5261-9fda-de1442b2518b",
+  "slug": "pharmacy-rx-pickup-bay",
+  "name": "Prescription pickup counter bay",
+  "description": "Open face-to-face prescription handoff, warm sage cabinetry, working shelves on staff side and a generic overhead Pickup marker.",
+  "category": "furniture",
+  "subcategories": [
+    "desks"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "prescription pickup",
+    "pharmacy queue",
+    "handoff counter",
+    "pharmacist"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.6129,
+    "height": 1.976882,
+    "depth": 0.672846,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.80645,
+      0.0,
+      -0.294767
+    ],
+    "max": [
+      0.80645,
+      1.976882,
+      0.378079
+    ],
+    "center": [
+      0.0,
+      0.988441,
+      0.041656
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper",
+    "glass"
+  ],
+  "colors": [
+    "orange",
+    "gray",
+    "black",
+    "blue",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "handoff-zone",
+      "type": "attachment",
+      "node": "pharmacy-rx-pickup-bay::handoff-zone",
+      "position": [
+        0.0,
+        0.98806,
+        0.169418
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "queue-center",
+      "type": "attachment",
+      "node": "pharmacy-rx-pickup-bay::queue-center",
+      "position": [
+        0.0,
+        0.0,
+        0.9144
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 457,
+    "vertex_count": 689,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 30828,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "pharmacy-rx-pickup-bay.glb",
+    "thumbnail": "pharmacy-rx-pickup-bay.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor center with +Z toward the customer. Clear opening between independent valance supports; no POS device is baked in."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

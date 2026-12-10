@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e8e25a9c-8e3f-5c40-ac34-f8afa2a03cd1",
+  "slug": "roadside-multi-tenant-directory",
+  "name": "Three-tenant roadside directory",
+  "description": "Three cassette-mounted tenant panels with independent art; a small separate UV-mapped directory header sits inside the steel chassis.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Roadside Business Signs",
+    "Comanche",
+    "civic recreation",
+    "ground business sign"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.778,
+    "height": 2.34315,
+    "depth": 0.2794,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.889,
+      0.0,
+      -0.1397
+    ],
+    "max": [
+      0.889,
+      2.34315,
+      0.1397
+    ],
+    "center": [
+      0.0,
+      1.171575,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "white",
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "tenant-slot-01",
+      "type": "attachment",
+      "node": "roadside-multi-tenant-directory::tenant-slot-01",
+      "position": [
+        0.0,
+        1.79578,
+        0.131826
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tenant-slot-02",
+      "type": "attachment",
+      "node": "roadside-multi-tenant-directory::tenant-slot-02",
+      "position": [
+        0.0,
+        1.49733,
+        0.131826
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tenant-slot-03",
+      "type": "attachment",
+      "node": "roadside-multi-tenant-directory::tenant-slot-03",
+      "position": [
+        0.0,
+        1.19888,
+        0.131826
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "grade-datum",
+      "type": "attachment",
+      "node": "roadside-multi-tenant-directory::grade-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 184,
+    "vertex_count": 352,
+    "mesh_count": 8,
+    "primitive_count": 11,
+    "material_count": 8,
+    "texture_count": 4,
+    "file_size_bytes": 46984,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "roadside-multi-tenant-directory.glb",
+    "thumbnail": "roadside-multi-tenant-directory.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Place at grade, +Z front. Each TenantFace_NN swaps independently; seat independent insert cassette at tenant-slot-NN with the original cassette hidden."
+    },
+    "replaceable_sign_faces": [
+      "DirectoryHeader_Front",
+      "TenantFace_01",
+      "TenantFace_02",
+      "TenantFace_03"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

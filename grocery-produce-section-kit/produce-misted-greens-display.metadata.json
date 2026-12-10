@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4dc81049-a8b9-54e6-8c05-06fc2215ce3e",
+  "slug": "produce-misted-greens-display",
+  "name": "Misted greens produce display",
+  "description": "Powder-coated chilled greens deck with folded leafy bunches, rear plenum, chrome misting pipe and six static nozzles.",
+  "category": "appliances",
+  "subcategories": [
+    "refrigerators"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Grocery Produce Section",
+    "Comanche",
+    "public facility",
+    "refrigerated display furniture"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.734,
+    "height": 1.553,
+    "depth": 0.938,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.867,
+      0.0,
+      -0.4875
+    ],
+    "max": [
+      0.867,
+      1.553,
+      0.4505
+    ],
+    "center": [
+      0.0,
+      0.7765,
+      -0.0185
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "paper"
+  ],
+  "colors": [
+    "gray",
+    "green",
+    "brown",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "mist-strip",
+      "type": "attachment",
+      "node": "Misted greens produce display::mist-strip",
+      "position": [
+        0.0,
+        1.462,
+        -0.154
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2150,
+    "vertex_count": 4386,
+    "mesh_count": 135,
+    "primitive_count": 135,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 188552,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "produce-misted-greens-display.glb",
+    "thumbnail": "produce-misted-greens-display.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor mount. Named mist-strip hook is centered just below the nozzles. Emit downward in GLB local −Y; no particles included."
+    },
+    "runtimeHooks": {
+      "mist-strip": {
+        "attachmentPoint": "mist-strip",
+        "emissionDirection": [
+          0,
+          -1,
+          0
+        ],
+        "nozzles": 6,
+        "nozzleXPositionsMeters": [
+          -0.663,
+          -0.399,
+          -0.135,
+          0.129,
+          0.393,
+          0.657
+        ]
+      }
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

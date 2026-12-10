@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "bb210647-69e7-52a8-acab-38fc10e70f0a",
+  "slug": "roadside-changeable-letter-marquee",
+  "name": "Two-sided changeable-letter marquee",
+  "description": "Period roadside pole marquee with an enamel cabinet, full-width headers and independent UV-mapped front/rear letterboard faces.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Roadside Business Signs",
+    "Comanche",
+    "civic recreation",
+    "ground business sign"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.1336,
+    "height": 2.780792,
+    "depth": 0.3302,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.0668,
+      0.0,
+      -0.1651
+    ],
+    "max": [
+      1.0668,
+      2.780792,
+      0.1651
+    ],
+    "center": [
+      0.0,
+      1.390396,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "white",
+    "brown",
+    "red",
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "grade-datum",
+      "type": "attachment",
+      "node": "roadside-changeable-letter-marquee::grade-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "front-letters-center",
+      "type": "attachment",
+      "node": "roadside-changeable-letter-marquee::front-letters-center",
+      "position": [
+        0.0,
+        1.96215,
+        0.141402
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "back-letters-center",
+      "type": "attachment",
+      "node": "roadside-changeable-letter-marquee::back-letters-center",
+      "position": [
+        0.0,
+        1.96215,
+        -0.141402
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 228,
+    "vertex_count": 424,
+    "mesh_count": 5,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 4,
+    "file_size_bytes": 59124,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "roadside-changeable-letter-marquee.glb",
+    "thumbnail": "roadside-changeable-letter-marquee.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Place at grade, +Z front. Replace ChangeableLetters_Front and ChangeableLetters_Back independently."
+    },
+    "replaceable_sign_faces": [
+      "MarqueeHeader_Front",
+      "ChangeableLetters_Front",
+      "MarqueeHeader_Back",
+      "ChangeableLetters_Back"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
