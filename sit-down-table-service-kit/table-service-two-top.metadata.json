@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "5eefcd07-feaf-5929-a6e5-4bc9d80fe385",
+  "slug": "table-service-two-top",
+  "name": "Walnut two-top table",
+  "description": "Small four-leg restaurant table with a softly clipped laminate top and room to tuck in a pair of chairs.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "sit down",
+    "table service",
+    "restaurant",
+    "dining room",
+    "table"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.762,
+    "height": 0.762,
+    "depth": 0.6604,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.381,
+      0.0,
+      -0.3302
+    ],
+    "max": [
+      0.381,
+      0.762,
+      0.3302
+    ],
+    "center": [
+      0.0,
+      0.381,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "floor-mount",
+      "type": "wall-mount",
+      "node": "table-service-two-top::floor_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "tabletop-center",
+      "type": "attachment",
+      "node": "table-service-two-top::tabletop_center",
+      "position": [
+        0.0,
+        0.762,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "setting-near",
+      "type": "attachment",
+      "node": "table-service-two-top::setting_near",
+      "position": [
+        0.0,
+        0.762,
+        0.15621
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "setting-far",
+      "type": "attachment",
+      "node": "table-service-two-top::setting_far",
+      "position": [
+        0.0,
+        0.762,
+        -0.15621
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "chair-front",
+      "type": "attachment",
+      "node": "table-service-two-top::chair_front",
+      "position": [
+        0.0,
+        0.0,
+        0.508
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "chair-rear",
+      "type": "attachment",
+      "node": "table-service-two-top::chair_rear",
+      "position": [
+        0.0,
+        0.0,
+        -0.508
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "compound",
+    "is_solid": true,
+    "colliders": [
+      {
+        "type": "box",
+        "dimensions": [
+          0.762,
+          0.030988,
+          0.6604
+        ],
+        "offset": [
+          0.0,
+          0.746506,
+          0.0
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "type": "box",
+        "dimensions": [
+          0.048768,
+          0.73152,
+          0.048768
+        ],
+        "offset": [
+          -0.310896,
+          0.36576,
+          -0.261366
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "type": "box",
+        "dimensions": [
+          0.048768,
+          0.73152,
+          0.048768
+        ],
+        "offset": [
+          -0.310896,
+          0.36576,
+          0.261366
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "type": "box",
+        "dimensions": [
+          0.048768,
+          0.73152,
+          0.048768
+        ],
+        "offset": [
+          0.310896,
+          0.36576,
+          -0.261366
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "type": "box",
+        "dimensions": [
+          0.048768,
+          0.73152,
+          0.048768
+        ],
+        "offset": [
+          0.310896,
+          0.36576,
+          0.261366
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "geometry": {
+    "triangle_count": 124,
+    "vertex_count": 240,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 10068,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "table-service-two-top.glb",
+    "thumbnail": "table-service-two-top.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center, 30 in high. Named chair and tabletop positions are included.",
+      "surface": "floor"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative dining-room equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

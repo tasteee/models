@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "2bb47343-119a-5225-8f12-990e53c02e13",
+  "slug": "table-service-corner-booth",
+  "name": "L-shaped corner booth",
+  "description": "Moss vinyl and warm walnut with a continuous L-shaped seat and separate padded backrests.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "chairs"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "sit down",
+    "table service",
+    "restaurant",
+    "dining room",
+    "seating"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8288,
+    "height": 1.0668,
+    "depth": 1.8288,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9144,
+      0.0,
+      -0.9144
+    ],
+    "max": [
+      0.9144,
+      1.0668,
+      0.9144
+    ],
+    "center": [
+      0.0,
+      0.5334,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "colors": [
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "floor-mount",
+      "type": "wall-mount",
+      "node": "table-service-corner-booth::floor_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "seat-rear",
+      "type": "attachment",
+      "node": "table-service-corner-booth::seat_rear",
+      "position": [
+        0.127,
+        0.465328,
+        -0.55118
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "seat-return",
+      "type": "attachment",
+      "node": "table-service-corner-booth::seat_return",
+      "position": [
+        -0.55118,
+        0.465328,
+        0.127
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "table-center",
+      "type": "attachment",
+      "node": "table-service-corner-booth::table_center",
+      "position": [
+        0.1778,
+        0.0,
+        0.1778
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "compound",
+    "is_solid": true,
+    "colliders": [
+      {
+        "type": "box",
+        "dimensions": [
+          1.8288,
+          1.0668,
+          0.527558
+        ],
+        "offset": [
+          0.0,
+          0.5334,
+          -0.650621
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "type": "box",
+        "dimensions": [
+          0.527558,
+          1.0668,
+          1.301242
+        ],
+        "offset": [
+          -0.650621,
+          0.5334,
+          0.263779
+        ],
+        "rotation": [
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "geometry": {
+    "triangle_count": 308,
+    "vertex_count": 560,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 21748,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "table-service-corner-booth.glb",
+    "thumbnail": "table-service-corner-booth.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor origin at center of the 72 in footprint. Align a two-top to table_center.",
+      "surface": "floor"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative dining-room equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

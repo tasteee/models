@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b64e6fab-f66a-564a-861c-71bce934bd6d",
+  "slug": "table-service-host-stand",
+  "name": "Walnut host stand",
+  "description": "Small walnut podium with slanted ledger top, recessed green front, and open staff shelves.",
+  "category": "furniture",
+  "subcategories": [
+    "cabinets"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "sit down",
+    "table service",
+    "restaurant",
+    "dining room",
+    "host"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.64516,
+    "height": 1.1176,
+    "depth": 0.44958,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.32258,
+      0.0,
+      -0.2286
+    ],
+    "max": [
+      0.32258,
+      1.1176,
+      0.22098
+    ],
+    "center": [
+      0.0,
+      0.5588,
+      -0.00381
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "floor-mount",
+      "type": "wall-mount",
+      "node": "table-service-host-stand::floor_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "guest-stand",
+      "type": "attachment",
+      "node": "table-service-host-stand::guest_stand",
+      "position": [
+        0.0,
+        0.0,
+        0.6096
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "staff-stand",
+      "type": "attachment",
+      "node": "table-service-host-stand::staff_stand",
+      "position": [
+        0.0,
+        0.0,
+        -0.6096
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.64516,
+      1.1176,
+      0.44958
+    ],
+    "offset": [
+      0.0,
+      0.5588,
+      -0.00381
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 124,
+    "vertex_count": 240,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 11140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "table-service-host-stand.glb",
+    "thumbnail": "table-service-host-stand.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z faces the guest queue.",
+      "surface": "floor"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative dining-room equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

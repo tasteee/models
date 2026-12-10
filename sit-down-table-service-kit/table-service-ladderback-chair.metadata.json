@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "6a9a24e0-7839-5d03-8821-189dfb054b72",
+  "slug": "table-service-ladderback-chair",
+  "name": "Walnut ladder-back chair",
+  "description": "Connected wood frame with three broad ladder slats, low stretchers, and warm wooden seat.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "chairs"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "sit down",
+    "table service",
+    "restaurant",
+    "dining room",
+    "seating"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.43561,
+    "height": 0.89916,
+    "depth": 0.473964,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.217805,
+      0.0,
+      -0.252984
+    ],
+    "max": [
+      0.217805,
+      0.89916,
+      0.22098
+    ],
+    "center": [
+      0.0,
+      0.44958,
+      -0.016002
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "colors": [
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "floor-mount",
+      "type": "wall-mount",
+      "node": "table-service-ladderback-chair::floor_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "seat-mount",
+      "type": "wall-mount",
+      "node": "table-service-ladderback-chair::seat_mount",
+      "position": [
+        0.0,
+        0.46609,
+        0.001524
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.43561,
+      0.89916,
+      0.473964
+    ],
+    "offset": [
+      0.0,
+      0.44958,
+      -0.016002
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 188,
+    "vertex_count": 360,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 13488,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "table-service-ladderback-chair.glb",
+    "thumbnail": "table-service-ladderback-chair.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center. +Z faces the table.",
+      "surface": "floor"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative dining-room equipment, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
