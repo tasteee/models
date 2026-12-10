@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e8a676dc-2d84-51f2-9534-c321ee49b6b7",
+  "slug": "gas-parked-hose-and-nozzle",
+  "name": "Parked fuel hose and nozzle",
+  "description": "Frozen game-scene hose loop and nozzle. Align its origin to the rural pump nozzle-dock node; no simulated dispensing.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "vintage"
+  ],
+  "aliases": [
+    "period pump extras",
+    "gas station",
+    "forecourt",
+    "fuel island",
+    "attachment"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.171692,
+    "height": 0.603344,
+    "depth": 0.174231,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.016764,
+      -0.538617,
+      -0.109238
+    ],
+    "max": [
+      0.154928,
+      0.064727,
+      0.064992
+    ],
+    "center": [
+      0.069082,
+      -0.236945,
+      -0.022123
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "mount-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "rubber",
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "gas-parked-hose-and-nozzle::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 212,
+    "vertex_count": 408,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 15740,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "gas-parked-hose-and-nozzle.glb",
+    "thumbnail": "gas-parked-hose-and-nozzle.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Nozzle dock; hangs below local zero. Designed for gas-rural-mechanical-pump.",
+      "surface": "attachment-point"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

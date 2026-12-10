@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ff4a59db-726b-5e75-87a6-874404bcad51",
+  "slug": "site-rounded-curb-return",
+  "name": "Rounded 90° curb return",
+  "description": "Curved replacement for the square outside return, with identical 6 in curb section, grade and two mating ports.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Gas Curbs and Walkways Kit",
+    "Comanche",
+    "gas station",
+    "curb"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.6764,
+    "height": 0.2286,
+    "depth": 1.6764,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.0762,
+      -1.524
+    ],
+    "max": [
+      1.6764,
+      0.1524,
+      0.1524
+    ],
+    "center": [
+      0.8382,
+      0.0381,
+      -0.6858
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "curb-in",
+      "type": "attachment",
+      "node": "site-rounded-curb-return::curb_in",
+      "position": [
+        0.0,
+        0.1524,
+        0.0762
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "curb-out",
+      "type": "attachment",
+      "node": "site-rounded-curb-return::curb_out",
+      "position": [
+        1.6002,
+        0.1524,
+        -1.524
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "site-rounded-curb-return::mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 100,
+    "vertex_count": 156,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 7088,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "site-rounded-curb-return.glb",
+    "thumbnail": "site-rounded-curb-return.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Road-grade start corner; exit heads toward -Z."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

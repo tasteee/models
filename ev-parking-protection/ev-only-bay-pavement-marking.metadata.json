@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "5b0e9097-b09b-59de-a1c7-cec45dbad60f",
+  "slug": "ev-only-bay-pavement-marking",
+  "name": "EV-only pavement marking",
+  "description": "Separate teal bay lines and a bright contrasting EV stencil. Set paint materials without replacing a texture.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modern"
+  ],
+  "aliases": [
+    "EV Parking and Protection",
+    "Comanche",
+    "gas station",
+    "mark"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.516124,
+    "height": 0.000737,
+    "depth": 4.6228,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.258062,
+      0.000305,
+      -2.3114
+    ],
+    "max": [
+      1.258062,
+      0.001041,
+      2.3114
+    ],
+    "center": [
+      0.0,
+      0.000673,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "green",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "bay-center",
+      "type": "attachment",
+      "node": "ev-only-bay-pavement-marking::bay_center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "ev-only-bay-pavement-marking::mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 132,
+    "vertex_count": 250,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 10020,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "ev-only-bay-pavement-marking.glb",
+    "thumbnail": "ev-only-bay-pavement-marking.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

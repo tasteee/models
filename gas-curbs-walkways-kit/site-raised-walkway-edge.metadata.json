@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "83da0d52-e402-5ac7-a0a5-3bb35d7c40bb",
+  "slug": "site-raised-walkway-edge",
+  "name": "Raised walkway with curb edge",
+  "description": "Five-foot walking deck with integrated six-inch outer curb and separate rail anchor.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Gas Curbs and Walkways Kit",
+    "Comanche",
+    "gas station",
+    "walk"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.2286,
+    "depth": 1.6764,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.0762,
+      -1.524
+    ],
+    "max": [
+      2.4384,
+      0.1524,
+      0.1524
+    ],
+    "center": [
+      1.2192,
+      0.0381,
+      -0.6858
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "orange",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "sidewalk-left",
+      "type": "attachment",
+      "node": "site-raised-walkway-edge::sidewalk_left",
+      "position": [
+        0.0,
+        0.1524,
+        -0.762
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "sidewalk-right",
+      "type": "attachment",
+      "node": "site-raised-walkway-edge::sidewalk_right",
+      "position": [
+        2.4384,
+        0.1524,
+        -0.762
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "rail-mount",
+      "type": "attachment",
+      "node": "site-raised-walkway-edge::rail_mount",
+      "position": [
+        1.2192,
+        0.1524,
+        -0.127
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "site-raised-walkway-edge::mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 24,
+    "vertex_count": 48,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 4064,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "site-raised-walkway-edge.glb",
+    "thumbnail": "site-raised-walkway-edge.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Road-grade near start corner; slab walking surface rises to 6 in."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

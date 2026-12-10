@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b16e9787-d951-5729-be71-ca4fe3ec1da5",
+  "slug": "ev-wall-charger",
+  "name": "Wall-mounted EV charger",
+  "description": "Compact fictional wall charger with status window and one stowed loop. Decorative only.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modern"
+  ],
+  "aliases": [
+    "Modern EV Chargers",
+    "Comanche",
+    "gas station",
+    "wall_charger"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.36256,
+    "height": 0.930885,
+    "depth": 0.22754,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.176378,
+      -0.453365,
+      0.000127
+    ],
+    "max": [
+      0.186182,
+      0.47752,
+      0.227667
+    ],
+    "center": [
+      0.004902,
+      0.012078,
+      0.113897
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "white",
+    "green",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "dock-right",
+      "type": "attachment",
+      "node": "ev-wall-charger::dock_right",
+      "position": [
+        0.16129,
+        0.10922,
+        0.15748
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-origin",
+      "type": "wall-mount",
+      "node": "ev-wall-charger::wall_origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "ev-wall-charger::mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 320,
+    "vertex_count": 608,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 23196,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "ev-wall-charger.glb",
+    "thumbnail": "ev-wall-charger.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Mount coordinates reference the back plane. The cable hangs below the origin. +Z faces the driver."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

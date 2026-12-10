@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "66bc4558-e2c3-5a63-9f55-847fc1d4ba51",
+  "slug": "gas-pump-out-of-order-cover",
+  "name": "Compact pump out-of-service hood",
+  "description": "Open-bottom prim cover with replaceable notice. Sized for the compact square single-hose starter pump only.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "vintage"
+  ],
+  "aliases": [
+    "period pump extras",
+    "gas station",
+    "forecourt",
+    "fuel island",
+    "attachment"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.904748,
+    "height": 0.56261,
+    "depth": 0.647827,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.452628,
+      0.0,
+      -0.323088
+    ],
+    "max": [
+      0.45212,
+      0.56261,
+      0.324739
+    ],
+    "center": [
+      -0.000254,
+      0.281305,
+      0.000826
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "mount-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "rubber",
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "compact-install-height",
+      "type": "attachment",
+      "node": "gas-pump-out-of-order-cover::compact_install_height",
+      "position": [
+        0.0,
+        0.9906,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "gas-pump-out-of-order-cover::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 84,
+    "vertex_count": 164,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 1,
+    "file_size_bytes": 16972,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "gas-pump-out-of-order-cover.glb",
+    "thumbnail": "gas-pump-out-of-order-cover.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Align local origin 39 in above existing gas-square-single-hose-pump origin at unrotated local center.",
+      "surface": "attachment-point"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

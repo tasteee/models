@@ -1,0 +1,5 @@
+# EV Parking & Protection
+
+Six original low-poly props for a **modern** game-world charging retrofit: an equipment cabinet, common charger pad, low bollard, short guard rail, EV-only bay sign, and separate pavement marking. The pavement model uses thin paint geometry with distinct teal and warm-white materials; place it above the rendered ground without collision. This kit is not a design, equipment, or parking-compliance specification.
+
+`ev-bay-layouts.json` includes separate one-bay and two-bay examples, using the [companion charger GLBs](../modern-ev-chargers/README.md) by slug. Layout positions use inches for author convenience. Meshes are exported in meters with +Y up and +Z front. Parent a freestanding charger's `pad_mount` onto the pad's `charger_mount` for its position 4.5 inches above the floor. Both dock and mount points are visual or gameplay references only; cables and equipment are static scenery. Keep this kit out of the period gas-station scene unless the game depicts a contemporary retrofit.

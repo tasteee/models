@@ -4,6 +4,8 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 ## Related model checklists
 
+- [Ten-kit site and hardware pass](ten-kit-site-hardware-pass.md)
+
 - [Hardware tools, fasteners, and project supplies](hardware-tools-library.md)
 - [Gas station, parking lot, and EV charging](gas-station-library.md)
 

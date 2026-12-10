@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b3c35489-4946-5e24-889c-8b45b6f533ba",
+  "slug": "gas-rural-mechanical-pump",
+  "name": "Rural mechanical fuel pump",
+  "description": "Original period-inspired decorative rural cabinet; analog-look printed counter, swappable meter face, and separate hose dock. Not measured from a real station.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "vintage"
+  ],
+  "aliases": [
+    "period pump extras",
+    "gas station",
+    "forecourt",
+    "fuel island",
+    "pump"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.69088,
+    "height": 1.527302,
+    "depth": 0.518033,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.34544,
+      0.0,
+      -0.25781
+    ],
+    "max": [
+      0.34544,
+      1.527302,
+      0.260223
+    ],
+    "center": [
+      0.0,
+      0.763651,
+      0.001207
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "red",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "nozzle-dock",
+      "type": "attachment",
+      "node": "gas-rural-mechanical-pump::nozzle_dock",
+      "position": [
+        0.32512,
+        0.90678,
+        0.255016
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "island-mount",
+      "type": "attachment",
+      "node": "gas-rural-mechanical-pump::island_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "gas-rural-mechanical-pump::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.69088,
+      1.527302,
+      0.518033
+    ],
+    "offset": [
+      0.0,
+      0.763651,
+      0.001207
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 198,
+    "vertex_count": 364,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 1,
+    "file_size_bytes": 21924,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "gas-rural-mechanical-pump.glb",
+    "thumbnail": "gas-rural-mechanical-pump.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "ground"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

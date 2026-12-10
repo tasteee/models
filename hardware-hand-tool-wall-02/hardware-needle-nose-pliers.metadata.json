@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7fadcaf4-b048-5045-8ac7-f79c45863784",
+  "slug": "hardware-needle-nose-pliers",
+  "name": "Needle-nose pliers",
+  "description": "Long tapered serrated jaws, forged pivot and muted teal grips.",
+  "category": "tools",
+  "subcategories": [
+    "hand-tools"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "hand tool wall round two",
+    "tool",
+    "workshop",
+    "hardware store",
+    "hand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.073152,
+    "height": 0.018796,
+    "depth": 0.188722,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.036576,
+      0.0,
+      -0.12446
+    ],
+    "max": [
+      0.036576,
+      0.018796,
+      0.064262
+    ],
+    "center": [
+      0.0,
+      0.009398,
+      -0.030099
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "resting-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "red",
+    "blue",
+    "yellow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "jaw-pivot",
+      "type": "attachment",
+      "node": "hardware-needle-nose-pliers::jaw_pivot",
+      "position": [
+        0.0,
+        0.01143,
+        0.004572
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "grip",
+      "type": "attachment",
+      "node": "hardware-needle-nose-pliers::grip",
+      "position": [
+        0.0,
+        0.010668,
+        -0.0508
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "hardware-needle-nose-pliers::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 352,
+    "vertex_count": 636,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 22972,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "hardware-needle-nose-pliers.glb",
+    "thumbnail": "hardware-needle-nose-pliers.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Bottom-center tabletop placement, editable components and named grip.",
+      "surface": "tabletop"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -20,17 +20,17 @@ Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md)
 - [ ] Ball-peen hammer
 - [ ] Rubber mallet
 - [ ] Small hand sledge
-- [ ] Combination wrench, open end and box end
+- [x] Combination wrench, open end and box end
 - [ ] Stubby combination wrench
-- [ ] Pipe wrench
-- [ ] Ratchet handle and separate socket
+- [x] Pipe wrench
+- [x] Ratchet handle and separate socket
 - [ ] Socket rail with loaded and empty configurations
-- [ ] Folding hex-key set
-- [ ] Needle-nose pliers
-- [ ] Slip-joint pliers
+- [x] Folding hex-key set
+- [x] Needle-nose pliers
+- [x] Slip-joint pliers
 - [ ] Tongue-and-groove pliers
-- [ ] Locking pliers
-- [ ] Diagonal cutters
+- [x] Locking pliers
+- [x] Diagonal cutters
 - [ ] Wire stripper
 - [ ] Multi-bit screwdriver with removable bit
 - [ ] Insulated screwdriver variant where the shaft and grip silhouette differ
@@ -48,13 +48,13 @@ Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md)
 
 - [ ] Corded drill with pistol grip
 - [ ] Hammer drill or rotary hammer with side handle
-- [ ] Jigsaw
-- [ ] Reciprocating saw
-- [ ] Random-orbit sander
-- [ ] Belt sander
-- [ ] Angle grinder with side handle and guard
-- [ ] Oscillating multi-tool
-- [ ] Compact router
+- [x] Jigsaw
+- [x] Reciprocating saw
+- [x] Random-orbit sander
+- [x] Belt sander
+- [x] Angle grinder with side handle and guard
+- [x] Oscillating multi-tool
+- [x] Compact router
 - [ ] Bench grinder
 - [ ] Shop vacuum with separate hose
 - [ ] Compact air compressor
@@ -67,11 +67,11 @@ Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md)
 
 ## Loose fasteners and building hardware
 
-- [ ] Common nail and finishing nail
+- [x] Common nail and finishing nail
 - [ ] Wood screw, drywall screw, and machine screw
 - [ ] Lag screw and hex bolt
 - [ ] Hex nut, locknut, flat washer, and fender washer
-- [ ] Drywall anchor and toggle bolt
+- [x] Drywall anchor and toggle bolt
 - [ ] L-bracket and heavy shelf bracket
 - [ ] Flat mending plate
 - [ ] Strap hinge and butt hinge
@@ -84,16 +84,16 @@ Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md)
 
 ## Workbench, storage, and jobsite support
 
-- [ ] Bench vise
-- [ ] C-clamp and quick-grip bar clamp
-- [ ] Spring clamp
-- [ ] Folding sawhorse
-- [ ] Steel toolbox
-- [ ] Open tool tote
+- [x] Bench vise
+- [x] C-clamp and quick-grip bar clamp
+- [x] Spring clamp
+- [x] Folding sawhorse
+- [x] Steel toolbox
+- [x] Open tool tote
 - [ ] Tool belt and separate leather pouch
-- [ ] Rolling tool chest
+- [x] Rolling tool chest
 - [ ] Compact workbench with peg-accessory mounting rail
-- [ ] Folding step ladder
+- [x] Folding step ladder
 - [ ] Extension ladder
 - [ ] Extension-cord coil and reel
 - [ ] Caged trouble light and portable stand work light
@@ -101,12 +101,12 @@ Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md)
 
 ## Paint, plumbing, and electrical goods
 
-- [ ] Paint brush in narrow and wide silhouettes
-- [ ] Paint roller with separate refill sleeve
-- [ ] Paint tray and putty knife
-- [ ] Caulk gun and cartridge
+- [x] Paint brush in narrow and wide silhouettes
+- [x] Paint roller with separate refill sleeve
+- [x] Paint tray and putty knife
+- [x] Caulk gun and cartridge
 - [ ] Painter's tape roll and stacked refill sleeves
-- [ ] PVC elbow, tee, straight coupling, and short pipe section
+- [x] PVC elbow, tee, straight coupling, and short pipe section
 - [ ] Brass shutoff valve and hose bib
 - [ ] Outlet, toggle switch, faceplate, and metal junction box
 - [ ] Wire spool, wire-nut set, and electrical tape roll
@@ -118,3 +118,11 @@ Published: [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md)
 - Check a tabletop and pegboard display at game-camera distance. Use cheaper stocked rows or tray inserts for repeated tiny parts, and keep standalone fasteners for inspection, workbenches, and pickups. Do not bake merchandise into the shelf mesh.
 - Use original, unbranded designs. Favor silhouettes, colors, and packaging plausibly found in a 2008–2010 hardware aisle. Do not label them as exact models sold by a real shop.
 - Ship individually browsable GLBs, previews, metadata, and catalog entries with `low-poly` and `ChatGPT` where applicable. Keep editable Blender source. Check off a line only after all named models on it are published and verified.
+
+## Published in the ten-kit production pass
+
+- [Hand Tool Wall, Round Two](../hardware-hand-tool-wall-02/README.md) (10 models)
+- [Power Tool Wall, Round Two](../hardware-power-tool-wall-02/README.md) (7 models)
+- [Loose Fasteners & Fittings](../hardware-loose-fasteners-fittings/README.md) (14 models)
+- [Workshop & Jobsite](../hardware-workshop-jobsite/README.md) (11 models)
+- [Paint, Plumbing & Electrical Aisle](../hardware-paint-plumbing-electrical/README.md) (15 models)

@@ -1,0 +1,4 @@
+# Curbs & Walkways
+Four low-poly, independently placeable modules: a 36-inch tapered curb end, a rounded 90° curb return, a 96 × 60 inch raised walkway deck with an integrated six-inch curb band, and a removable 72-inch-post-spacing guardrail. These are game dimensions, not a certification.
+
+The tapered end and rounded return share the 6-inch width and +6-inch top above grade of the existing Street-to-Door straight curb; the matching curb section extends to 3 inches below grade. The rounded end anchors match the exact coordinates of the square return, so it is a visual alternative rather than a new layout. The curve bows inward from the original square corner; leave clearance for adjacent pavement. Attach the guardrail to the walkway's rail-mount point, not as part of the slab. Add a simple walkable collision surface and rail collider in the game; these visual modules do not ship separate collider meshes.

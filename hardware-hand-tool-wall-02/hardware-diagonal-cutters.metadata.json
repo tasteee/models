@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "bf391bae-8176-5361-976a-ed37bb7555ca",
+  "slug": "hardware-diagonal-cutters",
+  "name": "Diagonal cutting pliers",
+  "description": "Short angled cutting jaws and muted red grips.",
+  "category": "tools",
+  "subcategories": [
+    "hand-tools"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "hand tool wall round two",
+    "tool",
+    "workshop",
+    "hardware store",
+    "hand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.073152,
+    "height": 0.018796,
+    "depth": 0.143002,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.036576,
+      0.0,
+      -0.09779
+    ],
+    "max": [
+      0.036576,
+      0.018796,
+      0.045212
+    ],
+    "center": [
+      0.0,
+      0.009398,
+      -0.026289
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "resting-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "red",
+    "blue",
+    "yellow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "jaw-pivot",
+      "type": "attachment",
+      "node": "hardware-diagonal-cutters::jaw_pivot",
+      "position": [
+        0.0,
+        0.01143,
+        0.004572
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "grip",
+      "type": "attachment",
+      "node": "hardware-diagonal-cutters::grip",
+      "position": [
+        0.0,
+        0.010668,
+        -0.0508
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "hardware-diagonal-cutters::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 288,
+    "vertex_count": 504,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 19988,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "hardware-diagonal-cutters.glb",
+    "thumbnail": "hardware-diagonal-cutters.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Bottom-center tabletop placement, editable components and named grip.",
+      "surface": "tabletop"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
