@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a422b885-4437-5de4-a069-adfb24236728",
+  "slug": "commercial-aisle-blade-sign",
+  "name": "Suspended aisle blade sign",
+  "description": "Compact rectangular aisle sign with two ceiling drop rods and swappable front artwork.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "commercial signs lighting",
+    "diner",
+    "retail",
+    "shop sign",
+    "hanging"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6096,
+    "height": 0.309372,
+    "depth": 0.030988,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3048,
+      -0.17145,
+      -0.015494
+    ],
+    "max": [
+      0.3048,
+      0.137922,
+      0.015494
+    ],
+    "center": [
+      0.0,
+      -0.016764,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "overhead-mount",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ceiling"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "clip-left",
+      "type": "attachment",
+      "node": "commercial-aisle-blade-sign::clip_left",
+      "position": [
+        -0.2286,
+        0.137922,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "clip-right",
+      "type": "attachment",
+      "node": "commercial-aisle-blade-sign::clip_right",
+      "position": [
+        0.2286,
+        0.137922,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "commercial-aisle-blade-sign::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 110,
+    "vertex_count": 220,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 10052,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "commercial-aisle-blade-sign.glb",
+    "thumbnail": "commercial-aisle-blade-sign.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Sign top center; attach to the two named upper clips where useful.",
+      "surface": "ceiling"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; generic commercial signs and lighting, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

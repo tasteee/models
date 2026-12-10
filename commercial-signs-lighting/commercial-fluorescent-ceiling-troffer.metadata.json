@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3e39c555-6234-5438-9069-c50aba3d05c3",
+  "slug": "commercial-fluorescent-ceiling-troffer",
+  "name": "Two-by-four fluorescent troffer",
+  "description": "Recessed two-panel ceiling light with independent downlight nodes.",
+  "category": "lighting",
+  "subcategories": [
+    "ceiling-lights"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "commercial signs lighting",
+    "diner",
+    "retail",
+    "shop sign",
+    "hanging"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2192,
+    "height": 0.062738,
+    "depth": 0.6096,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6096,
+      -0.062738,
+      -0.3048
+    ],
+    "max": [
+      0.6096,
+      0.0,
+      0.3048
+    ],
+    "center": [
+      0.0,
+      -0.031369,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "overhead-mount",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ceiling"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "downlight-left",
+      "type": "attachment",
+      "node": "commercial-fluorescent-ceiling-troffer::downlight_left",
+      "position": [
+        0.0,
+        -0.064008,
+        -0.136398
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "downlight-right",
+      "type": "attachment",
+      "node": "commercial-fluorescent-ceiling-troffer::downlight_right",
+      "position": [
+        0.0,
+        -0.064008,
+        0.136398
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "commercial-fluorescent-ceiling-troffer::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 96,
+    "vertex_count": 192,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 9476,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "commercial-fluorescent-ceiling-troffer.glb",
+    "thumbnail": "commercial-fluorescent-ceiling-troffer.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ceiling-plane center; fixture hangs below local zero.",
+      "surface": "ceiling"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; generic commercial signs and lighting, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

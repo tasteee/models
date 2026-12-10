@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f8f4fef0-87f5-5e3a-9777-ea9125a8f245",
+  "slug": "commercial-open-neon-sign",
+  "name": "Neon-style OPEN window sign",
+  "description": "Recessed dark backing with geometric pink tubing and two optional hanging points.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "indoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "commercial signs lighting",
+    "diner",
+    "retail",
+    "shop sign",
+    "sign"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6096,
+    "height": 0.2794,
+    "depth": 0.045847,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3048,
+      -0.1397,
+      0.0
+    ],
+    "max": [
+      0.3048,
+      0.1397,
+      0.045847
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.022924
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-back",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "red",
+    "blue",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "hanger-left",
+      "type": "attachment",
+      "node": "commercial-open-neon-sign::hanger_left",
+      "position": [
+        -0.22352,
+        0.1397,
+        0.01524
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "hanger-right",
+      "type": "attachment",
+      "node": "commercial-open-neon-sign::hanger_right",
+      "position": [
+        0.22352,
+        0.1397,
+        0.01524
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "commercial-open-neon-sign::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 220,
+    "vertex_count": 432,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 16872,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "commercial-open-neon-sign.glb",
+    "thumbnail": "commercial-open-neon-sign.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall-plane center; use the two points for a window-hung setup.",
+      "surface": "wall"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; generic commercial signs and lighting, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
