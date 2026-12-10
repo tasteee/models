@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "dba70018-08ce-57a8-b976-0947eb63175f",
+  "slug": "frontage-canopy-metal-8ft",
+  "name": "Folded-metal canopy • 8 ft",
+  "description": "Shallow sage canopy with a folded fascia, standing seams, and two anchored diagonal struts.",
+  "category": "architecture",
+  "subcategories": [
+    "roofs",
+    "trim"
+  ],
+  "tags": [
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "storefront",
+    "frontage",
+    "shopfront",
+    "canopies"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.34671,
+    "depth": 0.889,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2192,
+      0.0,
+      0.0
+    ],
+    "max": [
+      1.2192,
+      0.34671,
+      0.889
+    ],
+    "center": [
+      0.0,
+      0.173355,
+      0.4445
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-face-mount",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "frontage-canopy-metal-8ft::wall_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "fascia-center",
+      "type": "attachment",
+      "node": "frontage-canopy-metal-8ft::fascia_center",
+      "position": [
+        0.0,
+        0.2032,
+        0.889
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 120,
+    "vertex_count": 234,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 10432,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "frontage-canopy-metal-8ft.glb",
+    "thumbnail": "frontage-canopy-metal-8ft.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall exterior, center at base of mounting plates.",
+      "wall_thickness_in": 6,
+      "wall_midplane_to_exterior_m": 0.0762,
+      "related_opening": null
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative commercial storefront shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

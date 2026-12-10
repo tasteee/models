@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "020d1602-cc1b-54b2-bd05-806faedb8180",
+  "slug": "frontage-entry-surround-76x84",
+  "name": "Stepped entry surround • 76 × 84 in",
+  "description": "Exterior trim only. The rough opening stays fully clear; existing frame and door or glazing remain separate.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "storefront",
+    "frontage",
+    "shopfront",
+    "facade-trim"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0828,
+    "height": 2.2098,
+    "depth": 0.04445,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.0414,
+      0.0,
+      0.0
+    ],
+    "max": [
+      1.0414,
+      2.2098,
+      0.04445
+    ],
+    "center": [
+      0.0,
+      1.1049,
+      0.022225
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-face-mount",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "jamb-left",
+      "type": "attachment",
+      "node": "frontage-entry-surround-76x84::jamb_left",
+      "position": [
+        -1.0033,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "jamb-right",
+      "type": "attachment",
+      "node": "frontage-entry-surround-76x84::jamb_right",
+      "position": [
+        1.0033,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "opening-bottom-exterior",
+      "type": "attachment",
+      "node": "frontage-entry-surround-76x84::opening_bottom_exterior",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 36,
+    "vertex_count": 64,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 3752,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "frontage-entry-surround-76x84.glb",
+    "thumbnail": "frontage-entry-surround-76x84.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Opening bottom-center at the outside face of the wall, not at wall midplane.",
+      "wall_thickness_in": 6,
+      "wall_midplane_to_exterior_m": 0.0762,
+      "related_opening": {
+        "width_in": 76,
+        "height_in": 84,
+        "profile_status": "Proposed shared game profile; existing commercial insert can be reused once registered."
+      }
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative commercial storefront shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

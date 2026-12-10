@@ -1,0 +1,151 @@
+{
+  "authoring_grid_inches": 0.25,
+  "wall_thickness_inches": 6,
+  "wall_midplane_to_exterior_m": 0.0762,
+  "axes": "glTF local +Y up, +Z exterior; meters",
+  "modules": {
+    "frontage-awning-striped-8ft": {
+      "mount_note": "Wall exterior, center under the front valance; allow 5 in below anchor.",
+      "related_opening": null,
+      "snap_nodes": {
+        "wall_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "wall_high": [
+          0.0,
+          0.6096,
+          -0.0
+        ]
+      }
+    },
+    "frontage-awning-rounded-6ft": {
+      "mount_note": "Wall exterior, lower center; allow 4 in below anchor.",
+      "related_opening": null,
+      "snap_nodes": {
+        "wall_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ]
+      }
+    },
+    "frontage-canopy-metal-8ft": {
+      "mount_note": "Wall exterior, center at base of mounting plates.",
+      "related_opening": null,
+      "snap_nodes": {
+        "wall_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "fascia_center": [
+          0.0,
+          0.2032,
+          0.889
+        ]
+      }
+    },
+    "frontage-entry-surround-76x84": {
+      "mount_note": "Opening bottom-center at the outside face of the wall, not at wall midplane.",
+      "related_opening": {
+        "width_in": 76,
+        "height_in": 84,
+        "profile_status": "Proposed shared game profile; existing commercial insert can be reused once registered."
+      },
+      "snap_nodes": {
+        "jamb_left": [
+          -1.0033,
+          0.0,
+          -0.0
+        ],
+        "jamb_right": [
+          1.0033,
+          0.0,
+          -0.0
+        ],
+        "opening_bottom_exterior": [
+          0.0,
+          0.0,
+          -0.0
+        ]
+      }
+    },
+    "frontage-window-trim-96x60": {
+      "mount_note": "Opening bottom-center at the outside face of the wall, not at wall midplane.",
+      "related_opening": {
+        "width_in": 96,
+        "height_in": 60,
+        "profile_status": "Proposed shared game profile; existing commercial insert can be reused once registered."
+      },
+      "snap_nodes": {
+        "jamb_left": [
+          -1.25095,
+          0.0,
+          -0.0
+        ],
+        "jamb_right": [
+          1.25095,
+          0.0,
+          -0.0
+        ],
+        "opening_bottom_exterior": [
+          0.0,
+          0.0,
+          -0.0
+        ]
+      }
+    },
+    "frontage-cast-sill-96in": {
+      "mount_note": "Opening bottom-center at exterior face. Sill has 3 in overhang each side.",
+      "related_opening": {
+        "width_in": 96
+      },
+      "snap_nodes": {
+        "opening_bottom_exterior": [
+          0.0,
+          0.0,
+          -0.0
+        ]
+      }
+    },
+    "frontage-sign-panel-8ft": {
+      "mount_note": "Wall exterior at cabinet bottom center. Use slot insert-cream to apply artwork.",
+      "related_opening": null,
+      "snap_nodes": {
+        "wall_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "sign_face": [
+          0.0,
+          0.254,
+          0.082042
+        ]
+      }
+    },
+    "frontage-sign-blade": {
+      "mount_note": "Wall exterior at the bottom of its backplate.",
+      "related_opening": null,
+      "snap_nodes": {
+        "wall_mount": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "sign_face_left": [
+          -0.026162,
+          0.3556,
+          0.4572
+        ],
+        "sign_face_right": [
+          0.026162,
+          0.3556,
+          0.4572
+        ]
+      }
+    }
+  }
+}

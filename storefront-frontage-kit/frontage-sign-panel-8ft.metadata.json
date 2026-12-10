@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "78d1e6f2-fc32-51ca-bc3a-fa5f24e1b061",
+  "slug": "frontage-sign-panel-8ft",
+  "name": "Flat cabinet sign • 8 ft",
+  "description": "Unlettered facade cabinet with a separate UV-mapped graphic face.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "storefront",
+    "frontage",
+    "shopfront",
+    "sign-mounts"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.508,
+    "depth": 0.082042,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2192,
+      0.0,
+      0.0
+    ],
+    "max": [
+      1.2192,
+      0.508,
+      0.082042
+    ],
+    "center": [
+      0.0,
+      0.254,
+      0.041021
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-face-mount",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "cream"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "frontage-sign-panel-8ft::wall_mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "sign-face",
+      "type": "attachment",
+      "node": "frontage-sign-panel-8ft::sign_face",
+      "position": [
+        0.0,
+        0.254,
+        0.082042
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 26,
+    "vertex_count": 52,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 3972,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "frontage-sign-panel-8ft.glb",
+    "thumbnail": "frontage-sign-panel-8ft.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall exterior at cabinet bottom center. Use slot insert-cream to apply artwork.",
+      "wall_thickness_in": 6,
+      "wall_midplane_to_exterior_m": 0.0762,
+      "related_opening": null,
+      "artwork_material": "insert-cream"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative commercial storefront shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

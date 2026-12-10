@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 1,
+  "version": 1,
+  "id": "e33cf0fe-99ac-5e19-92f6-2a350cacf1e2",
+  "slug": "frontage-window-trim-96x60",
+  "name": "Display-window surround • 96 × 60 in",
+  "description": "Exterior trim only. The rough opening stays fully clear; existing frame and door or glazing remain separate.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "storefront",
+    "frontage",
+    "shopfront",
+    "facade-trim"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.5654,
+    "height": 1.5875,
+    "depth": 0.034925,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2827,
+      0.0,
+      0.0
+    ],
+    "max": [
+      1.2827,
+      1.5875,
+      0.034925
+    ],
+    "center": [
+      0.0,
+      0.79375,
+      0.017462
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-face-mount",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "jamb-left",
+      "type": "attachment",
+      "node": "frontage-window-trim-96x60::jamb_left",
+      "position": [
+        -1.25095,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "jamb-right",
+      "type": "attachment",
+      "node": "frontage-window-trim-96x60::jamb_right",
+      "position": [
+        1.25095,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "opening-bottom-exterior",
+      "type": "attachment",
+      "node": "frontage-window-trim-96x60::opening_bottom_exterior",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 36,
+    "vertex_count": 64,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 3732,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "frontage-window-trim-96x60.glb",
+    "thumbnail": "frontage-window-trim-96x60.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Opening bottom-center at the outside face of the wall, not at wall midplane.",
+      "wall_thickness_in": 6,
+      "wall_midplane_to_exterior_m": 0.0762,
+      "related_opening": {
+        "width_in": 96,
+        "height_in": 60,
+        "profile_status": "Proposed shared game profile; existing commercial insert can be reused once registered."
+      }
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; illustrative commercial storefront shapes, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}
