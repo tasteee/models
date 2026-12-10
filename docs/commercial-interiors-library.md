@@ -120,6 +120,8 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 - [x] [Gas Storefront Supplies Kit](../gas-storefront-supplies-kit/README.md): refill cabinet and jug, covered rack and loose firewood, washer-fluid jug, oil bottle, funnel, and rubber wheel stop.
 
+- [x] [Gas Parking & Wash Lot Kit](../gas-parking-wash-lot-kit/README.md): air/water station, vacuum, wash pay kiosk, hose hanger, wayfinding, drainage, and four lot markings.
+
 ## Recommended build order
 
 1. **Restaurant Read Kit:** double booth, pedestal dining table, tubular diner chair, soda fountain, condiment pump station, tabletop caddy, order/pickup counter, menu panel, and flat-top griddle. Put these in a single cutaway counter-service layout to check the silhouette from the entry.

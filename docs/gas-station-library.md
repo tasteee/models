@@ -55,14 +55,16 @@ Treat these as modern alternatives, not default additions to the 2008–2010 Com
 
 ## Parking, service corner, and back lot
 
+Published: [Gas Parking & Wash Lot Kit](../gas-parking-wash-lot-kit/README.md).
+
 - [x] Short rubber parking wheel stop as an alternate to the existing concrete model
 - [ ] Tapered end piece and rounded return for the existing curb kit
-- [ ] Standard-space, accessible-space, no-parking, and back-lot striping decals
-- [ ] Standalone air/water service pedestal as a variant of the single-purpose machine
-- [ ] Car vacuum station with hanging hose and a waste-bin compartment
-- [ ] Wash-bay pay station, entry/exit sign, and hose hanger
+- [x] Standard-space, accessible-space, no-parking, and back-lot striping decals
+- [x] Standalone air/water service pedestal as a variant of the single-purpose machine
+- [x] Car vacuum station with hanging hose and a waste-bin compartment
+- [x] Wash-bay pay station, entry/exit sign, and hose hanger
 - [ ] Short raised walkway edge with a removable guardrail
-- [ ] Flat storm-drain grate, utility cover, and curb inlet visual
+- [x] Flat storm-drain grate, utility cover, and curb inlet visual
 - [ ] Second dumpster silhouette: small lidded bin or taller slanted-lid container
 - [ ] Recycling bin and outdoor grease-bin silhouette for stores with kitchens
 - [ ] Dumpster screen wall, posts, and service gates using the existing fence kit where possible
