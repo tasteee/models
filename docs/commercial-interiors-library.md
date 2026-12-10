@@ -103,6 +103,8 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 - [x] [Commercial Signs & Lighting](../commercial-signs-lighting/README.md): neon-style OPEN, hours, aisle blade, EXIT, two-panel troffer, and diner pendant.
 
+- [x] [Commercial Back-Room Utility](../commercial-back-room-utility/README.md): two-tray cart, open milk crate, four-tier wire shelf, and mop sink.
+
 ## Recommended build order
 
 1. **Restaurant Read Kit:** double booth, pedestal dining table, tubular diner chair, soda fountain, condiment pump station, tabletop caddy, order/pickup counter, menu panel, and flat-top griddle. Put these in a single cutaway counter-service layout to check the silhouette from the entry.
