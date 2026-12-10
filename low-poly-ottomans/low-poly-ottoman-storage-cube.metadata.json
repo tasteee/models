@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "311ab4fe-11f8-52d3-85e8-a0788dc2af03",
+  "name": "Low-Poly Storage Cube Ottoman",
+  "slug": "low-poly-ottoman-storage-cube",
+  "description": "Square storage ottoman with an overhanging lid, a pull tab and block feet.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "ottomans"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "ottoman",
+    "footrest",
+    "footstool",
+    "Storage Cube Ottoman"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.46,
+    "height": 0.46,
+    "depth": 0.47,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.23,
+      0.0,
+      -0.235
+    ],
+    "max": [
+      0.23,
+      0.46,
+      0.235
+    ],
+    "center": [
+      0.0,
+      0.23,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "leather"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.46,
+      0.46,
+      0.47
+    ],
+    "offset": [
+      0.0,
+      0.23,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 436,
+    "vertex_count": 512,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 20868,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-ottoman-storage-cube.glb",
+    "thumbnail": "low-poly-ottoman-storage-cube.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        0.0,
+        0.46,
+        -0.005
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Legs and supports"
+    },
+    {
+      "id": "part-2",
+      "node": "Upholstered body"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Feet and tab · Storage Cube Ottoman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Lid · Storage Cube Ottoman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Faux leather · Storage Cube Ottoman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the second low-poly seating set",
+      "tools/furniture.py and tools/furniture_specs.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "ottomans",
+      "design_id": "OT-03",
+      "shape": "storage-cube",
+      "seats": 1,
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-ottoman-storage-cube-lod1.glb",
+      "triangle_count": 308,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-ottoman-storage-cube-lod2.glb",
+      "triangle_count": 148,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-ottomans",
+    "collection_ids": [
+      "low-poly-ottomans"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

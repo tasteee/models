@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "fea831b6-487a-5331-89d0-939a6ebab4ee",
+  "name": "Low-Poly Adjustable Shop Stool",
+  "slug": "low-poly-stool-shop-adjustable",
+  "description": "Adjustable shop stool with a screw column, a round seat, a steel frame and a foot ring.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "stools"
+  ],
+  "tags": [
+    "indoor",
+    "industrial",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "stool",
+    "counter stool",
+    "bar stool",
+    "Adjustable Shop Stool"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.417798,
+    "height": 0.632387,
+    "depth": 0.417798,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.208899,
+      0.0,
+      -0.208899
+    ],
+    "max": [
+      0.208899,
+      0.632387,
+      0.208899
+    ],
+    "center": [
+      0.0,
+      0.316194,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "blue",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.417798,
+      0.632387,
+      0.417798
+    ],
+    "offset": [
+      0.0,
+      0.316194,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 688,
+    "vertex_count": 867,
+    "mesh_count": 3,
+    "primitive_count": 6,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 36676,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-stool-shop-adjustable.glb",
+    "thumbnail": "low-poly-stool-shop-adjustable.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        0.0,
+        0.6324,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Legs and supports"
+    },
+    {
+      "id": "part-2",
+      "node": "Frame"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Steel frame · Adjustable Shop Stool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Screw · Adjustable Shop Stool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Seat and feet · Adjustable Shop Stool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the second low-poly seating set",
+      "tools/furniture.py and tools/furniture_specs.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "workshop",
+      "family": "stools",
+      "design_id": "ST-04",
+      "shape": "shop",
+      "seats": 1,
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-stool-shop-adjustable-lod1.glb",
+      "triangle_count": 412,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-stool-shop-adjustable-lod2.glb",
+      "triangle_count": 320,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-stools",
+    "collection_ids": [
+      "low-poly-stools"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

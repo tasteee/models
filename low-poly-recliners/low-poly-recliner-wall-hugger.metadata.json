@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f1870efd-d220-527e-bd75-df1a1dae7a03",
+  "name": "Low-Poly Wall-Hugger Recliner",
+  "slug": "low-poly-recliner-wall-hugger",
+  "description": "Wall-hugger recliner with pillow arms, a two-tier back, a tucked footrest panel and a side release lever.",
+  "category": "furniture",
+  "subcategories": [
+    "seating",
+    "recliners"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "recliner",
+    "reclining chair",
+    "lounger",
+    "Wall-Hugger Recliner"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.932,
+    "height": 1.041934,
+    "depth": 0.975,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.466,
+      0.0,
+      -0.4875
+    ],
+    "max": [
+      0.466,
+      1.041934,
+      0.4875
+    ],
+    "center": [
+      0.0,
+      0.520967,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "taupe"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.932,
+      1.041934,
+      0.975
+    ],
+    "offset": [
+      0.0,
+      0.520967,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1244,
+    "vertex_count": 1204,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 49608,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-recliner-wall-hugger.glb",
+    "thumbnail": "low-poly-recliner-wall-hugger.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "seat-center",
+      "type": "seat-surface",
+      "position": [
+        -0.006,
+        0.5,
+        0.125
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "cushion",
+        "throw"
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Legs and supports"
+    },
+    {
+      "id": "part-2",
+      "node": "Upholstered body"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat and back cushions"
+    },
+    {
+      "id": "part-4",
+      "node": "Trim and hardware"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Feet and lever · Wall-Hugger Recliner",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Upholstery · Wall-Hugger Recliner",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the second low-poly seating set",
+      "tools/furniture.py and tools/furniture_specs.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "recliners",
+      "design_id": "RC-01",
+      "shape": "wall-hugger",
+      "seats": 1,
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-recliner-wall-hugger-lod1.glb",
+      "triangle_count": 700,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-recliner-wall-hugger-lod2.glb",
+      "triangle_count": 380,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-recliners",
+    "collection_ids": [
+      "low-poly-recliners"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
