@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "9cdf9b01-f5f4-543c-ab97-d64d95e0bcc4",
+  "name": "Dead Snag Large B — Burnt",
+  "slug": "dead-snag-large-b-burnt",
+  "description": "A large dead snag with a burnt twin form, charred black by fire, with ash-grey patches, a snapped top and burnt-off limbs.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "dead-trees"
+  ],
+  "tags": [
+    "dead-tree",
+    "snag",
+    "leafless",
+    "arid",
+    "broken",
+    "large",
+    "burnt",
+    "charred",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "dead snag",
+    "standing dead tree",
+    "snag"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 4.782157,
+    "height": 10.096561,
+    "depth": 2.891754
+  },
+  "bounds": {
+    "min": [
+      -2.418612,
+      0.0,
+      -1.264374
+    ],
+    "max": [
+      2.363545,
+      10.096561,
+      1.62738
+    ],
+    "center": [
+      -0.027534,
+      5.04828,
+      0.181503
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "black",
+    "grey"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      1.264,
+      10.0,
+      1.264
+    ],
+    "offset": [
+      0,
+      5.0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 566,
+    "vertex_count": 1264,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 45896,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dead-snag-large-b-burnt.glb",
+    "thumbnail": "dead-snag-large-b-burnt.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "desert",
+      "arid",
+      "temperate"
+    ],
+    "seasons": [
+      "all-year"
+    ],
+    "condition": "burnt"
+  },
+  "material_slots": [
+    {
+      "id": "burnt-snag-charcoal",
+      "material": "Burnt snag · charcoal",
+      "label": "Burnt snag · charcoal",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "burnt-snag-ash-grey",
+      "material": "Burnt snag · ash grey",
+      "label": "Burnt snag · ash grey",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "tree-dead-snag",
+    "collection_ids": [
+      "dead-snags",
+      "desert-and-odd-trees",
+      "greenery"
+    ],
+    "variant_group_id": "dead-snag-large-b",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "growth_stage": "large",
+    "shape": "B",
+    "shape_name": "Burnt twin",
+    "variant": "burnt"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "desert",
+      "burn-scar",
+      "forest-edge",
+      "wasteland",
+      "roadside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 2.39,
+    "preferred_spacing_m": 5.02,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "dead-snag-large-b-burnt-lod1.glb",
+      "triangle_count": 324,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "dead-snag-large-b-burnt-lod2.glb",
+      "triangle_count": 186,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 5302",
+      "tools/desert.py and tools/desert_species.py (low-poly desert and odd tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

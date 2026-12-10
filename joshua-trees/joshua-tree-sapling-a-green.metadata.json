@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "9bb6bff6-6953-5df4-8d46-9f831419e8a4",
+  "name": "Joshua Tree Sapling A",
+  "slug": "joshua-tree-sapling-a-green",
+  "description": "A sapling Joshua tree with a single head form, with spiky blue-green leaf heads on shaggy, forked arms.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "desert-trees"
+  ],
+  "tags": [
+    "joshua-tree",
+    "yucca",
+    "desert",
+    "arid",
+    "spiky",
+    "evergreen",
+    "sapling",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "joshua tree",
+    "yucca palm",
+    "Yucca brevifolia"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.68514,
+    "height": 1.212212,
+    "depth": 0.715846
+  },
+  "bounds": {
+    "min": [
+      -0.307491,
+      0.0,
+      -0.391882
+    ],
+    "max": [
+      0.377649,
+      1.212212,
+      0.323964
+    ],
+    "center": [
+      0.035079,
+      0.606106,
+      -0.033959
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "grey",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.138,
+      0.9,
+      0.138
+    ],
+    "offset": [
+      0,
+      0.45,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 168,
+    "vertex_count": 432,
+    "mesh_count": 2,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 16612,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "joshua-tree-sapling-a-green.glb",
+    "thumbnail": "joshua-tree-sapling-a-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "desert",
+      "arid"
+    ],
+    "seasons": [
+      "all-year"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "joshua-tree-leaf-sage-green",
+      "material": "Joshua tree leaf · sage green",
+      "label": "Joshua tree leaf · sage green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "joshua-tree-leaf-yellow-green",
+      "material": "Joshua tree leaf · yellow green",
+      "label": "Joshua tree leaf · yellow green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "joshua-tree-dry-leaf-skirt",
+      "material": "Joshua tree · dry leaf skirt",
+      "label": "Joshua tree · dry leaf skirt",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "tree-joshua",
+    "collection_ids": [
+      "joshua-trees",
+      "desert-and-odd-trees",
+      "greenery"
+    ],
+    "variant_group_id": "joshua-tree-sapling-a",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "growth_stage": "sapling",
+    "shape": "A",
+    "shape_name": "Single head",
+    "variant": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "desert",
+      "mesa",
+      "roadside",
+      "national-park"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.36,
+    "preferred_spacing_m": 0.75,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "joshua-tree-sapling-a-green-lod1.glb",
+      "triangle_count": 106,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "joshua-tree-sapling-a-green-lod2.glb",
+      "triangle_count": 60,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 1101",
+      "tools/desert.py and tools/desert_species.py (low-poly desert and odd tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

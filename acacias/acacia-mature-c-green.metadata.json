@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "9992b747-1ad3-52d4-bea9-ff7aab825905",
+  "name": "Acacia Mature C",
+  "slug": "acacia-mature-c-green",
+  "description": "A mature acacia with a tall crown form, with dark twisting limbs under a flat, layered umbrella crown.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "desert-trees"
+  ],
+  "tags": [
+    "acacia",
+    "umbrella-thorn",
+    "savanna",
+    "arid",
+    "flat-crown",
+    "broadleaf",
+    "mature",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "acacia",
+    "umbrella thorn",
+    "Vachellia tortilis"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 7.071555,
+    "height": 8.542804,
+    "depth": 7.020402
+  },
+  "bounds": {
+    "min": [
+      -3.526632,
+      0.0,
+      -3.441466
+    ],
+    "max": [
+      3.544923,
+      8.542804,
+      3.578936
+    ],
+    "center": [
+      0.009145,
+      4.271402,
+      0.068735
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "dark-brown",
+    "olive",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.46,
+      3.5,
+      0.46
+    ],
+    "offset": [
+      0,
+      1.75,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2246,
+    "vertex_count": 6154,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 195944,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "acacia-mature-c-green.glb",
+    "thumbnail": "acacia-mature-c-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "savanna",
+      "arid"
+    ],
+    "seasons": [
+      "all-year"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "acacia-leaf-olive-green",
+      "material": "Acacia leaf · olive green",
+      "label": "Acacia leaf · olive green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "acacia-leaf-dusty-green",
+      "material": "Acacia leaf · dusty green",
+      "label": "Acacia leaf · dusty green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "acacia-leaf-sunlit",
+      "material": "Acacia leaf · sunlit",
+      "label": "Acacia leaf · sunlit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "tree-acacia",
+    "collection_ids": [
+      "acacias",
+      "desert-and-odd-trees",
+      "greenery"
+    ],
+    "variant_group_id": "acacia-mature-c",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "growth_stage": "mature",
+    "shape": "C",
+    "shape_name": "Tall crown",
+    "variant": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "savanna",
+      "desert-edge",
+      "grassland",
+      "roadside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 3.54,
+    "preferred_spacing_m": 7.43,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "acacia-mature-c-green-lod1.glb",
+      "triangle_count": 693,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "acacia-mature-c-green-lod2.glb",
+      "triangle_count": 338,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 2303",
+      "tools/desert.py and tools/desert_species.py (low-poly desert and odd tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

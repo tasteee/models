@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "1a9a9229-c858-5fe1-9553-d9eb2239f66e",
+  "name": "Baobab Mature B",
+  "slug": "baobab-mature-b-green",
+  "description": "A mature baobab with a stout giant form, with a huge, faceted bottle trunk and a short crown of stubby branches in light leaf.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "desert-trees"
+  ],
+  "tags": [
+    "baobab",
+    "savanna",
+    "arid",
+    "bottle-tree",
+    "broadleaf",
+    "giant",
+    "mature",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "baobab",
+    "bottle tree",
+    "Adansonia"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 10.374143,
+    "height": 10.765918,
+    "depth": 10.456802
+  },
+  "bounds": {
+    "min": [
+      -4.902431,
+      0.0,
+      -5.214375
+    ],
+    "max": [
+      5.471712,
+      10.765918,
+      5.242427
+    ],
+    "center": [
+      0.284641,
+      5.382959,
+      0.014026
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "grey",
+    "pink",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      4.692,
+      6.0,
+      4.692
+    ],
+    "offset": [
+      0,
+      3.0,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3502,
+    "vertex_count": 9078,
+    "mesh_count": 2,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 292320,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "baobab-mature-b-green.glb",
+    "thumbnail": "baobab-mature-b-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "savanna",
+      "arid"
+    ],
+    "seasons": [
+      "all-year"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "baobab-leaf-fresh-green",
+      "material": "Baobab leaf · fresh green",
+      "label": "Baobab leaf · fresh green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "baobab-leaf-deep-green",
+      "material": "Baobab leaf · deep green",
+      "label": "Baobab leaf · deep green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "tree-baobab",
+    "collection_ids": [
+      "baobabs",
+      "desert-and-odd-trees",
+      "greenery"
+    ],
+    "variant_group_id": "baobab-mature-b",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "growth_stage": "mature",
+    "shape": "B",
+    "shape_name": "Stout giant",
+    "variant": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "savanna",
+      "village",
+      "plain",
+      "roadside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 5.23,
+    "preferred_spacing_m": 10.98,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "baobab-mature-b-green-lod1.glb",
+      "triangle_count": 1082,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "baobab-mature-b-green-lod2.glb",
+      "triangle_count": 461,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 3302",
+      "tools/desert.py and tools/desert_species.py (low-poly desert and odd tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

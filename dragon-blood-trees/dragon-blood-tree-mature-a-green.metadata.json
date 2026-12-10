@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "9eda9ee6-c509-5c91-9b4a-12449163cc3a",
+  "name": "Dragon Blood Tree Mature A",
+  "slug": "dragon-blood-tree-mature-a-green",
+  "description": "A mature dragon blood tree with a full umbrella form, whose thick trunk forks again and again into a dense, flat-topped umbrella of leaves.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "desert-trees"
+  ],
+  "tags": [
+    "dragon-blood-tree",
+    "dracaena",
+    "arid",
+    "umbrella-crown",
+    "evergreen",
+    "odd",
+    "mature",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "dragon blood tree",
+    "dragon tree",
+    "Dracaena cinnabari"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 7.202309,
+    "height": 7.071251,
+    "depth": 7.184016
+  },
+  "bounds": {
+    "min": [
+      -3.904683,
+      0.0,
+      -3.882963
+    ],
+    "max": [
+      3.297626,
+      7.071251,
+      3.301053
+    ],
+    "center": [
+      -0.303528,
+      3.535626,
+      -0.290955
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "grey",
+    "dark-green",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.874,
+      3.0,
+      0.874
+    ],
+    "offset": [
+      0,
+      1.5,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3092,
+    "vertex_count": 8304,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 266028,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dragon-blood-tree-mature-a-green.glb",
+    "thumbnail": "dragon-blood-tree-mature-a-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "desert",
+      "arid"
+    ],
+    "seasons": [
+      "all-year"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "dragon-blood-tree-leaf-dark-green",
+      "material": "Dragon blood tree leaf · dark green",
+      "label": "Dragon blood tree leaf · dark green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "dragon-blood-tree-leaf-blue-green",
+      "material": "Dragon blood tree leaf · blue green",
+      "label": "Dragon blood tree leaf · blue green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "dragon-blood-tree-leaf-sunlit",
+      "material": "Dragon blood tree leaf · sunlit",
+      "label": "Dragon blood tree leaf · sunlit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "tree-dragon-blood",
+    "collection_ids": [
+      "dragon-blood-trees",
+      "desert-and-odd-trees",
+      "greenery"
+    ],
+    "variant_group_id": "dragon-blood-tree-mature-a",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "growth_stage": "mature",
+    "shape": "A",
+    "shape_name": "Full umbrella",
+    "variant": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "desert",
+      "plateau",
+      "rocky-hillside",
+      "oasis"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 3.6,
+    "preferred_spacing_m": 7.56,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "dragon-blood-tree-mature-a-green-lod1.glb",
+      "triangle_count": 1262,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "dragon-blood-tree-mature-a-green-lod2.glb",
+      "triangle_count": 823,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 4301",
+      "tools/desert.py and tools/desert_species.py (low-poly desert and odd tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

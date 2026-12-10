@@ -227,32 +227,32 @@ Check off each requirement once its models and variants are published. “Full c
 ## Desert and Odd Trees
 
 ### Joshua Tree
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
 
 ### Acacia
-- [ ] Full collection published
-- [ ] Sapling A, Sapling B
-- [ ] Young A, Young B, Young C
-- [ ] Mature A, Mature B, Mature C, Mature D
+- [x] Full collection published
+- [x] Sapling A, Sapling B
+- [x] Young A, Young B, Young C
+- [x] Mature A, Mature B, Mature C, Mature D
 
 ### Baobab
-- [ ] Full collection published
-- [ ] Young A, Young B
-- [ ] Mature A, Mature B, Mature C
+- [x] Full collection published
+- [x] Young A, Young B
+- [x] Mature A, Mature B, Mature C
 
 ### Dragon Blood Tree
-- [ ] Full collection published
-- [ ] Young A, Young B
-- [ ] Mature A, Mature B, Mature C
+- [x] Full collection published
+- [x] Young A, Young B
+- [x] Mature A, Mature B, Mature C
 
 ### Dead Snag
-- [ ] Full collection published
-- [ ] Small A, Small B
-- [ ] Medium A, Medium B
-- [ ] Large burnt A, Large burnt B
+- [x] Full collection published
+- [x] Small A, Small B
+- [x] Medium A, Medium B
+- [x] Large burnt A, Large burnt B
 
 ## Shrubs and Bushes
 

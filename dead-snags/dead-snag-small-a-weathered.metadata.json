@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "af8ebd9c-a132-55e0-9e65-c7d87d1a35f4",
+  "name": "Dead Snag Small A — Weathered",
+  "slug": "dead-snag-small-a-weathered",
+  "description": "A small dead snag with a snapped pole form, bleached grey with a few patches of loose bark, a snapped top and broken limb stubs.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "dead-trees"
+  ],
+  "tags": [
+    "dead-tree",
+    "snag",
+    "leafless",
+    "arid",
+    "broken",
+    "small",
+    "weathered",
+    "bleached",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "dead snag",
+    "standing dead tree",
+    "snag"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.761563,
+    "height": 2.446616,
+    "depth": 0.800543
+  },
+  "bounds": {
+    "min": [
+      -0.218709,
+      0.0,
+      -0.512073
+    ],
+    "max": [
+      0.542854,
+      2.446616,
+      0.28847
+    ],
+    "center": [
+      0.162072,
+      1.223308,
+      -0.111801
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "grey",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.184,
+      2.4,
+      0.184
+    ],
+    "offset": [
+      0,
+      1.2,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 210,
+    "vertex_count": 486,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 18876,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dead-snag-small-a-weathered.glb",
+    "thumbnail": "dead-snag-small-a-weathered.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "desert",
+      "arid",
+      "temperate"
+    ],
+    "seasons": [
+      "all-year"
+    ],
+    "condition": "dead"
+  },
+  "material_slots": [
+    {
+      "id": "dead-snag-bleached-grey-wood",
+      "material": "Dead snag · bleached grey wood",
+      "label": "Dead snag · bleached grey wood",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "tree-dead-snag",
+    "collection_ids": [
+      "dead-snags",
+      "desert-and-odd-trees",
+      "greenery"
+    ],
+    "variant_group_id": "dead-snag-small-a",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "growth_stage": "small",
+    "shape": "A",
+    "shape_name": "Snapped pole",
+    "variant": "weathered"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "desert",
+      "burn-scar",
+      "forest-edge",
+      "wasteland",
+      "roadside"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.4,
+    "preferred_spacing_m": 0.84,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "dead-snag-small-a-weathered-lod1.glb",
+      "triangle_count": 129,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "dead-snag-small-a-weathered-lod2.glb",
+      "triangle_count": 84,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 5101",
+      "tools/desert.py and tools/desert_species.py (low-poly desert and odd tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

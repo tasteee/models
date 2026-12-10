@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6bf6e033-abf2-5329-8d71-9bd88306ab32",
+  "name": "Joshua Tree Mature C",
+  "slug": "joshua-tree-mature-c-green",
+  "description": "A mature Joshua tree with a wide sprawl form, with spiky blue-green leaf heads on shaggy, forked arms.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "desert-trees"
+  ],
+  "tags": [
+    "joshua-tree",
+    "yucca",
+    "desert",
+    "arid",
+    "spiky",
+    "evergreen",
+    "mature",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "joshua tree",
+    "yucca palm",
+    "Yucca brevifolia"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 5.945924,
+    "height": 5.392201,
+    "depth": 5.269331
+  },
+  "bounds": {
+    "min": [
+      -2.608903,
+      0.0,
+      -2.104765
+    ],
+    "max": [
+      3.337021,
+      5.392201,
+      3.164566
+    ],
+    "center": [
+      0.364059,
+      2.696101,
+      0.529901
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "grey",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.782,
+      1.6,
+      0.782
+    ],
+    "offset": [
+      0,
+      0.8,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2678,
+    "vertex_count": 6926,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 223436,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "joshua-tree-mature-c-green.glb",
+    "thumbnail": "joshua-tree-mature-c-green.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "desert",
+      "arid"
+    ],
+    "seasons": [
+      "all-year"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "joshua-tree-leaf-sage-green",
+      "material": "Joshua tree leaf · sage green",
+      "label": "Joshua tree leaf · sage green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "joshua-tree-leaf-yellow-green",
+      "material": "Joshua tree leaf · yellow green",
+      "label": "Joshua tree leaf · yellow green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "joshua-tree-dry-leaf-skirt",
+      "material": "Joshua tree · dry leaf skirt",
+      "label": "Joshua tree · dry leaf skirt",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "tree-joshua",
+    "collection_ids": [
+      "joshua-trees",
+      "desert-and-odd-trees",
+      "greenery"
+    ],
+    "variant_group_id": "joshua-tree-mature-c",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "growth_stage": "mature",
+    "shape": "C",
+    "shape_name": "Wide sprawl",
+    "variant": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "desert",
+      "mesa",
+      "roadside",
+      "national-park"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 2.97,
+    "preferred_spacing_m": 6.24,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "joshua-tree-mature-c-green-lod1.glb",
+      "triangle_count": 1688,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "joshua-tree-mature-c-green-lod2.glb",
+      "triangle_count": 1077,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 1303",
+      "tools/desert.py and tools/desert_species.py (low-poly desert and odd tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
