@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a5b2b957-6d25-50c6-9ee8-3a75801d1505",
+  "slug": "gas-squeegee-service-bucket",
+  "name": "Squeegee bucket and towel station",
+  "description": "Separate service bucket with an open recess and fixed visible towel insert. Accepts the removable squeegee.",
+  "category": "containers",
+  "subcategories": [
+    "boxes"
+  ],
+  "tags": [
+    "outdoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "period gas station starter",
+    "gas station",
+    "forecourt",
+    "fuel island",
+    "decor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.37084,
+    "height": 0.63754,
+    "depth": 0.42672,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.18542,
+      0.0,
+      -0.26543
+    ],
+    "max": [
+      0.18542,
+      0.63754,
+      0.16129
+    ],
+    "center": [
+      0.0,
+      0.31877,
+      -0.05207
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "squeegee-stow",
+      "type": "attachment",
+      "node": "gas-squeegee-service-bucket::squeegee_stow",
+      "position": [
+        -0.03556,
+        0.346456,
+        -0.01651
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "gas-squeegee-service-bucket::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.37084,
+      0.63754,
+      0.42672
+    ],
+    "offset": [
+      0.0,
+      0.31877,
+      -0.05207
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 252,
+    "vertex_count": 448,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 17184,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "gas-squeegee-service-bucket.glb",
+    "thumbnail": "gas-squeegee-service-bucket.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "ground"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; period-inspired but unbranded nonfunctional gas-station game scenery, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

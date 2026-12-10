@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c3631a9b-d851-5043-b107-15e42b14ef10",
+  "slug": "gas-pump-island-straight-8ft",
+  "name": "Straight pump island · 8 ft",
+  "description": "Straight quarter-inch grid module with a 42-in mating width, 6-in rise, and open ends for flush cap snapping.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "outdoor",
+    "modular",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "period gas station starter",
+    "gas station",
+    "forecourt",
+    "fuel island",
+    "island"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.1524,
+    "depth": 1.0668,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2192,
+      0.0,
+      -0.5334
+    ],
+    "max": [
+      1.2192,
+      0.1524,
+      0.5334
+    ],
+    "center": [
+      0.0,
+      0.0762,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "snap-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-left",
+      "type": "attachment",
+      "node": "gas-pump-island-straight-8ft::join_left",
+      "position": [
+        -1.2192,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "join-right",
+      "type": "attachment",
+      "node": "gas-pump-island-straight-8ft::join_right",
+      "position": [
+        1.2192,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "equipment-mount",
+      "type": "attachment",
+      "node": "gas-pump-island-straight-8ft::equipment_mount",
+      "position": [
+        0.0,
+        0.1524,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "mount",
+      "type": "attachment",
+      "node": "gas-pump-island-straight-8ft::mount",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 12,
+    "vertex_count": 24,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 2320,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "gas-pump-island-straight-8ft.glb",
+    "thumbnail": "gas-pump-island-straight-8ft.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor bottom center; +Z is the front.",
+      "surface": "ground"
+    }
+  },
+  "provenance": {
+    "creation_method": "Original Blender mesh; period-inspired but unbranded nonfunctional gas-station game scenery, not measurements of a particular business."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

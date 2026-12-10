@@ -4,15 +4,17 @@ A build checklist for the outside of gas stations: the forecourt, parking bays, 
 
 ## First batch: a convincing 2008–2010 stop
 
-- [ ] Square single-hose pump with a recessed display and simple grade controls
-- [ ] Two-sided multi-grade pump with mirrored customer faces, keypad, and card slot
-- [ ] Taller multi-hose gasoline/diesel pump with a distinct diesel-side silhouette
+Published: [Period Gas Station Starter](../period-gas-station-starter/README.md).
+
+- [x] Square single-hose pump with a recessed display and simple grade controls
+- [x] Two-sided multi-grade pump with mirrored customer faces, keypad, and card slot
+- [x] Taller multi-hose gasoline/diesel pump with a distinct diesel-side silhouette
 - [ ] Older mechanical-style pump for a legacy or rural station; use where references support it
 - [ ] Separate fuel hose/nozzle prop with parked configuration and dock anchor
-- [ ] Straight modular pump island with removable ends; round-ended and square-ended caps
-- [ ] Yellow round bollard and squared U-shaped pump guard
-- [ ] Standalone squeegee bucket with removable squeegee and paper-towel insert
-- [ ] Tall swing-top forecourt trash bin with a swappable lid or side panel
+- [x] Straight modular pump island with removable ends; round-ended and square-ended caps
+- [x] Yellow round bollard and squared U-shaped pump guard
+- [x] Standalone squeegee bucket with removable squeegee and paper-towel insert
+- [x] Tall swing-top forecourt trash bin with a swappable lid or side panel
 - [ ] Coin-operated tire-air machine with coiled hose, gauge bezel, and physical buttons
 - [ ] Generic front-load dumpster with two closed lid leaves; retain independent lid pivots
 

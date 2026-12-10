@@ -112,6 +112,8 @@ A production checklist for Comanche. The goal is to recognize the type of busine
 
 - [x] [Hardware Tool Wall Starter](../hardware-tool-wall-starter/README.md): drill/driver, impact driver, corded saw, claw hammer, adjustable wrench, two screwdrivers, and tape measure.
 
+- [x] [Period Gas Station Starter](../period-gas-station-starter/README.md): three period-inspired pumps, straight island with interchangeable ends, two guards, bucket, squeegee, and trash bin.
+
 ## Recommended build order
 
 1. **Restaurant Read Kit:** double booth, pedestal dining table, tubular diner chair, soda fountain, condiment pump station, tabletop caddy, order/pickup counter, menu panel, and flat-top griddle. Put these in a single cutaway counter-service layout to check the silhouette from the entry.
