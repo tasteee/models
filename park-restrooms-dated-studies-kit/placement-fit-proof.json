@@ -1,0 +1,46 @@
+{
+  "note": "Artist authoring values, not a survey, a verified ground facade, or permission to assume historic continuity. Coordinates are approximate centre from vertices of oriented roofs. +X east, +Y north, +Z up in existing Blender atlas; draft altitude is independent. The 2008 alternative, if used, replaces the south modern envelope.",
+  "sources": {
+    "lidar": "https://feature.geographic.texas.gov/arcgis/rest/services/Buidlings/TxGIO_Building_Footprints/MapServer/0",
+    "historic_street_view": "https://www.google.com/maps/@31.8921254,-98.6163888,423a,75y,8.43h,90t/data=!3m7!1e1!3m5!1sRXv14xf4rroMwh293UG5Ew!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DRXv14xf4rroMwh293UG5Ew%26yaw%3D8.427388142173369!7i3328!8i1664?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
+    "txgio_2008_aerial": "https://imagery.geographic.texas.gov/server/rest/services/TOP/TOP08_NC_50cm/ImageServer/exportImage?bbox=-10977964.167297747%2C3749163.260795014%2C-10977829.470713886%2C3749273.3950167163&bboxSR=3857&imageSR=3857&size=980%2C813&format=jpg&f=image&bandIds=0%2C1%2C2",
+    "usda_2022_aerial": "https://imagery.geographic.texas.gov/server/rest/services/NAIP/NAIP22_NCCIR_60cm/ImageServer/exportImage?bbox=-10977964.167297747%2C3749163.260795014%2C-10977829.470713886%2C3749273.3950167163&bboxSR=3857&imageSR=3857&size=980%2C813&format=jpg&f=image&bandIds=0%2C1%2C2",
+    "official_bid": "https://www.comanchetexas.gov/media/1086",
+    "2026_ground_gallery": "https://www.thecomanchechief.com/multimedia/2026-trunk-or-treat-at-comanche-city-park/collection_4d4ac0f0-a1ff-4d6c-8965-bb16abf5d941.html"
+  },
+  "sites": [
+    {
+      "site": "A",
+      "latitude": 31.89276242,
+      "longitude": -98.61591689,
+      "lidar_object_id": 478207,
+      "roof_width_m": 4.805,
+      "roof_length_m": 11.445,
+      "roof_top_minus_high_adjacent_ground_m": 2.82,
+      "yaw_blender_z_deg": -43.169,
+      "model": "comanche-park-restroom-north-2025-roof-envelope.glb",
+      "atlas_origin_xy_m": [
+        432.65,
+        -37.431
+      ],
+      "atlas_context_z_m": 0.0
+    },
+    {
+      "site": "B",
+      "latitude": 31.89242151,
+      "longitude": -98.61629361,
+      "lidar_object_id": 478899,
+      "roof_width_m": 3.856,
+      "roof_length_m": 13.569,
+      "roof_top_minus_high_adjacent_ground_m": 2.69,
+      "yaw_blender_z_deg": -29.301,
+      "model": "comanche-park-restroom-south-2025-roof-envelope.glb",
+      "atlas_origin_xy_m": [
+        397.087,
+        -75.23
+      ],
+      "atlas_context_z_m": 0.0,
+      "historical_alternative": "comanche-park-restroom-south-2008-end.glb"
+    }
+  ]
+}
