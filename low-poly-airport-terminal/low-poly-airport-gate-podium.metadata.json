@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "8fe69eae-8bc1-5aa9-85ea-a5f76400a3cf",
+  "name": "Low-Poly Gate Podium",
+  "slug": "low-poly-airport-gate-podium",
+  "description": "Airport gate agent podium with rounded ends, a teal airline band, an agent monitor, a boarding pass scanner and a microphone, beside a pole-mounted gate display reading GATE B12, LONDON, BOARDING.",
+  "category": "furniture",
+  "subcategories": [
+    "airport-terminal"
+  ],
+  "tags": [
+    "indoor",
+    "airport",
+    "airport-terminal",
+    "gate",
+    "podium",
+    "boarding",
+    "sign",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "airport",
+    "airport terminal",
+    "departures",
+    "check-in",
+    "baggage claim",
+    "security checkpoint",
+    "gate",
+    "terminal",
+    "Gate Podium"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.926,
+    "height": 2.85,
+    "depth": 0.709284,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.963,
+      0.0,
+      -0.354642
+    ],
+    "max": [
+      0.963,
+      2.85,
+      0.354642
+    ],
+    "center": [
+      0.0,
+      1.425,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "laminate",
+    "steel"
+  ],
+  "colors": [
+    "white",
+    "teal",
+    "navy"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.926,
+      2.85,
+      0.709284
+    ],
+    "offset": [
+      0.0,
+      1.425,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3084,
+    "vertex_count": 5180,
+    "mesh_count": 3,
+    "primitive_count": 14,
+    "material_count": 14,
+    "texture_count": 0,
+    "file_size_bytes": 195416,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-airport-gate-podium.glb",
+    "thumbnail": "low-poly-airport-gate-podium.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Base · Gate Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Podium body · Gate Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Podium top · Gate Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Airline teal · Gate Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Logo letters · Gate Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Dark trim · Gate Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Brushed steel · Gate Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Scanner light · Gate Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Screen · Gate Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Board background · Gate Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Sign band · Gate Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Board text · Gate Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Amber text · Gate Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Green text · Gate Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Airport Terminal set (AT-GP)",
+      "tools/yard.py and tools/specs_airport.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-airport-terminal",
+      "design_id": "AT-GP",
+      "shape": "podium",
+      "static": true,
+      "role": "podium",
+      "glow_materials": [
+        "Amber text · Gate Podium",
+        "Board background · Gate Podium",
+        "Board text · Gate Podium",
+        "Green text · Gate Podium",
+        "Scanner light · Gate Podium",
+        "Screen · Gate Podium",
+        "Sign band · Gate Podium"
+      ],
+      "glow_nodes": [
+        "Screen",
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-airport-gate-podium-lod1.glb",
+      "triangle_count": 3016,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-airport-gate-podium-lod2.glb",
+      "triangle_count": 2672,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-airport-terminal",
+    "collection_ids": [
+      "low-poly-airport-terminal"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

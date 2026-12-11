@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d29559c5-2fe9-59f8-ac6f-5240d40bb47a",
+  "name": "Low-Poly Bowling Ball Rack",
+  "slug": "low-poly-bowling-ball-rack",
+  "description": "Two-tier steel house ball rack 1.3 m wide holding ten colorful drilled bowling balls in ring cradles, with a red top rail.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "bowling-alley"
+  ],
+  "tags": [
+    "indoor",
+    "bowling-alley",
+    "bowling",
+    "ball-rack",
+    "bowling-ball",
+    "rack",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "bowling",
+    "bowling alley",
+    "tenpin",
+    "ten-pin bowling",
+    "bowling lane",
+    "lanes",
+    "bowling center",
+    "Bowling Ball Rack"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.4,
+    "height": 1.019428,
+    "depth": 0.68,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.7,
+      0.0,
+      -0.34
+    ],
+    "max": [
+      0.7,
+      1.019428,
+      0.34
+    ],
+    "center": [
+      0.0,
+      0.509714,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "plastic"
+  ],
+  "colors": [
+    "multicolor",
+    "red",
+    "grey"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.4,
+      1.019428,
+      0.68
+    ],
+    "offset": [
+      0.0,
+      0.509714,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4172,
+    "vertex_count": 4944,
+    "mesh_count": 1,
+    "primitive_count": 11,
+    "material_count": 11,
+    "texture_count": 0,
+    "file_size_bytes": 193076,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-bowling-ball-rack.glb",
+    "thumbnail": "low-poly-bowling-ball-rack.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Bowling Ball Rack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Feet · Bowling Ball Rack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Top rail · Bowling Ball Rack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Ball cups · Bowling Ball Rack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Blue ball · Bowling Ball Rack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Finger holes · Bowling Ball Rack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Red ball · Bowling Ball Rack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Purple ball · Bowling Ball Rack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Green ball · Bowling Ball Rack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Orange ball · Bowling Ball Rack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Black ball · Bowling Ball Rack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Bowling Alley set (BA-RK)",
+      "tools/yard.py and tools/specs_bowling.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-bowling-alley",
+      "design_id": "BA-RK",
+      "shape": "rack",
+      "static": true,
+      "role": "rack"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-bowling-ball-rack-lod1.glb",
+      "triangle_count": 2540,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-bowling-ball-rack-lod2.glb",
+      "triangle_count": 1804,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bowling-alley",
+    "collection_ids": [
+      "low-poly-bowling-alley"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "eae1d5b3-560a-52e1-ada9-d643c76ca292",
+  "name": "Low-Poly Gallery Track Spotlights",
+  "slug": "low-poly-museum-gallery-track-spotlights",
+  "description": "Two-meter suspended gallery lighting track on steel cables with four black spotlight heads on yokes, each aimed at a different spot with a warm glowing lens.",
+  "category": "lighting",
+  "subcategories": [
+    "museum-gallery"
+  ],
+  "tags": [
+    "indoor",
+    "museum-gallery",
+    "museum",
+    "gallery",
+    "exhibit",
+    "track-light",
+    "spotlight",
+    "lighting",
+    "ceiling",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "museum",
+    "gallery",
+    "art gallery",
+    "exhibit",
+    "exhibition",
+    "natural history museum",
+    "antiquities",
+    "Gallery Track Spotlights"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.02,
+    "height": 0.655505,
+    "depth": 0.186,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.01,
+      0.0,
+      -0.093
+    ],
+    "max": [
+      1.01,
+      0.655505,
+      0.093
+    ],
+    "center": [
+      0.0,
+      0.327753,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "aluminum",
+    "steel"
+  ],
+  "colors": [
+    "white",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.02,
+      0.655505,
+      0.186
+    ],
+    "offset": [
+      0.0,
+      0.327753,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2544,
+    "vertex_count": 3166,
+    "mesh_count": 2,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 124960,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-museum-gallery-track-spotlights.glb",
+    "thumbnail": "low-poly-museum-gallery-track-spotlights.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Track · Gallery Track Spotlights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cables · Gallery Track Spotlights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Track slot · Gallery Track Spotlights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "End caps · Gallery Track Spotlights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Adapters · Gallery Track Spotlights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Yokes · Gallery Track Spotlights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Spot cans · Gallery Track Spotlights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Cooling fins · Gallery Track Spotlights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Lenses · Gallery Track Spotlights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Museum and Gallery set (MG-TS)",
+      "tools/yard.py and tools/specs_museum.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-museum-gallery",
+      "design_id": "MG-TS",
+      "shape": "track-light",
+      "static": true,
+      "role": "track-light",
+      "glow_materials": [
+        "Lenses · Gallery Track Spotlights"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-museum-gallery-track-spotlights-lod1.glb",
+      "triangle_count": 1836,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-museum-gallery-track-spotlights-lod2.glb",
+      "triangle_count": 1244,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-museum-gallery",
+    "collection_ids": [
+      "low-poly-museum-gallery"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

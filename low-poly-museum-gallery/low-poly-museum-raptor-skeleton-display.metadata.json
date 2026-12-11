@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "7ec289a2-2797-5c88-bf0b-eea6a6816c4c",
+  "name": "Low-Poly Raptor Skeleton Display",
+  "slug": "low-poly-museum-raptor-skeleton-display",
+  "description": "Mounted skeleton of a small raptor dinosaur about 2 m long in a striding pose, with an open-jawed toothy skull, ribs, folded clawed arms and sickle toe claws, on steel armature rods over a sandy black display base with a plaque.",
+  "category": "decoration",
+  "subcategories": [
+    "museum-gallery"
+  ],
+  "tags": [
+    "indoor",
+    "museum-gallery",
+    "museum",
+    "gallery",
+    "exhibit",
+    "dinosaur",
+    "skeleton",
+    "fossil",
+    "raptor",
+    "natural-history",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "museum",
+    "gallery",
+    "art gallery",
+    "exhibit",
+    "exhibition",
+    "natural history museum",
+    "antiquities",
+    "Raptor Skeleton Display"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.115002,
+    "height": 1.245,
+    "depth": 0.726,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.057501,
+      0.0,
+      -0.363
+    ],
+    "max": [
+      1.057501,
+      1.245,
+      0.363
+    ],
+    "center": [
+      0.0,
+      0.6225,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bone",
+    "steel",
+    "sand"
+  ],
+  "colors": [
+    "ivory",
+    "black",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.115002,
+      1.245,
+      0.726
+    ],
+    "offset": [
+      0.0,
+      0.6225,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3720,
+    "vertex_count": 5539,
+    "mesh_count": 1,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 207228,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-museum-raptor-skeleton-display.glb",
+    "thumbnail": "low-poly-museum-raptor-skeleton-display.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Display base · Raptor Skeleton Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Sand top · Raptor Skeleton Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Brass · Raptor Skeleton Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Rocks · Raptor Skeleton Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Fossil bone · Raptor Skeleton Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Eye sockets · Raptor Skeleton Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Teeth · Raptor Skeleton Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Claws · Raptor Skeleton Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Armature · Raptor Skeleton Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Museum and Gallery set (MG-RX)",
+      "tools/yard.py and tools/specs_museum.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-museum-gallery",
+      "design_id": "MG-RX",
+      "shape": "skeleton",
+      "static": true,
+      "role": "skeleton"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-museum-raptor-skeleton-display-lod1.glb",
+      "triangle_count": 3104,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-museum-raptor-skeleton-display-lod2.glb",
+      "triangle_count": 3020,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-museum-gallery",
+    "collection_ids": [
+      "low-poly-museum-gallery"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

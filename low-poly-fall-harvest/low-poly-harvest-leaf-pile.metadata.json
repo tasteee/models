@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "efc781dc-6872-58e0-abdf-c0f0633ddc73",
+  "name": "Low-Poly Fall Leaf Pile",
+  "slug": "low-poly-harvest-leaf-pile",
+  "description": "Raked pile of fall leaves about 1.5 m across and 0.45 m high in red, orange, yellow and brown, with loose leaves scattered around and a fan rake lying against it.",
+  "category": "natural-objects",
+  "subcategories": [
+    "fall-harvest"
+  ],
+  "tags": [
+    "outdoor",
+    "fall-harvest",
+    "fall",
+    "autumn",
+    "harvest",
+    "thanksgiving",
+    "leaves",
+    "leaf-pile",
+    "rake",
+    "yard",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "fall harvest",
+    "autumn",
+    "fall decor",
+    "thanksgiving",
+    "harvest decor",
+    "pumpkins",
+    "hay bale",
+    "scarecrow",
+    "Fall Leaf Pile"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.347932,
+    "height": 0.790614,
+    "depth": 1.981334,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.173966,
+      0.0,
+      -0.990667
+    ],
+    "max": [
+      1.173966,
+      0.790614,
+      0.990667
+    ],
+    "center": [
+      0.0,
+      0.395307,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "leaves",
+    "wood",
+    "steel"
+  ],
+  "colors": [
+    "red",
+    "orange",
+    "yellow",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.347932,
+      0.790614,
+      1.981334
+    ],
+    "offset": [
+      0.0,
+      0.395307,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 5976,
+    "vertex_count": 10441,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 376384,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-harvest-leaf-pile.glb",
+    "thumbnail": "low-poly-harvest-leaf-pile.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Pile base · Fall Leaf Pile",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Brown leaves · Fall Leaf Pile",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Yellow leaves · Fall Leaf Pile",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Orange leaves · Fall Leaf Pile",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Red leaves · Fall Leaf Pile",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Rake handle · Fall Leaf Pile",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Rake tines · Fall Leaf Pile",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Fall Harvest set (FH-LP)",
+      "tools/yard.py and tools/specs_harvest.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-fall-harvest",
+      "design_id": "FH-LP",
+      "shape": "leaf-pile",
+      "static": true,
+      "role": "leaf-pile"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-harvest-leaf-pile-lod1.glb",
+      "triangle_count": 4134,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-harvest-leaf-pile-lod2.glb",
+      "triangle_count": 1524,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-fall-harvest",
+    "collection_ids": [
+      "low-poly-fall-harvest"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

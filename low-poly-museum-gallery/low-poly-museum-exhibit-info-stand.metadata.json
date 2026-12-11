@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b09aed08-4ddc-55ff-8f95-e3f7683d3837",
+  "name": "Low-Poly Exhibit Info Stand",
+  "slug": "low-poly-museum-exhibit-info-stand",
+  "description": "Lectern-style museum info stand about 1.1 m tall: a weighted round base and post carrying a tilted panel with a red title bar, text and a picture.",
+  "category": "signage",
+  "subcategories": [
+    "museum-gallery"
+  ],
+  "tags": [
+    "indoor",
+    "museum-gallery",
+    "museum",
+    "gallery",
+    "exhibit",
+    "sign",
+    "info-panel",
+    "lectern",
+    "plaque",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "museum",
+    "gallery",
+    "art gallery",
+    "exhibit",
+    "exhibition",
+    "natural history museum",
+    "antiquities",
+    "Exhibit Info Stand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.56,
+    "height": 1.091481,
+    "depth": 0.489228,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.28,
+      0.0,
+      -0.244614
+    ],
+    "max": [
+      0.28,
+      1.091481,
+      0.244614
+    ],
+    "center": [
+      0.0,
+      0.54574,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "print"
+  ],
+  "colors": [
+    "black",
+    "cream",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.56,
+      1.091481,
+      0.489228
+    ],
+    "offset": [
+      0.0,
+      0.54574,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 492,
+    "vertex_count": 684,
+    "mesh_count": 1,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 31064,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-museum-exhibit-info-stand.glb",
+    "thumbnail": "low-poly-museum-exhibit-info-stand.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stand · Exhibit Info Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Panel frame · Exhibit Info Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Panel · Exhibit Info Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Title bar · Exhibit Info Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Picture · Exhibit Info Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Picture hills · Exhibit Info Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Picture sun · Exhibit Info Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Text lines · Exhibit Info Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Museum and Gallery set (MG-IP)",
+      "tools/yard.py and tools/specs_museum.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-museum-gallery",
+      "design_id": "MG-IP",
+      "shape": "sign-stand",
+      "static": true,
+      "role": "sign-stand"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-museum-exhibit-info-stand-lod1.glb",
+      "triangle_count": 430,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-museum-exhibit-info-stand-lod2.glb",
+      "triangle_count": 286,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-museum-gallery",
+    "collection_ids": [
+      "low-poly-museum-gallery"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

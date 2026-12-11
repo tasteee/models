@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6ea3866a-18cb-5cf3-b0ae-8b0520640397",
+  "name": "Low-Poly Lobby Floor Lamp",
+  "slug": "low-poly-hotel-lobby-floor-lamp",
+  "description": "Tall brass hotel lobby floor lamp with a weighted base, a small marble drinks tray at mid height and a glowing cream drum shade.",
+  "category": "lighting",
+  "subcategories": [
+    "hotel-lobby"
+  ],
+  "tags": [
+    "indoor",
+    "hotel-lobby",
+    "hotel",
+    "lobby",
+    "floor-lamp",
+    "lamp",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "hotel",
+    "hotel lobby",
+    "reception",
+    "front desk",
+    "concierge",
+    "bellhop",
+    "grand hotel",
+    "Lobby Floor Lamp"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.511526,
+    "height": 1.735,
+    "depth": 0.511526,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.255763,
+      0.0,
+      -0.255763
+    ],
+    "max": [
+      0.255763,
+      1.735,
+      0.255763
+    ],
+    "center": [
+      0.0,
+      0.8675,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "brass",
+    "marble",
+    "fabric"
+  ],
+  "colors": [
+    "gold",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.511526,
+      1.735,
+      0.511526
+    ],
+    "offset": [
+      0.0,
+      0.8675,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1480,
+    "vertex_count": 1601,
+    "mesh_count": 2,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 64024,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-hotel-lobby-floor-lamp.glb",
+    "thumbnail": "low-poly-hotel-lobby-floor-lamp.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Brass · Lobby Floor Lamp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Marble tray · Lobby Floor Lamp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bulb · Lobby Floor Lamp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Lit shade · Lobby Floor Lamp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Hotel Lobby set (HL-FL)",
+      "tools/yard.py and tools/specs_hotel.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-hotel-lobby",
+      "design_id": "HL-FL",
+      "shape": "floor-lamp",
+      "static": true,
+      "role": "floor-lamp",
+      "glow_materials": [
+        "Bulb · Lobby Floor Lamp",
+        "Lit shade · Lobby Floor Lamp"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-hotel-lobby-floor-lamp-lod1.glb",
+      "triangle_count": 960,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-hotel-lobby-floor-lamp-lod2.glb",
+      "triangle_count": 720,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-hotel-lobby",
+    "collection_ids": [
+      "low-poly-hotel-lobby"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

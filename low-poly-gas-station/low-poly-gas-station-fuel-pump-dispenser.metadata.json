@@ -1,0 +1,361 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ba1928db-e66e-5fb8-b485-90cc4b942305",
+  "name": "Low-Poly Fuel Pump Dispenser",
+  "slug": "low-poly-gas-station-fuel-pump-dispenser",
+  "description": "Double-sided multi-grade fuel dispenser about 1.35 m wide and 2.2 m tall: a white electronics head with a payment screen, keypad and card reader on both faces, three grade buttons, red nozzle columns with a nozzle and a looping black hose on each side, and a lit FUEL topper.",
+  "category": "machinery",
+  "subcategories": [
+    "gas-station"
+  ],
+  "tags": [
+    "outdoor",
+    "gas-station",
+    "gas-pump",
+    "fuel",
+    "dispenser",
+    "forecourt",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "gas station",
+    "petrol station",
+    "service station",
+    "fuel station",
+    "convenience store",
+    "forecourt",
+    "gas pump",
+    "Fuel Pump Dispenser"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.176916,
+    "height": 2.23,
+    "depth": 0.6,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.088458,
+      0.0,
+      -0.3
+    ],
+    "max": [
+      1.088458,
+      2.23,
+      0.3
+    ],
+    "center": [
+      0.0,
+      1.115,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "white",
+    "red",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.176916,
+      2.23,
+      0.6
+    ],
+    "offset": [
+      0.0,
+      1.115,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3592,
+    "vertex_count": 6012,
+    "mesh_count": 3,
+    "primitive_count": 19,
+    "material_count": 19,
+    "texture_count": 0,
+    "file_size_bytes": 228840,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-gas-station-fuel-pump-dispenser.glb",
+    "thumbnail": "low-poly-gas-station-fuel-pump-dispenser.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Plinth · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Hydraulic cabinet · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Electronics head · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Brand red · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Accent stripe · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Dark trim · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Nozzle grips · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Nozzle boot · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Chrome · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Hoses · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Door panel · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Keypad keys · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Regular button · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Button numbers · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Plus button · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-16",
+      "material": "Premium button · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-17",
+      "material": "Topper letters · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-18",
+      "material": "Lit sign · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-19",
+      "material": "Screen · Fuel Pump Dispenser",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Gas Station set (GS-PD)",
+      "tools/yard.py and tools/specs_gas.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-gas-station",
+      "design_id": "GS-PD",
+      "shape": "fuel-pump",
+      "static": true,
+      "role": "fuel-pump",
+      "glow_materials": [
+        "Lit sign · Fuel Pump Dispenser",
+        "Screen · Fuel Pump Dispenser"
+      ],
+      "glow_nodes": [
+        "Screen",
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-gas-station-fuel-pump-dispenser-lod1.glb",
+      "triangle_count": 3432,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-gas-station-fuel-pump-dispenser-lod2.glb",
+      "triangle_count": 2576,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-gas-station",
+    "collection_ids": [
+      "low-poly-gas-station"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

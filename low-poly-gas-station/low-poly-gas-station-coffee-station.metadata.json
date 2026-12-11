@@ -1,0 +1,484 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "4a340f0e-ca87-54f8-8873-d5e13d09ea0e",
+  "name": "Low-Poly Coffee Station",
+  "slug": "low-poly-gas-station-coffee-station",
+  "description": "Convenience store coffee bar 1.8 m wide: a wood cabinet with a lit FRESH COFFEE header and menu boards, a twin brewer with two glass pots on warmers, three pump airpots, cup stacks in three sizes, lids, creamers, sugar and stirrers.",
+  "category": "appliances",
+  "subcategories": [
+    "gas-station"
+  ],
+  "tags": [
+    "indoor",
+    "gas-station",
+    "convenience-store",
+    "coffee",
+    "coffee-bar",
+    "self-serve",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "gas station",
+    "petrol station",
+    "service station",
+    "fuel station",
+    "convenience store",
+    "forecourt",
+    "gas pump",
+    "Coffee Station"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.84,
+    "height": 2.05,
+    "depth": 0.65,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.92,
+      0.0,
+      -0.325
+    ],
+    "max": [
+      0.92,
+      2.05,
+      0.325
+    ],
+    "center": [
+      0.0,
+      1.025,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "steel",
+    "glass",
+    "paper"
+  ],
+  "colors": [
+    "brown",
+    "silver",
+    "cream",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.84,
+      2.05,
+      0.65
+    ],
+    "offset": [
+      0.0,
+      1.025,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 5904,
+    "vertex_count": 7667,
+    "mesh_count": 3,
+    "primitive_count": 34,
+    "material_count": 34,
+    "texture_count": 0,
+    "file_size_bytes": 302776,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-gas-station-coffee-station.glb",
+    "thumbnail": "low-poly-gas-station-coffee-station.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Kick plate · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cabinet · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Cabinet doors · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Chrome · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Counter · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Backsplash · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Header · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Header letters · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Menu boards · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Menu lines · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Brewer · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Brand red · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Dark trim · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Warmers · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Coffee · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-16",
+      "material": "Regular handle · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-17",
+      "material": "Decaf handle · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-18",
+      "material": "Dark roast · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-19",
+      "material": "Medium roast · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-20",
+      "material": "Decaf roast · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-21",
+      "material": "Paper cups · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-22",
+      "material": "Cup sleeves · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-23",
+      "material": "Caddies · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-24",
+      "material": "Black lids · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-25",
+      "material": "White lids · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-26",
+      "material": "Creamer bowl · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-27",
+      "material": "Creamer cups · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-28",
+      "material": "Hazelnut creamers · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-29",
+      "material": "Sugar packets · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-30",
+      "material": "Sweetener packets · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-31",
+      "material": "Stirrers · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-32",
+      "material": "Glass pots · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-33",
+      "material": "Lit header · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-34",
+      "material": "Warmer lights · Coffee Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Gas Station set (GS-CF)",
+      "tools/yard.py and tools/specs_gas.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-gas-station",
+      "design_id": "GS-CF",
+      "shape": "coffee-station",
+      "static": true,
+      "role": "coffee-station",
+      "glow_materials": [
+        "Lit header · Coffee Station",
+        "Warmer lights · Coffee Station"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ],
+      "glass_nodes": [
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-gas-station-coffee-station-lod1.glb",
+      "triangle_count": 4792,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-gas-station-coffee-station-lod2.glb",
+      "triangle_count": 3458,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-gas-station",
+    "collection_ids": [
+      "low-poly-gas-station"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
