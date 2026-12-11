@@ -1,0 +1,458 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "64894b35-8c4b-5f93-9b9c-4c80cd1d513d",
+  "name": "Low-Poly Starter's Booth",
+  "slug": "low-poly-golf-course-starters-booth",
+  "description": "Golf starter's booth about 2.8 m tall on a wooden deck: a cream board-and-batten hut with green trim, a stepped green hip roof, a front service window with a counter, a half-open glass slider, a tee sheet clipboard, a call bell and pencils, a STARTER sign, a side window with a flower box, a green side door and a TEE TIMES chalk A-board. The side door swings open on its hinge.",
+  "category": "architecture",
+  "subcategories": [
+    "golf-course",
+    "outdoor-sports"
+  ],
+  "tags": [
+    "outdoor",
+    "golf-course",
+    "starter-booth",
+    "kiosk",
+    "tee-times",
+    "clubhouse",
+    "golf",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "golf",
+    "golf course",
+    "country club",
+    "putting green",
+    "driving range",
+    "tee box",
+    "fairway",
+    "links",
+    "Starter's Booth"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.5,
+    "height": 2.93,
+    "depth": 2.176416,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.25,
+      0.0,
+      -1.088208
+    ],
+    "max": [
+      1.25,
+      2.93,
+      1.088208
+    ],
+    "center": [
+      0.0,
+      1.465,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "glass",
+    "shingle"
+  ],
+  "colors": [
+    "cream",
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.5,
+      2.93,
+      2.176416
+    ],
+    "offset": [
+      0.0,
+      1.465,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4724,
+    "vertex_count": 6888,
+    "mesh_count": 3,
+    "primitive_count": 29,
+    "material_count": 28,
+    "texture_count": 0,
+    "file_size_bytes": 270992,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-golf-course-starters-booth.glb",
+    "thumbnail": "low-poly-golf-course-starters-booth.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    },
+    {
+      "id": "door",
+      "node": "Door",
+      "pivot": [
+        0.875,
+        0.15,
+        0.3018
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Deck · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Deck gaps · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Board walls · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Green trim · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Battens · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Inside · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Counter · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Clipboard · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Tee sheet · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Ink lines · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Chrome · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Pencil cup · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Pencils · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Sign board · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Sign letters · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-16",
+      "material": "Eave · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-17",
+      "material": "Roof shingles · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-18",
+      "material": "Roof shingles light · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-19",
+      "material": "Flower box · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-20",
+      "material": "Leaves · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-21",
+      "material": "Flowers white · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-22",
+      "material": "Flowers red · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-23",
+      "material": "A-board frame · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-24",
+      "material": "Chalkboard · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-25",
+      "material": "Chalk · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-26",
+      "material": "Door · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-27",
+      "material": "Door rails · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-28",
+      "material": "Glass · Starter's Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Golf Course set (GC-SH)",
+      "tools/yard.py and tools/specs_golf.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-golf-course",
+      "design_id": "GC-SH",
+      "shape": "booth",
+      "static": false,
+      "role": "booth",
+      "glass_nodes": [
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-golf-course-starters-booth-lod1.glb",
+      "triangle_count": 4002,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-golf-course-starters-booth-lod2.glb",
+      "triangle_count": 2732,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-golf-course",
+    "collection_ids": [
+      "low-poly-golf-course"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "door-open",
+      "node": "Door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.6,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.875,
+        0.15,
+        0.3018
+      ],
+      "parent_part": null
+    }
+  ]
+}

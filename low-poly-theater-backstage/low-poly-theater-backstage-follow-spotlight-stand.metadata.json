@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "80f126f3-c08b-5a95-8d2e-a1d2f45caea4",
+  "name": "Low-Poly Follow Spotlight on Stand",
+  "slug": "low-poly-theater-backstage-follow-spotlight-stand",
+  "description": "Theater follow spotlight about 1.7 m tall: a long black barrel with cooling fins, a lamp house, a glowing front lens with a chrome ring, a boomerang color changer with red, amber, blue and pink gel levers, iris and trim knobs, a sighting tube and two rear handles, on a yoke atop a three-leg caster stand. The yoke pans on the column and the barrel tilts in the yoke.",
+  "category": "lighting",
+  "subcategories": [
+    "theater-backstage",
+    "stage-production"
+  ],
+  "tags": [
+    "indoor",
+    "theater-backstage",
+    "follow-spot",
+    "spotlight",
+    "stage-lighting",
+    "color-gels",
+    "lighting-rig",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "backstage",
+    "theater",
+    "theatre",
+    "stage",
+    "dressing room",
+    "wings",
+    "stagecraft",
+    "props",
+    "costumes",
+    "stage crew",
+    "Follow Spotlight on Stand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.902026,
+    "height": 1.722373,
+    "depth": 1.23251,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.451013,
+      0.0,
+      -0.616255
+    ],
+    "max": [
+      0.451013,
+      1.722373,
+      0.616255
+    ],
+    "center": [
+      0.0,
+      0.861186,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "glass",
+    "rubber"
+  ],
+  "colors": [
+    "black",
+    "white",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.902026,
+      1.722373,
+      1.23251
+    ],
+    "offset": [
+      0.0,
+      0.861186,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3052,
+    "vertex_count": 3473,
+    "mesh_count": 4,
+    "primitive_count": 19,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 144744,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-theater-backstage-follow-spotlight-stand.glb",
+    "thumbnail": "low-poly-theater-backstage-follow-spotlight-stand.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "yoke",
+      "node": "Yoke",
+      "pivot": [
+        0.0,
+        1.1978,
+        -0.0233
+      ]
+    },
+    {
+      "id": "barrel",
+      "node": "Barrel",
+      "parent_part": "yoke",
+      "pivot": [
+        0.0,
+        1.4478,
+        -0.0233
+      ]
+    },
+    {
+      "id": "glow",
+      "node": "Glow",
+      "parent_part": "barrel"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stand · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Caster wheels · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Knobs · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Lens glow · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Spot body · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Cooling fins · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Spot tube · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Lens ring · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Red gel · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Amber gel · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Blue gel · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Pink gel · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Red knobs · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Rubber grips · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Cable · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-16",
+      "material": "Yoke · Follow Spotlight on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Theater Backstage set (BS-FS)",
+      "tools/yard.py and tools/specs_backstage.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-theater-backstage",
+      "design_id": "BS-FS",
+      "shape": "spotlight",
+      "static": false,
+      "role": "spotlight",
+      "glow_materials": [
+        "Lens glow · Follow Spotlight on Stand"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-theater-backstage-follow-spotlight-stand-lod1.glb",
+      "triangle_count": 2210,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-theater-backstage-follow-spotlight-stand-lod2.glb",
+      "triangle_count": 1514,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-theater-backstage",
+    "collection_ids": [
+      "low-poly-theater-backstage"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "yoke-pan",
+      "node": "Yoke",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -3.0,
+      "maximum": 3.0,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        1.1978,
+        -0.0233
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "barrel-tilt",
+      "node": "Barrel",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -0.5,
+      "maximum": 0.5,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        1.4478,
+        -0.0233
+      ],
+      "parent_part": "yoke"
+    }
+  ]
+}

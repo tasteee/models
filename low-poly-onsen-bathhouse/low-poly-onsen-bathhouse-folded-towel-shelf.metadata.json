@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "57035fbf-0318-5abc-b6ea-71ed199f2772",
+  "name": "Low-Poly Towel Shelf",
+  "slug": "low-poly-onsen-bathhouse-folded-towel-shelf",
+  "description": "Open cedar towel shelf 1.2 m wide and 1.7 m tall with slatted shelves: stacks of folded white, indigo and pink bath towels with stripes on three shelves, a woven basket of rolled hand towels and a row of rolled towels on the bottom shelf, a top board and a small wooden name tag with brush strokes.",
+  "category": "furniture",
+  "subcategories": [
+    "onsen-bathhouse",
+    "japanese-bath"
+  ],
+  "tags": [
+    "indoor",
+    "onsen-bathhouse",
+    "towel-shelf",
+    "folded-towels",
+    "bath-linens",
+    "cedar-shelf",
+    "japanese-bath",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "onsen",
+    "hot spring",
+    "japanese bathhouse",
+    "sento",
+    "rotenburo",
+    "hinoki tub",
+    "sauna",
+    "ryokan bath",
+    "Towel Shelf"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.28,
+    "height": 1.72,
+    "depth": 0.484,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.64,
+      0.0,
+      -0.242
+    ],
+    "max": [
+      0.64,
+      1.72,
+      0.242
+    ],
+    "center": [
+      0.0,
+      0.86,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "cedar",
+    "cotton",
+    "rattan"
+  ],
+  "colors": [
+    "brown",
+    "white",
+    "indigo"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.28,
+      1.72,
+      0.484
+    ],
+    "offset": [
+      0.0,
+      0.86,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 8780,
+    "vertex_count": 9888,
+    "mesh_count": 1,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 378072,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-onsen-bathhouse-folded-towel-shelf.glb",
+    "thumbnail": "low-poly-onsen-bathhouse-folded-towel-shelf.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cedar · Towel Shelf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Dark wood · Towel Shelf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Shelf slats · Towel Shelf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "White towels · Towel Shelf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Towel stripes · Towel Shelf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Indigo towels · Towel Shelf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Pink towels · Towel Shelf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Basket · Towel Shelf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Basket weave · Towel Shelf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Brush strokes · Towel Shelf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Onsen Bathhouse set (ON-TS)",
+      "tools/yard.py and tools/specs_onsen.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-onsen-bathhouse",
+      "design_id": "ON-TS",
+      "shape": "shelf",
+      "static": true,
+      "role": "shelf"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-onsen-bathhouse-folded-towel-shelf-lod1.glb",
+      "triangle_count": 5780,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-onsen-bathhouse-folded-towel-shelf-lod2.glb",
+      "triangle_count": 1920,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-onsen-bathhouse",
+    "collection_ids": [
+      "low-poly-onsen-bathhouse"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

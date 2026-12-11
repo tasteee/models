@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2c74c576-c43e-5d91-af98-e09b12b47bb3",
+  "name": "Low-Poly Camera Jib Crane",
+  "slug": "low-poly-news-studio-camera-jib-crane",
+  "description": "Camera jib crane about 3.6 m long: a tripod on a three-wheel spider dolly, a center column and yoke carrying a tapered aluminum truss arm with a remote pan-tilt head and white camera hanging at the front end and red and black counterweights, operator handles and a monitor at the back. The arm tilts up and down on its pivot.",
+  "category": "machinery",
+  "subcategories": [
+    "news-studio",
+    "tv-studio"
+  ],
+  "tags": [
+    "indoor",
+    "news-studio",
+    "jib-crane",
+    "camera-crane",
+    "remote-head",
+    "broadcast",
+    "film-equipment",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "news studio",
+    "tv studio",
+    "broadcast studio",
+    "newsroom set",
+    "anchor desk",
+    "tv production",
+    "control room",
+    "weather wall",
+    "studio camera",
+    "Camera Jib Crane"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.77,
+    "height": 1.830126,
+    "depth": 1.14044,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.885,
+      0.0,
+      -0.57022
+    ],
+    "max": [
+      1.885,
+      1.830126,
+      0.57022
+    ],
+    "center": [
+      0.0,
+      0.915063,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "aluminum",
+    "steel",
+    "plastic"
+  ],
+  "colors": [
+    "silver",
+    "black",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.77,
+      1.830126,
+      1.14044
+    ],
+    "offset": [
+      0.0,
+      0.915063,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4144,
+    "vertex_count": 5532,
+    "mesh_count": 5,
+    "primitive_count": 22,
+    "material_count": 19,
+    "texture_count": 0,
+    "file_size_bytes": 220772,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-news-studio-camera-jib-crane.glb",
+    "thumbnail": "low-poly-news-studio-camera-jib-crane.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "arm",
+      "node": "Arm",
+      "pivot": [
+        -0.515,
+        1.4701,
+        0.1402
+      ]
+    },
+    {
+      "id": "screen",
+      "node": "Screen",
+      "parent_part": "arm"
+    },
+    {
+      "id": "glass",
+      "node": "Glass",
+      "parent_part": "arm"
+    },
+    {
+      "id": "glow",
+      "node": "Glow",
+      "parent_part": "arm"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Lens glass · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Tally light · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Screen · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Arm tubes · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Arm lacing · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Tripod · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Chrome · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Weights · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Weights red · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Grips · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Black plastic · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Remote head · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Camera · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Lens · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Cables · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-16",
+      "material": "Leg braces · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-17",
+      "material": "Dolly · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-18",
+      "material": "Wheel blocks · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-19",
+      "material": "Wheels · Camera Jib Crane",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly News Studio set (NS-JC)",
+      "tools/yard.py and tools/specs_news.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-news-studio",
+      "design_id": "NS-JC",
+      "shape": "crane",
+      "static": false,
+      "role": "crane",
+      "glow_materials": [
+        "Screen · Camera Jib Crane",
+        "Tally light · Camera Jib Crane"
+      ],
+      "glow_nodes": [
+        "Screen",
+        "Glow"
+      ],
+      "glass_nodes": [
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-news-studio-camera-jib-crane-lod1.glb",
+      "triangle_count": 3200,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-news-studio-camera-jib-crane-lod2.glb",
+      "triangle_count": 2282,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-news-studio",
+    "collection_ids": [
+      "low-poly-news-studio"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "arm-tilt",
+      "node": "Arm",
+      "type": "revolute",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": -0.45,
+      "maximum": 0.45,
+      "default": 0.0,
+      "pivot": [
+        -0.515,
+        1.4701,
+        0.1402
+      ],
+      "parent_part": null
+    }
+  ]
+}

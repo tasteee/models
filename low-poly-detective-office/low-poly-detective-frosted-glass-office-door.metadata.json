@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "de5286b1-72f4-5190-958f-ca59cb99d82b",
+  "name": "Low-Poly Frosted Glass Office Door",
+  "slug": "low-poly-detective-frosted-glass-office-door",
+  "description": "Office doorway 2.7 m tall with walnut casing and a frosted transom marked 3B: an oak door with two raised lower panels, a frosted glass upper pane painted PRIVATE INVESTIGATOR between gold rules, a brass knob, keyhole plate, mail slot and three brass butt hinges. The door swings on its left hinges with its glass.",
+  "category": "architecture",
+  "subcategories": [
+    "detective-office",
+    "film-noir-interior"
+  ],
+  "tags": [
+    "indoor",
+    "detective-office",
+    "office-door",
+    "frosted-glass",
+    "private-investigator",
+    "door-lettering",
+    "film-noir",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "detective office",
+    "private eye",
+    "private investigator",
+    "film noir",
+    "noir",
+    "1940s office",
+    "gumshoe",
+    "detective",
+    "Frosted Glass Office Door"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.3,
+    "height": 2.705,
+    "depth": 0.239,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.65,
+      0.0,
+      -0.1195
+    ],
+    "max": [
+      0.65,
+      2.705,
+      0.1195
+    ],
+    "center": [
+      0.0,
+      1.3525,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "oak",
+    "glass",
+    "brass"
+  ],
+  "colors": [
+    "brown",
+    "white",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.3,
+      2.705,
+      0.239
+    ],
+    "offset": [
+      0.0,
+      1.3525,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4448,
+    "vertex_count": 7026,
+    "mesh_count": 4,
+    "primitive_count": 12,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 261444,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-detective-frosted-glass-office-door.glb",
+    "thumbnail": "low-poly-detective-frosted-glass-office-door.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "door",
+      "node": "Door",
+      "pivot": [
+        -0.46,
+        0.0,
+        -0.0105
+      ]
+    },
+    {
+      "id": "door-glass",
+      "node": "Door glass",
+      "parent_part": "door"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Dark walnut · Frosted Glass Office Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Walnut · Frosted Glass Office Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Painted letters · Frosted Glass Office Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Brass · Frosted Glass Office Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Frosted glass · Frosted Glass Office Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Door oak · Frosted Glass Office Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Door panels · Frosted Glass Office Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Gold leaf · Frosted Glass Office Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Slot shadow · Frosted Glass Office Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Detective Office set (DO-DR)",
+      "tools/yard.py and tools/specs_detective.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-detective-office",
+      "design_id": "DO-DR",
+      "shape": "door",
+      "static": false,
+      "role": "door",
+      "glass_nodes": [
+        "Door glass",
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-detective-frosted-glass-office-door-lod1.glb",
+      "triangle_count": 4244,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-detective-frosted-glass-office-door-lod2.glb",
+      "triangle_count": 3036,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-detective-office",
+    "collection_ids": [
+      "low-poly-detective-office"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "door-open",
+      "node": "Door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.6,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.46,
+        0.0,
+        -0.0105
+      ],
+      "parent_part": null
+    }
+  ]
+}
