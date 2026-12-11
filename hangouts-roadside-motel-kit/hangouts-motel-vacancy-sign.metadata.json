@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "19dec09b-2334-5736-85c4-a090acefead0",
+  "slug": "hangouts-motel-vacancy-sign",
+  "name": "Motel lighted vacancy sign",
+  "description": "Motel lighted vacancy sign. Original generic game art.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Roadside Motel",
+    "Comanche",
+    "residential home",
+    "wall mount"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.27,
+    "height": 0.3925,
+    "depth": 0.128,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.635,
+      -0.1825,
+      0.0
+    ],
+    "max": [
+      0.635,
+      0.21,
+      0.128
+    ],
+    "center": [
+      0.0,
+      0.01375,
+      0.064
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "green",
+    "orange",
+    "blue",
+    "red",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-center",
+      "type": "wall-mount",
+      "node": "hangouts-motel-vacancy-sign::wall-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 350,
+    "vertex_count": 660,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 30316,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "hangouts-motel-vacancy-sign.glb",
+    "thumbnail": "hangouts-motel-vacancy-sign.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall-center datum, separate vacancy lettering emissive material. Change emissive strength per instance in-game.",
+      "static_art_only": true
+    },
+    "emission_control": {
+      "channels": {
+        "vacancy": {
+          "material": "Vacancy red with emissive control",
+          "node": "Vacancy_Letter_Faces",
+          "suggested_emissive_strength": 2.2,
+          "default": "on"
+        }
+      },
+      "game_logic_included": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

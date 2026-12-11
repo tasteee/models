@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3ec19b8b-09bc-555e-a4f3-d8de26329105",
+  "slug": "hangouts-rink-arcade-token-changer",
+  "name": "Arcade token changer",
+  "description": "Generic cabinet with independently dimmable marquee and reader, and a static token basin.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "roller skating",
+    "arcade",
+    "Arcade token changer"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.597,
+    "height": 1.438,
+    "depth": 0.5325,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2985,
+      0.0,
+      -0.215
+    ],
+    "max": [
+      0.2985,
+      1.438,
+      0.3175
+    ],
+    "center": [
+      0.0,
+      0.719,
+      0.05125
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "blue",
+    "red",
+    "gray",
+    "orange",
+    "green",
+    "yellow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "hangouts-rink-arcade-token-changer::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "collection-basin",
+      "type": "attachment",
+      "node": "hangouts-rink-arcade-token-changer::collection-basin",
+      "position": [
+        0.0,
+        0.502,
+        0.249
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 848,
+    "vertex_count": 1772,
+    "mesh_count": 18,
+    "primitive_count": 18,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 72148,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "hangouts-rink-arcade-token-changer.glb",
+    "thumbnail": "hangouts-rink-arcade-token-changer.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Static art, support at Y=0."
+    },
+    "emission_control": {
+      "default": "off",
+      "material_slots": [
+        "TokenFace_Emission",
+        "TokenSlot_Emission"
+      ],
+      "live_controller": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

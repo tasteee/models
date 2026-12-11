@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0bd1435b-db84-5f49-b0fb-2edf9602f0d5",
+  "slug": "hangouts-clinic-height-chart",
+  "name": "Wall mounted clinic height chart",
+  "description": "Wall mounted clinic height chart; stylized illustrative prop, no verified historical claim or functional equipment.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Small-Town Clinic",
+    "Comanche",
+    "residential home",
+    "wall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.18,
+    "height": 1.08,
+    "depth": 0.1065,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.09,
+      0.0,
+      -0.001
+    ],
+    "max": [
+      0.09,
+      1.08,
+      0.1055
+    ],
+    "center": [
+      0.0,
+      0.54,
+      0.05225
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "green",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "height-zero-at-one-meter",
+      "type": "attachment",
+      "node": "hangouts-clinic-height-chart::height-zero-at-one-meter",
+      "position": [
+        0.0,
+        0.04,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-base",
+      "type": "wall-mount",
+      "node": "hangouts-clinic-height-chart::wall-base",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1448,
+    "vertex_count": 2928,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 106360,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "hangouts-clinic-height-chart.glb",
+    "thumbnail": "hangouts-clinic-height-chart.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Set origin at 0.96 m elevation for 1.00 to 2.00 m graduations; wall plane at local Z=0 in glTF.",
+      "visual_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

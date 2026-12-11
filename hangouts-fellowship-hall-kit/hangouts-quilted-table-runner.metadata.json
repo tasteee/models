@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "69e7b0d4-e4d4-5ccb-9c3a-aaee58152c31",
+  "slug": "hangouts-quilted-table-runner",
+  "name": "Quilted runner for six-foot folding table",
+  "description": "Continuous double-sided cloth with bound seams and end drops for the existing six-foot fundraiser table.",
+  "category": "textiles",
+  "subcategories": [
+    "blankets"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Quilted runner for six-foot folding table",
+    "Comanche",
+    "2008–2010",
+    "fellowship hall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.916,
+    "height": 0.229793,
+    "depth": 0.318,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.958,
+      -0.224893,
+      -0.159
+    ],
+    "max": [
+      0.958,
+      0.0049,
+      0.159
+    ],
+    "center": [
+      0.0,
+      -0.109996,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "orange",
+    "gray",
+    "brown",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "hangouts-quilted-table-runner::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1396,
+    "vertex_count": 2741,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 102216,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "hangouts-quilted-table-runner.glb",
+    "thumbnail": "hangouts-quilted-table-runner.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use the previous 1.8288 × 0.6096 m folding table. Align center and yaw; runner origin belongs 0.740 m up from table base. The end drops are outside the short ends. GLTF +Y up, +Z front.",
+      "mount_node": "hangouts-quilted-table-runner::support",
+      "static_visual_only": true
+    },
+    "tabletop_fit": {
+      "host_slug": "era-fundraiser-folding-table",
+      "host_top_m": 0.74,
+      "host_width_m": 1.8288,
+      "host_depth_m": 0.6096,
+      "matching_yaw": true,
+      "overhang_ends_only": true,
+      "requires_surface_height": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "2392842f-6650-58c2-bcba-7b68334934b8",
+  "slug": "hangouts-motel-service-bell",
+  "name": "Motel lobby service bell",
+  "description": "Motel lobby service bell. Original generic game art.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Roadside Motel",
+    "Comanche",
+    "residential home",
+    "tabletop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.134,
+    "height": 0.097,
+    "depth": 0.134,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.067,
+      0.0,
+      -0.067
+    ],
+    "max": [
+      0.067,
+      0.097,
+      0.067
+    ],
+    "center": [
+      0.0,
+      0.0485,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "black",
+    "orange",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "bell-button",
+      "type": "attachment",
+      "node": "hangouts-motel-service-bell::bell-button",
+      "position": [
+        0.0,
+        0.097,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tabletop",
+      "type": "attachment",
+      "node": "hangouts-motel-service-bell::tabletop",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 544,
+    "vertex_count": 864,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 35552,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "hangouts-motel-service-bell.glb",
+    "thumbnail": "hangouts-motel-service-bell.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Tabletop origin and button locator. Static, no bell logic or audio.",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
