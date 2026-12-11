@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e452ec12-3728-5a7d-a7eb-312a128acdf7",
+  "slug": "christmas-night-sleigh-runner-marks",
+  "name": "Twin sleigh-runner impressions",
+  "description": "Two faint parallel curved impressions in compacted snow; cosmetic ground layer only.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Twin sleigh-runner impressions",
+    "Christmas Night",
+    "holiday"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.919351,
+    "height": 0.003382,
+    "depth": 3.174981,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.460404,
+      0.0,
+      -1.593981
+    ],
+    "max": [
+      0.458946,
+      0.003382,
+      1.581
+    ],
+    "center": [
+      -0.000729,
+      0.001691,
+      -0.006491
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "runner-left",
+      "type": "attachment",
+      "node": "christmas-night-sleigh-runner-marks::runner-left",
+      "position": [
+        -0.371,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "runner-right",
+      "type": "attachment",
+      "node": "christmas-night-sleigh-runner-marks::runner-right",
+      "position": [
+        0.371,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "christmas-night-sleigh-runner-marks::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1804,
+    "vertex_count": 3378,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 123376,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "christmas-night-sleigh-runner-marks.glb",
+    "thumbnail": "christmas-night-sleigh-runner-marks.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Centered at support origin. Y-up glTF, front +Z (−Y Blender). Fictional static art only.",
+      "anchor": "christmas-night-sleigh-runner-marks::support",
+      "static_visual_only": true
+    },
+    "ground_overlay": {
+      "cosmetic": true,
+      "can_stack": false,
+      "use_host_terrain_collider": true,
+      "element_orientation": "Long direction −Z glTF / +Y Blender",
+      "thickness_cap_m": 0.004
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

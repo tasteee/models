@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "fbee6e80-cc58-5564-a007-8bd679cf9cdb",
+  "slug": "christmas-night-battery-lantern",
+  "name": "Battery lantern",
+  "description": "Named warm emissive mesh and independent glass; no runtime illumination.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Safe-Room Dressing",
+    "Comanche",
+    "residential exterior",
+    "tabletop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.176,
+    "height": 0.3542,
+    "depth": 0.178663,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.088,
+      0.0,
+      -0.086663
+    ],
+    "max": [
+      0.088,
+      0.3542,
+      0.092
+    ],
+    "center": [
+      0.0,
+      0.1771,
+      0.002668
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "rubber",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "emitter",
+      "type": "attachment",
+      "node": "christmas-night-battery-lantern::emitter",
+      "position": [
+        0.0,
+        0.148,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "christmas-night-battery-lantern::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1332,
+    "vertex_count": 2800,
+    "mesh_count": 16,
+    "primitive_count": 16,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 95448,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "christmas-night-battery-lantern.glb",
+    "thumbnail": "christmas-night-battery-lantern.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "GLTF +Z is front. Named warm emissive mesh and independent glass; no runtime illumination.",
+      "static_visual_only": true
+    },
+    "lamps": {
+      "material": "Lantern emitter - intensity hook",
+      "node": "Lantern interior light sleeve",
+      "emitter_anchor": "christmas-night-battery-lantern::emitter",
+      "baked_light": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

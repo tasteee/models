@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b8280d2a-a36b-5c93-9503-eae595a6836f",
+  "slug": "christmas-night-rooftop-span-elbow",
+  "name": "Right angle rooftop game transition",
+  "description": "Right angle rooftop game transition. Original stylized Christmas game art.",
+  "category": "architecture",
+  "subcategories": [
+    "roofs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Rooftop Route Pieces",
+    "Comanche",
+    "residential exterior",
+    "floor",
+    "Christmas",
+    "Rooftop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.203,
+    "depth": 2.4384,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6096,
+      -0.203,
+      -2.4384
+    ],
+    "max": [
+      1.8288,
+      0.0,
+      0.0
+    ],
+    "center": [
+      0.6096,
+      -0.1015,
+      -1.2192
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "start-floor",
+      "type": "attachment",
+      "node": "christmas-night-rooftop-span-elbow::start-floor",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-floor",
+      "type": "attachment",
+      "node": "christmas-night-rooftop-span-elbow::end-floor",
+      "position": [
+        1.8288,
+        0.0,
+        -1.8288
+      ],
+      "rotation": [
+        0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ]
+    },
+    {
+      "id": "exit-edge-left",
+      "type": "attachment",
+      "node": "christmas-night-rooftop-span-elbow::exit-edge-left",
+      "position": [
+        1.8288,
+        0.0,
+        -2.4384
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "exit-edge-right",
+      "type": "attachment",
+      "node": "christmas-night-rooftop-span-elbow::exit-edge-right",
+      "position": [
+        1.8288,
+        0.0,
+        -1.2192
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 264,
+    "vertex_count": 516,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 24492,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "christmas-night-rooftop-span-elbow.glb",
+    "thumbnail": "christmas-night-rooftop-span-elbow.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Start origin, leaves along Blender +X at (1.8288,1.8288,0)m. Exact 1.2192 m entry and exit width and flush support.",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

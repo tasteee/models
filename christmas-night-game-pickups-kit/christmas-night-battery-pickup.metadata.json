@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f1127c53-4bc3-57b9-b924-072070055383",
+  "slug": "christmas-night-battery-pickup",
+  "name": "Three-cell battery pickup",
+  "description": "Stylized visible three-cell silhouette. Static and not functional.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Readable Pickups",
+    "Comanche",
+    "residential exterior",
+    "ground"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.213,
+    "height": 0.2575,
+    "depth": 0.191,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1065,
+      0.0,
+      -0.09
+    ],
+    "max": [
+      0.1065,
+      0.2575,
+      0.101
+    ],
+    "center": [
+      0.0,
+      0.12875,
+      0.0055
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "christmas-night-battery-pickup::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "pickup-anchor",
+      "type": "attachment",
+      "node": "christmas-night-battery-pickup::pickup-anchor",
+      "position": [
+        0.0,
+        0.12875,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 864,
+    "vertex_count": 1638,
+    "mesh_count": 15,
+    "primitive_count": 15,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 62000,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "christmas-night-battery-pickup.glb",
+    "thumbnail": "christmas-night-battery-pickup.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "GLTF +Z is front. Stylized visible three-cell silhouette. Static and not functional.",
+      "static_visual_only": true
+    },
+    "pickup": {
+      "visual_only": true,
+      "kind": "battery",
+      "preview_anchor": "christmas-night-battery-pickup::pickup-anchor",
+      "runtime_logic": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
