@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "32181c98-2546-5bec-8faa-53c7c7e9acb8",
+  "slug": "world-street-joins-driveway-full-crossing",
+  "name": "Driveway apron spanning sidewalk and verge",
+  "description": "Single two-meter replacement for both sidewalk and verge in one station. Road and ditch remain separate.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "shared-joins"
+  ],
+  "aliases": [
+    "Modular Streets",
+    "matched corner",
+    "Composite"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0,
+    "height": 0.28,
+    "depth": 3.0,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.13,
+      -3.0
+    ],
+    "max": [
+      2.0,
+      0.15,
+      0.0
+    ],
+    "center": [
+      1.0,
+      0.01,
+      -1.5
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-in",
+      "type": "attachment",
+      "node": "world-street-joins-driveway-full-crossing::join-in",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-out",
+      "type": "attachment",
+      "node": "world-street-joins-driveway-full-crossing::join-out",
+      "position": [
+        2,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 210,
+    "vertex_count": 300,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 12708,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-street-joins-driveway-full-crossing.glb",
+    "thumbnail": "world-street-joins-driveway-full-crossing.webp"
+  },
+  "extensions": {
+    "queue_slot": 90,
+    "join_family": "Composite",
+    "profile_in": [
+      [
+        0,
+        -0.13
+      ],
+      [
+        0,
+        0.123
+      ],
+      [
+        0.027,
+        0.15
+      ],
+      [
+        0.19,
+        0.15
+      ],
+      [
+        1.8,
+        0.15
+      ],
+      [
+        2.08,
+        0.142
+      ],
+      [
+        2.63,
+        0.117
+      ],
+      [
+        3,
+        0.1
+      ],
+      [
+        3,
+        -0.13
+      ]
+    ],
+    "profile_out": [
+      [
+        0,
+        -0.13
+      ],
+      [
+        0,
+        0.123
+      ],
+      [
+        0.027,
+        0.15
+      ],
+      [
+        0.19,
+        0.15
+      ],
+      [
+        1.8,
+        0.15
+      ],
+      [
+        2.08,
+        0.142
+      ],
+      [
+        2.63,
+        0.117
+      ],
+      [
+        3,
+        0.1
+      ],
+      [
+        3,
+        -0.13
+      ]
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

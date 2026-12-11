@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "68ac4cb9-67cf-5f55-9179-1bcf1d5e676f",
+  "slug": "world-dumpster-enclosure-masonry-return",
+  "name": "Dumpster enclosure return wall",
+  "description": "L-shaped service screen with a 2.10 m clear gate aperture and matching separate hinge datum. Dumpster not included.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "service-lane"
+  ],
+  "aliases": [
+    "Alleys and Service Yards",
+    "rear service",
+    "alley"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.684,
+    "height": 1.9925,
+    "depth": 2.9175,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.239,
+      0.0,
+      -2.759
+    ],
+    "max": [
+      2.445,
+      1.9925,
+      0.1585
+    ],
+    "center": [
+      1.103,
+      0.99625,
+      -1.30025
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "gate-hinge",
+      "type": "attachment",
+      "node": "world-dumpster-enclosure-masonry-return::gate-hinge",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "latch-edge",
+      "type": "attachment",
+      "node": "world-dumpster-enclosure-masonry-return::latch-edge",
+      "position": [
+        2.1,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 312,
+    "vertex_count": 624,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 20980,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-dumpster-enclosure-masonry-return.glb",
+    "thumbnail": "world-dumpster-enclosure-masonry-return.webp"
+  },
+  "extensions": {
+    "queue_slot": 7,
+    "placement_note": "Model-only; no runtime logic or collision. Named join nodes are provided where planned."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

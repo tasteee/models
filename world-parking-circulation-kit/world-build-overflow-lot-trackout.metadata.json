@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c260dc10-5123-563d-a736-f63cbc5d96ed",
+  "slug": "world-build-overflow-lot-trackout",
+  "name": "Gravel overflow lot with track-out",
+  "description": "An irregular gravel-to-asphalt edge with offset tire traces and embedded stones.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "world-building",
+    "outdoor",
+    "parking",
+    "circulation"
+  ],
+  "aliases": [
+    "Parking and Vehicle Circulation",
+    "parking",
+    "reusable world building"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 5.0,
+    "height": 0.207,
+    "depth": 5.0,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.172,
+      -5.0
+    ],
+    "max": [
+      5.0,
+      0.035,
+      0.0
+    ],
+    "center": [
+      2.5,
+      -0.0685,
+      -2.5
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal",
+    "stone",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "origin-corner",
+      "node": "world-build-overflow-lot-trackout::origin-corner",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    },
+    {
+      "id": "opposite-corner",
+      "node": "world-build-overflow-lot-trackout::opposite-corner",
+      "position": [
+        5,
+        0,
+        -5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 436,
+    "vertex_count": 852,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 26544,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-build-overflow-lot-trackout.glb",
+    "thumbnail": "world-build-overflow-lot-trackout.webp"
+  },
+  "extensions": {
+    "queue_slot": 37,
+    "placement_detail": "Use meter-scale named points. No configured collision or game snapping."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

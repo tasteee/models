@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3d408681-300d-5683-8925-d6a46bbf33cf",
+  "slug": "world-build-conduit-bank-wall-exit",
+  "name": "Conduit bank wall-end transition",
+  "description": "Three cast sleeve transitions and a compact vertical face collar for trench-to-service edges.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "world-building",
+    "outdoor",
+    "utility-network",
+    "modular"
+  ],
+  "aliases": [
+    "Utility Network Connections",
+    "utility",
+    "reusable world building"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.57,
+    "height": 0.5,
+    "depth": 0.9,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.74,
+      0.0,
+      -0.45
+    ],
+    "max": [
+      0.83,
+      0.5,
+      0.45
+    ],
+    "center": [
+      0.045,
+      0.25,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "trench-side",
+      "node": "world-build-conduit-bank-wall-exit::trench-side",
+      "position": [
+        -0.74,
+        0.22,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    },
+    {
+      "id": "wall-side",
+      "node": "world-build-conduit-bank-wall-exit::wall-side",
+      "position": [
+        0.715,
+        0.22,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 368,
+    "vertex_count": 576,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 20284,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-build-conduit-bank-wall-exit.glb",
+    "thumbnail": "world-build-conduit-bank-wall-exit.webp"
+  },
+  "extensions": {
+    "queue_slot": 19,
+    "placement_detail": "Use meter-scale named points. No configured collision or game snapping."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

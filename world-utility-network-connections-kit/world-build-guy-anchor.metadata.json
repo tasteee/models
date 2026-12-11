@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "410f463d-c5a8-5a29-9140-385c231fa685",
+  "slug": "world-build-guy-anchor",
+  "name": "Guy wire anchor and yellow guard",
+  "description": "Diagonal grounded tie with a steel wire, yellow stand-off guard, and partially buried plate.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "world-building",
+    "outdoor",
+    "utility-network",
+    "modular"
+  ],
+  "aliases": [
+    "Utility Network Connections",
+    "utility",
+    "reusable world building"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.442034,
+    "height": 2.982281,
+    "depth": 0.42,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.245,
+      0.0,
+      -0.21
+    ],
+    "max": [
+      2.197034,
+      2.982281,
+      0.21
+    ],
+    "center": [
+      0.976017,
+      1.491141,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground-anchor",
+      "node": "world-build-guy-anchor::ground-anchor",
+      "position": [
+        0.1,
+        0.085,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    },
+    {
+      "id": "pole-attachment",
+      "node": "world-build-guy-anchor::pole-attachment",
+      "position": [
+        2.18,
+        2.97,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 344,
+    "vertex_count": 648,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 21304,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-build-guy-anchor.glb",
+    "thumbnail": "world-build-guy-anchor.webp"
+  },
+  "extensions": {
+    "queue_slot": 16,
+    "placement_detail": "Use meter-scale named points. No configured collision or game snapping."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

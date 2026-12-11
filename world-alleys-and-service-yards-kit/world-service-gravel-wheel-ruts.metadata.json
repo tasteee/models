@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "5edbedc1-c5f0-5fca-8718-4f25470c8b39",
+  "slug": "world-service-gravel-wheel-ruts",
+  "name": "Gravel loading shoulder with tire ruts",
+  "description": "Four-meter gravel shoulder sculpted with two separate tire depressions and a preserved median.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "service-lane"
+  ],
+  "aliases": [
+    "Alleys and Service Yards",
+    "rear service",
+    "alley"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.0,
+    "height": 0.198918,
+    "depth": 3.6,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.18,
+      -3.6
+    ],
+    "max": [
+      4.0,
+      0.018918,
+      0.0
+    ],
+    "center": [
+      2.0,
+      -0.080541,
+      -1.8
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-in",
+      "type": "attachment",
+      "node": "world-service-gravel-wheel-ruts::join-in",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-out",
+      "type": "attachment",
+      "node": "world-service-gravel-wheel-ruts::join-out",
+      "position": [
+        4,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 576,
+    "vertex_count": 1284,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 37780,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-service-gravel-wheel-ruts.glb",
+    "thumbnail": "world-service-gravel-wheel-ruts.webp"
+  },
+  "extensions": {
+    "queue_slot": 6,
+    "placement_note": "Model-only; no runtime logic or collision. Named join nodes are provided where planned."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

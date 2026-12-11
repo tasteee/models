@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "13b99279-6bd0-55fa-815b-ad6e9e8c9216",
+  "slug": "world-build-corner-tension-span",
+  "name": "Corner utility span with tension break",
+  "description": "Two incoming conductors bend through a plate-mounted strain break, then leave on a separate diagonal line.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "world-building",
+    "outdoor",
+    "utility-network",
+    "modular"
+  ],
+  "aliases": [
+    "Utility Network Connections",
+    "utility",
+    "reusable world building"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 7.225415,
+    "height": 0.510423,
+    "depth": 4.304914,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.007117,
+      -0.432423,
+      -3.804914
+    ],
+    "max": [
+      7.218298,
+      0.078,
+      0.5
+    ],
+    "center": [
+      3.605591,
+      -0.177212,
+      -1.652457
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "incoming",
+      "node": "world-build-corner-tension-span::incoming",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    },
+    {
+      "id": "tension-break",
+      "node": "world-build-corner-tension-span::tension-break",
+      "position": [
+        4.55,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    },
+    {
+      "id": "branch-end",
+      "node": "world-build-corner-tension-span::branch-end",
+      "position": [
+        7.2,
+        -0.05,
+        -3.48
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1148,
+    "vertex_count": 2072,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 59596,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-build-corner-tension-span.glb",
+    "thumbnail": "world-build-corner-tension-span.webp"
+  },
+  "extensions": {
+    "queue_slot": 13,
+    "placement_detail": "Use meter-scale named points. No configured collision or game snapping."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

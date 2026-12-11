@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3b365a65-9e6f-5ba1-bc5d-90815c9c24df",
+  "slug": "world-build-parking-deck-approach",
+  "name": "Parking deck-to-open-lot apron",
+  "description": "At-grade approach shifts gradually to a 0.20 m raised deck datum with a dark pressure joint.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "world-building",
+    "outdoor",
+    "parking",
+    "circulation"
+  ],
+  "aliases": [
+    "Parking and Vehicle Circulation",
+    "parking",
+    "reusable world building"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 6.0,
+    "height": 0.385,
+    "depth": 5.0,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.172,
+      -5.0
+    ],
+    "max": [
+      6.0,
+      0.213,
+      0.0
+    ],
+    "center": [
+      3.0,
+      0.0205,
+      -2.5
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal",
+    "stone",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "origin-corner",
+      "node": "world-build-parking-deck-approach::origin-corner",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    },
+    {
+      "id": "opposite-corner",
+      "node": "world-build-parking-deck-approach::opposite-corner",
+      "position": [
+        6,
+        0,
+        -5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    },
+    {
+      "id": "deck-datum",
+      "node": "world-build-parking-deck-approach::deck-datum",
+      "position": [
+        3,
+        0.2,
+        -5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 120,
+    "vertex_count": 240,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 10380,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-build-parking-deck-approach.glb",
+    "thumbnail": "world-build-parking-deck-approach.webp"
+  },
+  "extensions": {
+    "queue_slot": 40,
+    "placement_detail": "Use meter-scale named points. No configured collision or game snapping."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c6a75cbd-602b-5cf0-89dc-33a262be641d",
+  "slug": "world-street-joins-swale-corner-45",
+  "name": "45° storm swale adapter",
+  "description": "Open channel with the same two end profiles, bank heights and invert as the straight swale.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "shared-joins"
+  ],
+  "aliases": [
+    "Modular Streets",
+    "matched corner",
+    "Drainage"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.474874,
+    "height": 0.75,
+    "depth": 2.43934,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.65,
+      -5.43934
+    ],
+    "max": [
+      2.474874,
+      0.1,
+      -3.0
+    ],
+    "center": [
+      1.237437,
+      -0.275,
+      -4.21967
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-in",
+      "type": "attachment",
+      "node": "world-street-joins-swale-corner-45::join-in",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-out",
+      "type": "attachment",
+      "node": "world-street-joins-swale-corner-45::join-out",
+      "position": [
+        4.596194077712559,
+        0.0,
+        -1.9038059222874408
+      ],
+      "rotation": [
+        0,
+        0.3826834323650898,
+        0,
+        0.9238795325112867
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 156,
+    "vertex_count": 272,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 10368,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-street-joins-swale-corner-45.glb",
+    "thumbnail": "world-street-joins-swale-corner-45.webp"
+  },
+  "extensions": {
+    "queue_slot": 85,
+    "join_family": "Drainage",
+    "profile_in": [
+      [
+        3,
+        -0.65
+      ],
+      [
+        3,
+        0.1
+      ],
+      [
+        3.29,
+        0.075
+      ],
+      [
+        3.79,
+        -0.385
+      ],
+      [
+        4.21,
+        -0.385
+      ],
+      [
+        4.71,
+        0.075
+      ],
+      [
+        5,
+        0.1
+      ],
+      [
+        5,
+        -0.65
+      ]
+    ],
+    "profile_out": [
+      [
+        3,
+        -0.65
+      ],
+      [
+        3,
+        0.1
+      ],
+      [
+        3.29,
+        0.075
+      ],
+      [
+        3.79,
+        -0.385
+      ],
+      [
+        4.21,
+        -0.385
+      ],
+      [
+        4.71,
+        0.075
+      ],
+      [
+        5,
+        0.1
+      ],
+      [
+        5,
+        -0.65
+      ]
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

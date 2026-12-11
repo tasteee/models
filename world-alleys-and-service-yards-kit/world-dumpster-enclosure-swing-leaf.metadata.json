@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "6ffdbd6a-ec24-5e0d-b47a-0ccbe1aa714b",
+  "slug": "world-dumpster-enclosure-swing-leaf",
+  "name": "Dumpster enclosure gate leaf",
+  "description": "Separate 2.10 m opening leaf with braces and hardware. Root at the vertical hinge axis; no animation or collider.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "service-lane"
+  ],
+  "aliases": [
+    "Alleys and Service Yards",
+    "rear service",
+    "alley"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.1445,
+    "height": 1.602,
+    "depth": 0.1335,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.0435,
+      0.07,
+      -0.06
+    ],
+    "max": [
+      2.101,
+      1.672,
+      0.0735
+    ],
+    "center": [
+      1.02875,
+      0.871,
+      0.00675
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "hinge-axis",
+      "type": "attachment",
+      "node": "world-dumpster-enclosure-swing-leaf::hinge-axis",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 464,
+    "vertex_count": 888,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 27680,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-dumpster-enclosure-swing-leaf.glb",
+    "thumbnail": "world-dumpster-enclosure-swing-leaf.webp"
+  },
+  "extensions": {
+    "queue_slot": 8,
+    "placement_note": "Model-only; no runtime logic or collision. Named join nodes are provided where planned.",
+    "hardware_root": "mesh root at hinge ground datum; GLB +Y rotation"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

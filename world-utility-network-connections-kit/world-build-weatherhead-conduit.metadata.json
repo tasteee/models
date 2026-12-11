@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a4c88c30-5643-541d-965a-e934232c39a6",
+  "slug": "world-build-weatherhead-conduit",
+  "name": "Wall weatherhead and drip-loop conduit",
+  "description": "Wall-facing weatherhead with a downturned cap, three drip loops, and an individual steel mast.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "world-building",
+    "outdoor",
+    "utility-network",
+    "modular"
+  ],
+  "aliases": [
+    "Utility Network Connections",
+    "utility",
+    "reusable world building"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.23,
+    "height": 1.678794,
+    "depth": 0.521126,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.115,
+      0.04,
+      -0.07
+    ],
+    "max": [
+      0.115,
+      1.718794,
+      0.451126
+    ],
+    "center": [
+      0.0,
+      0.879397,
+      0.190563
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-face",
+      "node": "world-build-weatherhead-conduit::wall-face",
+      "position": [
+        0,
+        0,
+        -0.07
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    },
+    {
+      "id": "conduit-bottom",
+      "node": "world-build-weatherhead-conduit::conduit-bottom",
+      "position": [
+        0,
+        0.04,
+        0.062
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 402,
+    "vertex_count": 740,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 23880,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-build-weatherhead-conduit.glb",
+    "thumbnail": "world-build-weatherhead-conduit.webp"
+  },
+  "extensions": {
+    "queue_slot": 15,
+    "placement_detail": "Use meter-scale named points. No configured collision or game snapping."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

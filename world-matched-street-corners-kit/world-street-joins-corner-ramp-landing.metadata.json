@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ac27a391-2391-5283-b3c0-32e15adc45c9",
+  "slug": "world-street-joins-corner-ramp-landing",
+  "name": "Curb ramp with a level rear landing",
+  "description": "Wide approach lane and a separate 0.47 m flat rear strip. Original game art, not an accessibility certification.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "shared-joins"
+  ],
+  "aliases": [
+    "Modular Streets",
+    "matched corner",
+    "Sidewalk"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0,
+    "height": 0.27,
+    "depth": 1.8,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.12,
+      -1.8
+    ],
+    "max": [
+      2.0,
+      0.15,
+      0.0
+    ],
+    "center": [
+      1.0,
+      0.015,
+      -0.9
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-in",
+      "type": "attachment",
+      "node": "world-street-joins-corner-ramp-landing::join-in",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-out",
+      "type": "attachment",
+      "node": "world-street-joins-corner-ramp-landing::join-out",
+      "position": [
+        2,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 496,
+    "vertex_count": 872,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 26740,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-street-joins-corner-ramp-landing.glb",
+    "thumbnail": "world-street-joins-corner-ramp-landing.webp"
+  },
+  "extensions": {
+    "queue_slot": 88,
+    "join_family": "Sidewalk",
+    "profile_in": [
+      [
+        0,
+        -0.12
+      ],
+      [
+        0,
+        0.123
+      ],
+      [
+        0.027,
+        0.15
+      ],
+      [
+        0.19,
+        0.15
+      ],
+      [
+        0.7,
+        0.15
+      ],
+      [
+        1.33,
+        0.15
+      ],
+      [
+        1.8,
+        0.15
+      ],
+      [
+        1.8,
+        -0.12
+      ]
+    ],
+    "profile_out": [
+      [
+        0,
+        -0.12
+      ],
+      [
+        0,
+        0.123
+      ],
+      [
+        0.027,
+        0.15
+      ],
+      [
+        0.19,
+        0.15
+      ],
+      [
+        0.7,
+        0.15
+      ],
+      [
+        1.33,
+        0.15
+      ],
+      [
+        1.8,
+        0.15
+      ],
+      [
+        1.8,
+        -0.12
+      ]
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

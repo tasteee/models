@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "aa73a13b-1c00-534c-b190-847a85f7c789",
+  "slug": "world-build-protected-pole-riser",
+  "name": "Pole riser with a protective shroud",
+  "description": "Pole-facing conduit with steel straps and a low green shield. The back mount is not a complete pole.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "world-building",
+    "outdoor",
+    "utility-network",
+    "modular"
+  ],
+  "aliases": [
+    "Utility Network Connections",
+    "utility",
+    "reusable world building"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.34,
+    "height": 2.823072,
+    "depth": 0.521809,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.17,
+      0.0,
+      -0.07
+    ],
+    "max": [
+      0.17,
+      2.823072,
+      0.451809
+    ],
+    "center": [
+      0.0,
+      1.411536,
+      0.190905
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "pole-plane",
+      "node": "world-build-protected-pole-riser::pole-plane",
+      "position": [
+        0,
+        0,
+        -0.071
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    },
+    {
+      "id": "ground-entry",
+      "node": "world-build-protected-pole-riser::ground-entry",
+      "position": [
+        0,
+        0,
+        0.12
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "type": "attachment"
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 216,
+    "vertex_count": 416,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 14704,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-build-protected-pole-riser.glb",
+    "thumbnail": "world-build-protected-pole-riser.webp"
+  },
+  "extensions": {
+    "queue_slot": 17,
+    "placement_detail": "Use meter-scale named points. No configured collision or game snapping."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "6d73c5ad-37ca-5862-a049-9e9d3f2557d1",
+  "slug": "world-street-joins-terrain-corner-45",
+  "name": "45° terrain verge adapter",
+  "description": "Dirt and short turf band sharing the exact inner and outer edges of its 45° neighbors.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "shared-joins"
+  ],
+  "aliases": [
+    "Modular Streets",
+    "matched corner",
+    "Terrain edge"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.323402,
+    "height": 0.28,
+    "depth": 2.225127,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.13,
+      -4.025126
+    ],
+    "max": [
+      3.323402,
+      0.15,
+      -1.8
+    ],
+    "center": [
+      1.661701,
+      0.01,
+      -2.912563
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-in",
+      "type": "attachment",
+      "node": "world-street-joins-terrain-corner-45::join-in",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-out",
+      "type": "attachment",
+      "node": "world-street-joins-terrain-corner-45::join-out",
+      "position": [
+        4.596194077712559,
+        0.0,
+        -1.9038059222874408
+      ],
+      "rotation": [
+        0,
+        0.3826834323650898,
+        0,
+        0.9238795325112867
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 116,
+    "vertex_count": 212,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 8736,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-street-joins-terrain-corner-45.glb",
+    "thumbnail": "world-street-joins-terrain-corner-45.webp"
+  },
+  "extensions": {
+    "queue_slot": 84,
+    "join_family": "Terrain edge",
+    "profile_in": [
+      [
+        1.8,
+        -0.13
+      ],
+      [
+        1.8,
+        0.15
+      ],
+      [
+        2.08,
+        0.142
+      ],
+      [
+        2.63,
+        0.117
+      ],
+      [
+        3,
+        0.1
+      ],
+      [
+        3,
+        -0.13
+      ]
+    ],
+    "profile_out": [
+      [
+        1.8,
+        -0.13
+      ],
+      [
+        1.8,
+        0.15
+      ],
+      [
+        2.08,
+        0.142
+      ],
+      [
+        2.63,
+        0.117
+      ],
+      [
+        3,
+        0.1
+      ],
+      [
+        3,
+        -0.13
+      ]
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

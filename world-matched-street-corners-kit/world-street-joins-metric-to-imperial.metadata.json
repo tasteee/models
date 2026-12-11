@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c38840f6-3d2e-5c8c-9566-701f53b983ce",
+  "slug": "world-street-joins-metric-to-imperial",
+  "name": "Metric-to-five-foot sidewalk adapter",
+  "description": "Transitions to the exported 1.524 m-wide, 0.1524 m-high older sidewalk. Fits the old sidewalk itself, not its separate curb.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "shared-joins"
+  ],
+  "aliases": [
+    "Modular Streets",
+    "matched corner",
+    "Sidewalk"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0,
+    "height": 0.2724,
+    "depth": 1.8,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.12,
+      -1.8
+    ],
+    "max": [
+      2.0,
+      0.1524,
+      0.0
+    ],
+    "center": [
+      1.0,
+      0.0162,
+      -0.9
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-in",
+      "type": "attachment",
+      "node": "world-street-joins-metric-to-imperial::join-in",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-out",
+      "type": "attachment",
+      "node": "world-street-joins-metric-to-imperial::join-out",
+      "position": [
+        2,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 80,
+    "vertex_count": 148,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 6872,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-street-joins-metric-to-imperial.glb",
+    "thumbnail": "world-street-joins-metric-to-imperial.webp"
+  },
+  "extensions": {
+    "queue_slot": 89,
+    "join_family": "Sidewalk",
+    "profile_in": [
+      [
+        0,
+        -0.12
+      ],
+      [
+        0,
+        0.123
+      ],
+      [
+        0.027,
+        0.15
+      ],
+      [
+        0.19,
+        0.15
+      ],
+      [
+        1.8,
+        0.15
+      ],
+      [
+        1.8,
+        -0.12
+      ]
+    ],
+    "profile_out": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0.129
+      ],
+      [
+        0,
+        0.1524
+      ],
+      [
+        0.19,
+        0.1524
+      ],
+      [
+        1.524,
+        0.1524
+      ],
+      [
+        1.524,
+        0
+      ]
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

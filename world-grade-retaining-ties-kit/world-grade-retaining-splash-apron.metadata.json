@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c2b620d3-51c9-5217-a7ef-41b103ffa5bf",
+  "slug": "world-grade-retaining-splash-apron",
+  "name": "Retaining wall drain with splash apron",
+  "description": "A modeled through-hole at the wall and a sloped stained splash apron. No flow or collision behavior.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "retaining-wall"
+  ],
+  "aliases": [
+    "Retaining wall",
+    "Grade transitions",
+    "Modular world"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0,
+    "height": 0.954,
+    "depth": 1.06,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.14,
+      -0.31
+    ],
+    "max": [
+      2.0,
+      0.814,
+      0.75
+    ],
+    "center": [
+      1.0,
+      0.337,
+      0.22
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "stone",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-throat",
+      "type": "attachment",
+      "node": "world-grade-retaining-splash-apron::wall-throat",
+      "position": [
+        1,
+        0.33,
+        -0.31
+      ],
+      "rotation": [
+        0,
+        0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    },
+    {
+      "id": "apron-exit",
+      "type": "attachment",
+      "node": "world-grade-retaining-splash-apron::apron-exit",
+      "position": [
+        1,
+        0.038,
+        0.75
+      ],
+      "rotation": [
+        0,
+        -0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 350,
+    "vertex_count": 570,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 20256,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-grade-retaining-splash-apron.glb",
+    "thumbnail": "world-grade-retaining-splash-apron.webp"
+  },
+  "extensions": {
+    "queue_slot": 30,
+    "module_unit": "meters",
+    "fit_scope": "see fit-proof.json; no gameplay tests"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

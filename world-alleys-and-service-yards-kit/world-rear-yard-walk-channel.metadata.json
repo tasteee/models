@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "28992e3f-bd20-5f6e-a2b0-f3e9ae200100",
+  "slug": "world-rear-yard-walk-channel",
+  "name": "Rear-yard pedestrian channel",
+  "description": "Protected path alongside a rear service drive, with grounded posts and separate paint inlays.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "service-lane"
+  ],
+  "aliases": [
+    "Alleys and Service Yards",
+    "rear service",
+    "alley"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.0,
+    "height": 0.764,
+    "depth": 2.38,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.16,
+      -1.66
+    ],
+    "max": [
+      4.0,
+      0.604,
+      0.72
+    ],
+    "center": [
+      2.0,
+      0.222,
+      -0.47
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "walk-in",
+      "type": "attachment",
+      "node": "world-rear-yard-walk-channel::walk-in",
+      "position": [
+        0,
+        0.075,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "walk-out",
+      "type": "attachment",
+      "node": "world-rear-yard-walk-channel::walk-out",
+      "position": [
+        4,
+        0.075,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 918,
+    "vertex_count": 1536,
+    "mesh_count": 1,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 45984,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-rear-yard-walk-channel.glb",
+    "thumbnail": "world-rear-yard-walk-channel.webp"
+  },
+  "extensions": {
+    "queue_slot": 10,
+    "placement_note": "Model-only; no runtime logic or collision. Named join nodes are provided where planned."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

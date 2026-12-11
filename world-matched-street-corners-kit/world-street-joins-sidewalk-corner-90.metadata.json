@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "14554fbb-ab45-5005-b2dc-c61a61ef722e",
+  "slug": "world-street-joins-sidewalk-corner-90",
+  "name": "Broad 90° sidewalk to match existing swale",
+  "description": "A new broad walk to match the existing 6.5 m swale bend rather than duplicating that swale.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "shared-joins"
+  ],
+  "aliases": [
+    "Modular Streets",
+    "matched corner",
+    "Sidewalk"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 6.5,
+    "height": 0.2703,
+    "depth": 6.5,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.12,
+      -6.5
+    ],
+    "max": [
+      6.5,
+      0.1503,
+      0.0
+    ],
+    "center": [
+      3.25,
+      0.01515,
+      -3.25
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-in",
+      "type": "attachment",
+      "node": "world-street-joins-sidewalk-corner-90::join-in",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-out",
+      "type": "attachment",
+      "node": "world-street-joins-sidewalk-corner-90::join-out",
+      "position": [
+        6.5,
+        0.0,
+        -6.499999999999999
+      ],
+      "rotation": [
+        0,
+        0.7071067811865475,
+        0,
+        0.7071067811865476
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 162,
+    "vertex_count": 254,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 9924,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-street-joins-sidewalk-corner-90.glb",
+    "thumbnail": "world-street-joins-sidewalk-corner-90.webp"
+  },
+  "extensions": {
+    "queue_slot": 82,
+    "join_family": "Sidewalk",
+    "profile_in": [
+      [
+        0,
+        -0.12
+      ],
+      [
+        0,
+        0.123
+      ],
+      [
+        0.027,
+        0.15
+      ],
+      [
+        0.19,
+        0.15
+      ],
+      [
+        1.8,
+        0.15
+      ],
+      [
+        1.8,
+        -0.12
+      ]
+    ],
+    "profile_out": [
+      [
+        0,
+        -0.12
+      ],
+      [
+        0,
+        0.123
+      ],
+      [
+        0.027,
+        0.15
+      ],
+      [
+        0.19,
+        0.15
+      ],
+      [
+        1.8,
+        0.15
+      ],
+      [
+        1.8,
+        -0.12
+      ]
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

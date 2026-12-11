@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7d4b67e9-fd62-5595-9c37-7d995ce8b7d3",
+  "slug": "world-street-joins-terrain-pinch-companion",
+  "name": "Widened verge for the sidewalk pinch",
+  "description": "Follows the sidewalk pinch without opening a gap or moving the swale-side rail.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "shared-joins"
+  ],
+  "aliases": [
+    "Modular Streets",
+    "matched corner",
+    "Terrain edge"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0,
+    "height": 0.297,
+    "depth": 1.75,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.13,
+      -3.0
+    ],
+    "max": [
+      2.0,
+      0.167,
+      -1.25
+    ],
+    "center": [
+      1.0,
+      0.0185,
+      -2.125
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-in",
+      "type": "attachment",
+      "node": "world-street-joins-terrain-pinch-companion::join-in",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-out",
+      "type": "attachment",
+      "node": "world-street-joins-terrain-pinch-companion::join-out",
+      "position": [
+        2,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 114,
+    "vertex_count": 202,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 9040,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-street-joins-terrain-pinch-companion.glb",
+    "thumbnail": "world-street-joins-terrain-pinch-companion.webp"
+  },
+  "extensions": {
+    "queue_slot": 87,
+    "join_family": "Terrain edge",
+    "profile_in": [
+      [
+        1.8,
+        -0.13
+      ],
+      [
+        1.8,
+        0.15
+      ],
+      [
+        2.08,
+        0.142
+      ],
+      [
+        2.63,
+        0.117
+      ],
+      [
+        3,
+        0.1
+      ],
+      [
+        3,
+        -0.13
+      ]
+    ],
+    "profile_out": [
+      [
+        1.8,
+        -0.13
+      ],
+      [
+        1.8,
+        0.15
+      ],
+      [
+        2.08,
+        0.142
+      ],
+      [
+        2.63,
+        0.117
+      ],
+      [
+        3,
+        0.1
+      ],
+      [
+        3,
+        -0.13
+      ]
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

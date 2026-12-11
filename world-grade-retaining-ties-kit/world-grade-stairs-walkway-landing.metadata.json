@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a39b8046-acfd-55df-9297-5ff2d1f073bc",
+  "slug": "world-grade-stairs-walkway-landing",
+  "name": "Concrete stair-to-walkway landing adapter",
+  "description": "Real treads and landings connect the existing sidewalk at 0.15 m to a raised flat landing at 0.90 m.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "retaining-wall"
+  ],
+  "aliases": [
+    "Retaining wall",
+    "Grade transitions",
+    "Modular world"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.45,
+    "height": 1.0215,
+    "depth": 1.8,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.12,
+      -1.8
+    ],
+    "max": [
+      3.45,
+      0.9015,
+      0.0
+    ],
+    "center": [
+      1.725,
+      0.39075,
+      -0.9
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "stone",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "sidewalk-in",
+      "type": "attachment",
+      "node": "world-grade-stairs-walkway-landing::sidewalk-in",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "upper-landing",
+      "type": "attachment",
+      "node": "world-grade-stairs-walkway-landing::upper-landing",
+      "position": [
+        3.45,
+        0.9,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 152,
+    "vertex_count": 300,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 10904,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-grade-stairs-walkway-landing.glb",
+    "thumbnail": "world-grade-stairs-walkway-landing.webp"
+  },
+  "extensions": {
+    "queue_slot": 26,
+    "module_unit": "meters",
+    "fit_scope": "see fit-proof.json; no gameplay tests"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

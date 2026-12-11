@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "605d814b-a0ae-593e-bb1e-e565c3d58188",
+  "slug": "world-service-recessed-cart-route",
+  "name": "Recessed cart route across dock apron",
+  "description": "Inset .78 m cart path with real graded approaches and raised protective shoulders.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "service-lane"
+  ],
+  "aliases": [
+    "Alleys and Service Yards",
+    "rear service",
+    "alley"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.0,
+    "height": 0.6145,
+    "depth": 3.5,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.18,
+      -3.5
+    ],
+    "max": [
+      4.0,
+      0.4345,
+      0.0
+    ],
+    "center": [
+      2.0,
+      0.12725,
+      -1.75
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "route-in",
+      "type": "attachment",
+      "node": "world-service-recessed-cart-route::route-in",
+      "position": [
+        0,
+        0.36,
+        -1.75
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "route-out",
+      "type": "attachment",
+      "node": "world-service-recessed-cart-route::route-out",
+      "position": [
+        4,
+        0.36,
+        -1.75
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 140,
+    "vertex_count": 220,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 10176,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-service-recessed-cart-route.glb",
+    "thumbnail": "world-service-recessed-cart-route.webp"
+  },
+  "extensions": {
+    "queue_slot": 5,
+    "placement_note": "Model-only; no runtime logic or collision. Named join nodes are provided where planned."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
