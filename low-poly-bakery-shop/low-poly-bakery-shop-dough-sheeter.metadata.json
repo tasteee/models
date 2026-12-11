@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "489e8ff8-4e0e-54ab-936b-c69d9c9fa4c3",
+  "name": "Low-Poly Dough Sheeter",
+  "slug": "low-poly-bakery-shop-dough-sheeter",
+  "description": "Reversible bakery dough sheeter 2.1 m wide on a castered stand: a white roller housing with a blue stripe, chrome rollers, a roll-gap lever and a flour dredger on top, front control buttons, and two canvas conveyor tables that fold up, with a rolled sheet of dough on the left table.",
+  "category": "machinery",
+  "subcategories": [
+    "bakery-shop",
+    "bakery-equipment"
+  ],
+  "tags": [
+    "indoor",
+    "bakery",
+    "dough-sheeter",
+    "pastry",
+    "laminating",
+    "conveyor",
+    "kitchen-equipment",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "bakery",
+    "bakery shop",
+    "boulangerie",
+    "bread shop",
+    "patisserie",
+    "bakehouse",
+    "baking equipment",
+    "bakery equipment",
+    "Dough Sheeter"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.1,
+    "height": 1.468042,
+    "depth": 0.717,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.05,
+      0.0,
+      -0.3585
+    ],
+    "max": [
+      1.05,
+      1.468042,
+      0.3585
+    ],
+    "center": [
+      0.0,
+      0.734021,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stainless-steel",
+    "canvas",
+    "enamel"
+  ],
+  "colors": [
+    "white",
+    "blue",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.1,
+      1.468042,
+      0.717
+    ],
+    "offset": [
+      0.0,
+      0.734021,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1504,
+    "vertex_count": 2080,
+    "mesh_count": 3,
+    "primitive_count": 19,
+    "material_count": 14,
+    "texture_count": 0,
+    "file_size_bytes": 87804,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-bakery-shop-dough-sheeter.glb",
+    "thumbnail": "low-poly-bakery-shop-dough-sheeter.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "left-table",
+      "node": "Left table",
+      "pivot": [
+        -0.3,
+        0.918,
+        0.0035
+      ]
+    },
+    {
+      "id": "right-table",
+      "node": "Right table",
+      "pivot": [
+        0.3,
+        0.918,
+        0.0035
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stainless · Dough Sheeter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Casters · Dough Sheeter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Sheeter body · Dough Sheeter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Roller slot · Dough Sheeter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Chrome · Dough Sheeter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Blue stripe · Dough Sheeter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Black · Dough Sheeter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Control panel · Dough Sheeter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Forward button · Dough Sheeter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Stop button · Dough Sheeter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Reverse button · Dough Sheeter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Canvas belts · Dough Sheeter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Dough · Dough Sheeter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Flour · Dough Sheeter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Bakery Shop set (BK-DS)",
+      "tools/yard.py and tools/specs_bakery.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-bakery-shop",
+      "design_id": "BK-DS",
+      "shape": "machine",
+      "static": false,
+      "role": "machine"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-bakery-shop-dough-sheeter-lod1.glb",
+      "triangle_count": 1214,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-bakery-shop-dough-sheeter-lod2.glb",
+      "triangle_count": 850,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bakery-shop",
+    "collection_ids": [
+      "low-poly-bakery-shop"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "left-table-fold",
+      "node": "Left table",
+      "type": "revolute",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": -1.5,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.3,
+        0.918,
+        0.0035
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "right-table-fold",
+      "node": "Right table",
+      "type": "revolute",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.5,
+      "default": 0.0,
+      "pivot": [
+        0.3,
+        0.918,
+        0.0035
+      ],
+      "parent_part": null
+    }
+  ]
+}

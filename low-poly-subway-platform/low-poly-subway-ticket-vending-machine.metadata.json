@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "39f56518-db81-5073-a939-46d7a33faf17",
+  "name": "Low-Poly Subway Ticket Vending Machine",
+  "slug": "low-poly-subway-ticket-vending-machine",
+  "description": "Subway ticket vending machine 1.85 m tall: a pale gray cabinet with a blue TICKETS header, a tilted glowing touch screen in a dark bezel, a sloped ledge with a number keypad, card reader and green light, bill and coin slots, and a lit ticket and change tray with a ticket in it.",
+  "category": "electronics",
+  "subcategories": [
+    "subway-station"
+  ],
+  "tags": [
+    "indoor",
+    "subway",
+    "ticket-machine",
+    "vending-machine",
+    "fare",
+    "transit",
+    "station",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "subway",
+    "metro",
+    "underground",
+    "subway station",
+    "train platform",
+    "transit station",
+    "tube station",
+    "Subway Ticket Vending Machine"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.862,
+    "height": 1.87,
+    "depth": 0.66,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.431,
+      0.0,
+      -0.33
+    ],
+    "max": [
+      0.431,
+      1.87,
+      0.33
+    ],
+    "center": [
+      0.0,
+      0.935,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "glass",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.862,
+      1.87,
+      0.66
+    ],
+    "offset": [
+      0.0,
+      0.935,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1084,
+    "vertex_count": 1984,
+    "mesh_count": 2,
+    "primitive_count": 11,
+    "material_count": 11,
+    "texture_count": 0,
+    "file_size_bytes": 79824,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-subway-ticket-vending-machine.glb",
+    "thumbnail": "low-poly-subway-ticket-vending-machine.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cabinet · Subway Ticket Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Dark gray · Subway Ticket Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Blue header · Subway Ticket Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "White lettering · Subway Ticket Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Bezel · Subway Ticket Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Keypad keys · Subway Ticket Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Slots · Subway Ticket Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Brushed steel · Subway Ticket Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Touch screen · Subway Ticket Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Card light · Subway Ticket Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Tray light · Subway Ticket Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Subway Station Platform set (SW-TV)",
+      "tools/yard.py and tools/specs_subway.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-subway-platform",
+      "design_id": "SW-TV",
+      "shape": "kiosk",
+      "static": true,
+      "role": "kiosk",
+      "glow_materials": [
+        "Card light · Subway Ticket Vending Machine",
+        "Touch screen · Subway Ticket Vending Machine",
+        "Tray light · Subway Ticket Vending Machine"
+      ],
+      "glow_nodes": [
+        "Screen"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-subway-ticket-vending-machine-lod1.glb",
+      "triangle_count": 1020,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-subway-ticket-vending-machine-lod2.glb",
+      "triangle_count": 908,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-subway-platform",
+    "collection_ids": [
+      "low-poly-subway-platform"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

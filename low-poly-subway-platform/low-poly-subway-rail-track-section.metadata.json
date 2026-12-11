@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "015c1467-305e-5632-a466-de6c07b846c0",
+  "name": "Low-Poly Rail Track Section with Third Rail",
+  "slug": "low-poly-subway-rail-track-section",
+  "description": "Subway track section 4 m long on a concrete trackbed with ballast: concrete ties with tie plates and two standard-gauge rails with shiny heads, plus a third rail on ceramic insulators under a yellow DANGER protection board.",
+  "category": "infrastructure",
+  "subcategories": [
+    "subway-station"
+  ],
+  "tags": [
+    "indoor",
+    "subway",
+    "rail-track",
+    "third-rail",
+    "railway",
+    "tracks",
+    "transit",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "subway",
+    "metro",
+    "underground",
+    "subway station",
+    "train platform",
+    "transit station",
+    "tube station",
+    "Rail Track Section with Third Rail"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.0,
+    "height": 0.64,
+    "depth": 2.8175,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.0,
+      0.0,
+      -1.40875
+    ],
+    "max": [
+      2.0,
+      0.64,
+      1.40875
+    ],
+    "center": [
+      0.0,
+      0.32,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "concrete",
+    "ceramic"
+  ],
+  "colors": [
+    "gray",
+    "rust",
+    "yellow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      4.0,
+      0.64,
+      2.8175
+    ],
+    "offset": [
+      0.0,
+      0.32,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4748,
+    "vertex_count": 8086,
+    "mesh_count": 1,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 295140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-subway-rail-track-section.glb",
+    "thumbnail": "low-poly-subway-rail-track-section.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Trackbed · Rail Track Section with Third Rail",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Ballast · Rail Track Section with Third Rail",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Ballast stones · Rail Track Section with Third Rail",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Concrete ties · Rail Track Section with Third Rail",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Tie plates · Rail Track Section with Third Rail",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Rails · Rail Track Section with Third Rail",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Rail heads · Rail Track Section with Third Rail",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Insulators · Rail Track Section with Third Rail",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Protection board · Rail Track Section with Third Rail",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Warning text · Rail Track Section with Third Rail",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Subway Station Platform set (SW-RT)",
+      "tools/yard.py and tools/specs_subway.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-subway-platform",
+      "design_id": "SW-RT",
+      "shape": "track",
+      "static": true,
+      "role": "track"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-subway-rail-track-section-lod1.glb",
+      "triangle_count": 4444,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-subway-rail-track-section-lod2.glb",
+      "triangle_count": 3964,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-subway-platform",
+    "collection_ids": [
+      "low-poly-subway-platform"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

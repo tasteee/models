@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "9658bc2f-a231-50c8-ad7d-92416e566650",
+  "name": "Low-Poly Tray Return Trash Bin",
+  "slug": "low-poly-diner-tray-return-trash-bin",
+  "description": "Fast food trash receptacle 1.6 m tall in red: a stainless push flap with THANK YOU lettering that swings in, a lower door hinged on the left for the bin, a wood-tone tray shelf with a stack of orange trays and a paper cup, and a back hood with a yellow TRAYS sign.",
+  "category": "containers",
+  "subcategories": [
+    "diner",
+    "fast-food"
+  ],
+  "tags": [
+    "indoor",
+    "fast-food",
+    "trash-bin",
+    "tray-return",
+    "waste-receptacle",
+    "restaurant",
+    "push-flap",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "diner",
+    "retro diner",
+    "50s diner",
+    "fifties diner",
+    "fast food",
+    "burger joint",
+    "soda fountain",
+    "drive-in",
+    "drive-thru",
+    "restaurant",
+    "Tray Return Trash Bin"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.77,
+    "height": 1.62,
+    "depth": 0.67366,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.385,
+      0.0,
+      -0.33683
+    ],
+    "max": [
+      0.385,
+      1.62,
+      0.33683
+    ],
+    "center": [
+      0.0,
+      0.81,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "laminate",
+    "steel"
+  ],
+  "colors": [
+    "red",
+    "yellow",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.77,
+      1.62,
+      0.67366
+    ],
+    "offset": [
+      0.0,
+      0.81,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1880,
+    "vertex_count": 3140,
+    "mesh_count": 3,
+    "primitive_count": 12,
+    "material_count": 11,
+    "texture_count": 0,
+    "file_size_bytes": 121544,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-diner-tray-return-trash-bin.glb",
+    "thumbnail": "low-poly-diner-tray-return-trash-bin.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "flap",
+      "node": "Flap",
+      "pivot": [
+        0.0,
+        1.0,
+        0.2912
+      ]
+    },
+    {
+      "id": "door",
+      "node": "Door",
+      "pivot": [
+        -0.33,
+        0.35,
+        0.2832
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Kick base · Tray Return Trash Bin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cabinet · Tray Return Trash Bin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Opening · Tray Return Trash Bin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Yellow trim · Tray Return Trash Bin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Tray shelf · Tray Return Trash Bin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Trays · Tray Return Trash Bin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Paper cup · Tray Return Trash Bin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Cup lid · Tray Return Trash Bin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Door · Tray Return Trash Bin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Chrome · Tray Return Trash Bin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Flap · Tray Return Trash Bin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Diner and Fast Food set (DN-TR)",
+      "tools/yard.py and tools/specs_diner.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-diner-fast-food",
+      "design_id": "DN-TR",
+      "shape": "bin",
+      "static": false,
+      "role": "bin"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-diner-tray-return-trash-bin-lod1.glb",
+      "triangle_count": 1840,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-diner-tray-return-trash-bin-lod2.glb",
+      "triangle_count": 1472,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-diner-fast-food",
+    "collection_ids": [
+      "low-poly-diner-fast-food"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "flap-push",
+      "node": "Flap",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        1.0,
+        0.2912
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "door-swing",
+      "node": "Door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.7,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.33,
+        0.35,
+        0.2832
+      ],
+      "parent_part": null
+    }
+  ]
+}

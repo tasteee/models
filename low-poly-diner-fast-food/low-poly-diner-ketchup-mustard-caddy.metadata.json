@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f41b352a-b8fe-559a-ac7c-701407dfa221",
+  "name": "Low-Poly Ketchup and Mustard Caddy",
+  "slug": "low-poly-diner-ketchup-mustard-caddy",
+  "description": "Diner tabletop condiment caddy 0.34 m long: a chrome wire tray with a center carry handle holding a red ketchup squeeze bottle, a yellow mustard squeeze bottle, a glass sugar pourer with a chrome spout and glass salt and pepper shakers.",
+  "category": "kitchenware",
+  "subcategories": [
+    "diner",
+    "fast-food"
+  ],
+  "tags": [
+    "indoor",
+    "diner",
+    "condiments",
+    "ketchup",
+    "mustard",
+    "caddy",
+    "tabletop",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "diner",
+    "retro diner",
+    "50s diner",
+    "fifties diner",
+    "fast food",
+    "burger joint",
+    "soda fountain",
+    "drive-in",
+    "drive-thru",
+    "restaurant",
+    "Ketchup and Mustard Caddy"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.34,
+    "height": 0.219938,
+    "depth": 0.12,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.17,
+      0.0,
+      -0.06
+    ],
+    "max": [
+      0.17,
+      0.219938,
+      0.06
+    ],
+    "center": [
+      0.0,
+      0.109969,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "chrome",
+    "glass"
+  ],
+  "colors": [
+    "red",
+    "yellow",
+    "chrome"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.34,
+      0.219938,
+      0.12
+    ],
+    "offset": [
+      0.0,
+      0.109969,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1076,
+    "vertex_count": 1315,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 52968,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-diner-ketchup-mustard-caddy.glb",
+    "thumbnail": "low-poly-diner-ketchup-mustard-caddy.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Chrome · Ketchup and Mustard Caddy",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Ketchup bottle · Ketchup and Mustard Caddy",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Mustard bottle · Ketchup and Mustard Caddy",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Salt and sugar · Ketchup and Mustard Caddy",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Pepper · Ketchup and Mustard Caddy",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Clear glass · Ketchup and Mustard Caddy",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Diner and Fast Food set (DN-KM)",
+      "tools/yard.py and tools/specs_diner.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-diner-fast-food",
+      "design_id": "DN-KM",
+      "shape": "caddy",
+      "static": true,
+      "role": "caddy",
+      "glass_nodes": [
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-diner-ketchup-mustard-caddy-lod1.glb",
+      "triangle_count": 802,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-diner-ketchup-mustard-caddy-lod2.glb",
+      "triangle_count": 726,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-diner-fast-food",
+    "collection_ids": [
+      "low-poly-diner-fast-food"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

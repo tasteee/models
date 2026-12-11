@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "004fb51b-3ff8-54fd-8a79-ce30706938e3",
+  "name": "Low-Poly Headless Draped Statue",
+  "slug": "low-poly-ruins-headless-draped-statue",
+  "description": "Headless marble statue on a plinth, 2.9 m tall overall: a draped figure in a long folded robe with a diagonal mantle, one arm hanging and holding a fold, the other broken at the shoulder, the head missing above a broken neck, on a stepped plinth with a worn inscription, its fallen forearm lying in the grass with moss and ivy.",
+  "category": "decoration",
+  "subcategories": [
+    "greek-ruins",
+    "roman-ruins"
+  ],
+  "tags": [
+    "outdoor",
+    "greek-ruins",
+    "statue",
+    "headless-statue",
+    "marble",
+    "sculpture",
+    "plinth",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "greek ruins",
+    "roman ruins",
+    "ancient greece",
+    "ancient rome",
+    "temple ruins",
+    "columns",
+    "classical ruins",
+    "marble ruins",
+    "Headless Draped Statue"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.905256,
+    "height": 2.77,
+    "depth": 1.75153,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.952628,
+      0.0,
+      -0.875765
+    ],
+    "max": [
+      0.952628,
+      2.77,
+      0.875765
+    ],
+    "center": [
+      0.0,
+      1.385,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "marble",
+    "plant"
+  ],
+  "colors": [
+    "cream",
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.905256,
+      2.77,
+      1.75153
+    ],
+    "offset": [
+      0.0,
+      1.385,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3178,
+    "vertex_count": 4194,
+    "mesh_count": 1,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 160580,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-ruins-headless-draped-statue.glb",
+    "thumbnail": "low-poly-ruins-headless-draped-statue.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Grass · Headless Draped Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Stained marble · Headless Draped Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Weathered marble · Headless Draped Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Marble · Headless Draped Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Moss · Headless Draped Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Vine stems · Headless Draped Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Light ivy · Headless Draped Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Ivy · Headless Draped Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Greek and Roman Ruins set (GR-ST)",
+      "tools/yard.py and tools/specs_ruins.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-greek-roman-ruins",
+      "design_id": "GR-ST",
+      "shape": "statue",
+      "static": true,
+      "role": "statue"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-ruins-headless-draped-statue-lod1.glb",
+      "triangle_count": 2574,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-ruins-headless-draped-statue-lod2.glb",
+      "triangle_count": 2346,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-greek-roman-ruins",
+    "collection_ids": [
+      "low-poly-greek-roman-ruins"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

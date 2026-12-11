@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6b807e19-d0c2-58c7-90e3-cb8069e68809",
+  "name": "Low-Poly Subway Turnstile with Tripod Arms",
+  "slug": "low-poly-subway-turnstile-tripod",
+  "description": "Waist-high stainless steel subway turnstile 1 m long with a sloped top, a glowing tap-card reader and green and red lights at the entry end, a ticket slot, yellow side stripes and three chrome tripod arms on a tilted hub that spin to let one person through.",
+  "category": "infrastructure",
+  "subcategories": [
+    "subway-station"
+  ],
+  "tags": [
+    "indoor",
+    "subway",
+    "turnstile",
+    "tripod-turnstile",
+    "fare-gate",
+    "transit",
+    "station",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "subway",
+    "metro",
+    "underground",
+    "subway station",
+    "train platform",
+    "transit station",
+    "tube station",
+    "Subway Turnstile with Tripod Arms"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.936532,
+    "height": 1.212551,
+    "depth": 1.041,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.468266,
+      0.0,
+      -0.5205
+    ],
+    "max": [
+      0.468266,
+      1.212551,
+      0.5205
+    ],
+    "center": [
+      0.0,
+      0.606275,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stainless-steel",
+    "chrome"
+  ],
+  "colors": [
+    "silver",
+    "yellow",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.936532,
+      1.212551,
+      1.041
+    ],
+    "offset": [
+      0.0,
+      0.606275,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 844,
+    "vertex_count": 1139,
+    "mesh_count": 3,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 49440,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-subway-turnstile-tripod.glb",
+    "thumbnail": "low-poly-subway-turnstile-tripod.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    },
+    {
+      "id": "arms",
+      "node": "Arms",
+      "pivot": [
+        0.0339,
+        0.88,
+        -0.0105
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Chrome · Subway Turnstile with Tripod Arms",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Arm caps · Subway Turnstile with Tripod Arms",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Brushed steel · Subway Turnstile with Tripod Arms",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Dark gray · Subway Turnstile with Tripod Arms",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Side stripe · Subway Turnstile with Tripod Arms",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Ticket slot · Subway Turnstile with Tripod Arms",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Card reader · Subway Turnstile with Tripod Arms",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Green light · Subway Turnstile with Tripod Arms",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Red light · Subway Turnstile with Tripod Arms",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Subway Station Platform set (SW-TS)",
+      "tools/yard.py and tools/specs_subway.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-subway-platform",
+      "design_id": "SW-TS",
+      "shape": "turnstile",
+      "static": false,
+      "role": "turnstile",
+      "glow_materials": [
+        "Card reader · Subway Turnstile with Tripod Arms",
+        "Green light · Subway Turnstile with Tripod Arms",
+        "Red light · Subway Turnstile with Tripod Arms"
+      ],
+      "glow_nodes": [
+        "Screen"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-subway-turnstile-tripod-lod1.glb",
+      "triangle_count": 552,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-subway-turnstile-tripod-lod2.glb",
+      "triangle_count": 424,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-subway-platform",
+    "collection_ids": [
+      "low-poly-subway-platform"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "arms-spin",
+      "node": "Arms",
+      "type": "continuous",
+      "axis": [
+        -0.3,
+        0.8,
+        -0.52
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.0339,
+        0.88,
+        -0.0105
+      ],
+      "parent_part": null
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "959b3ed9-2ce4-5527-b9e7-16766d7d1e88",
+  "name": "Low-Poly Fireside Settle Bench",
+  "slug": "low-poly-tavern-fireside-settle-bench",
+  "description": "High-backed oak fireside settle 1.6 m wide and 1.65 m tall: shaped side boards with rounded arm ends, a plank back with a wavy crest, a paneled box seat whose lid lifts on iron hinges to show a folded blanket inside, a long green cushion and a sheepskin over one arm. The seat lid opens.",
+  "category": "furniture",
+  "subcategories": [
+    "tavern",
+    "inn"
+  ],
+  "tags": [
+    "indoor",
+    "tavern",
+    "settle",
+    "high-back-bench",
+    "fireside",
+    "storage-bench",
+    "medieval",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "tavern",
+    "inn",
+    "medieval tavern",
+    "fantasy tavern",
+    "alehouse",
+    "mead hall",
+    "innkeeper",
+    "rpg tavern",
+    "Fireside Settle Bench"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.64831,
+    "height": 1.64,
+    "depth": 0.65625,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.824155,
+      0.0,
+      -0.328125
+    ],
+    "max": [
+      0.824155,
+      1.64,
+      0.328125
+    ],
+    "center": [
+      0.0,
+      0.82,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric",
+    "sheepskin"
+  ],
+  "colors": [
+    "brown",
+    "green",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.64831,
+      1.64,
+      0.65625
+    ],
+    "offset": [
+      0.0,
+      0.82,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1484,
+    "vertex_count": 1866,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 77528,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-tavern-fireside-settle-bench.glb",
+    "thumbnail": "low-poly-tavern-fireside-settle-bench.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "seat-lid",
+      "node": "Seat lid",
+      "pivot": [
+        0.0158,
+        0.44,
+        -0.2481
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Dark oak · Fireside Settle Bench",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Oak · Fireside Settle Bench",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Pale oak · Fireside Settle Bench",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Box interior · Fireside Settle Bench",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Wool blanket · Fireside Settle Bench",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Wrought iron · Fireside Settle Bench",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Sheepskin · Fireside Settle Bench",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Seat cushion · Fireside Settle Bench",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Cushion buttons · Fireside Settle Bench",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Tavern and Inn set (TI-ST)",
+      "tools/yard.py and tools/specs_tavern.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-tavern-inn",
+      "design_id": "TI-ST",
+      "shape": "bench",
+      "static": false,
+      "role": "bench"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-tavern-fireside-settle-bench-lod1.glb",
+      "triangle_count": 1300,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-tavern-fireside-settle-bench-lod2.glb",
+      "triangle_count": 852,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-tavern-inn",
+    "collection_ids": [
+      "low-poly-tavern-inn"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "seat-lid-open",
+      "node": "Seat lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.4,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.0158,
+        0.44,
+        -0.2481
+      ],
+      "parent_part": null
+    }
+  ]
+}
