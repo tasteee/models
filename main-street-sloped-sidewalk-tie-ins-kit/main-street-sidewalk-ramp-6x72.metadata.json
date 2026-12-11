@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "43fc22f0-4e20-5192-a596-1f69ba68bbc8",
+  "slug": "main-street-sidewalk-ramp-6x72",
+  "name": "Main Street sidewalk ramp, 6 in over 6 ft",
+  "description": "Lengthwise frontage ramp, distinct from the perpendicular Street-to-Door curb approach.",
+  "category": "infrastructure",
+  "subcategories": [
+    "sidewalks"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Sloped Sidewalk Tie-ins",
+    "main street sidewalk"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8288,
+    "height": 0.3048,
+    "depth": 1.8288,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.1524,
+      0.0
+    ],
+    "max": [
+      1.8288,
+      0.1524,
+      1.8288
+    ],
+    "center": [
+      0.9144,
+      0.0,
+      0.9144
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "low-seam",
+      "type": "attachment",
+      "node": "main-street-sidewalk-ramp-6x72::low-seam",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "low-mid",
+      "type": "attachment",
+      "node": "main-street-sidewalk-ramp-6x72::low-mid",
+      "position": [
+        0.0,
+        0.0,
+        0.9144
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "low-curb",
+      "type": "attachment",
+      "node": "main-street-sidewalk-ramp-6x72::low-curb",
+      "position": [
+        0.0,
+        0.0,
+        1.8288
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "high-seam",
+      "type": "attachment",
+      "node": "main-street-sidewalk-ramp-6x72::high-seam",
+      "position": [
+        1.8288,
+        0.1524,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "high-mid",
+      "type": "attachment",
+      "node": "main-street-sidewalk-ramp-6x72::high-mid",
+      "position": [
+        1.8288,
+        0.1524,
+        0.9144
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "high-curb",
+      "type": "attachment",
+      "node": "main-street-sidewalk-ramp-6x72::high-curb",
+      "position": [
+        1.8288,
+        0.1524,
+        1.8288
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 12,
+    "vertex_count": 24,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 2712,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "main-street-sidewalk-ramp-6x72.glb",
+    "thumbnail": "main-street-sidewalk-ramp-6x72.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Local low façade seam (0,0,0). Ascends along +X exactly 6 in over 72 in, extends outward +Z depth 72 in. Constant 6 in vertical slab depth.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  },
+  "date_added": "2026-12-11T00:35:57Z"
+}

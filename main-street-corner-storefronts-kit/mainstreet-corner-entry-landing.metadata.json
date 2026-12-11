@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f7d75c54-baeb-5497-ae85-ecb29bc34fba",
+  "slug": "mainstreet-corner-entry-landing",
+  "name": "Clipped-corner storefront landing",
+  "description": "Wide flat approach pad with straight ramp-attachment face and chamfered corners. No step-height or route access is implied.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "flat diagonal stoop",
+    "corner storefront entrance",
+    "ramp landing"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.4224,
+    "height": 0.062509,
+    "depth": 1.092708,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.7112,
+      -0.062484,
+      -0.000508
+    ],
+    "max": [
+      0.7112,
+      2.5e-05,
+      1.0922
+    ],
+    "center": [
+      0.0,
+      -0.031229,
+      0.545846
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "concrete"
+  ],
+  "colors": [
+    "cream",
+    "gray"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "attachment_points": [
+    {
+      "id": "corner-face-origin",
+      "type": "attachment",
+      "node": "mainstreet-corner-entry-landing::corner-face-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "external-ramp-attach",
+      "type": "attachment",
+      "node": "mainstreet-corner-entry-landing::external-ramp-attach",
+      "position": [
+        0.0,
+        0.0,
+        1.0922
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 80,
+    "vertex_count": 144,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 8204,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mainstreet-corner-entry-landing.glb",
+    "thumbnail": "mainstreet-corner-entry-landing.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Same facer origin as corner portal. Flat at the chosen shop finished floor; for raised shop add your separate step or ramp at or before the 43 in edge."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T00:35:57Z"
+}

@@ -1,0 +1,541 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f22ef9f7-ac08-56a2-8614-81806ddac067",
+  "slug": "npc-town-trans-woman",
+  "name": "Rowan · Adult Trans Woman Townsperson",
+  "description": "Original adult trans woman civilian NPC with layered auburn hair, plum overshirt, jeans and canvas sneakers. Uses the canonical 19-joint humanoid rig and embedded Idle, Walk, and Run loops. Hair, visible skin, irises, and outfit colors use isolated material slots.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "rigged",
+    "mid-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "Comanche",
+    "humanoid townsperson",
+    "civilian NPC",
+    "adult trans woman",
+    "Rowan"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.521417,
+    "height": 1.66976,
+    "depth": 0.270536,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.260708,
+      0.0,
+      -0.131918
+    ],
+    "max": [
+      0.260708,
+      1.66976,
+      0.138618
+    ],
+    "center": [
+      0.0,
+      0.83488,
+      0.00335
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-centered-rest-pose",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "rubber",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "blue",
+    "purple",
+    "cream"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 11669,
+    "vertex_count": 6162,
+    "mesh_count": 7,
+    "primitive_count": 26,
+    "material_count": 24,
+    "texture_count": 0,
+    "file_size_bytes": 440760,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "npc-town-trans-woman.glb",
+    "thumbnail": "npc-town-trans-woman.webp"
+  },
+  "extensions": {
+    "npc_rig": {
+      "profile": "comanche-humanoid.v1",
+      "role": "civilian",
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "forearm.L",
+        "hand.L",
+        "clavicle.R",
+        "upper_arm.R",
+        "forearm.R",
+        "hand.R",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R"
+      ],
+      "rest_stance": "lowered A pose; ground centered sole datum",
+      "in_place_locomotion": true,
+      "clips": {
+        "Idle": {
+          "duration_seconds": 2.0,
+          "channels": 57,
+          "moving_joints": [
+            "spine",
+            "chest",
+            "head",
+            "upper_arm.L",
+            "forearm.L",
+            "hand.L",
+            "upper_arm.R",
+            "forearm.R",
+            "hand.R"
+          ]
+        },
+        "Walk": {
+          "duration_seconds": 1.067,
+          "channels": 57,
+          "moving_joints": [
+            "spine",
+            "chest",
+            "head",
+            "upper_arm.L",
+            "forearm.L",
+            "upper_arm.R",
+            "forearm.R",
+            "thigh.L",
+            "shin.L",
+            "foot.L",
+            "thigh.R",
+            "shin.R",
+            "foot.R"
+          ]
+        },
+        "Run": {
+          "duration_seconds": 0.8,
+          "channels": 57,
+          "moving_joints": [
+            "spine",
+            "chest",
+            "head",
+            "upper_arm.L",
+            "forearm.L",
+            "upper_arm.R",
+            "forearm.R",
+            "thigh.L",
+            "shin.L",
+            "foot.L",
+            "thigh.R",
+            "shin.R",
+            "foot.R"
+          ]
+        }
+      },
+      "color_slots": {
+        "hair_color": {
+          "material_name": "Hair_BaseTint",
+          "local_material_index": 9,
+          "base_color_linear_rgba": [
+            0.177888423204422,
+            0.06301001459360123,
+            0.039546236395835876,
+            1
+          ],
+          "mesh_names": [
+            "Hair_Main"
+          ]
+        },
+        "skin-color": {
+          "material_name": "Skin_BaseTint",
+          "local_material_index": 1,
+          "base_color_linear_rgba": [
+            0.4564110338687897,
+            0.2015562504529953,
+            0.11697066575288773,
+            1
+          ],
+          "mesh_names": [
+            "Body_Skin",
+            "Head_Face"
+          ]
+        },
+        "iris-color": {
+          "material_name": "Eyes_IrisTint",
+          "local_material_index": 11,
+          "base_color_linear_rgba": [
+            0.14995978772640228,
+            0.177888423204422,
+            0.13013647496700287,
+            1
+          ],
+          "mesh_names": [
+            "Head_Face"
+          ]
+        },
+        "top-color": {
+          "material_name": "Outfit_ShirtTint",
+          "local_material_index": 2,
+          "base_color_linear_rgba": [
+            0.6038273572921753,
+            0.533276379108429,
+            0.423267662525177,
+            1
+          ],
+          "mesh_names": [
+            "Clothing_Top"
+          ]
+        },
+        "jacket-color": {
+          "material_name": "Outfit_PrimaryTint",
+          "local_material_index": 3,
+          "base_color_linear_rgba": [
+            0.19120168685913086,
+            0.08865558356046677,
+            0.13013647496700287,
+            1
+          ],
+          "mesh_names": [
+            "Clothing_Top"
+          ]
+        },
+        "bottom-color": {
+          "material_name": "Pants_PrimaryTint",
+          "local_material_index": 8,
+          "base_color_linear_rgba": [
+            0.0666259378194809,
+            0.09305896610021591,
+            0.14126329123973846,
+            1
+          ],
+          "mesh_names": [
+            "Clothing_Trousers"
+          ]
+        },
+        "shoes-color": {
+          "material_name": "Shoes_PrimaryTint",
+          "local_material_index": 21,
+          "base_color_linear_rgba": [
+            0.13563333451747894,
+            0.09305896610021591,
+            0.08228270709514618,
+            1
+          ],
+          "mesh_names": [
+            "Shoes"
+          ]
+        }
+      },
+      "slot_aliases": {
+        "hair-color": "hair_color",
+        "skin_color": "skin-color",
+        "iris_color": "iris-color"
+      },
+      "head_child_nodes": [
+        "Hair_Anchor",
+        "Accessory_Seat_Glasses",
+        "Accessory_Seat_Ear_L",
+        "Accessory_Seat_Ear_R"
+      ],
+      "hair_node": "Hair_Main",
+      "alternate_hairstyle": {
+        "source_node": "Hair_Alternate",
+        "shape": "pinned-back shorter bob",
+        "format": "editable Blender source only; same head bone and Hair_BaseTint material; requires separate export before runtime mesh swapping"
+      },
+      "customization_scope": "Color each instance with cloned materials. Fixed ready-made outfit; no arbitrary body or wardrobe compatibility promised."
+    },
+    "animationTiming": {
+      "Idle": {
+        "startSeconds": 0,
+        "durationSeconds": 2.0,
+        "animatedBoneCount": 10,
+        "maxLoopEndpointDifference": 0.0
+      },
+      "Walk": {
+        "startSeconds": 0,
+        "durationSeconds": 1.067,
+        "animatedBoneCount": 14,
+        "maxLoopEndpointDifference": 0.0
+      },
+      "Run": {
+        "startSeconds": 0,
+        "durationSeconds": 0.8,
+        "animatedBoneCount": 14,
+        "maxLoopEndpointDifference": 0.0
+      }
+    },
+    "appearanceProfile": {
+      "version": 1,
+      "channels": {
+        "hair": [
+          {
+            "material": "Hair_BaseTint",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "skin": [
+          {
+            "material": "Skin_BaseTint",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "iris": [
+          {
+            "material": "Eyes_IrisTint",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      },
+      "outfitColors": {
+        "top": [
+          {
+            "material": "Outfit_ShirtTint",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "jacket": [
+          {
+            "material": "Outfit_PrimaryTint",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "bottom": [
+          {
+            "material": "Pants_PrimaryTint",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "shoes": [
+          {
+            "material": "Shoes_PrimaryTint",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      },
+      "storage": "Per instance appearance state; no duplicate color GLBs."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original modeled, rigged, and animated Blender character art."
+  },
+  "material_slots": [
+    {
+      "id": "appearance-hair",
+      "material": "Hair_BaseTint",
+      "label": "Hair",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.177888423204422,
+          0.06301001459360123,
+          0.039546236395835876,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-skin",
+      "material": "Skin_BaseTint",
+      "label": "Skin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.4564110338687897,
+          0.2015562504529953,
+          0.11697066575288773,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-iris",
+      "material": "Eyes_IrisTint",
+      "label": "Iris",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.14995978772640228,
+          0.177888423204422,
+          0.13013647496700287,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-top",
+      "material": "Outfit_ShirtTint",
+      "label": "Top",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.6038273572921753,
+          0.533276379108429,
+          0.423267662525177,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-jacket",
+      "material": "Outfit_PrimaryTint",
+      "label": "Jacket",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.19120168685913086,
+          0.08865558356046677,
+          0.13013647496700287,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-bottom",
+      "material": "Pants_PrimaryTint",
+      "label": "Bottom",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.0666259378194809,
+          0.09305896610021591,
+          0.14126329123973846,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-shoes",
+      "material": "Shoes_PrimaryTint",
+      "label": "Shoes",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.13563333451747894,
+          0.09305896610021591,
+          0.08228270709514618,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true
+  },
+  "date_added": "2026-12-11T00:44:39Z"
+}

@@ -1,0 +1,515 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "9465c021-aff6-5840-aec7-46614f4989cf",
+  "slug": "npc-abominable-snowman",
+  "name": "Abominable Snowman",
+  "description": "An original bulky snowy adversary with heavy fur silhouette, glacial face, oversized blue fists and long hands. Includes rigged Idle, Walk, and Run loops.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "rigged",
+    "mid-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "Comanche",
+    "game character",
+    "humanoid character",
+    "enemy NPC",
+    "Christmas enemy",
+    "winter",
+    "yeti",
+    "ice monster",
+    "abominable",
+    "snow creature"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.067858,
+    "height": 2.418558,
+    "depth": 0.757038,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.034211,
+      0.0,
+      -0.373941
+    ],
+    "max": [
+      1.033646,
+      2.418558,
+      0.383097
+    ],
+    "center": [
+      -0.000283,
+      1.209279,
+      0.004578
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-centered-rest-pose",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "white",
+    "blue",
+    "gray"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 8972,
+    "vertex_count": 7188,
+    "mesh_count": 1,
+    "primitive_count": 11,
+    "material_count": 11,
+    "texture_count": 0,
+    "file_size_bytes": 453872,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "npc-abominable-snowman.glb",
+    "thumbnail": "npc-abominable-snowman.webp"
+  },
+  "extensions": {
+    "npc_rig": {
+      "profile": "comanche-humanoid.v1",
+      "role": "enemy",
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "forearm.L",
+        "hand.L",
+        "clavicle.R",
+        "upper_arm.R",
+        "forearm.R",
+        "hand.R",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R"
+      ],
+      "rest_stance": "slightly lowered A pose; soles Y=0 in glTF",
+      "in_place_locomotion": true,
+      "half_extents_m": [
+        1.033929,
+        1.209279,
+        0.378519
+      ],
+      "clips": {
+        "Idle": {
+          "duration_seconds": 2.0,
+          "channels": 57,
+          "moving_rotations": [
+            "spine",
+            "chest",
+            "head",
+            "upper_arm.L",
+            "forearm.L",
+            "hand.L",
+            "upper_arm.R",
+            "forearm.R",
+            "hand.R"
+          ]
+        },
+        "Walk": {
+          "duration_seconds": 1.067,
+          "channels": 57,
+          "moving_rotations": [
+            "spine",
+            "chest",
+            "head",
+            "upper_arm.L",
+            "forearm.L",
+            "upper_arm.R",
+            "forearm.R",
+            "thigh.L",
+            "shin.L",
+            "foot.L",
+            "thigh.R",
+            "shin.R",
+            "foot.R"
+          ]
+        },
+        "Run": {
+          "duration_seconds": 0.8,
+          "channels": 57,
+          "moving_rotations": [
+            "spine",
+            "chest",
+            "head",
+            "upper_arm.L",
+            "forearm.L",
+            "upper_arm.R",
+            "forearm.R",
+            "thigh.L",
+            "shin.L",
+            "foot.L",
+            "thigh.R",
+            "shin.R",
+            "foot.R"
+          ]
+        }
+      },
+      "color_slots": {
+        "fur": {
+          "slots": [
+            {
+              "material_name": "Frost white long fur",
+              "local_material_index": 0,
+              "base_color_linear_rgba": [
+                0.7835378050804138,
+                0.8069522380828857,
+                0.7454041838645935,
+                1
+              ]
+            },
+            {
+              "material_name": "Ice-silver outer fur",
+              "local_material_index": 2,
+              "base_color_linear_rgba": [
+                0.577580451965332,
+                0.6938717365264893,
+                0.68668532371521,
+                1
+              ]
+            },
+            {
+              "material_name": "Warm white chest fur",
+              "local_material_index": 1,
+              "base_color_linear_rgba": [
+                0.8713670969009399,
+                0.8468732237815857,
+                0.7529422044754028,
+                1
+              ]
+            }
+          ],
+          "scope": "Set material colors on this instance; clone shared materials when independent actors use different colors."
+        },
+        "skin": {
+          "slots": [
+            {
+              "material_name": "Cerulean mountain hide",
+              "local_material_index": 3,
+              "base_color_linear_rgba": [
+                0.1119324266910553,
+                0.22696587443351746,
+                0.2788942754268646,
+                1
+              ]
+            },
+            {
+              "material_name": "Glacial cheek skin",
+              "local_material_index": 4,
+              "base_color_linear_rgba": [
+                0.18116424977779388,
+                0.31854677200317383,
+                0.37123769521713257,
+                1
+              ]
+            },
+            {
+              "material_name": "Dusk-blue skin creases",
+              "local_material_index": 5,
+              "base_color_linear_rgba": [
+                0.04373503103852272,
+                0.09758734703063965,
+                0.12743768095970154,
+                1
+              ]
+            }
+          ],
+          "scope": "Set material colors on this instance; clone shared materials when independent actors use different colors."
+        },
+        "iris": {
+          "slots": [
+            {
+              "material_name": "Pale saffron monster eyes",
+              "local_material_index": 9,
+              "base_color_linear_rgba": [
+                0.6583748459815979,
+                0.520995557308197,
+                0.2158605009317398,
+                1
+              ]
+            }
+          ],
+          "scope": "Set material colors on this instance; clone shared materials when independent actors use different colors."
+        }
+      },
+      "bind_pose_head_height_m": 2.41
+    },
+    "animationTiming": {
+      "Idle": {
+        "startSeconds": 0,
+        "durationSeconds": 2.0,
+        "animatedBoneCount": 10,
+        "maxLoopEndpointDifference": 0.0
+      },
+      "Walk": {
+        "startSeconds": 0,
+        "durationSeconds": 1.067,
+        "animatedBoneCount": 14,
+        "maxLoopEndpointDifference": 0.0
+      },
+      "Run": {
+        "startSeconds": 0,
+        "durationSeconds": 0.8,
+        "animatedBoneCount": 14,
+        "maxLoopEndpointDifference": 0.0
+      }
+    },
+    "appearanceProfile": {
+      "version": 1,
+      "channels": {
+        "fur": [
+          {
+            "material": "Frost white long fur",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "material": "Ice-silver outer fur",
+            "multiplyLinear": [
+              0.73714,
+              0.85987,
+              0.92123
+            ]
+          },
+          {
+            "material": "Warm white chest fur",
+            "multiplyLinear": [
+              1.11209,
+              1.04947,
+              1.01011
+            ]
+          }
+        ],
+        "skin": [
+          {
+            "material": "Cerulean mountain hide",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "material": "Glacial cheek skin",
+            "multiplyLinear": [
+              1.61851,
+              1.4035,
+              1.33111
+            ]
+          },
+          {
+            "material": "Dusk-blue skin creases",
+            "multiplyLinear": [
+              0.39073,
+              0.42996,
+              0.45694
+            ]
+          }
+        ],
+        "iris": [
+          {
+            "material": "Pale saffron monster eyes",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      },
+      "outfitColors": {},
+      "storage": "Per instance appearance state; no duplicate color GLBs."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original modeled, rigged, and animated Blender game art."
+  },
+  "material_slots": [
+    {
+      "id": "appearance-fur",
+      "material": "Frost white long fur",
+      "label": "Fur",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.7835378050804138,
+          0.8069522380828857,
+          0.7454041838645935,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-fur-linked-1",
+      "material": "Ice-silver outer fur",
+      "label": "Fur",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.577580451965332,
+          0.6938717365264893,
+          0.68668532371521,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-fur-linked-2",
+      "material": "Warm white chest fur",
+      "label": "Fur",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.8713670969009399,
+          0.8468732237815857,
+          0.7529422044754028,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-skin",
+      "material": "Cerulean mountain hide",
+      "label": "Skin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.1119324266910553,
+          0.22696587443351746,
+          0.2788942754268646,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-skin-linked-1",
+      "material": "Glacial cheek skin",
+      "label": "Skin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.18116424977779388,
+          0.31854677200317383,
+          0.37123769521713257,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-skin-linked-2",
+      "material": "Dusk-blue skin creases",
+      "label": "Skin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.04373503103852272,
+          0.09758734703063965,
+          0.12743768095970154,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-iris",
+      "material": "Pale saffron monster eyes",
+      "label": "Iris",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.6583748459815979,
+          0.520995557308197,
+          0.2158605009317398,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true
+  },
+  "date_added": "2026-12-11T00:44:39Z"
+}

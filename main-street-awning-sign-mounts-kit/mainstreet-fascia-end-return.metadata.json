@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "73964004-8c2d-5716-90a2-48f3f607d5f1",
+  "slug": "mainstreet-fascia-end-return",
+  "name": "Awning fascia end-return trim",
+  "description": "Compact neutral return with rolled outside nose, paint accent and omitted wall-back face.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Awning and Sign Mounts",
+    "Comanche",
+    "residential exterior",
+    "exterior wall architecture trim"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.030988,
+    "height": 0.2159,
+    "depth": 0.178752,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.015494,
+      -0.10795,
+      0.0
+    ],
+    "max": [
+      0.015494,
+      0.10795,
+      0.178752
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.089376
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "orange",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "Awning fascia end-return trim::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "return-side-datum",
+      "type": "attachment",
+      "node": "Awning fascia end-return trim::return-side-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.1143
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "return-nose",
+      "type": "attachment",
+      "node": "Awning fascia end-return trim::return-nose",
+      "position": [
+        0.0,
+        0.0,
+        0.178752
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 34,
+    "vertex_count": 62,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 4008,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mainstreet-fascia-end-return.glb",
+    "thumbnail": "mainstreet-fascia-end-return.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall center origin. Move sideways to the fascia edge and align the nose toward the street; no depth mirror required.",
+      "openRear": true,
+      "cullBackfaces": true,
+      "wallPlaneLocalGlbZ": 0.0
+    },
+    "authoredColorSlots": [
+      {
+        "id": "paint",
+        "material": "warm ivory trim paint",
+        "label": "Return face color",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            0.7699999809265137,
+            0.7350000143051147,
+            0.621999979019165,
+            1
+          ],
+          "roughness": 0.5799999833106995
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "warm ivory trim paint",
+      "label": "Return face color",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          0.7699999809265137,
+          0.7350000143051147,
+          0.621999979019165,
+          1
+        ],
+        "roughness": 0.5799999833106995
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "date_added": "2026-12-11T00:35:57Z"
+}

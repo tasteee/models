@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7c68f791-3607-56b2-a212-674103208762",
+  "slug": "main-street-upper-flat-lintel-36in",
+  "name": "Flat cast sandstone lintel for upper sash",
+  "description": "Shallow cast-stone lintel that projects outward but leaves the upper sash rough opening completely available.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Upper Façades",
+    "Main Street",
+    "upper facade",
+    "wall masonry trim"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.1176,
+    "height": 0.139192,
+    "depth": 0.041656,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5588,
+      0.002032,
+      -0.00381
+    ],
+    "max": [
+      0.5588,
+      0.141224,
+      0.037846
+    ],
+    "center": [
+      0.0,
+      0.071628,
+      0.017018
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "rough-opening-exterior-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "brown",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "rough-header-exterior",
+      "type": "attachment",
+      "node": "main-street-upper-flat-lintel-36in::rough-header-exterior",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 32,
+    "vertex_count": 60,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 4428,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "main-street-upper-flat-lintel-36in.glb",
+    "thumbnail": "main-street-upper-flat-lintel-36in.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Place at exterior rough header center, X=+24 and Y=+84 from bay start. Keep masonry behind as the structural opening host.",
+      "status": "Generic period-compatible game-art proposal, not historically surveyed."
+    },
+    "main_street_v1": {
+      "role": "projecting-lintel",
+      "opening_width_in": 36,
+      "mount_in": [
+        24,
+        84,
+        0
+      ],
+      "design_unit": "inches",
+      "coordinate_system": "GLB meters, +Y up, +Z exterior"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  },
+  "date_added": "2026-12-11T00:35:57Z"
+}

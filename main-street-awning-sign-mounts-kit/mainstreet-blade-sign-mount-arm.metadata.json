@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3b058a52-609a-5a1c-8c25-1fba9b5ffd46",
+  "slug": "mainstreet-blade-sign-mount-arm",
+  "name": "Hanging blade-sign mounting arm",
+  "description": "Projecting dark brace with closed hanger eyes for a separately modeled blade sign. No sign face or letter art included.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Awning and Sign Mounts",
+    "Comanche",
+    "residential exterior",
+    "exterior wall sign mounting trim"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.12192,
+    "height": 0.324612,
+    "depth": 0.564916,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.06096,
+      -0.162814,
+      0.0
+    ],
+    "max": [
+      0.06096,
+      0.161798,
+      0.564916
+    ],
+    "center": [
+      0.0,
+      -0.000508,
+      0.282458
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "Hanging blade-sign mounting arm::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "sign-eye-near",
+      "type": "attachment",
+      "node": "Hanging blade-sign mounting arm::sign-eye-near",
+      "position": [
+        0.0,
+        -0.006858,
+        0.20955
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "sign-eye-far",
+      "type": "attachment",
+      "node": "Hanging blade-sign mounting arm::sign-eye-far",
+      "position": [
+        0.0,
+        -0.006858,
+        0.45212
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 582,
+    "vertex_count": 992,
+    "mesh_count": 11,
+    "primitive_count": 11,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 34116,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mainstreet-blade-sign-mount-arm.glb",
+    "thumbnail": "mainstreet-blade-sign-mount-arm.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Mount plate center at wall. Near/far eye anchors are provided for separately modeled decorative art.",
+      "openRear": true,
+      "cullBackfaces": true,
+      "wallPlaneLocalGlbZ": 0.0
+    },
+    "authoredColorSlots": [
+      {
+        "id": "paint",
+        "material": "dark bracket steel",
+        "label": "Arm enamel",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            0.10199999809265137,
+            0.14499999582767487,
+            0.13600000739097595,
+            1
+          ],
+          "roughness": 0.5799999833106995
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "dark bracket steel",
+      "label": "Arm enamel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          0.10199999809265137,
+          0.14499999582767487,
+          0.13600000739097595,
+          1
+        ],
+        "roughness": 0.5799999833106995
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "date_added": "2026-12-11T00:35:57Z"
+}

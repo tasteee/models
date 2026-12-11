@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c2832b4e-71e0-544e-be4b-b55df3b9f7f0",
+  "slug": "main-street-party-wall-12in",
+  "name": "Main Street half-foot setback party wall",
+  "description": "Solid party wall kept entirely behind the six-inch facade layer; it occupies the shared centerline’s twelve-inch visual strip and has no duplicate front fascia.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Brick Storefront Bays",
+    "Main Street",
+    "historic storefront",
+    "floor shared side wall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.3048,
+    "height": 3.3528,
+    "depth": 8.9916,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -9.144
+    ],
+    "max": [
+      0.3048,
+      3.3528,
+      -0.1524
+    ],
+    "center": [
+      0.1524,
+      1.6764,
+      -4.6482
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "facade-span-left-at-finished-floor",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plaster"
+  ],
+  "colors": [
+    "brown",
+    "red",
+    "gray"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "facade-back-seam-center",
+      "type": "attachment",
+      "node": "main-street-party-wall-12in::facade-back-seam-center",
+      "position": [
+        0.1524,
+        0.0,
+        -0.1524
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "rear-wall-center",
+      "type": "attachment",
+      "node": "main-street-party-wall-12in::rear-wall-center",
+      "position": [
+        0.1524,
+        0.0,
+        -9.144
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 12,
+    "vertex_count": 24,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 2344,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "main-street-party-wall-12in.glb",
+    "thumbnail": "main-street-party-wall-12in.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Place at X=boundary−6 in, Z=0, and start at the chosen grade. Party geometry owns Z=−360…−6 in; the storefront facade owns Z=−6…0.",
+      "status": "Generic period-compatible game-art proposal, not historically surveyed."
+    },
+    "main_street_v1": {
+      "span_in": 12,
+      "depth_in": 354,
+      "height_in": 132,
+      "local_front_seam_z_in": -6,
+      "back_z_in": -360,
+      "role": "shared-party-wall",
+      "design_unit": "inches",
+      "coordinate_system": "GLB meters, +Y up, +Z exterior"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  },
+  "date_added": "2026-12-11T00:35:57Z"
+}

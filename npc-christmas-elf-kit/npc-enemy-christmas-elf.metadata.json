@@ -1,0 +1,449 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "1cfd8f76-e94a-5416-8f5d-d500266c0a90",
+  "slug": "npc-enemy-christmas-elf",
+  "name": "Christmas Elf Enemy",
+  "description": "An original Christmas adversary with pointed ears, expressive copper eyes, curved boots, brass bells and a custom lean humanoid armature. Includes rigged Idle, Walk, and Run loops.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "rigged",
+    "mid-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "Comanche",
+    "game character",
+    "humanoid character",
+    "enemy NPC",
+    "Christmas enemy",
+    "winter",
+    "Christmas Elf",
+    "holiday elf",
+    "elf adversary"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.998602,
+    "height": 1.794195,
+    "depth": 0.387859,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.499301,
+      0.0,
+      -0.154
+    ],
+    "max": [
+      0.499301,
+      1.794195,
+      0.233859
+    ],
+    "center": [
+      0.0,
+      0.897097,
+      0.039929
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-centered-rest-pose",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "leather",
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "red",
+    "yellow",
+    "brown"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 6200,
+    "vertex_count": 3698,
+    "mesh_count": 1,
+    "primitive_count": 18,
+    "material_count": 18,
+    "texture_count": 0,
+    "file_size_bytes": 291400,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "npc-enemy-christmas-elf.glb",
+    "thumbnail": "npc-enemy-christmas-elf.webp"
+  },
+  "extensions": {
+    "npc_rig": {
+      "profile": "comanche-humanoid.v1",
+      "role": "enemy",
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "forearm.L",
+        "hand.L",
+        "clavicle.R",
+        "upper_arm.R",
+        "forearm.R",
+        "hand.R",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R"
+      ],
+      "rest_stance": "slightly lowered A pose; soles Y=0 in glTF",
+      "in_place_locomotion": true,
+      "half_extents_m": [
+        0.499301,
+        0.897097,
+        0.193929
+      ],
+      "clips": {
+        "Idle": {
+          "duration_seconds": 2.0,
+          "channels": 57,
+          "moving_rotations": [
+            "spine",
+            "chest",
+            "head",
+            "upper_arm.L",
+            "forearm.L",
+            "hand.L",
+            "upper_arm.R",
+            "forearm.R",
+            "hand.R"
+          ]
+        },
+        "Walk": {
+          "duration_seconds": 1.067,
+          "channels": 57,
+          "moving_rotations": [
+            "spine",
+            "chest",
+            "head",
+            "upper_arm.L",
+            "forearm.L",
+            "upper_arm.R",
+            "forearm.R",
+            "thigh.L",
+            "shin.L",
+            "foot.L",
+            "thigh.R",
+            "shin.R",
+            "foot.R"
+          ]
+        },
+        "Run": {
+          "duration_seconds": 0.8,
+          "channels": 57,
+          "moving_rotations": [
+            "spine",
+            "chest",
+            "head",
+            "upper_arm.L",
+            "forearm.L",
+            "upper_arm.R",
+            "forearm.R",
+            "thigh.L",
+            "shin.L",
+            "foot.L",
+            "thigh.R",
+            "shin.R",
+            "foot.R"
+          ]
+        }
+      },
+      "color_slots": {
+        "hair": {
+          "slots": [
+            {
+              "material_name": "Warm dark auburn",
+              "local_material_index": 17,
+              "base_color_linear_rgba": [
+                0.09530746936798096,
+                0.04666508734226227,
+                0.02955683507025242,
+                1
+              ]
+            }
+          ],
+          "scope": "Set material colors on this instance; clone shared materials when independent actors use different colors."
+        },
+        "skin": {
+          "slots": [
+            {
+              "material_name": "Elf skin toasted peach",
+              "local_material_index": 5,
+              "base_color_linear_rgba": [
+                0.5028864741325378,
+                0.23074005544185638,
+                0.11443537473678589,
+                1
+              ]
+            },
+            {
+              "material_name": "Warm lower face",
+              "local_material_index": 9,
+              "base_color_linear_rgba": [
+                0.35640013217926025,
+                0.15292614698410034,
+                0.07421357184648514,
+                1
+              ]
+            },
+            {
+              "material_name": "Rose ear interior",
+              "local_material_index": 12,
+              "base_color_linear_rgba": [
+                0.5840784311294556,
+                0.18447498977184296,
+                0.11697066575288773,
+                1
+              ]
+            }
+          ],
+          "scope": "Set material colors on this instance; clone shared materials when independent actors use different colors."
+        },
+        "iris": {
+          "slots": [
+            {
+              "material_name": "Bright copper irises",
+              "local_material_index": 14,
+              "base_color_linear_rgba": [
+                0.672443151473999,
+                0.2581828534603119,
+                0.05612849071621895,
+                1
+              ]
+            }
+          ],
+          "scope": "Set material colors on this instance; clone shared materials when independent actors use different colors."
+        }
+      },
+      "bind_pose_head_height_m": 1.562
+    },
+    "animationTiming": {
+      "Idle": {
+        "startSeconds": 0,
+        "durationSeconds": 2.0,
+        "animatedBoneCount": 10,
+        "maxLoopEndpointDifference": 0.0
+      },
+      "Walk": {
+        "startSeconds": 0,
+        "durationSeconds": 1.067,
+        "animatedBoneCount": 14,
+        "maxLoopEndpointDifference": 0.0
+      },
+      "Run": {
+        "startSeconds": 0,
+        "durationSeconds": 0.8,
+        "animatedBoneCount": 14,
+        "maxLoopEndpointDifference": 0.0
+      }
+    },
+    "appearanceProfile": {
+      "version": 1,
+      "channels": {
+        "hair": [
+          {
+            "material": "Warm dark auburn",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "skin": [
+          {
+            "material": "Elf skin toasted peach",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "material": "Warm lower face",
+            "multiplyLinear": [
+              0.70871,
+              0.66276,
+              0.64852
+            ]
+          },
+          {
+            "material": "Rose ear interior",
+            "multiplyLinear": [
+              1.16145,
+              0.79949,
+              1.02215
+            ]
+          }
+        ],
+        "iris": [
+          {
+            "material": "Bright copper irises",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      },
+      "outfitColors": {},
+      "storage": "Per instance appearance state; no duplicate color GLBs."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original modeled, rigged, and animated Blender game art."
+  },
+  "material_slots": [
+    {
+      "id": "appearance-hair",
+      "material": "Warm dark auburn",
+      "label": "Hair",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.09530746936798096,
+          0.04666508734226227,
+          0.02955683507025242,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-skin",
+      "material": "Elf skin toasted peach",
+      "label": "Skin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.5028864741325378,
+          0.23074005544185638,
+          0.11443537473678589,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-skin-linked-1",
+      "material": "Warm lower face",
+      "label": "Skin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.35640013217926025,
+          0.15292614698410034,
+          0.07421357184648514,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-skin-linked-2",
+      "material": "Rose ear interior",
+      "label": "Skin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.5840784311294556,
+          0.18447498977184296,
+          0.11697066575288773,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-iris",
+      "material": "Bright copper irises",
+      "label": "Iris",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.672443151473999,
+          0.2581828534603119,
+          0.05612849071621895,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true
+  },
+  "date_added": "2026-12-11T00:44:39Z"
+}

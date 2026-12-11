@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3ef19be4-1ef4-55f2-8aaa-a076e4a7fe5b",
+  "slug": "mainstreet-corner-wrap-window-bay",
+  "name": "Repeatable 72-inch corner wrap window bay",
+  "description": "Full six-inch architectural bay with the published 36×48 glazing profile at a 36-inch sill, use it on both exterior directions around the clip.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "corner-store glazing bay",
+    "side storefront",
+    "wrap window bay"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8288,
+    "height": 2.7432,
+    "depth": 0.18542,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9144,
+      0.0,
+      -0.1524
+    ],
+    "max": [
+      0.9144,
+      2.7432,
+      0.03302
+    ],
+    "center": [
+      0.0,
+      1.3716,
+      -0.05969
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "concrete"
+  ],
+  "colors": [
+    "brown",
+    "green",
+    "cream"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "attachment_points": [
+    {
+      "id": "wall-front-origin",
+      "type": "wall-mount",
+      "node": "mainstreet-corner-wrap-window-bay::wall-front-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "window-insert-anchor",
+      "type": "attachment",
+      "node": "mainstreet-corner-wrap-window-bay::window-insert-anchor",
+      "position": [
+        0.0,
+        0.9144,
+        -0.0762
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "left-repeat-edge",
+      "type": "attachment",
+      "node": "mainstreet-corner-wrap-window-bay::left-repeat-edge",
+      "position": [
+        -0.9144,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "right-repeat-edge",
+      "type": "attachment",
+      "node": "mainstreet-corner-wrap-window-bay::right-repeat-edge",
+      "position": [
+        0.9144,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 444,
+    "vertex_count": 888,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 37188,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mainstreet-corner-wrap-window-bay.glb",
+    "thumbnail": "mainstreet-corner-wrap-window-bay.webp"
+  },
+  "extensions": {
+    "catalog_profile_reference": {
+      "collection": "commercial-openings",
+      "window": "storefront-window-36x48",
+      "rough_opening_inches": [
+        36,
+        48
+      ],
+      "sill_inches": 36
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T00:35:57Z"
+}

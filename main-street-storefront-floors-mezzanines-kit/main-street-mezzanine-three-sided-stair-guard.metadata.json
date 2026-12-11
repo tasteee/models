@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "8a3edcdf-a5fd-5f44-9ac6-c99b97bd6d27",
+  "slug": "main-street-mezzanine-three-sided-stair-guard",
+  "name": "Three-Sided Mezzanine Stair Guard",
+  "description": "Matched railings on three sides of the stairwell; upper exit deliberately open. Feet align with mezzanine floor 108 in above story grade.",
+  "category": "architecture",
+  "subcategories": [
+    "railings"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "modular"
+  ],
+  "aliases": [
+    "commercial",
+    "Storefront Floors & Mezzanines",
+    "Comanche",
+    "shop floor",
+    "quarter-inch grid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.315212,
+    "height": 1.068832,
+    "depth": 3.556,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.561594,
+      2.7432,
+      -8.2042
+    ],
+    "max": [
+      1.876806,
+      3.812032,
+      -4.6482
+    ],
+    "center": [
+      1.2192,
+      3.277616,
+      -6.4262
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "facade-story-grade-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "story-grade-fron",
+      "type": "attachment",
+      "node": "main-street-mezzanine-three-sided-stair-guard::story-grade-fron",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "stair-upper-seam",
+      "type": "attachment",
+      "node": "main-street-mezzanine-three-sided-stair-guard::stair-upper-seam",
+      "position": [
+        1.2192,
+        2.7432,
+        -8.2296
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "left-guard-base",
+      "type": "attachment",
+      "node": "main-street-mezzanine-three-sided-stair-guard::left-guard-base",
+      "position": [
+        0.6096,
+        2.7432,
+        -6.5151
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "right-guard-base",
+      "type": "attachment",
+      "node": "main-street-mezzanine-three-sided-stair-guard::right-guard-base",
+      "position": [
+        1.8288,
+        2.7432,
+        -6.5151
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "lower-guard-base",
+      "type": "attachment",
+      "node": "main-street-mezzanine-three-sided-stair-guard::lower-guard-base",
+      "position": [
+        1.2192,
+        2.7432,
+        -4.699
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2144,
+    "vertex_count": 3960,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 110508,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "main-street-mezzanine-three-sided-stair-guard.glb",
+    "thumbnail": "main-street-mezzanine-three-sided-stair-guard.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Same story-grade origin as deck, no +108 in offset needed. Guard base at Y=108 in; opening is not blocked at rear/upper stair exit.",
+      "surface": "floor"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  },
+  "date_added": "2026-12-11T00:35:57Z"
+}

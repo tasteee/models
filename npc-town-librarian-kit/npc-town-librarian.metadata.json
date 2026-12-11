@@ -1,0 +1,558 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3be0381e-b6d3-5141-951e-81176afde50a",
+  "slug": "npc-town-librarian",
+  "name": "Town Librarian",
+  "description": "Adult town librarian in a soft sage cardigan, cream blouse, ink trousers and tortoiseshell glasses. Original detailed stylized model, not a likeness. Chestnut hair is independently tintable and removable.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "ChatGPT",
+    "mid-poly",
+    "rigged",
+    "modular",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "npc",
+    "town character",
+    "Comanche",
+    "civilian",
+    "adult",
+    "humanoid",
+    "librarian"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.657449,
+    "height": 1.660391,
+    "depth": 0.28421,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.328725,
+      0.0,
+      -0.12804
+    ],
+    "max": [
+      0.328725,
+      1.660391,
+      0.15617
+    ],
+    "center": [
+      0.0,
+      0.830195,
+      0.014065
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-at-sole-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "leather",
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "green",
+    "gray",
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 11654,
+    "vertex_count": 6741,
+    "mesh_count": 2,
+    "primitive_count": 23,
+    "material_count": 23,
+    "texture_count": 0,
+    "file_size_bytes": 463676,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "npc-town-librarian.glb",
+    "thumbnail": "npc-town-librarian.webp"
+  },
+  "extensions": {
+    "rig": {
+      "profile": "comanche-humanoid.v1",
+      "joints": 19,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "root_motion": "in-place",
+      "hair_node": "npc-town-librarian_Hair_Default",
+      "hair_material_slots": [
+        "hair-color",
+        "hair-highlight"
+      ],
+      "alt_hair_in_blender_source_only": true
+    },
+    "appearancePalette": {
+      "skin": {
+        "material": "skin-color",
+        "linkedAccentMaterials": [
+          "skin-detail-accent"
+        ]
+      },
+      "eyes": {
+        "material": "iris-color",
+        "excludes": [
+          "Pupil",
+          "White",
+          "Bright"
+        ]
+      },
+      "hair": {
+        "node": "npc-town-librarian_Hair_Default",
+        "material": "hair-color",
+        "linkedAccentMaterials": [
+          "hair-highlight"
+        ],
+        "excludes": [
+          "brow-color"
+        ]
+      },
+      "wardrobe": {
+        "cardigan": [
+          "Sage cardigan knit",
+          "Knitdark",
+          "Knitlight"
+        ],
+        "blouse": [
+          "Blouse"
+        ],
+        "pants": [
+          "Ink straight-leg trousers",
+          "Pantsshade"
+        ],
+        "shoes": [
+          "Walnut loafers",
+          "Sole"
+        ]
+      }
+    },
+    "animationTiming": {
+      "Idle": {
+        "startSeconds": 0,
+        "durationSeconds": 2.0,
+        "animatedBoneCount": 10,
+        "maxLoopEndpointDifference": 0.0
+      },
+      "Walk": {
+        "startSeconds": 0,
+        "durationSeconds": 1.067,
+        "animatedBoneCount": 14,
+        "maxLoopEndpointDifference": 0.0
+      },
+      "Run": {
+        "startSeconds": 0,
+        "durationSeconds": 0.8,
+        "animatedBoneCount": 14,
+        "maxLoopEndpointDifference": 0.0
+      }
+    },
+    "appearanceProfile": {
+      "version": 1,
+      "channels": {
+        "skin": [
+          {
+            "material": "skin-color",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "material": "skin-detail-accent",
+            "multiplyLinear": [
+              0.79104,
+              0.68129,
+              0.77586
+            ]
+          }
+        ],
+        "iris": [
+          {
+            "material": "iris-color",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "hair": [
+          {
+            "material": "hair-color",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "material": "hair-highlight",
+            "multiplyLinear": [
+              1.75581,
+              1.875,
+              1.72222
+            ]
+          }
+        ]
+      },
+      "outfitColors": {
+        "cardigan": [
+          {
+            "material": "Sage cardigan knit",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "material": "Knitdark",
+            "multiplyLinear": [
+              0.72245,
+              0.75342,
+              0.67518
+            ]
+          },
+          {
+            "material": "Knitlight",
+            "multiplyLinear": [
+              1.26531,
+              1.15342,
+              1.10949
+            ]
+          }
+        ],
+        "blouse": [
+          {
+            "material": "Blouse",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "pants": [
+          {
+            "material": "Ink straight-leg trousers",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "material": "Pantsshade",
+            "multiplyLinear": [
+              0.68817,
+              0.71171,
+              0.77397
+            ]
+          }
+        ],
+        "shoes": [
+          {
+            "material": "Walnut loafers",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "material": "Sole",
+            "multiplyLinear": [
+              0.43243,
+              0.68182,
+              0.94118
+            ]
+          }
+        ]
+      },
+      "storage": "Per instance appearance state; no duplicate color GLBs."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original modeled and rigged Blender asset, wholly synthetic adult stylized civilian."
+  },
+  "material_slots": [
+    {
+      "id": "appearance-skin",
+      "material": "skin-color",
+      "label": "Skin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.6700000166893005,
+          0.43299999833106995,
+          0.28999999165534973,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-skin-linked-1",
+      "material": "skin-detail-accent",
+      "label": "Skin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.5299999713897705,
+          0.29499998688697815,
+          0.22499999403953552,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-iris",
+      "material": "iris-color",
+      "label": "Iris",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.0949999988079071,
+          0.11999999731779099,
+          0.14000000059604645,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-hair",
+      "material": "hair-color",
+      "label": "Hair",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.0860000029206276,
+          0.04800000041723251,
+          0.035999998450279236,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-hair-linked-1",
+      "material": "hair-highlight",
+      "label": "Hair",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.1509999930858612,
+          0.09000000357627869,
+          0.06199999898672104,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-cardigan",
+      "material": "Sage cardigan knit",
+      "label": "Cardigan",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.24500000476837158,
+          0.36500000953674316,
+          0.27399998903274536,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-cardigan-linked-1",
+      "material": "Knitdark",
+      "label": "Cardigan",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.1770000010728836,
+          0.2750000059604645,
+          0.1850000023841858,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-cardigan-linked-2",
+      "material": "Knitlight",
+      "label": "Cardigan",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.3100000023841858,
+          0.42100000381469727,
+          0.30399999022483826,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-blouse",
+      "material": "Blouse",
+      "label": "Blouse",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.6549999713897705,
+          0.5789999961853027,
+          0.4339999854564667,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-pants",
+      "material": "Ink straight-leg trousers",
+      "label": "Pants",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.09300000220537186,
+          0.11100000143051147,
+          0.1459999978542328,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-pants-linked-1",
+      "material": "Pantsshade",
+      "label": "Pants",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.06400000303983688,
+          0.07900000363588333,
+          0.11299999803304672,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-shoes",
+      "material": "Walnut loafers",
+      "label": "Shoes",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.07400000095367432,
+          0.04399999976158142,
+          0.03400000184774399,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-shoes-linked-1",
+      "material": "Sole",
+      "label": "Shoes",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.03200000151991844,
+          0.029999999329447746,
+          0.03200000151991844,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true
+  },
+  "date_added": "2026-12-11T00:44:39Z"
+}

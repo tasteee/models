@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "df1d839a-e14a-5823-813b-34e9d445448b",
+  "slug": "mainstreet-entry-straight-shell",
+  "name": "Straight recessed storefront entry shell",
+  "description": "Parallel 60 in clear masonry return with independently mounted catalog single storefront door.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "straight vestibule",
+    "recessed door",
+    "single frontage"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.835404,
+    "height": 2.651252,
+    "depth": 1.248156,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.917702,
+      0.0,
+      -1.2192
+    ],
+    "max": [
+      0.917702,
+      2.651252,
+      0.028956
+    ],
+    "center": [
+      0.0,
+      1.325626,
+      -0.595122
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "concrete"
+  ],
+  "colors": [
+    "brown",
+    "green",
+    "cream"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "attachment_points": [
+    {
+      "id": "door-frame-anchor",
+      "type": "attachment",
+      "node": "mainstreet-entry-straight-shell::door-frame-anchor",
+      "position": [
+        0.0,
+        0.0,
+        -1.143
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "door-left-hinge",
+      "type": "attachment",
+      "node": "mainstreet-entry-straight-shell::door-left-hinge",
+      "position": [
+        -0.4572,
+        0.028575,
+        -1.14935
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "door-right-hinge",
+      "type": "attachment",
+      "node": "mainstreet-entry-straight-shell::door-right-hinge",
+      "position": [
+        0.4572,
+        0.028575,
+        -1.14935
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "frontage-origin",
+      "type": "attachment",
+      "node": "mainstreet-entry-straight-shell::frontage-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "vestibule-route",
+      "type": "attachment",
+      "node": "mainstreet-entry-straight-shell::vestibule-route",
+      "position": [
+        0.0,
+        0.0,
+        -0.508
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 468,
+    "vertex_count": 936,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 39624,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mainstreet-entry-straight-shell.glb",
+    "thumbnail": "mainstreet-entry-straight-shell.webp"
+  },
+  "extensions": {
+    "catalog_profile_reference": {
+      "collection": "commercial-openings",
+      "frame": "storefront-single-frame",
+      "leaf": "storefront-single-glass-leaf",
+      "rough_opening_inches": [
+        38,
+        84
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T00:35:57Z"
+}
