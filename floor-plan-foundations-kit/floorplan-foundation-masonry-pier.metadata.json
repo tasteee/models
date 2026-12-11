@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ebb5fc97-18ca-551b-9b13-45e75919d506",
+  "slug": "floorplan-foundation-masonry-pier",
+  "name": "Masonry pier with separate beam pad",
+  "description": "Four-course masonry support-look prop and a distinctive square wood bearing pad.",
+  "category": "architecture",
+  "subcategories": [
+    "columns"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Foundations and Split Levels",
+    "split-level slab foundation"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.5715,
+    "height": 0.72136,
+    "depth": 0.5715,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.28575,
+      -0.08001,
+      -0.28575
+    ],
+    "max": [
+      0.28575,
+      0.64135,
+      0.28575
+    ],
+    "center": [
+      0.0,
+      0.28067,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood",
+    "concrete"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "footing-origin",
+      "type": "attachment",
+      "node": "floorplan-foundation-masonry-pier::footing-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "beam-seat",
+      "type": "attachment",
+      "node": "floorplan-foundation-masonry-pier::beam-seat",
+      "position": [
+        0.0,
+        0.64135,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 320,
+    "vertex_count": 552,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 25020,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floorplan-foundation-masonry-pier.glb",
+    "thumbnail": "floorplan-foundation-masonry-pier.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin at the grading datum above a recessed precast pad. Beam seat +25.25 in relative to datum. Do not infer structural capability or load capacity.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

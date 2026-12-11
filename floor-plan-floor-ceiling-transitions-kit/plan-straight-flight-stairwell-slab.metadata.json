@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b890027a-e8cc-51b9-8736-4bc61853b743",
+  "slug": "plan-straight-flight-stairwell-slab",
+  "name": "Straight-Flight Stairwell Landing Slab",
+  "description": "8 × 17 ft single 6 in slab with a true 44 × 135 in stair opening, flush 36 in high-side landing and high seam at local depth zero. Fits 42 in straight 9 ft reference stair.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "modular"
+  ],
+  "aliases": [
+    "residential",
+    "Floor & Ceiling Transitions",
+    "Comanche",
+    "floor plan",
+    "quarter-inch grid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.1524,
+    "depth": 5.1816,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2192,
+      -0.1524,
+      -0.9144
+    ],
+    "max": [
+      1.2192,
+      0.0,
+      4.2672
+    ],
+    "center": [
+      0.0,
+      -0.0762,
+      1.6764
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "finished-floor-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "concrete",
+    "plaster"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "high-side-stair-seam",
+      "type": "attachment",
+      "node": "plan-straight-flight-stairwell-slab::high-side-stair-seam",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "low-side-slot-edge",
+      "type": "attachment",
+      "node": "plan-straight-flight-stairwell-slab::low-side-slot-edge",
+      "position": [
+        0.0,
+        0.0,
+        3.429
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "slot-left",
+      "type": "attachment",
+      "node": "plan-straight-flight-stairwell-slab::slot-left",
+      "position": [
+        -0.5588,
+        0.0,
+        1.7145
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "slot-right",
+      "type": "attachment",
+      "node": "plan-straight-flight-stairwell-slab::slot-right",
+      "position": [
+        0.5588,
+        0.0,
+        1.7145
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "top-landing-edge",
+      "type": "attachment",
+      "node": "plan-straight-flight-stairwell-slab::top-landing-edge",
+      "position": [
+        0.0,
+        0.0,
+        -0.9144
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 64,
+    "vertex_count": 88,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 7156,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "plan-straight-flight-stairwell-slab.glb",
+    "thumbnail": "plan-straight-flight-stairwell-slab.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Finished floor or the base of a floor-placed shell at Y=0. +Z points outward across the main join, +Y up. Opening width 44 in, runs +Z 135 in from upper tread seam. 36 in of solid landing toward −Z. The slab underside alone is Y=−6 in.",
+      "surface": "floor"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  }
+}

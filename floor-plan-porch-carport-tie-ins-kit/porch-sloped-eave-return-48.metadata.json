@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e7965ed1-ea4e-5a40-840b-39df70ff3de6",
+  "slug": "porch-sloped-eave-return-48",
+  "name": "Reversible sloped eave return · 48 in",
+  "description": "Painted decorative left/right eave-side return with shallow profile for the 48 in projection.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Porch and Carport Tie-Ins",
+    "Comanche",
+    "residential exterior",
+    "porch architecture trim"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.025502,
+    "height": 0.256286,
+    "depth": 1.2192,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.012751,
+      -0.168148,
+      0.0
+    ],
+    "max": [
+      0.012751,
+      0.088138,
+      1.2192
+    ],
+    "center": [
+      0.0,
+      -0.040005,
+      0.6096
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "Reversible sloped eave return · 48 in::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "front-eave-line",
+      "type": "attachment",
+      "node": "Reversible sloped eave return · 48 in::front-eave-line",
+      "position": [
+        0.0,
+        -0.1524,
+        1.2192
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 36,
+    "vertex_count": 72,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 2,
+    "file_size_bytes": 11732,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "porch-sloped-eave-return-48.glb",
+    "thumbnail": "porch-sloped-eave-return-48.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin at rear underside datum; 48 in projection with 6 in fall. Can be shifted laterally on either roof side without yaw. Not needed on the included roof with integral eave trim."
+    },
+    "authoredColorSlots": [
+      {
+        "id": "paint",
+        "material": "finish-trim",
+        "label": "Return trim",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "roughness": 0.5299999713897705
+        }
+      },
+      {
+        "id": "edge",
+        "material": "finish-edge",
+        "label": "Return bead",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "roughness": 0.6600000262260437
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "finish-trim",
+      "label": "Return trim",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughness": 0.5299999713897705
+      }
+    },
+    {
+      "id": "edge",
+      "material": "finish-edge",
+      "label": "Return bead",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughness": 0.6600000262260437
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}

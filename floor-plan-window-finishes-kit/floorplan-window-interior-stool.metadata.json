@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "9798a718-0810-52cd-b315-221124b4d98a",
+  "slug": "floorplan-window-interior-stool",
+  "name": "36-inch interior window stool",
+  "description": "Subtly bullnosed projecting window stool with return horns, milled solid edge and a completely clear rough opening above.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "window stool",
+    "sill shelf",
+    "interior window sill"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.073912,
+    "height": 0.026606,
+    "depth": 0.170942,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.536956,
+      -0.028194,
+      -0.20066
+    ],
+    "max": [
+      0.536956,
+      -0.001587,
+      -0.029718
+    ],
+    "center": [
+      0.0,
+      -0.014891,
+      -0.115189
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "attachment_points": [
+    {
+      "id": "sill-center-origin",
+      "type": "attachment",
+      "node": "floorplan-window-interior-stool::sill-center-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "inside-stool-seat",
+      "type": "attachment",
+      "node": "floorplan-window-interior-stool::inside-stool-seat",
+      "position": [
+        0.0,
+        -0.001587,
+        -0.1524
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "trim-lower-joint",
+      "type": "attachment",
+      "node": "floorplan-window-interior-stool::trim-lower-joint",
+      "position": [
+        0.0,
+        -0.024003,
+        -0.15367
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 76,
+    "vertex_count": 140,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 6568,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floorplan-window-interior-stool.glb",
+    "thumbnail": "floorplan-window-interior-stool.webp"
+  },
+  "extensions": {
+    "intentional_fit": {
+      "rough_opening_inches": [
+        36,
+        48
+      ],
+      "wall_inches": 6,
+      "default_sill_above_floor_inches": 36,
+      "origin": "sill-center, exterior wall face",
+      "overlap_policy": "wall surround only; full rough aperture remains clear; no trim collision"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

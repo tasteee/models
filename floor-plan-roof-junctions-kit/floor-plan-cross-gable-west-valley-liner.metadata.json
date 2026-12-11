@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ea5ff8d6-5192-5de0-8889-659a69c8d807",
+  "slug": "floor-plan-cross-gable-west-valley-liner",
+  "name": "Cross-gable west valley liner",
+  "description": "Optional thin formed metal liner positioned over the west diagonal of the nominal L roof.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Intersecting Roofs",
+    "Comanche",
+    "civic recreation",
+    "roof placement roof trim"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.746438,
+    "height": 0.582767,
+    "depth": 1.746438,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      4.001752,
+      2.586533,
+      -5.751848
+    ],
+    "max": [
+      5.74819,
+      3.169299,
+      -4.00541
+    ],
+    "center": [
+      4.874971,
+      2.877916,
+      -4.878629
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "grade-origin",
+      "type": "attachment",
+      "node": "floor-plan-cross-gable-west-valley-liner::grade-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "eave-heel",
+      "type": "attachment",
+      "node": "floor-plan-cross-gable-west-valley-liner::eave-heel",
+      "position": [
+        3.9624,
+        2.5654,
+        -5.7912
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ridge-top",
+      "type": "attachment",
+      "node": "floor-plan-cross-gable-west-valley-liner::ridge-top",
+      "position": [
+        5.7912,
+        3.175,
+        -3.9624
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 44,
+    "vertex_count": 72,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 4232,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floor-plan-cross-gable-west-valley-liner.glb",
+    "thumbnail": "floor-plan-cross-gable-west-valley-liner.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Keep the same grade origin and yaw as the nominal roof. This part is lifted 0.16 in, with no coplanar skin overlap; regenerate if layout changes."
+    },
+    "grade_origin_aligned": true,
+    "generator": "roof_geometry.py"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

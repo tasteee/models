@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a54a80c8-cef6-5ffd-b11b-6211a436dc4e",
+  "slug": "floorplan-interior-straight-stair-9ft",
+  "name": "Straight interior stair, 9 ft rise",
+  "description": "Compact multistorey stair with sixteen quarter-inch-grid rises, warm treads and pale risers.",
+  "category": "architecture",
+  "subcategories": [
+    "stairs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Stairs and Landings",
+    "quarter-inch grid stairs"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.0668,
+    "height": 2.7432,
+    "depth": 4.1656,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5334,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.5334,
+      2.7432,
+      4.1656
+    ],
+    "center": [
+      0.0,
+      1.3716,
+      2.0828
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "upper-floor",
+      "type": "attachment",
+      "node": "floorplan-interior-straight-stair-9ft::upper-floor",
+      "position": [
+        0.0,
+        2.7432,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lower-floor",
+      "type": "attachment",
+      "node": "floorplan-interior-straight-stair-9ft::lower-floor",
+      "position": [
+        0.0,
+        0.0,
+        4.1656
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "stairwell-right-limit",
+      "type": "attachment",
+      "node": "floorplan-interior-straight-stair-9ft::stairwell-right-limit",
+      "position": [
+        0.5334,
+        2.7432,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "stairwell-left-limit",
+      "type": "attachment",
+      "node": "floorplan-interior-straight-stair-9ft::stairwell-left-limit",
+      "position": [
+        -0.5334,
+        2.7432,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 132,
+    "vertex_count": 204,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 10884,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floorplan-interior-straight-stair-9ft.glb",
+    "thumbnail": "floorplan-interior-straight-stair-9ft.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "42 in across X, 164 in run in +Z, 16 × 6.75 in rises to 108 in. High-side floor seam at (0,108,0) inches. Open plan flight has no rails or gameplay collision.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

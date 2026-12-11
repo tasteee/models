@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "de1bca3f-10a9-5c87-bf35-c2fef9266960",
+  "slug": "plan-angled-bay-window-exterior-shell",
+  "name": "Angled Bay Window Exterior Shell",
+  "description": "Separate shaped roof cap, apron and stiles for the 78 × 48 in angled bay. Shares rough-opening datum, exterior-only so it does not fill the glazing.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "modular"
+  ],
+  "aliases": [
+    "residential",
+    "Bump-outs & Additions",
+    "Comanche",
+    "floor plan",
+    "quarter-inch grid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0447,
+    "height": 1.60655,
+    "depth": 0.50165,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.02235,
+      -0.2286,
+      0.0
+    ],
+    "max": [
+      1.02235,
+      1.37795,
+      0.50165
+    ],
+    "center": [
+      0.0,
+      0.574675,
+      0.250825
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "rough-opening-front-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "white",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "z"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "rough-opening-origin",
+      "type": "wall-mount",
+      "node": "plan-angled-bay-window-exterior-shell::rough-opening-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "rough-left",
+      "type": "wall-mount",
+      "node": "plan-angled-bay-window-exterior-shell::rough-left",
+      "position": [
+        -0.9906,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "rough-right",
+      "type": "wall-mount",
+      "node": "plan-angled-bay-window-exterior-shell::rough-right",
+      "position": [
+        0.9906,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "rough-window-top",
+      "type": "wall-mount",
+      "node": "plan-angled-bay-window-exterior-shell::rough-window-top",
+      "position": [
+        0.0,
+        1.2192,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 80,
+    "vertex_count": 154,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 7984,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "plan-angled-bay-window-exterior-shell.glb",
+    "thumbnail": "plan-angled-bay-window-exterior-shell.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall front opening datum at (0,0,0), +Z outward, +Y up. Match all declared snap points.",
+      "surface": "wall"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  }
+}

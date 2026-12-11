@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "49c544f2-fd2b-5158-82a1-1342a0ed4776",
+  "slug": "floorplan-interior-l-turn-stair-9ft",
+  "name": "L-turn interior stair, 9 ft rise",
+  "description": "Two balanced eight-rise flights with a true full-depth quarter-turn platform, no winding treads.",
+  "category": "architecture",
+  "subcategories": [
+    "stairs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Stairs and Landings",
+    "quarter-inch grid stairs"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.1496,
+    "height": 2.7432,
+    "depth": 3.1496,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5334,
+      0.0,
+      -1.0668
+    ],
+    "max": [
+      2.6162,
+      2.7432,
+      2.0828
+    ],
+    "center": [
+      1.0414,
+      1.3716,
+      0.508
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "lower-floor",
+      "type": "attachment",
+      "node": "floorplan-interior-l-turn-stair-9ft::lower-floor",
+      "position": [
+        0.0,
+        0.0,
+        2.0828
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "corner-platform",
+      "type": "attachment",
+      "node": "floorplan-interior-l-turn-stair-9ft::corner-platform",
+      "position": [
+        0.0,
+        1.3716,
+        -0.5334
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "upper-floor",
+      "type": "attachment",
+      "node": "floorplan-interior-l-turn-stair-9ft::upper-floor",
+      "position": [
+        2.6162,
+        2.7432,
+        -0.5334
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "platform-first-flight-high",
+      "type": "attachment",
+      "node": "floorplan-interior-l-turn-stair-9ft::platform-first-flight-high",
+      "position": [
+        0.0,
+        1.3716,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "platform-second-flight-low",
+      "type": "attachment",
+      "node": "floorplan-interior-l-turn-stair-9ft::platform-second-flight-low",
+      "position": [
+        0.5334,
+        1.3716,
+        -0.5334
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 158,
+    "vertex_count": 260,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 13040,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floorplan-interior-l-turn-stair-9ft.glb",
+    "thumbnail": "floorplan-interior-l-turn-stair-9ft.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Each flight 42 in wide with eight 6.75 in rises. Approach from +Z to first flight, turn toward +X at the 54 in landing, and exit at (103,108,-21) inches. No opening or safe code claim.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

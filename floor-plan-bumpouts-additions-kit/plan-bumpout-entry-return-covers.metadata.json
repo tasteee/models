@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4357ecac-4c62-5f20-840a-6377d8ee092c",
+  "slug": "plan-bumpout-entry-return-covers",
+  "name": "Bump-out Entry Return Covers",
+  "description": "Pair of narrow jamb finish covers on either side of the open 60 in rear passage. Same floor join reference, no floor lip or wall filler.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "modular"
+  ],
+  "aliases": [
+    "residential",
+    "Bump-outs & Additions",
+    "Comanche",
+    "floor plan",
+    "quarter-inch grid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.7018,
+    "height": 2.4384,
+    "depth": 0.009652,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.8509,
+      0.0,
+      -0.009652
+    ],
+    "max": [
+      0.8509,
+      2.4384,
+      0.0
+    ],
+    "center": [
+      0.0,
+      1.2192,
+      -0.004826
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "finished-floor-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "house-floor-join",
+      "type": "attachment",
+      "node": "plan-bumpout-entry-return-covers::house-floor-join",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "join-left",
+      "type": "attachment",
+      "node": "plan-bumpout-entry-return-covers::join-left",
+      "position": [
+        -0.762,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "join-right",
+      "type": "attachment",
+      "node": "plan-bumpout-entry-return-covers::join-right",
+      "position": [
+        0.762,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 40,
+    "vertex_count": 72,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 3328,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "plan-bumpout-entry-return-covers.glb",
+    "thumbnail": "plan-bumpout-entry-return-covers.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Finished floor or the base of a floor-placed shell at Y=0. +Z points outward across the main join, +Y up. Pair of mutually detached post covers tied to the same overall opening datum.",
+      "surface": "floor"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  }
+}

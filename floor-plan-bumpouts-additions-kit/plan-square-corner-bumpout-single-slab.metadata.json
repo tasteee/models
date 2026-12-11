@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4358bcca-6bdb-56e8-8c5b-ef9720436943",
+  "slug": "plan-square-corner-bumpout-single-slab",
+  "name": "Bump-out Single Six-Inch Slab",
+  "description": "6 × 4 ft one-piece slab with finished oak top exactly on Y=0 and plaster underside 6 in down. Aligns rear join with the house floor.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "modular"
+  ],
+  "aliases": [
+    "residential",
+    "Bump-outs & Additions",
+    "Comanche",
+    "floor plan",
+    "quarter-inch grid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8288,
+    "height": 0.1524,
+    "depth": 1.2192,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9144,
+      -0.1524,
+      0.0
+    ],
+    "max": [
+      0.9144,
+      0.0,
+      1.2192
+    ],
+    "center": [
+      0.0,
+      -0.0762,
+      0.6096
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "finished-floor-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "concrete",
+    "plaster"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "house-floor-join",
+      "type": "attachment",
+      "node": "plan-square-corner-bumpout-single-slab::house-floor-join",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "join-left",
+      "type": "attachment",
+      "node": "plan-square-corner-bumpout-single-slab::join-left",
+      "position": [
+        -0.762,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "join-right",
+      "type": "attachment",
+      "node": "plan-square-corner-bumpout-single-slab::join-right",
+      "position": [
+        0.762,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "ceiling-datum",
+      "type": "attachment",
+      "node": "plan-square-corner-bumpout-single-slab::ceiling-datum",
+      "position": [
+        0.0,
+        -0.1524,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.8288,
+      0.1524,
+      1.2192
+    ],
+    "offset": [
+      0.0,
+      -0.0762,
+      0.6096
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 196,
+    "vertex_count": 204,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 10516,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "plan-square-corner-bumpout-single-slab.glb",
+    "thumbnail": "plan-square-corner-bumpout-single-slab.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Finished floor or the base of a floor-placed shell at Y=0. +Z points outward across the main join, +Y up.",
+      "surface": "floor"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "6a927632-591d-502a-9a6e-ea845681b077",
+  "slug": "interior-door-single-casing-34x82",
+  "name": "34 × 82 in interior door casing",
+  "description": "One decorative three-sided casing set that installs independently of the base frame and faces the selected room.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Interior Doorways",
+    "room building module",
+    "real floor plans",
+    "floor opening trim"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.9652,
+    "height": 2.133346,
+    "depth": 0.014478,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.0508,
+      0.0,
+      0.0508
+    ],
+    "max": [
+      0.9144,
+      2.133346,
+      0.065278
+    ],
+    "center": [
+      0.4318,
+      1.066673,
+      0.058039
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "rough-opening-bottom-left",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "opening-bottom-left",
+      "type": "attachment",
+      "node": "interior-door-single-casing-34x82::opening-bottom-left",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "flip-side-reposition",
+      "type": "attachment",
+      "node": "interior-door-single-casing-34x82::flip-side-reposition",
+      "position": [
+        0.8636,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 56,
+    "vertex_count": 96,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 5472,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "interior-door-single-casing-34x82.glb",
+    "thumbnail": "interior-door-single-casing-34x82.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Front at +Z. Reuse on rear with +Y yaw 180° and translate by nominal opening width in X. Two casing pieces not included.",
+      "status": "Proposed module profile, not a verified opening in the existing game."
+    },
+    "real_floor_plans_v1": {
+      "role": "casing",
+      "opening_in": {
+        "width": 34,
+        "height": 82
+      },
+      "trim_present_at_z_in": [
+        2,
+        2.57
+      ],
+      "reverse_offset_in": [
+        34,
+        0,
+        0
+      ],
+      "design_unit": "inches",
+      "coordinate_system": "GLB +Y up, +Z finish side A, meters"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

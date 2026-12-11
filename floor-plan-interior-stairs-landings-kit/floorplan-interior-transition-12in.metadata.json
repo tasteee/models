@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a906151d-cb3b-525f-b124-46c2e38618b0",
+  "slug": "floorplan-interior-transition-12in",
+  "name": "Interior two-rise split-level transition",
+  "description": "Compact solid stair with a broad shallow run and contrasting riser and tread finishes.",
+  "category": "architecture",
+  "subcategories": [
+    "stairs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Stairs and Landings",
+    "quarter-inch grid stairs"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2192,
+    "height": 0.3048,
+    "depth": 0.6096,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6096,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.6096,
+      0.3048,
+      0.6096
+    ],
+    "center": [
+      0.0,
+      0.1524,
+      0.3048
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "upper-landing",
+      "type": "attachment",
+      "node": "floorplan-interior-transition-12in::upper-landing",
+      "position": [
+        0.0,
+        0.3048,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lower-approach",
+      "type": "attachment",
+      "node": "floorplan-interior-transition-12in::lower-approach",
+      "position": [
+        0.0,
+        0.0,
+        0.6096
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "rise-one-center",
+      "type": "attachment",
+      "node": "floorplan-interior-transition-12in::rise-one-center",
+      "position": [
+        0.0,
+        0.1524,
+        0.4572
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 20,
+    "vertex_count": 36,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 4524,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floorplan-interior-transition-12in.glb",
+    "thumbnail": "floorplan-interior-transition-12in.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Finished lower datum 0; first +6 in, high side +12 in. Width 48 in. From +Z toward 0, two 12 in deep treads; high-side seam at (0,12,0) inches. No stairs or joists overlap the house landing; choose collision within the game.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

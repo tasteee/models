@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "78e76f84-c9a2-5022-a21a-e88aab815512",
+  "slug": "floorplan-window-deep-reveal",
+  "name": "Deep three-sided window jamb reveal",
+  "description": "Three lined returns span the six-inch depth, with inner and outer end beads. The existing installed window remains its own asset, and no sill is baked into this piece.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "window reveal",
+    "deep extension jamb",
+    "window side return",
+    "header reveal"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.974344,
+    "height": 1.248258,
+    "depth": 0.163271,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.487172,
+      0.000762,
+      -0.159944
+    ],
+    "max": [
+      0.487172,
+      1.24902,
+      0.003327
+    ],
+    "center": [
+      0.0,
+      0.624891,
+      -0.078308
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "attachment_points": [
+    {
+      "id": "sill-center-origin",
+      "type": "attachment",
+      "node": "floorplan-window-deep-reveal::sill-center-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "return-left",
+      "type": "attachment",
+      "node": "floorplan-window-deep-reveal::return-left",
+      "position": [
+        -0.457708,
+        0.6096,
+        -0.0762
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "return-right",
+      "type": "attachment",
+      "node": "floorplan-window-deep-reveal::return-right",
+      "position": [
+        0.457708,
+        0.6096,
+        -0.0762
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "return-head",
+      "type": "attachment",
+      "node": "floorplan-window-deep-reveal::return-head",
+      "position": [
+        0.0,
+        1.219784,
+        -0.0762
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 108,
+    "vertex_count": 216,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 10500,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floorplan-window-deep-reveal.glb",
+    "thumbnail": "floorplan-window-deep-reveal.webp"
+  },
+  "extensions": {
+    "intentional_fit": {
+      "rough_opening_inches": [
+        36,
+        48
+      ],
+      "wall_inches": 6,
+      "default_sill_above_floor_inches": 36,
+      "origin": "sill-center, exterior wall face",
+      "overlap_policy": "wall surround only; full rough aperture remains clear; no trim collision"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a01654ae-8613-5f49-8360-da62b51a4442",
+  "slug": "floorplan-foundation-stepped-12in",
+  "name": "Stepped split-level footing, 12 in drop",
+  "description": "Paired visible slab edges and a lower footing step, changing exactly 12 in within one 48 in repeat.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Foundations and Split Levels",
+    "split-level slab foundation"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2192,
+    "height": 0.9144,
+    "depth": 0.4572,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.9144,
+      -0.2286
+    ],
+    "max": [
+      1.2192,
+      0.0,
+      0.2286
+    ],
+    "center": [
+      0.6096,
+      -0.4572,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "high-run-in",
+      "type": "attachment",
+      "node": "floorplan-foundation-stepped-12in::high-run-in",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "low-run-out",
+      "type": "attachment",
+      "node": "floorplan-foundation-stepped-12in::low-run-out",
+      "position": [
+        1.2192,
+        -0.3048,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "step-break-high",
+      "type": "attachment",
+      "node": "floorplan-foundation-stepped-12in::step-break-high",
+      "position": [
+        0.6096,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "step-break-low",
+      "type": "attachment",
+      "node": "floorplan-foundation-stepped-12in::step-break-low",
+      "position": [
+        0.6096,
+        -0.3048,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "high-footing",
+      "type": "attachment",
+      "node": "floorplan-foundation-stepped-12in::high-footing",
+      "position": [
+        0.0,
+        -0.6096,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "low-footing",
+      "type": "attachment",
+      "node": "floorplan-foundation-stepped-12in::low-footing",
+      "position": [
+        1.2192,
+        -0.9144,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 72,
+    "vertex_count": 144,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 8240,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floorplan-foundation-stepped-12in.glb",
+    "thumbnail": "floorplan-foundation-stepped-12in.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "High at x=0, low run out at x=48 and Z-up level −12 in. Same full-width stem and footing footprints as the compatible modules. This is visual detailing, not buildable construction documentation.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

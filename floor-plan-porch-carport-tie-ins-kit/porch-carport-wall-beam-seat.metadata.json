@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ce9a9c73-216c-52f2-bb03-aec3c19dde57",
+  "slug": "porch-carport-wall-beam-seat",
+  "name": "Porch / carport wall-beam seat",
+  "description": "Separate compact wall bracket mesh for architectural dressing at a timber or metal visual transition.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Porch and Carport Tie-Ins",
+    "Comanche",
+    "residential exterior",
+    "porch architecture wall trim"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.198628,
+    "height": 0.192532,
+    "depth": 0.15113,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.099314,
+      -0.067056,
+      0.0
+    ],
+    "max": [
+      0.099314,
+      0.125476,
+      0.15113
+    ],
+    "center": [
+      0.0,
+      0.02921,
+      0.075565
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "Porch / carport wall-beam seat::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "beam-art-center",
+      "type": "attachment",
+      "node": "Porch / carport wall-beam seat::beam-art-center",
+      "position": [
+        0.0,
+        0.002184,
+        0.074676
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 232,
+    "vertex_count": 408,
+    "mesh_count": 10,
+    "primitive_count": 10,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 18488,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "porch-carport-wall-beam-seat.glb",
+    "thumbnail": "porch-carport-wall-beam-seat.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Mount at back-wall plane. Origin marks a nominal beam underside datum. Not designed as a real structural fitting."
+    },
+    "authoredColorSlots": [
+      {
+        "id": "bracket",
+        "material": "porch shadow steel",
+        "label": "Beam art bracket",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            0.30300000309944153,
+            0.36500000953674316,
+            0.3479999899864197,
+            1
+          ],
+          "roughness": 0.5799999833106995
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "bracket",
+      "material": "porch shadow steel",
+      "label": "Beam art bracket",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          0.30300000309944153,
+          0.36500000953674316,
+          0.3479999899864197,
+          1
+        ],
+        "roughness": 0.5799999833106995
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

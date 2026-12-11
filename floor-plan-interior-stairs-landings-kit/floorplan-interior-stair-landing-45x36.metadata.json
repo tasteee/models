@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4e3c920c-1ae3-5b20-aa72-2894b796add1",
+  "slug": "floorplan-interior-stair-landing-45x36",
+  "name": "Independent interior stair landing",
+  "description": "Dedicated 45×36 in landing with an independent finish, designed to mate on its flush top rather than stack over another slab.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Stairs and Landings",
+    "quarter-inch grid stairs"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.143,
+    "height": 0.1524,
+    "depth": 0.9144,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5715,
+      -0.1524,
+      -0.9144
+    ],
+    "max": [
+      0.5715,
+      0.0,
+      0.0
+    ],
+    "center": [
+      0.0,
+      -0.0762,
+      -0.4572
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "stair-top-in",
+      "type": "attachment",
+      "node": "floorplan-interior-stair-landing-45x36::stair-top-in",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "floor-top-out",
+      "type": "attachment",
+      "node": "floorplan-interior-stair-landing-45x36::floor-top-out",
+      "position": [
+        0.0,
+        0.0,
+        -0.9144
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 24,
+    "vertex_count": 48,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 3844,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floorplan-interior-stair-landing-45x36.glb",
+    "thumbnail": "floorplan-interior-stair-landing-45x36.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin is front upper-floor datum; body is 6 in below it. Align the approach and exit rails to their own wall or drop. Decorative, no collider.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

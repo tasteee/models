@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3c2d1700-391a-5287-a197-85b12b6c6853",
+  "slug": "porch-painted-ledger-trim-76",
+  "name": "Painted porch ledger trim · 76 in",
+  "description": "Ivory face trim with a molded lower edge and subtle metal artwork. Use at a blank visual wall junction; it is not a rated ledger.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Porch and Carport Tie-Ins",
+    "Comanche",
+    "residential exterior",
+    "porch architecture wall trim"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.9304,
+    "height": 0.119888,
+    "depth": 0.067132,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9652,
+      -0.0889,
+      0.0
+    ],
+    "max": [
+      0.9652,
+      0.030988,
+      0.067132
+    ],
+    "center": [
+      0.0,
+      -0.028956,
+      0.033566
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "Painted porch ledger trim · 76 in::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ledger-left",
+      "type": "attachment",
+      "node": "Painted porch ledger trim · 76 in::ledger-left",
+      "position": [
+        -0.9652,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ledger-right",
+      "type": "attachment",
+      "node": "Painted porch ledger trim · 76 in::ledger-right",
+      "position": [
+        0.9652,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 160,
+    "vertex_count": 276,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 2,
+    "texture_count": 1,
+    "file_size_bytes": 15500,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "porch-painted-ledger-trim-76.glb",
+    "thumbnail": "porch-painted-ledger-trim-76.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Back wall plane GLB z=0, front +Z. Anchor at center of trim line. Do not stack onto an already-integrated porch ledger."
+    },
+    "authoredColorSlots": [
+      {
+        "id": "paint",
+        "material": "finish-trim",
+        "label": "Painted ledger trim",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "roughness": 0.5299999713897705
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "finish-trim",
+      "label": "Painted ledger trim",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughness": 0.5299999713897705
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "5b505364-d81a-5299-8280-52cbb2752c62",
+  "slug": "floorplan-window-exterior-casing",
+  "name": "Painted exterior window casing and drip cap",
+  "description": "Mitered period-neutral exterior surround with narrow raised bead and beveled drip cap. No sash, replacement window frame or glass is included.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "window casing",
+    "drip cap",
+    "exterior trim",
+    "mitered surround"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.103376,
+    "height": 1.40401,
+    "depth": 0.030886,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.551688,
+      -0.086004,
+      -0.00193
+    ],
+    "max": [
+      0.551688,
+      1.318006,
+      0.028956
+    ],
+    "center": [
+      0.0,
+      0.616001,
+      0.013513
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "attachment_points": [
+    {
+      "id": "sill-center-origin",
+      "type": "attachment",
+      "node": "floorplan-window-exterior-casing::sill-center-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "exterior-head",
+      "type": "attachment",
+      "node": "floorplan-window-exterior-casing::exterior-head",
+      "position": [
+        0.0,
+        1.220775,
+        0.00381
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 124,
+    "vertex_count": 240,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 10876,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floorplan-window-exterior-casing.glb",
+    "thumbnail": "floorplan-window-exterior-casing.webp"
+  },
+  "extensions": {
+    "intentional_fit": {
+      "rough_opening_inches": [
+        36,
+        48
+      ],
+      "wall_inches": 6,
+      "default_sill_above_floor_inches": 36,
+      "origin": "sill-center, exterior wall face",
+      "overlap_policy": "wall surround only; full rough aperture remains clear; no trim collision"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

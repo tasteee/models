@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "1aa7be31-ee36-5a5c-97e9-5f588061ee65",
+  "slug": "partition-straight-12in",
+  "name": "12-inch straight interior partition",
+  "description": "Four-inch interior partition, 96 inches tall with two independently assignable wall finish faces. Useful at 12 inch authored length.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Interior Walls & Junctions",
+    "room building module",
+    "real floor plans",
+    "floor partition"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.3048,
+    "height": 2.4384,
+    "depth": 0.1016,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -0.0508
+    ],
+    "max": [
+      0.3048,
+      2.4384,
+      0.0508
+    ],
+    "center": [
+      0.1524,
+      1.2192,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plaster"
+  ],
+  "colors": [
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "snap-start",
+      "type": "attachment",
+      "node": "partition-straight-12in::snap-start",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "snap-end",
+      "type": "attachment",
+      "node": "partition-straight-12in::snap-end",
+      "position": [
+        0.3048,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 12,
+    "vertex_count": 24,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 3956,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "partition-straight-12in.glb",
+    "thumbnail": "partition-straight-12in.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Start centered on the wall plane; +X advances, +Y up, +Z Finish A.",
+      "status": "Proposed module profile, not a verified opening in the existing game."
+    },
+    "real_floor_plans_v1": {
+      "width_in": 12,
+      "height_in": 96,
+      "depth_in": 4,
+      "role": "straight",
+      "finish_names": {
+        "positive_z": "FinishA",
+        "negative_z": "FinishB"
+      },
+      "design_unit": "inches",
+      "coordinate_system": "GLB +Y up, +Z finish side A, meters"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

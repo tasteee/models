@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "97d6b739-bb7b-57e0-a710-80ea602045e7",
+  "slug": "floorplan-window-interior-apron",
+  "name": "Interior window apron molding",
+  "description": "Traditional short milled apron below a separate stool, projecting slightly from drywall and left wholly below the opening.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "window apron",
+    "below sill molding",
+    "interior apron"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.99314,
+    "height": 0.089662,
+    "depth": 0.018186,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.49657,
+      -0.11557,
+      -0.169951
+    ],
+    "max": [
+      0.49657,
+      -0.025908,
+      -0.151765
+    ],
+    "center": [
+      0.0,
+      -0.070739,
+      -0.160858
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "cream"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "attachment_points": [
+    {
+      "id": "sill-center-origin",
+      "type": "attachment",
+      "node": "floorplan-window-interior-apron::sill-center-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "apron-back-seat",
+      "type": "attachment",
+      "node": "floorplan-window-interior-apron::apron-back-seat",
+      "position": [
+        0.0,
+        -0.025908,
+        -0.1524
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 72,
+    "vertex_count": 126,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 6904,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floorplan-window-interior-apron.glb",
+    "thumbnail": "floorplan-window-interior-apron.webp"
+  },
+  "extensions": {
+    "intentional_fit": {
+      "rough_opening_inches": [
+        36,
+        48
+      ],
+      "wall_inches": 6,
+      "default_sill_above_floor_inches": 36,
+      "origin": "sill-center, exterior wall face",
+      "overlap_policy": "wall surround only; full rough aperture remains clear; no trim collision"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

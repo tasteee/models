@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "d31783d4-52b5-50d3-b3bf-aa6fab5bf669",
+  "slug": "porch-eighty-inch-seat-post",
+  "name": "Eighty-inch porch seat post",
+  "description": "Short square post for the included decorative cover with painted head and plinth trim; does not resize the previous 96 in Porch Builders post.",
+  "category": "architecture",
+  "subcategories": [
+    "columns"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Porch and Carport Tie-Ins",
+    "Comanche",
+    "residential exterior",
+    "porch architecture columns"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.17018,
+    "height": 2.032,
+    "depth": 0.17018,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.08509,
+      0.0,
+      -0.08509
+    ],
+    "max": [
+      0.08509,
+      2.032,
+      0.08509
+    ],
+    "center": [
+      0.0,
+      1.016,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "base-center",
+      "type": "attachment",
+      "node": "Eighty-inch porch seat post::base-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "beam-seat",
+      "type": "attachment",
+      "node": "Eighty-inch porch seat post::beam-seat",
+      "position": [
+        0.0,
+        2.032,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 84,
+    "vertex_count": 168,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 2,
+    "file_size_bytes": 15396,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "porch-eighty-inch-seat-post.glb",
+    "thumbnail": "porch-eighty-inch-seat-post.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ground-origin. Exact seat elevation is 80 in (2.032 m) over the base.",
+      "beamSeatHeightInches": 80
+    },
+    "authoredColorSlots": [
+      {
+        "id": "post-paint",
+        "material": "finish-trim",
+        "label": "Painted wood post",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "roughness": 0.5299999713897705
+        }
+      },
+      {
+        "id": "cap-paint",
+        "material": "finish-edge",
+        "label": "Foot and cap trim",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "roughness": 0.6600000262260437
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "post-paint",
+      "material": "finish-trim",
+      "label": "Painted wood post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughness": 0.5299999713897705
+      }
+    },
+    {
+      "id": "cap-paint",
+      "material": "finish-edge",
+      "label": "Foot and cap trim",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "roughness": 0.6600000262260437
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}

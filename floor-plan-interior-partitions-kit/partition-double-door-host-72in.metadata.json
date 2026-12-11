@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4d8718a3-5d4b-5f78-b806-545250a6d825",
+  "slug": "partition-double-door-host-72in",
+  "name": "72-inch partition with 60 × 82 in doorway",
+  "description": "A single manifold partition that actually leaves its proposed rough opening empty, with separately swappable front and rear finish primitives.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Interior Walls & Junctions",
+    "room building module",
+    "real floor plans",
+    "floor doorway host"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8288,
+    "height": 2.4384,
+    "depth": 0.1016,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -0.0508
+    ],
+    "max": [
+      1.8288,
+      2.4384,
+      0.0508
+    ],
+    "center": [
+      0.9144,
+      1.2192,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plaster"
+  ],
+  "colors": [
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "snap-start",
+      "type": "attachment",
+      "node": "partition-double-door-host-72in::snap-start",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "snap-end",
+      "type": "attachment",
+      "node": "partition-double-door-host-72in::snap-end",
+      "position": [
+        1.8288,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "opening-bottom-left",
+      "type": "attachment",
+      "node": "partition-double-door-host-72in::opening-bottom-left",
+      "position": [
+        0.1524,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "opening-bottom-right",
+      "type": "attachment",
+      "node": "partition-double-door-host-72in::opening-bottom-right",
+      "position": [
+        1.6764,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "opening-header-center",
+      "type": "attachment",
+      "node": "partition-double-door-host-72in::opening-header-center",
+      "position": [
+        0.9144,
+        2.0828,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 28,
+    "vertex_count": 48,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 6104,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "partition-double-door-host-72in.glb",
+    "thumbnail": "partition-double-door-host-72in.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Place at floor-centered span start. Jamb and casing start at opening-bottom-left. Opening heads at 82 in.",
+      "status": "Proposed module profile, not a verified opening in the existing game."
+    },
+    "real_floor_plans_v1": {
+      "width_in": 72,
+      "height_in": 96,
+      "depth_in": 4,
+      "role": "double-door-host",
+      "opening_in": {
+        "width": 60,
+        "height": 82,
+        "left_x": 6.0,
+        "right_x": 66.0
+      },
+      "finish_names": {
+        "positive_z": "FinishA",
+        "negative_z": "FinishB"
+      },
+      "design_unit": "inches",
+      "coordinate_system": "GLB +Y up, +Z finish side A, meters"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "6bf755d0-5271-5bc2-9ed1-2e05cfa255c0",
+  "slug": "interior-door-double-right-panel-leaf",
+  "name": "Double Right hinged panel leaf",
+  "description": "A hinge-origin static model of a painted, two-panel interior door with reversible-looking hardware and an actual reduced inset panel.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Interior Doorways",
+    "room building module",
+    "real floor plans",
+    "floor doorway leaf"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.739666,
+    "height": 2.0447,
+    "depth": 0.135001,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.736346,
+      0.0,
+      -0.084963
+    ],
+    "max": [
+      0.00332,
+      2.0447,
+      0.050038
+    ],
+    "center": [
+      -0.366513,
+      1.02235,
+      -0.017462
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "hinge-axis-root",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "hinge-root",
+      "type": "attachment",
+      "node": "interior-door-double-right-panel-leaf::hinge-root",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 604,
+    "vertex_count": 1116,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 42596,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "interior-door-double-right-panel-leaf.glb",
+    "thumbnail": "interior-door-double-right-panel-leaf.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Rotate the placed model about its root axis instead of baking the panel into the jamb. This GLB includes no animation or colliders.",
+      "status": "Proposed module profile, not a verified opening in the existing game."
+    },
+    "real_floor_plans_v1": {
+      "role": "double-right-leaf",
+      "leaf_width_in": 28.96,
+      "leaf_height_in": 80.5,
+      "leaf_depth_in": 1.375,
+      "hand": "right",
+      "hinge_axis": "+Y",
+      "door_positive_yaw_open_deg": 90,
+      "design_unit": "inches",
+      "coordinate_system": "GLB +Y up, +Z finish side A, meters"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

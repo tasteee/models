@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "61934696-148f-5215-b210-ef0a483bbb18",
+  "slug": "interior-door-double-jamb-60x82",
+  "name": "60 × 82 in interior door jamb",
+  "description": "A casing-free interior jamb with modeled stops, sill-free floor clearance, and authored hinge locator(s).",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Interior Doorways",
+    "room building module",
+    "real floor plans",
+    "floor opening frame"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.524,
+    "height": 2.0828,
+    "depth": 0.1016,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -0.0508
+    ],
+    "max": [
+      1.524,
+      2.0828,
+      0.0508
+    ],
+    "center": [
+      0.762,
+      1.0414,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "rough-opening-bottom-left",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "opening-bottom-left",
+      "type": "attachment",
+      "node": "interior-door-double-jamb-60x82::opening-bottom-left",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "rough-end",
+      "type": "attachment",
+      "node": "interior-door-double-jamb-60x82::rough-end",
+      "position": [
+        1.524,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "rough-top-center",
+      "type": "attachment",
+      "node": "interior-door-double-jamb-60x82::rough-top-center",
+      "position": [
+        0.762,
+        2.0828,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "hinge-axis-left",
+      "type": "attachment",
+      "node": "interior-door-double-jamb-60x82::hinge-axis-left",
+      "position": [
+        0.02286,
+        0.01524,
+        0.017462
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "hinge-axis-right",
+      "type": "attachment",
+      "node": "interior-door-double-jamb-60x82::hinge-axis-right",
+      "position": [
+        1.50114,
+        0.01524,
+        0.017462
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 56,
+    "vertex_count": 96,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 5832,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "interior-door-double-jamb-60x82.glb",
+    "thumbnail": "interior-door-double-jamb-60x82.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "At host opening-bottom-left. Lower jambs touch Y=0; depth centered from Z=−2 to +2 inches.",
+      "status": "Proposed module profile, not a verified opening in the existing game."
+    },
+    "real_floor_plans_v1": {
+      "role": "jamb",
+      "opening_in": {
+        "width": 60,
+        "height": 82
+      },
+      "host_depth_in": 4,
+      "frame_thickness_in": 0.75,
+      "depth_in": 4,
+      "design_unit": "inches",
+      "coordinate_system": "GLB +Y up, +Z finish side A, meters"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

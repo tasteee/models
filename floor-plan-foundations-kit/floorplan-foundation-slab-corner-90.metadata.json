@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b5dbfb33-67cd-5587-998e-e4914b7ec51d",
+  "slug": "floorplan-foundation-slab-corner-90",
+  "name": "Slab-edge foundation 90° corner",
+  "description": "Continuous right-angle slab edge and lower footing turns through one matched 24×24 in centerline corner.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Foundations and Split Levels",
+    "split-level slab foundation"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.8382,
+    "height": 0.6096,
+    "depth": 0.8382,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.6096,
+      -0.2286
+    ],
+    "max": [
+      0.8382,
+      0.0,
+      0.6096
+    ],
+    "center": [
+      0.4191,
+      -0.3048,
+      0.1905
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "run-in",
+      "type": "attachment",
+      "node": "floorplan-foundation-slab-corner-90::run-in",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "run-out",
+      "type": "attachment",
+      "node": "floorplan-foundation-slab-corner-90::run-out",
+      "position": [
+        0.6096,
+        0.0,
+        0.6096
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "footing-in",
+      "type": "attachment",
+      "node": "floorplan-foundation-slab-corner-90::footing-in",
+      "position": [
+        0.0,
+        -0.6096,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "footing-out",
+      "type": "attachment",
+      "node": "floorplan-foundation-slab-corner-90::footing-out",
+      "position": [
+        0.6096,
+        -0.6096,
+        0.6096
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 60,
+    "vertex_count": 108,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 7104,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "floorplan-foundation-slab-corner-90.glb",
+    "thumbnail": "floorplan-foundation-slab-corner-90.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Top datum 0. At run-out (24,0,24), rotate the next straight so its +X points along world +Z. Same footing and edge section as straight reference.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

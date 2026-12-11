@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "90458ffb-35bb-5be3-9b7e-52ee8009a7f4",
+  "slug": "partition-tee-junction-4in",
+  "name": "4-inch interior tee junction",
+  "description": "An independently owned four-by-four central volume for clean right-angle joins without duplicated wall volume.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Interior Walls & Junctions",
+    "room building module",
+    "real floor plans",
+    "floor partition junction"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.1016,
+    "height": 2.4384,
+    "depth": 0.1016,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.0508,
+      0.0,
+      -0.0508
+    ],
+    "max": [
+      0.0508,
+      2.4384,
+      0.0508
+    ],
+    "center": [
+      0.0,
+      1.2192,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "centerline-intersection",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plaster"
+  ],
+  "colors": [
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "centerline-intersection",
+      "type": "attachment",
+      "node": "partition-tee-junction-4in::centerline-intersection",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-pos-x",
+      "type": "attachment",
+      "node": "partition-tee-junction-4in::join-pos-x",
+      "position": [
+        0.0508,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-neg-x",
+      "type": "attachment",
+      "node": "partition-tee-junction-4in::join-neg-x",
+      "position": [
+        -0.0508,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-pos-z",
+      "type": "attachment",
+      "node": "partition-tee-junction-4in::join-pos-z",
+      "position": [
+        0.0,
+        0.0,
+        0.0508
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 12,
+    "vertex_count": 24,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 3336,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "partition-tee-junction-4in.glb",
+    "thumbnail": "partition-tee-junction-4in.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Place on the centerline intersection, then butt adjacent segments to each named face at ±2 in.",
+      "status": "Proposed module profile, not a verified opening in the existing game."
+    },
+    "real_floor_plans_v1": {
+      "width_in": 4,
+      "height_in": 96,
+      "depth_in": 4,
+      "role": "tee",
+      "occupied_local_in": {
+        "x": [
+          -2,
+          2
+        ],
+        "z": [
+          -2,
+          2
+        ]
+      },
+      "design_unit": "inches",
+      "coordinate_system": "GLB +Y up, +Z finish side A, meters"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}
