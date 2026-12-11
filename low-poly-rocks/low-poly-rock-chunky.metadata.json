@@ -1,0 +1,257 @@
+{
+  "date_added": "2026-12-11T01:15:52Z",
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f2861df6-dff5-5a1d-8d4b-d5ab36f19e16",
+  "name": "Low-Poly Rock — Chunky",
+  "slug": "low-poly-rock-chunky",
+  "description": "Chunky rock: a small faceted field rock for scattering between trees, along paths and around garden beds.",
+  "category": "natural-objects",
+  "subcategories": [
+    "rocks"
+  ],
+  "tags": [
+    "rock",
+    "stone",
+    "ground-cover",
+    "outdoor",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "stone",
+    "field rock",
+    "pebble"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.615296,
+    "height": 0.393754,
+    "depth": 0.731388
+  },
+  "bounds": {
+    "min": [
+      -0.307648,
+      -0.01575,
+      -0.365694
+    ],
+    "max": [
+      0.307648,
+      0.378004,
+      0.365694
+    ],
+    "center": [
+      0.0,
+      0.181127,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.7,
+    "max_scale": 1.4
+  },
+  "collision": {
+    "type": "convex-hull",
+    "is_solid": true,
+    "dimensions": [
+      0.615,
+      0.394,
+      0.731
+    ],
+    "offset": [
+      0.0,
+      0.181,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 170,
+    "vertex_count": 326,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 13436,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-rock-chunky.glb",
+    "thumbnail": "low-poly-rock-chunky.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-forest",
+      "meadow",
+      "garden",
+      "riverbank",
+      "mountain"
+    ],
+    "seasons": [
+      "all"
+    ],
+    "condition": "weathered"
+  },
+  "material_slots": [
+    {
+      "id": "stone",
+      "material": "Stone",
+      "label": "Stone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "stone-top",
+      "material": "Stone top",
+      "label": "Stone top",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "low-poly-ground-cover-rocks",
+    "collection_ids": [
+      "low-poly-rocks",
+      "low-poly-ground-cover"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "shape": "e",
+    "shape_name": "Chunky rock"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "forest floor",
+      "garden edges",
+      "path sides",
+      "creek banks"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "boulders",
+      "logs"
+    ],
+    "minimum_spacing_m": 0.44,
+    "preferred_spacing_m": 1.1,
+    "distribution": "scatter",
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-rock-chunky-lod1.glb",
+      "triangle_count": 92,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-rock-chunky-lod2.glb",
+      "triangle_count": 50,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 15",
+      "ground-cover tools gc.py and gc_recipes.py (low-poly ground cover generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

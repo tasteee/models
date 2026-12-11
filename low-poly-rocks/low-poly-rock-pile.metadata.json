@@ -1,0 +1,257 @@
+{
+  "date_added": "2026-12-11T01:15:52Z",
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2a88d6e3-f847-5763-b5b3-3e05e83ac3af",
+  "name": "Low-Poly Rock — Pile",
+  "slug": "low-poly-rock-pile",
+  "description": "Rock pile: a small faceted field rock for scattering between trees, along paths and around garden beds.",
+  "category": "natural-objects",
+  "subcategories": [
+    "rocks"
+  ],
+  "tags": [
+    "rock",
+    "stone",
+    "ground-cover",
+    "outdoor",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "stone",
+    "field rock",
+    "pebble"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.665194,
+    "height": 0.254877,
+    "depth": 0.494912
+  },
+  "bounds": {
+    "min": [
+      -0.332597,
+      -0.007638,
+      -0.247456
+    ],
+    "max": [
+      0.332597,
+      0.247239,
+      0.247456
+    ],
+    "center": [
+      0.0,
+      0.1198,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.7,
+    "max_scale": 1.4
+  },
+  "collision": {
+    "type": "convex-hull",
+    "is_solid": true,
+    "dimensions": [
+      0.665,
+      0.255,
+      0.495
+    ],
+    "offset": [
+      0.0,
+      0.12,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 778,
+    "vertex_count": 1540,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 55936,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-rock-pile.glb",
+    "thumbnail": "low-poly-rock-pile.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-forest",
+      "meadow",
+      "garden",
+      "riverbank",
+      "mountain"
+    ],
+    "seasons": [
+      "all"
+    ],
+    "condition": "weathered"
+  },
+  "material_slots": [
+    {
+      "id": "stone",
+      "material": "Stone",
+      "label": "Stone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "stone-top",
+      "material": "Stone top",
+      "label": "Stone top",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "low-poly-ground-cover-rocks",
+    "collection_ids": [
+      "low-poly-rocks",
+      "low-poly-ground-cover"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "shape": "i",
+    "shape_name": "Rock pile"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "forest floor",
+      "garden edges",
+      "path sides",
+      "creek banks"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "boulders",
+      "logs"
+    ],
+    "minimum_spacing_m": 0.4,
+    "preferred_spacing_m": 1.0,
+    "distribution": "scatter",
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-rock-pile-lod1.glb",
+      "triangle_count": 426,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-rock-pile-lod2.glb",
+      "triangle_count": 232,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 19",
+      "ground-cover tools gc.py and gc_recipes.py (low-poly ground cover generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "date_added": "2026-12-11T01:15:52Z",
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b2475317-86f1-55a7-a0aa-05edc6194364",
+  "name": "Low-Poly Boulder — Tall",
+  "slug": "low-poly-boulder-tall",
+  "description": "Tall boulder: a large faceted boulder that anchors a clearing, hillside or creek bank.",
+  "category": "natural-objects",
+  "subcategories": [
+    "rocks"
+  ],
+  "tags": [
+    "boulder",
+    "rock",
+    "stone",
+    "outdoor",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "large rock",
+    "outcrop",
+    "stone"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.96312,
+    "height": 1.537653,
+    "depth": 1.107856
+  },
+  "bounds": {
+    "min": [
+      -0.48156,
+      -0.061506,
+      -0.553928
+    ],
+    "max": [
+      0.48156,
+      1.476147,
+      0.553928
+    ],
+    "center": [
+      0.0,
+      0.707321,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.7,
+    "max_scale": 1.4
+  },
+  "collision": {
+    "type": "convex-hull",
+    "is_solid": true,
+    "dimensions": [
+      0.963,
+      1.538,
+      1.108
+    ],
+    "offset": [
+      0.0,
+      0.707,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 430,
+    "vertex_count": 950,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 34964,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-boulder-tall.glb",
+    "thumbnail": "low-poly-boulder-tall.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-forest",
+      "meadow",
+      "mountain",
+      "riverbank"
+    ],
+    "seasons": [
+      "all"
+    ],
+    "condition": "weathered"
+  },
+  "material_slots": [
+    {
+      "id": "stone",
+      "material": "Stone",
+      "label": "Stone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "stone-top",
+      "material": "Stone top",
+      "label": "Stone top",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "low-poly-ground-cover-boulders",
+    "collection_ids": [
+      "low-poly-boulders",
+      "low-poly-ground-cover"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "shape": "c",
+    "shape_name": "Tall boulder"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "clearings",
+      "hillsides",
+      "creek banks",
+      "trail edges"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "rocks",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.66,
+    "preferred_spacing_m": 1.66,
+    "distribution": "scatter",
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-boulder-tall-lod1.glb",
+      "triangle_count": 236,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-boulder-tall-lod2.glb",
+      "triangle_count": 128,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 33",
+      "ground-cover tools gc.py and gc_recipes.py (low-poly ground cover generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

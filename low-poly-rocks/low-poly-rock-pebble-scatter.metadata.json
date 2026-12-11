@@ -1,0 +1,258 @@
+{
+  "date_added": "2026-12-11T01:15:52Z",
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e8fb7036-7631-54d7-a54b-7c01188c7192",
+  "name": "Low-Poly Rock — Pebble Scatter",
+  "slug": "low-poly-rock-pebble-scatter",
+  "description": "Pebble scatter: a small faceted field rock for scattering between trees, along paths and around garden beds.",
+  "category": "natural-objects",
+  "subcategories": [
+    "rocks"
+  ],
+  "tags": [
+    "rock",
+    "stone",
+    "ground-cover",
+    "outdoor",
+    "pebble",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "stone",
+    "field rock",
+    "pebble"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.721802,
+    "height": 0.052434,
+    "depth": 0.767784
+  },
+  "bounds": {
+    "min": [
+      -0.360901,
+      -0.002097,
+      -0.383892
+    ],
+    "max": [
+      0.360901,
+      0.050337,
+      0.383892
+    ],
+    "center": [
+      0.0,
+      0.02412,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.7,
+    "max_scale": 1.4
+  },
+  "collision": {
+    "type": "convex-hull",
+    "is_solid": true,
+    "dimensions": [
+      0.722,
+      0.052,
+      0.768
+    ],
+    "offset": [
+      0.0,
+      0.024,
+      0.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 768,
+    "vertex_count": 1472,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 53708,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-rock-pebble-scatter.glb",
+    "thumbnail": "low-poly-rock-pebble-scatter.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-forest",
+      "meadow",
+      "garden",
+      "riverbank",
+      "mountain"
+    ],
+    "seasons": [
+      "all"
+    ],
+    "condition": "weathered"
+  },
+  "material_slots": [
+    {
+      "id": "stone-top",
+      "material": "Stone top",
+      "label": "Stone top",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "stone",
+      "material": "Stone",
+      "label": "Stone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "low-poly-ground-cover-rocks",
+    "collection_ids": [
+      "low-poly-rocks",
+      "low-poly-ground-cover"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "shape": "h",
+    "shape_name": "Pebble scatter"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "forest floor",
+      "garden edges",
+      "path sides",
+      "creek banks"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "boulders",
+      "logs"
+    ],
+    "minimum_spacing_m": 0.46,
+    "preferred_spacing_m": 1.15,
+    "distribution": "scatter",
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-rock-pebble-scatter-lod1.glb",
+      "triangle_count": 532,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-rock-pebble-scatter-lod2.glb",
+      "triangle_count": 380,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 18",
+      "ground-cover tools gc.py and gc_recipes.py (low-poly ground cover generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
