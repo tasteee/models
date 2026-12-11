@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ac79de2e-4d7b-5874-a6bc-9f18ebc924c0",
+  "name": "Low-Poly Icicle Lights",
+  "slug": "low-poly-christmas-lights-icicle",
+  "description": "3 m icicle light curtain with 20 drops of cool lights from 18 to 46 cm long, hanging from the eave line.",
+  "category": "decoration",
+  "subcategories": [
+    "string-lights",
+    "holiday-lighting"
+  ],
+  "tags": [
+    "outdoor",
+    "indoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "string-lights",
+    "lit",
+    "icicle",
+    "cool-white",
+    "eave",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "christmas lights",
+    "string lights",
+    "c9 lights",
+    "icicle lights",
+    "fairy lights",
+    "Icicle Lights"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.0,
+    "height": 0.472921,
+    "depth": 0.011827,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.4708,
+      -0.002121
+    ],
+    "max": [
+      3.0,
+      0.002121,
+      0.009706
+    ],
+    "center": [
+      1.5,
+      -0.23434,
+      0.003792
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "run-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wire",
+    "plastic",
+    "glass"
+  ],
+  "colors": [
+    "multi"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.0,
+      0.472921,
+      0.011827
+    ],
+    "offset": [
+      1.5,
+      -0.23434,
+      0.003792
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2736,
+    "vertex_count": 4706,
+    "mesh_count": 2,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 167452,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-lights-icicle.glb",
+    "thumbnail": "low-poly-christmas-lights-icicle.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "wire-and-clips",
+      "node": "Wire and clips"
+    },
+    {
+      "id": "bulbs",
+      "node": "Bulbs"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bulbs blue · Icicle Lights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bulbs green · Icicle Lights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bulbs amber · Icicle Lights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Wire and clips · Icicle Lights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XL-IC); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_lights.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-string-lights",
+      "design_id": "XL-IC",
+      "shape": "line",
+      "static": true,
+      "glow_materials": [
+        "Bulbs amber · Icicle Lights",
+        "Bulbs blue · Icicle Lights",
+        "Bulbs green · Icicle Lights"
+      ],
+      "glow_nodes": [
+        "Bulbs"
+      ],
+      "mount": "eave-gutter-or-railing",
+      "role": "curtain",
+      "span": 3.0
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-lights-icicle-lod1.glb",
+      "triangle_count": 2736,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-lights-icicle-lod2.glb",
+      "triangle_count": 2736,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-string-lights",
+    "collection_ids": [
+      "low-poly-christmas-string-lights"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

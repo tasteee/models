@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "7fe14e8e-15b7-5779-9b26-eb1a73cff1c6",
+  "name": "Low-Poly Lit Walkway Arch",
+  "slug": "low-poly-christmas-yard-walkway-arch",
+  "description": "Walk-through arch 2.4 m tall and 1.5 m wide, made of two lit hoops tied by crossbars, for a path or gate.",
+  "category": "decoration",
+  "subcategories": [
+    "yard-lights",
+    "holiday-lighting"
+  ],
+  "tags": [
+    "outdoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "arch",
+    "walkway",
+    "lit",
+    "multicolor",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "lighted yard decor",
+    "light-up reindeer",
+    "wire frame lights",
+    "light sculpture",
+    "Lit Walkway Arch"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.66,
+    "height": 2.405532,
+    "depth": 0.28,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.83,
+      -0.0,
+      -0.14
+    ],
+    "max": [
+      0.83,
+      2.405532,
+      0.14
+    ],
+    "center": [
+      0.0,
+      1.202766,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wire",
+    "plastic"
+  ],
+  "colors": [
+    "multi"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.66,
+      2.405532,
+      0.28
+    ],
+    "offset": [
+      0.0,
+      1.202766,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 6488,
+    "vertex_count": 6880,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 239704,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-yard-walkway-arch.glb",
+    "thumbnail": "low-poly-christmas-yard-walkway-arch.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "bulbs",
+      "node": "Bulbs"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bulbs red · Lit Walkway Arch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bulbs green · Lit Walkway Arch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bulbs amber · Lit Walkway Arch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Frame · Lit Walkway Arch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Stakes · Lit Walkway Arch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XY-AR); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_lights.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-yard-lights",
+      "design_id": "XY-AR",
+      "shape": "arch",
+      "static": true,
+      "glow_materials": [
+        "Bulbs amber · Lit Walkway Arch",
+        "Bulbs green · Lit Walkway Arch",
+        "Bulbs red · Lit Walkway Arch"
+      ],
+      "glow_nodes": [
+        "Bulbs"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-yard-walkway-arch-lod1.glb",
+      "triangle_count": 3816,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-yard-walkway-arch-lod2.glb",
+      "triangle_count": 3800,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-yard-lights",
+    "collection_ids": [
+      "low-poly-christmas-yard-lights"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

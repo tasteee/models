@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "82ddcab4-5d4e-5ab0-8e67-496e5c13c22b",
+  "name": "Low-Poly Lit Cone Tree",
+  "slug": "low-poly-christmas-yard-cone-tree",
+  "description": "1.6 m cone tree made of light strands from a base ring to the top in red, green and blue, with an amber star.",
+  "category": "decoration",
+  "subcategories": [
+    "yard-lights",
+    "holiday-lighting"
+  ],
+  "tags": [
+    "outdoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "tree",
+    "cone",
+    "lit",
+    "multicolor",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "lighted yard decor",
+    "light-up reindeer",
+    "wire frame lights",
+    "light sculpture",
+    "Lit Cone Tree"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.114008,
+    "height": 1.706095,
+    "depth": 1.060368,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.557004,
+      0.0,
+      -0.530184
+    ],
+    "max": [
+      0.557004,
+      1.706095,
+      0.530184
+    ],
+    "center": [
+      0.0,
+      0.853047,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wire",
+    "plastic"
+  ],
+  "colors": [
+    "multi"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.114008,
+      1.706095,
+      1.060368
+    ],
+    "offset": [
+      0.0,
+      0.853047,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 7988,
+    "vertex_count": 8474,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 310412,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-yard-cone-tree.glb",
+    "thumbnail": "low-poly-christmas-yard-cone-tree.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "bulbs",
+      "node": "Bulbs"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bulbs red · Lit Cone Tree",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bulbs green · Lit Cone Tree",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bulbs blue · Lit Cone Tree",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Bulbs amber · Lit Cone Tree",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Frame · Lit Cone Tree",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XY-CN); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_lights.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-yard-lights",
+      "design_id": "XY-CN",
+      "shape": "cone",
+      "static": true,
+      "glow_materials": [
+        "Bulbs amber · Lit Cone Tree",
+        "Bulbs blue · Lit Cone Tree",
+        "Bulbs green · Lit Cone Tree",
+        "Bulbs red · Lit Cone Tree"
+      ],
+      "glow_nodes": [
+        "Bulbs"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-yard-cone-tree-lod1.glb",
+      "triangle_count": 3276,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-yard-cone-tree-lod2.glb",
+      "triangle_count": 2812,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-yard-lights",
+    "collection_ids": [
+      "low-poly-christmas-yard-lights"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

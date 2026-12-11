@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "1292d56e-7080-5056-98e2-23a1296dcf22",
+  "name": "Low-Poly G40 Globe String Lights",
+  "slug": "low-poly-christmas-lights-globe-g40",
+  "description": "Straight 3 m strand of warm G40 globe bulbs hanging from black sockets every 30 cm.",
+  "category": "decoration",
+  "subcategories": [
+    "string-lights",
+    "holiday-lighting"
+  ],
+  "tags": [
+    "outdoor",
+    "indoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "string-lights",
+    "lit",
+    "globe",
+    "g40",
+    "warm-white",
+    "patio",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "christmas lights",
+    "string lights",
+    "c9 lights",
+    "icicle lights",
+    "fairy lights",
+    "G40 Globe String Lights"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.0,
+    "height": 0.082121,
+    "depth": 0.04,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.08,
+      -0.02
+    ],
+    "max": [
+      3.0,
+      0.002121,
+      0.02
+    ],
+    "center": [
+      1.5,
+      -0.03894,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "run-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wire",
+    "plastic",
+    "glass"
+  ],
+  "colors": [
+    "multi"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.0,
+      0.082121,
+      0.04
+    ],
+    "offset": [
+      1.5,
+      -0.03894,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1016,
+    "vertex_count": 1326,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 50768,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-lights-globe-g40.glb",
+    "thumbnail": "low-poly-christmas-lights-globe-g40.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "wire-and-clips",
+      "node": "Wire and clips"
+    },
+    {
+      "id": "bulbs",
+      "node": "Bulbs"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bulbs warm white · G40 Globe String Lights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Wire and clips · G40 Globe String Lights",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XL-GB); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_lights.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-string-lights",
+      "design_id": "XL-GB",
+      "shape": "line",
+      "static": true,
+      "glow_materials": [
+        "Bulbs warm white · G40 Globe String Lights"
+      ],
+      "glow_nodes": [
+        "Bulbs"
+      ],
+      "mount": "eave-gutter-or-railing",
+      "role": "run",
+      "span": 3.0
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-lights-globe-g40-lod1.glb",
+      "triangle_count": 576,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-lights-globe-g40-lod2.glb",
+      "triangle_count": 576,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-string-lights",
+    "collection_ids": [
+      "low-poly-christmas-string-lights"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b3717618-f5b2-5f7e-a54b-b85770560707",
+  "name": "Low-Poly Lit Star Stake",
+  "slug": "low-poly-christmas-yard-star-stake",
+  "description": "Wire star outline 60 cm wide wrapped in amber lights, with a smaller red star inside, on a ground stake.",
+  "category": "decoration",
+  "subcategories": [
+    "yard-lights",
+    "holiday-lighting"
+  ],
+  "tags": [
+    "outdoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "star",
+    "stake",
+    "lit",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "lighted yard decor",
+    "light-up reindeer",
+    "wire frame lights",
+    "light sculpture",
+    "Lit Star Stake"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.584622,
+    "height": 1.052554,
+    "depth": 0.016506,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.292311,
+      0.0,
+      -0.008256
+    ],
+    "max": [
+      0.292311,
+      1.052554,
+      0.00825
+    ],
+    "center": [
+      0.0,
+      0.526277,
+      -3e-06
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wire",
+    "plastic"
+  ],
+  "colors": [
+    "amber",
+    "red"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.584622,
+      1.052554,
+      0.016506
+    ],
+    "offset": [
+      0.0,
+      0.526277,
+      -3e-06
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2832,
+    "vertex_count": 3100,
+    "mesh_count": 2,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 120216,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-yard-star-stake.glb",
+    "thumbnail": "low-poly-christmas-yard-star-stake.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "bulbs",
+      "node": "Bulbs"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bulbs amber · Lit Star Stake",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bulbs red · Lit Star Stake",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Stakes · Lit Star Stake",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Frame · Lit Star Stake",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XY-ST); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_lights.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-yard-lights",
+      "design_id": "XY-ST",
+      "shape": "star",
+      "static": true,
+      "glow_materials": [
+        "Bulbs amber · Lit Star Stake",
+        "Bulbs red · Lit Star Stake"
+      ],
+      "glow_nodes": [
+        "Bulbs"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-yard-star-stake-lod1.glb",
+      "triangle_count": 1672,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-yard-star-stake-lod2.glb",
+      "triangle_count": 1672,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-yard-lights",
+    "collection_ids": [
+      "low-poly-christmas-yard-lights"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

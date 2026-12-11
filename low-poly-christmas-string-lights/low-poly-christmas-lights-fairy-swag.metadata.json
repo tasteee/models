@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "95f34525-1b00-52ea-a8ba-2266b55f398e",
+  "name": "Low-Poly Fairy Light Swags",
+  "slug": "low-poly-christmas-lights-fairy-swag",
+  "description": "Three soft swags of tiny warm fairy lights on a thin copper-colored wire, 3 m in all.",
+  "category": "decoration",
+  "subcategories": [
+    "string-lights",
+    "holiday-lighting"
+  ],
+  "tags": [
+    "outdoor",
+    "indoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "string-lights",
+    "lit",
+    "fairy-lights",
+    "warm-white",
+    "swag",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "christmas lights",
+    "string lights",
+    "c9 lights",
+    "icicle lights",
+    "fairy lights",
+    "Fairy Light Swags"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.00107,
+    "height": 0.156273,
+    "depth": 0.008236,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.000535,
+      -0.154503,
+      -0.004118
+    ],
+    "max": [
+      3.000535,
+      0.00177,
+      0.004118
+    ],
+    "center": [
+      1.5,
+      -0.076367,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "run-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wire",
+    "plastic",
+    "glass"
+  ],
+  "colors": [
+    "multi"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.00107,
+      0.156273,
+      0.008236
+    ],
+    "offset": [
+      1.5,
+      -0.076367,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1848,
+    "vertex_count": 2346,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 88436,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-lights-fairy-swag.glb",
+    "thumbnail": "low-poly-christmas-lights-fairy-swag.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "wire-and-clips",
+      "node": "Wire and clips"
+    },
+    {
+      "id": "bulbs",
+      "node": "Bulbs"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bulbs warm white · Fairy Light Swags",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Wire and clips · Fairy Light Swags",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XL-FS); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_lights.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-string-lights",
+      "design_id": "XL-FS",
+      "shape": "line",
+      "static": true,
+      "glow_materials": [
+        "Bulbs warm white · Fairy Light Swags"
+      ],
+      "glow_nodes": [
+        "Bulbs"
+      ],
+      "mount": "eave-gutter-or-railing",
+      "role": "swag",
+      "span": 3.0
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-lights-fairy-swag-lod1.glb",
+      "triangle_count": 1776,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-lights-fairy-swag-lod2.glb",
+      "triangle_count": 1752,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-string-lights",
+    "collection_ids": [
+      "low-poly-christmas-string-lights"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

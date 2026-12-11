@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ab7b7d77-f9ee-5c15-8d97-d5ca8994169f",
+  "name": "Low-Poly Inflatable Gingerbread Man",
+  "slug": "low-poly-christmas-inflatable-gingerbread",
+  "description": "Puffy 2.1 m inflatable gingerbread man with white icing trim, red candy buttons and a bow tie.",
+  "category": "decoration",
+  "subcategories": [
+    "inflatables",
+    "holiday-decor"
+  ],
+  "tags": [
+    "outdoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "inflatable",
+    "gingerbread",
+    "blow-up",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "blow up",
+    "yard inflatable",
+    "airblown",
+    "inflatable decoration",
+    "Inflatable Gingerbread Man"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.021708,
+    "height": 2.06,
+    "depth": 0.96,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.010854,
+      0.0,
+      -0.48
+    ],
+    "max": [
+      1.010854,
+      2.06,
+      0.48
+    ],
+    "center": [
+      0.0,
+      1.03,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "nylon"
+  ],
+  "colors": [
+    "brown",
+    "white",
+    "red"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.021708,
+      2.06,
+      0.96
+    ],
+    "offset": [
+      0.0,
+      1.03,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2328,
+    "vertex_count": 2302,
+    "mesh_count": 5,
+    "primitive_count": 8,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 95080,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-inflatable-gingerbread.glb",
+    "thumbnail": "low-poly-christmas-inflatable-gingerbread.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "snow-body",
+      "node": "Snow body"
+    },
+    {
+      "id": "face-and-buttons",
+      "node": "Face and buttons"
+    },
+    {
+      "id": "hat-and-scarf",
+      "node": "Hat and scarf"
+    },
+    {
+      "id": "arms",
+      "node": "Arms"
+    },
+    {
+      "id": "fan-and-tethers",
+      "node": "Fan and tethers"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cookie · Inflatable Gingerbread Man",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Icing · Inflatable Gingerbread Man",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Eyes · Inflatable Gingerbread Man",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Buttons and bow tie · Inflatable Gingerbread Man",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Fan and stakes · Inflatable Gingerbread Man",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Tethers · Inflatable Gingerbread Man",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XI-GB); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_lights.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-inflatables",
+      "design_id": "XI-GB",
+      "shape": "figure",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-inflatable-gingerbread-lod1.glb",
+      "triangle_count": 1232,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-inflatable-gingerbread-lod2.glb",
+      "triangle_count": 1070,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-inflatables",
+    "collection_ids": [
+      "low-poly-christmas-inflatables"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

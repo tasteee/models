@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f3e870e3-6050-56ee-ab5e-3eb1681bac3a",
+  "name": "Low-Poly Inflatable Penguin",
+  "slug": "low-poly-christmas-inflatable-penguin",
+  "description": "Puffy 2 m inflatable penguin in a red Santa hat and scarf, staked down with four tethers.",
+  "category": "decoration",
+  "subcategories": [
+    "inflatables",
+    "holiday-decor"
+  ],
+  "tags": [
+    "outdoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "inflatable",
+    "penguin",
+    "blow-up",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "blow up",
+    "yard inflatable",
+    "airblown",
+    "inflatable decoration",
+    "Inflatable Penguin"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.758194,
+    "height": 2.04,
+    "depth": 1.301598,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.879097,
+      0.0,
+      -0.650799
+    ],
+    "max": [
+      0.879097,
+      2.04,
+      0.650799
+    ],
+    "center": [
+      0.0,
+      1.02,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "nylon"
+  ],
+  "colors": [
+    "black",
+    "white",
+    "red",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.758194,
+      2.04,
+      1.301598
+    ],
+    "offset": [
+      0.0,
+      1.02,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2324,
+    "vertex_count": 2314,
+    "mesh_count": 5,
+    "primitive_count": 11,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 96096,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-inflatable-penguin.glb",
+    "thumbnail": "low-poly-christmas-inflatable-penguin.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "snow-body",
+      "node": "Snow body"
+    },
+    {
+      "id": "face-and-buttons",
+      "node": "Face and buttons"
+    },
+    {
+      "id": "hat-and-scarf",
+      "node": "Hat and scarf"
+    },
+    {
+      "id": "arms",
+      "node": "Arms"
+    },
+    {
+      "id": "fan-and-tethers",
+      "node": "Fan and tethers"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Body · Inflatable Penguin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Belly and trim · Inflatable Penguin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Eyes · Inflatable Penguin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Beak and feet · Inflatable Penguin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Fan and stakes · Inflatable Penguin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Tethers · Inflatable Penguin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Hat and scarf · Inflatable Penguin",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XI-PG); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_lights.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-inflatables",
+      "design_id": "XI-PG",
+      "shape": "figure",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-inflatable-penguin-lod1.glb",
+      "triangle_count": 1224,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-inflatable-penguin-lod2.glb",
+      "triangle_count": 904,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-inflatables",
+    "collection_ids": [
+      "low-poly-christmas-inflatables"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
