@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "1e42d39b-2eec-5ddf-b70d-573cdd995b87",
+  "name": "Low-Poly Shape Sorter",
+  "slug": "low-poly-shape-sorter",
+  "description": "Wooden shape sorter box with a blue lid cut with circle, square, triangle and star holes, and the four matching shapes beside it.",
+  "category": "toys",
+  "subcategories": [
+    "kids-toys"
+  ],
+  "tags": [
+    "indoor",
+    "kids",
+    "toy",
+    "toddler",
+    "learning",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "toy",
+    "toys",
+    "blocks",
+    "plush",
+    "stuffed animal",
+    "teddy bear",
+    "train set",
+    "ball",
+    "Shape Sorter"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.404736,
+    "height": 0.202,
+    "depth": 0.306,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.202368,
+      0.0,
+      -0.153
+    ],
+    "max": [
+      0.202368,
+      0.202,
+      0.153
+    ],
+    "center": [
+      0.0,
+      0.101,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "paint"
+  ],
+  "colors": [
+    "tan",
+    "multicolor"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.404736,
+      0.202,
+      0.306
+    ],
+    "offset": [
+      0.0,
+      0.101,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 336,
+    "vertex_count": 522,
+    "mesh_count": 1,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 25876,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-shape-sorter.glb",
+    "thumbnail": "low-poly-shape-sorter.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Box · Shape Sorter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Lid · Shape Sorter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Holes · Shape Sorter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Front panel · Shape Sorter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Side panel · Shape Sorter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Cylinder · Shape Sorter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Cube · Shape Sorter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Triangle · Shape Sorter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Star · Shape Sorter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly kids' room and toys (KT-SS)",
+      "tools/yard.py and tools/specs_kids.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "kids_toys": {
+      "family": "low-poly-toys",
+      "design_id": "KT-SS",
+      "shape": "shape-sorter",
+      "static": true,
+      "role": "shape-sorter"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-shape-sorter-lod1.glb",
+      "triangle_count": 312,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-shape-sorter-lod2.glb",
+      "triangle_count": 200,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-toys",
+    "collection_ids": [
+      "low-poly-toys"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

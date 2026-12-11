@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "bb359726-9cbb-548f-a957-69962c395f85",
+  "name": "Low-Poly Changing Table",
+  "slug": "low-poly-changing-table",
+  "description": "White open changing table with a guard rail, a mint changing pad, three fabric baskets on the middle shelf and diapers and towels below.",
+  "category": "furniture",
+  "subcategories": [
+    "nursery",
+    "kids-furniture"
+  ],
+  "tags": [
+    "indoor",
+    "nursery",
+    "baby",
+    "changing-table",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "nursery",
+    "baby room",
+    "changing table",
+    "glider",
+    "mobile",
+    "playpen",
+    "bassinet",
+    "bouncer",
+    "Changing Table"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.92,
+    "height": 1.0,
+    "depth": 0.48,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.46,
+      0.0,
+      -0.24
+    ],
+    "max": [
+      0.46,
+      1.0,
+      0.24
+    ],
+    "center": [
+      0.0,
+      0.5,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "colors": [
+    "white",
+    "mint"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.92,
+      1.0,
+      0.48
+    ],
+    "offset": [
+      0.0,
+      0.5,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1160,
+    "vertex_count": 1692,
+    "mesh_count": 1,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 69064,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-changing-table.glb",
+    "thumbnail": "low-poly-changing-table.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Changing Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Changing pad · Changing Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Pad cover · Changing Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Baskets · Changing Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Basket rims · Changing Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Basket handles · Changing Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Diapers · Changing Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Towels mint · Changing Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Towels peach · Changing Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly kids' room and toys (KN-CT)",
+      "tools/yard.py and tools/specs_kids.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "kids_toys": {
+      "family": "low-poly-nursery",
+      "design_id": "KN-CT",
+      "shape": "changing-table",
+      "static": true,
+      "role": "changing-table"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-changing-table-lod1.glb",
+      "triangle_count": 1072,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-changing-table-lod2.glb",
+      "triangle_count": 392,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-nursery",
+    "collection_ids": [
+      "low-poly-nursery"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

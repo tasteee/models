@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "0391d2a4-735b-5bce-9923-91aa9fca9b1b",
+  "name": "Low-Poly Kite",
+  "slug": "low-poly-kite",
+  "description": "Diamond kite in red and yellow quarters with wooden spars, a tail of blue and green bows, and a string spool on the ground.",
+  "category": "toys",
+  "subcategories": [
+    "kids-toys"
+  ],
+  "tags": [
+    "indoor",
+    "kids",
+    "toy",
+    "kite",
+    "outdoor-toy",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "toy",
+    "toys",
+    "blocks",
+    "plush",
+    "stuffed animal",
+    "teddy bear",
+    "train set",
+    "ball",
+    "Kite"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.54,
+    "height": 1.31,
+    "depth": 0.122042,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.27,
+      0.0,
+      -0.061021
+    ],
+    "max": [
+      0.27,
+      1.31,
+      0.061021
+    ],
+    "center": [
+      0.0,
+      0.655,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "red",
+    "yellow"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.54,
+      1.31,
+      0.122042
+    ],
+    "offset": [
+      0.0,
+      0.655,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 384,
+    "vertex_count": 576,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 25552,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-kite.glb",
+    "thumbnail": "low-poly-kite.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Sail red · Kite",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Sail yellow · Kite",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Spars · Kite",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "String · Kite",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Tail bows blue · Kite",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Tail bows green · Kite",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Spool · Kite",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly kids' room and toys (KT-KI)",
+      "tools/yard.py and tools/specs_kids.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "kids_toys": {
+      "family": "low-poly-toys",
+      "design_id": "KT-KI",
+      "shape": "kite",
+      "static": true,
+      "role": "kite"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-kite-lod1.glb",
+      "triangle_count": 336,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-kite-lod2.glb",
+      "triangle_count": 304,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-toys",
+    "collection_ids": [
+      "low-poly-toys"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

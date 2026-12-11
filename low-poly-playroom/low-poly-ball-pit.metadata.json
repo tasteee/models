@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "bcaf7f79-9a6a-5c9d-aaf9-0ee63c0e80cc",
+  "name": "Low-Poly Ball Pit",
+  "slug": "low-poly-ball-pit",
+  "description": "Round foam ball pit filled with plastic balls in red, yellow, blue, green and white, with a few balls resting on the rim.",
+  "category": "furniture",
+  "subcategories": [
+    "kids-furniture",
+    "playroom"
+  ],
+  "tags": [
+    "indoor",
+    "kids",
+    "playroom",
+    "toddler",
+    "balls",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "playroom",
+    "kids room",
+    "toy storage",
+    "play kitchen",
+    "dollhouse",
+    "teepee",
+    "Ball Pit"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.32,
+    "height": 0.422,
+    "depth": 1.306564,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.66,
+      0.0,
+      -0.653282
+    ],
+    "max": [
+      0.66,
+      0.422,
+      0.653282
+    ],
+    "center": [
+      0.0,
+      0.211,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foam",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "multicolor"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.32,
+      0.422,
+      1.306564
+    ],
+    "offset": [
+      0.0,
+      0.211,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 8096,
+    "vertex_count": 8254,
+    "mesh_count": 1,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 300680,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-ball-pit.glb",
+    "thumbnail": "low-poly-ball-pit.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Foam ring · Ball Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Floor · Ball Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Ball fill · Ball Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Balls green · Ball Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Balls red · Ball Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Balls blue · Ball Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Balls white · Ball Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Balls yellow · Ball Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly kids' room and toys (KP-BP)",
+      "tools/yard.py and tools/specs_kids.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "kids_toys": {
+      "family": "low-poly-playroom",
+      "design_id": "KP-BP",
+      "shape": "ball-pit",
+      "static": true,
+      "role": "ball-pit"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-ball-pit-lod1.glb",
+      "triangle_count": 5402,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-ball-pit-lod2.glb",
+      "triangle_count": 5268,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-playroom",
+    "collection_ids": [
+      "low-poly-playroom"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

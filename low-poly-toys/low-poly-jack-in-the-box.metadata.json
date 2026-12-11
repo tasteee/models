@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "10f17f8d-a7c5-5c72-b2e5-49a9807c049d",
+  "name": "Low-Poly Jack-in-the-Box",
+  "slug": "low-poly-jack-in-the-box",
+  "description": "Jack-in-the-box with the lid open and a clown on a spring, painted panels with a star, and a side crank that turns.",
+  "category": "toys",
+  "subcategories": [
+    "kids-toys"
+  ],
+  "tags": [
+    "indoor",
+    "kids",
+    "toy",
+    "classic-toy",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "toy",
+    "toys",
+    "blocks",
+    "plush",
+    "stuffed animal",
+    "teddy bear",
+    "train set",
+    "ball",
+    "Jack-in-the-Box"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.194,
+    "height": 0.361,
+    "depth": 0.15,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.097,
+      0.0,
+      -0.075
+    ],
+    "max": [
+      0.097,
+      0.361,
+      0.075
+    ],
+    "center": [
+      0.0,
+      0.1805,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "fabric"
+  ],
+  "colors": [
+    "blue",
+    "red",
+    "yellow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.194,
+      0.361,
+      0.15
+    ],
+    "offset": [
+      0.0,
+      0.1805,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 836,
+    "vertex_count": 1096,
+    "mesh_count": 3,
+    "primitive_count": 12,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 50564,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-jack-in-the-box.glb",
+    "thumbnail": "low-poly-jack-in-the-box.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "lid",
+      "node": "Lid",
+      "pivot": [
+        -0.023,
+        0.14,
+        -0.073
+      ]
+    },
+    {
+      "id": "crank",
+      "node": "Crank",
+      "pivot": [
+        0.047,
+        0.07,
+        -0.003
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Box · Jack-in-the-Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Panels red · Jack-in-the-Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Panels yellow · Jack-in-the-Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Spring and crank · Jack-in-the-Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Collar · Jack-in-the-Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Face · Jack-in-the-Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Nose and pompom · Jack-in-the-Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Eyes · Jack-in-the-Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Hat · Jack-in-the-Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Crank knob · Jack-in-the-Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly kids' room and toys (KT-JB)",
+      "tools/yard.py and tools/specs_kids.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "kids_toys": {
+      "family": "low-poly-toys",
+      "design_id": "KT-JB",
+      "shape": "jack-in-the-box",
+      "static": false,
+      "role": "jack-in-the-box"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-jack-in-the-box-lod1.glb",
+      "triangle_count": 698,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-jack-in-the-box-lod2.glb",
+      "triangle_count": 588,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-toys",
+    "collection_ids": [
+      "low-poly-toys"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "lid-close",
+      "node": "Lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.571,
+      "default": 0.0,
+      "pivot": [
+        -0.023,
+        0.14,
+        -0.073
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "crank-turn",
+      "node": "Crank",
+      "type": "continuous",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.047,
+        0.07,
+        -0.003
+      ],
+      "parent_part": null
+    }
+  ]
+}

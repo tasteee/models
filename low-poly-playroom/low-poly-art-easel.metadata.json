@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "30d559dd-4af0-5e93-b9c1-e5a01b15128c",
+  "name": "Low-Poly Art Easel",
+  "slug": "low-poly-art-easel",
+  "description": "Double-sided A-frame kids' easel with a chalkboard front, a whiteboard back, a paper roll on top, paint cups and a brush on the tray.",
+  "category": "furniture",
+  "subcategories": [
+    "kids-furniture",
+    "playroom"
+  ],
+  "tags": [
+    "indoor",
+    "kids",
+    "playroom",
+    "art",
+    "crafts",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "playroom",
+    "kids room",
+    "toy storage",
+    "play kitchen",
+    "dollhouse",
+    "teepee",
+    "Art Easel"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6,
+    "height": 1.276809,
+    "depth": 0.68,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3,
+      0.0,
+      -0.34
+    ],
+    "max": [
+      0.3,
+      1.276809,
+      0.34
+    ],
+    "center": [
+      0.0,
+      0.638405,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "paper"
+  ],
+  "colors": [
+    "tan",
+    "black",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.6,
+      1.276809,
+      0.68
+    ],
+    "offset": [
+      0.0,
+      0.638405,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 652,
+    "vertex_count": 1114,
+    "mesh_count": 1,
+    "primitive_count": 12,
+    "material_count": 12,
+    "texture_count": 0,
+    "file_size_bytes": 49196,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-art-easel.glb",
+    "thumbnail": "low-poly-art-easel.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Art Easel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Board frame · Art Easel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Chalkboard · Art Easel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Paint cups · Art Easel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Paint red · Art Easel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Paint yellow · Art Easel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Paint blue · Art Easel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Paint green · Art Easel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Brush · Art Easel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Whiteboard · Art Easel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Roll bar · Art Easel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Paper roll · Art Easel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly kids' room and toys (KP-EA)",
+      "tools/yard.py and tools/specs_kids.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "kids_toys": {
+      "family": "low-poly-playroom",
+      "design_id": "KP-EA",
+      "shape": "easel",
+      "static": true,
+      "role": "easel"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-art-easel-lod1.glb",
+      "triangle_count": 528,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-art-easel-lod2.glb",
+      "triangle_count": 520,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-playroom",
+    "collection_ids": [
+      "low-poly-playroom"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

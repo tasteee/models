@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "cf3603fd-c350-5b0b-93fd-863e45f10245",
+  "name": "Low-Poly Playpen",
+  "slug": "low-poly-playpen",
+  "description": "Square mesh playpen with padded top rails, a floor pad, a ball and a small plush inside.",
+  "category": "furniture",
+  "subcategories": [
+    "nursery",
+    "kids-furniture"
+  ],
+  "tags": [
+    "indoor",
+    "nursery",
+    "baby",
+    "toddler",
+    "play-yard",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "nursery",
+    "baby room",
+    "changing table",
+    "glider",
+    "mobile",
+    "playpen",
+    "bassinet",
+    "bouncer",
+    "Playpen"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.008,
+    "height": 0.755,
+    "depth": 1.008,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.504,
+      0.0,
+      -0.504
+    ],
+    "max": [
+      0.504,
+      0.755,
+      0.504
+    ],
+    "center": [
+      0.0,
+      0.3775,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.008,
+      0.755,
+      1.008
+    ],
+    "offset": [
+      0.0,
+      0.3775,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1496,
+    "vertex_count": 2288,
+    "mesh_count": 1,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 89144,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-playpen.glb",
+    "thumbnail": "low-poly-playpen.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Playpen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Corner caps · Playpen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Padded rails · Playpen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Mesh · Playpen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Mesh ribs · Playpen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Floor pad · Playpen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Ball · Playpen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Plush · Playpen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly kids' room and toys (KN-PP)",
+      "tools/yard.py and tools/specs_kids.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "kids_toys": {
+      "family": "low-poly-nursery",
+      "design_id": "KN-PP",
+      "shape": "playpen",
+      "static": true,
+      "role": "playpen"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-playpen-lod1.glb",
+      "triangle_count": 1154,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-playpen-lod2.glb",
+      "triangle_count": 948,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-nursery",
+    "collection_ids": [
+      "low-poly-nursery"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

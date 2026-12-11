@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d16c0d2f-0ca6-5ba9-8461-655e6e64b09f",
+  "name": "Low-Poly Toy Xylophone",
+  "slug": "low-poly-toy-xylophone",
+  "description": "Toy xylophone with eight rainbow bars on a wooden frame and two mallets resting in front.",
+  "category": "toys",
+  "subcategories": [
+    "kids-toys"
+  ],
+  "tags": [
+    "indoor",
+    "kids",
+    "toy",
+    "music",
+    "instrument",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "toy",
+    "toys",
+    "blocks",
+    "plush",
+    "stuffed animal",
+    "teddy bear",
+    "train set",
+    "ball",
+    "Toy Xylophone"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.43899,
+    "height": 0.056,
+    "depth": 0.3227,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.219495,
+      0.0,
+      -0.16135
+    ],
+    "max": [
+      0.219495,
+      0.056,
+      0.16135
+    ],
+    "center": [
+      0.0,
+      0.028,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "rainbow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.43899,
+      0.056,
+      0.3227
+    ],
+    "offset": [
+      0.0,
+      0.028,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1008,
+    "vertex_count": 1496,
+    "mesh_count": 1,
+    "primitive_count": 12,
+    "material_count": 12,
+    "texture_count": 0,
+    "file_size_bytes": 59968,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-toy-xylophone.glb",
+    "thumbnail": "low-poly-toy-xylophone.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame and mallets · Toy Xylophone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Feet · Toy Xylophone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bar red · Toy Xylophone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pins · Toy Xylophone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Bar orange · Toy Xylophone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Bar yellow · Toy Xylophone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Bar lime · Toy Xylophone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Bar green · Toy Xylophone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Bar teal · Toy Xylophone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Bar blue · Toy Xylophone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Bar purple · Toy Xylophone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Mallet heads · Toy Xylophone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly kids' room and toys (KT-XY)",
+      "tools/yard.py and tools/specs_kids.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "kids_toys": {
+      "family": "low-poly-toys",
+      "design_id": "KT-XY",
+      "shape": "xylophone",
+      "static": true,
+      "role": "xylophone"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-toy-xylophone-lod1.glb",
+      "triangle_count": 952,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-toy-xylophone-lod2.glb",
+      "triangle_count": 632,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-toys",
+    "collection_ids": [
+      "low-poly-toys"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
