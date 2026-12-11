@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "86a80c99-89d8-5bf7-9028-d24ebd7d20df",
+  "name": "Low-Poly Two-Burner Camp Stove",
+  "slug": "low-poly-camp-stove",
+  "description": "Suitcase-style two-burner camp stove, 58 cm wide: green case, two burners under wire grates, side wind panels, a hinged lid standing open behind as a wind screen, and a propane bottle on the regulator.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "camping",
+    "campsite"
+  ],
+  "tags": [
+    "outdoor",
+    "camping",
+    "cooking",
+    "campsite",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "campfire",
+    "lantern",
+    "camp stove",
+    "cooler",
+    "sleeping bag",
+    "camp chair",
+    "backpack",
+    "firewood",
+    "Two-Burner Camp Stove"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.701,
+    "height": 0.39,
+    "depth": 0.345,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3505,
+      0.0,
+      -0.1725
+    ],
+    "max": [
+      0.3505,
+      0.39,
+      0.1725
+    ],
+    "center": [
+      0.0,
+      0.195,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "black",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.701,
+      0.39,
+      0.345
+    ],
+    "offset": [
+      0.0,
+      0.195,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 592,
+    "vertex_count": 788,
+    "mesh_count": 2,
+    "primitive_count": 9,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 36132,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-camp-stove.glb",
+    "thumbnail": "low-poly-camp-stove.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "lid",
+      "node": "Lid",
+      "pivot": [
+        -0.0545,
+        0.09,
+        -0.1725
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stove case · Two-Burner Camp Stove",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cooktop · Two-Burner Camp Stove",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Burners · Two-Burner Camp Stove",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Grates · Two-Burner Camp Stove",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Knobs · Two-Burner Camp Stove",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Regulator · Two-Burner Camp Stove",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Propane bottle · Two-Burner Camp Stove",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly camping and beach props (CG-ST)",
+      "tools/yard.py and tools/specs_camp.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "camping_beach": {
+      "family": "low-poly-camp-gear",
+      "design_id": "CG-ST",
+      "shape": "camp-stove",
+      "static": false,
+      "role": "camp-stove"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-camp-stove-lod1.glb",
+      "triangle_count": 488,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-camp-stove-lod2.glb",
+      "triangle_count": 392,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-camp-gear",
+    "collection_ids": [
+      "low-poly-camp-gear"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "lid-close",
+      "node": "Lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.571,
+      "default": 0.0,
+      "pivot": [
+        -0.0545,
+        0.09,
+        -0.1725
+      ],
+      "parent_part": null
+    }
+  ]
+}

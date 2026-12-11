@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "9aafe6cf-602a-5fee-88a3-759bbc15d700",
+  "name": "Low-Poly Boogie Board",
+  "slug": "low-poly-boogie-board",
+  "description": "Yellow bodyboard lying flat, 1.05 m long, with a white slick bottom, an orange stripe and a coiled leash with a wrist cuff.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "beach",
+    "summer"
+  ],
+  "tags": [
+    "outdoor",
+    "beach",
+    "surfing",
+    "summer",
+    "kids",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "beach chair",
+    "lounger",
+    "beach umbrella",
+    "beach towel",
+    "sandcastle",
+    "surfboard",
+    "beach ball",
+    "tiki torch",
+    "cabana",
+    "lifeguard stand",
+    "Boogie Board"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.549906,
+    "height": 0.097,
+    "depth": 1.39,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.274953,
+      0.0,
+      -0.695
+    ],
+    "max": [
+      0.274953,
+      0.097,
+      0.695
+    ],
+    "center": [
+      0.0,
+      0.0485,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foam"
+  ],
+  "colors": [
+    "yellow",
+    "white",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.549906,
+      0.097,
+      1.39
+    ],
+    "offset": [
+      0.0,
+      0.0485,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 476,
+    "vertex_count": 578,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 25180,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-boogie-board.glb",
+    "thumbnail": "low-poly-boogie-board.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Slick bottom · Boogie Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Deck · Boogie Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Stripe · Boogie Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Leash · Boogie Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly camping and beach props (BG-BB)",
+      "tools/yard.py and tools/specs_camp.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "camping_beach": {
+      "family": "low-poly-beach-gear",
+      "design_id": "BG-BB",
+      "shape": "boogie-board",
+      "static": true,
+      "role": "boogie-board"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-boogie-board-lod1.glb",
+      "triangle_count": 328,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-boogie-board-lod2.glb",
+      "triangle_count": 208,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-beach-gear",
+    "collection_ids": [
+      "low-poly-beach-gear"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "44bbacd9-dd83-5e5f-96b6-f3ba434ae2cb",
+  "name": "Low-Poly Cabin Tent",
+  "slug": "low-poly-tent-cabin",
+  "description": "Family cabin tent, 3 by 2.4 m with near-vertical walls and 2.15 m of headroom: a tall front door with the flap rolled up, mesh windows on every wall, a blue rain fly over the roof, corner poles and staked guy lines.",
+  "category": "architecture",
+  "subcategories": [
+    "tents",
+    "camping"
+  ],
+  "tags": [
+    "outdoor",
+    "camping",
+    "tent",
+    "campsite",
+    "family",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "tent",
+    "dome tent",
+    "cabin tent",
+    "bell tent",
+    "tarp",
+    "Cabin Tent"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.458,
+    "height": 2.239513,
+    "depth": 3.858,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.229,
+      0.0,
+      -1.929
+    ],
+    "max": [
+      2.229,
+      2.239513,
+      1.929
+    ],
+    "center": [
+      0.0,
+      1.119757,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "tan",
+    "blue",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      4.458,
+      2.239513,
+      3.858
+    ],
+    "offset": [
+      0.0,
+      1.119757,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 624,
+    "vertex_count": 1110,
+    "mesh_count": 5,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 47232,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-tent-cabin.glb",
+    "thumbnail": "low-poly-tent-cabin.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "tent-body",
+      "node": "Tent body"
+    },
+    {
+      "id": "rain-fly",
+      "node": "Rain fly"
+    },
+    {
+      "id": "door",
+      "node": "Door"
+    },
+    {
+      "id": "poles",
+      "node": "Poles"
+    },
+    {
+      "id": "guy-lines-and-stakes",
+      "node": "Guy lines and stakes"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Door opening · Cabin Tent",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Rolled door · Cabin Tent",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Window mesh · Cabin Tent",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Guy lines · Cabin Tent",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Stakes · Cabin Tent",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Poles · Cabin Tent",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Rain fly · Cabin Tent",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Tent walls · Cabin Tent",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Floor band · Cabin Tent",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly camping and beach props (TE-CB)",
+      "tools/yard.py and tools/specs_camp.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "camping_beach": {
+      "family": "low-poly-tents",
+      "design_id": "TE-CB",
+      "shape": "cabin-tent",
+      "static": true,
+      "role": "cabin-tent"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-tent-cabin-lod1.glb",
+      "triangle_count": 552,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-tent-cabin-lod2.glb",
+      "triangle_count": 552,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-tents",
+    "collection_ids": [
+      "low-poly-tents"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

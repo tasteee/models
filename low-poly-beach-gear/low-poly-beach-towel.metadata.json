@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "eca4d181-cdc4-5d4f-82aa-32f3bf70344f",
+  "name": "Low-Poly Beach Towel and Flip-Flops",
+  "slug": "low-poly-beach-towel",
+  "description": "Striped beach towel laid flat, 0.8 by 1.65 m, with a rolled end for a pillow and a pair of flip-flops beside it.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "beach",
+    "summer"
+  ],
+  "tags": [
+    "outdoor",
+    "beach",
+    "towel",
+    "summer",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "beach chair",
+    "lounger",
+    "beach umbrella",
+    "beach towel",
+    "sandcastle",
+    "surfboard",
+    "beach ball",
+    "tiki torch",
+    "cabana",
+    "lifeguard stand",
+    "Beach Towel and Flip-Flops"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.084728,
+    "height": 0.12,
+    "depth": 1.65,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.542364,
+      0.0,
+      -0.825
+    ],
+    "max": [
+      0.542364,
+      0.12,
+      0.825
+    ],
+    "center": [
+      0.0,
+      0.06,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "rubber"
+  ],
+  "colors": [
+    "teal",
+    "yellow",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.084728,
+      0.12,
+      1.65
+    ],
+    "offset": [
+      0.0,
+      0.06,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 260,
+    "vertex_count": 398,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 18200,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-beach-towel.glb",
+    "thumbnail": "low-poly-beach-towel.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "frame",
+      "node": "Frame"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Towel teal · Beach Towel and Flip-Flops",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Towel white · Beach Towel and Flip-Flops",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Towel yellow · Beach Towel and Flip-Flops",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Flip-flop soles · Beach Towel and Flip-Flops",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Flip-flop straps · Beach Towel and Flip-Flops",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly camping and beach props (BG-TW)",
+      "tools/yard.py and tools/specs_camp.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "camping_beach": {
+      "family": "low-poly-beach-gear",
+      "design_id": "BG-TW",
+      "shape": "beach-towel",
+      "static": true,
+      "role": "beach-towel"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-beach-towel-lod1.glb",
+      "triangle_count": 212,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-beach-towel-lod2.glb",
+      "triangle_count": 180,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-beach-gear",
+    "collection_ids": [
+      "low-poly-beach-gear"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

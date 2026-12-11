@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "13ea4328-8462-5f71-947b-6e725e86e373",
+  "name": "Low-Poly Hiking Backpack",
+  "slug": "low-poly-hiking-backpack",
+  "description": "Standing hiking backpack, 76 cm tall: a rust-orange pack with a lid pocket, a front pocket, side pockets, padded shoulder straps and hip belt, and a teal sleeping pad strapped under the bottom.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "camping",
+    "campsite"
+  ],
+  "tags": [
+    "outdoor",
+    "camping",
+    "hiking",
+    "gear",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "campfire",
+    "lantern",
+    "camp stove",
+    "cooler",
+    "sleeping bag",
+    "camp chair",
+    "backpack",
+    "firewood",
+    "Hiking Backpack"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.44,
+    "height": 0.752714,
+    "depth": 0.360296,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.22,
+      0.0,
+      -0.180148
+    ],
+    "max": [
+      0.22,
+      0.752714,
+      0.180148
+    ],
+    "center": [
+      0.0,
+      0.376357,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "orange",
+    "teal"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.44,
+      0.752714,
+      0.360296
+    ],
+    "offset": [
+      0.0,
+      0.376357,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 792,
+    "vertex_count": 868,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 36364,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-hiking-backpack.glb",
+    "thumbnail": "low-poly-hiking-backpack.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Pack body · Hiking Backpack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Pockets and lid · Hiking Backpack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Straps · Hiking Backpack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Sleeping pad · Hiking Backpack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly camping and beach props (CG-BP)",
+      "tools/yard.py and tools/specs_camp.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "camping_beach": {
+      "family": "low-poly-camp-gear",
+      "design_id": "CG-BP",
+      "shape": "backpack",
+      "static": true,
+      "role": "backpack"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-hiking-backpack-lod1.glb",
+      "triangle_count": 524,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-hiking-backpack-lod2.glb",
+      "triangle_count": 356,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-camp-gear",
+    "collection_ids": [
+      "low-poly-camp-gear"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

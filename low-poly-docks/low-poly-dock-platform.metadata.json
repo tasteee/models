@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "35420140-eade-54bb-a49b-51ec954f576b",
+  "name": "Low-Poly Dock Platform",
+  "slug": "low-poly-dock-platform",
+  "description": "Square wooden dock platform, 3 by 3 m on six pilings, with a bench along one side and two mooring cleats. Snaps on four sides: both ends of the run and both sides.",
+  "category": "infrastructure",
+  "subcategories": [
+    "docks",
+    "waterfront"
+  ],
+  "tags": [
+    "outdoor",
+    "dock",
+    "lake",
+    "pier",
+    "beach",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "dock",
+    "pier",
+    "jetty",
+    "boardwalk",
+    "gangway",
+    "Dock Platform"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.0,
+    "height": 1.35,
+    "depth": 3.094484,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -1.547242
+    ],
+    "max": [
+      3.0,
+      1.35,
+      1.547242
+    ],
+    "center": [
+      1.5,
+      0.675,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.0,
+      1.35,
+      3.094484
+    ],
+    "offset": [
+      1.5,
+      0.675,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1752,
+    "vertex_count": 2433,
+    "mesh_count": 5,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 93928,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-dock-platform.glb",
+    "thumbnail": "low-poly-dock-platform.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "deck",
+      "node": "Deck"
+    },
+    {
+      "id": "pilings",
+      "node": "Pilings"
+    },
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "hardware",
+      "node": "Hardware"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bench · Dock Platform",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Weathered boards · Dock Platform",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Deck boards · Dock Platform",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Beams · Dock Platform",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Cleats · Dock Platform",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Pilings · Dock Platform",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly camping and beach props (DK-PL)",
+      "tools/yard.py and tools/specs_camp.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "camping_beach": {
+      "family": "low-poly-docks",
+      "design_id": "DK-PL",
+      "shape": "dock-platform",
+      "static": true,
+      "role": "platform",
+      "system": "wood-dock",
+      "span": 3.0,
+      "snap_family": "dock"
+    },
+    "dock_kit": {
+      "system": "wood-dock",
+      "deck_height_m": 0.9,
+      "nominal_span_m": 3.0,
+      "snaps": [
+        "snap-start",
+        "snap-end",
+        "snap-side-left",
+        "snap-side-right"
+      ],
+      "alignment": "Runs along +X from the origin, +Y up, front faces +Z. The origin is at the foot of the pilings; the deck top sits 0.9 m above it, so set the water or lakebed so the pilings stand in it. The side snaps are at the middle of each long side, turned 90 degrees, for T and corner layouts."
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-dock-platform-lod1.glb",
+      "triangle_count": 1300,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-dock-platform-lod2.glb",
+      "triangle_count": 624,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-docks",
+    "collection_ids": [
+      "low-poly-docks"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "snap-start",
+      "type": "dock-wood-dock",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "compatible_types": [
+        "dock-wood-dock"
+      ],
+      "tolerance_m": 0.02
+    },
+    {
+      "id": "snap-end",
+      "type": "dock-wood-dock",
+      "position": [
+        3.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "compatible_types": [
+        "dock-wood-dock"
+      ],
+      "tolerance_m": 0.02
+    },
+    {
+      "id": "snap-side-left",
+      "type": "dock-wood-dock",
+      "position": [
+        1.5,
+        0.0,
+        -1.5
+      ],
+      "rotation": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ],
+      "compatible_types": [
+        "dock-wood-dock"
+      ],
+      "tolerance_m": 0.02
+    },
+    {
+      "id": "snap-side-right",
+      "type": "dock-wood-dock",
+      "position": [
+        1.5,
+        0.0,
+        1.5
+      ],
+      "rotation": [
+        0.0,
+        -0.707107,
+        0.0,
+        0.707107
+      ],
+      "compatible_types": [
+        "dock-wood-dock"
+      ],
+      "tolerance_m": 0.02
+    }
+  ]
+}
