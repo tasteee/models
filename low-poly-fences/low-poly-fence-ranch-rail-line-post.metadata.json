@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "5bbc34ef-ca7f-558e-bc98-6b6c542b7181",
+  "name": "Low-Poly Ranch Rail Line Post",
+  "slug": "low-poly-fence-ranch-rail-line-post",
+  "description": "Line post for the ranch rail fence. Place one at every joint between panels.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "outdoor",
+    "rural",
+    "farm",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "fence",
+    "fence panel",
+    "fence post",
+    "yard fence",
+    "Ranch Rail Line Post"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.1,
+    "height": 1.34,
+    "depth": 0.1,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.05,
+      0.0,
+      -0.05
+    ],
+    "max": [
+      0.05,
+      1.34,
+      0.05
+    ],
+    "center": [
+      0.0,
+      0.67,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.1,
+      1.34,
+      0.1
+    ],
+    "offset": [
+      0.0,
+      0.67,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 56,
+    "vertex_count": 86,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 5032,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-fence-ranch-rail-line-post.glb",
+    "thumbnail": "low-poly-fence-ranch-rail-line-post.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "posts",
+      "node": "Posts"
+    },
+    {
+      "id": "caps-and-hardware",
+      "node": "Caps and hardware"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stained wood · Ranch Rail Line Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly yard and street props (RR-LP)",
+      "tools/yard.py and tools/specs_fences.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "yard_props": {
+      "family": "low-poly-fences",
+      "design_id": "RR-LP",
+      "shape": "line-post",
+      "static": true,
+      "role": "post",
+      "system": "ranch-rail"
+    },
+    "fence_kit": {
+      "system": "ranch-rail",
+      "role": "post",
+      "alignment": "Run along +X from the origin, +Y up, ground at Y=0, front faces +Z. Snap span ends to post centers.",
+      "includes_end_posts": false,
+      "anchors": {
+        "snap": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-fence-ranch-rail-line-post-lod1.glb",
+      "triangle_count": 56,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-fence-ranch-rail-line-post-lod2.glb",
+      "triangle_count": 24,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-fences",
+    "collection_ids": [
+      "low-poly-fences"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "snap",
+      "type": "fence-ranch-rail",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "compatible_types": [
+        "fence-ranch-rail"
+      ],
+      "tolerance_m": 0.02
+    }
+  ]
+}

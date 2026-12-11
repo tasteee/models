@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "24c1ac33-ca06-5d19-99ce-c7e07e59bc95",
+  "name": "Low-Poly White Picket Corner Post",
+  "slug": "low-poly-fence-white-picket-corner-post",
+  "description": "Heavier corner and end post for the white picket fence. Place it where the run turns 90 degrees or ends.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "outdoor",
+    "traditional",
+    "suburban",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "fence",
+    "fence panel",
+    "fence post",
+    "yard fence",
+    "White Picket Corner Post"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.13,
+    "height": 1.265,
+    "depth": 0.13,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.065,
+      0.0,
+      -0.065
+    ],
+    "max": [
+      0.065,
+      1.265,
+      0.065
+    ],
+    "center": [
+      0.0,
+      0.6325,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.13,
+      1.265,
+      0.13
+    ],
+    "offset": [
+      0.0,
+      0.6325,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 168,
+    "vertex_count": 236,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 10536,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-fence-white-picket-corner-post.glb",
+    "thumbnail": "low-poly-fence-white-picket-corner-post.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "posts",
+      "node": "Posts"
+    },
+    {
+      "id": "caps-and-hardware",
+      "node": "Caps and hardware"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Painted wood · White Picket Corner Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly yard and street props (PK-CP)",
+      "tools/yard.py and tools/specs_fences.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "yard_props": {
+      "family": "low-poly-fences",
+      "design_id": "PK-CP",
+      "shape": "corner-post",
+      "static": true,
+      "role": "corner-post",
+      "system": "white-picket"
+    },
+    "fence_kit": {
+      "system": "white-picket",
+      "role": "corner-post",
+      "alignment": "Run along +X from the origin, +Y up, ground at Y=0, front faces +Z. Snap span ends to post centers.",
+      "includes_end_posts": false,
+      "anchors": {
+        "snap": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-fence-white-picket-corner-post-lod1.glb",
+      "triangle_count": 116,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-fence-white-picket-corner-post-lod2.glb",
+      "triangle_count": 80,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-fences",
+    "collection_ids": [
+      "low-poly-fences"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "snap",
+      "type": "fence-white-picket",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "compatible_types": [
+        "fence-white-picket"
+      ],
+      "tolerance_m": 0.02
+    }
+  ]
+}

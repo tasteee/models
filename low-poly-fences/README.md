@@ -1,0 +1,11 @@
+# Low-Poly Fences
+
+Six low-poly fence styles that tile: white picket, cedar privacy, ranch rail, split rail, chain-link and wrought iron, each with an 8 ft panel, a 4 ft panel, a line post and a corner post. In this set: White Picket Fence Panel, 8 ft (PK-08), White Picket Fence Panel, 4 ft (PK-04), White Picket Line Post (PK-LP), White Picket Corner Post (PK-CP), Cedar Privacy Fence Panel, 8 ft (PV-08), Cedar Privacy Fence Panel, 4 ft (PV-04), Cedar Privacy Line Post (PV-LP), Cedar Privacy Corner Post (PV-CP), Ranch Rail Fence Panel, 8 ft (RR-08), Ranch Rail Fence Panel, 4 ft (RR-04), Ranch Rail Line Post (RR-LP), Ranch Rail Corner Post (RR-CP), Split Rail Fence Panel, 8 ft (SR-08), Split Rail Fence Panel, 4 ft (SR-04), Split Rail Line Post (SR-LP), Split Rail Corner Post (SR-CP), Chain-Link Fence Panel, 8 ft (CL-08), Chain-Link Fence Panel, 4 ft (CL-04), Chain-Link Line Post (CL-LP), Chain-Link Corner Post (CL-CP), Wrought Iron Fence Panel, 8 ft (WI-08), Wrought Iron Fence Panel, 4 ft (WI-04), Wrought Iron Line Post (WI-LP), Wrought Iron Corner Post (WI-CP). The main models are about 24 to 816 triangles, in the same low-poly style as the low-poly furniture.
+
+Every piece uses the span-start origin of the existing modular fence kit. A panel runs along +X from the origin; its ends (x = 0 and x = 2.4 m or 1.2 m) are post centers, and the snap points `snap-start` and `snap-end` mark them. Panels carry no posts: put a line post at each joint and a corner post where the run turns 90 degrees or stops. Rails run to the post centers so joints close up. Front (street side) faces +Z.
+
+Each main GLB uses meter units, Y up and +Z forward, and has two lower-detail LODs (`-lod1`, `-lod2`) rebuilt at lower segment counts, not decimated. Parts are separate nodes and every finish is its own flat material named `<Part> · <Piece>`, so the game can recolour a piece by material name. There are no texture or paint presets.
+
+Each model has a `<slug>.metadata.json` sidecar (schema v1) and a `<slug>.webp` preview next to its GLB. Every sidecar is tagged `low-poly` and `claude`.
+
+See the [rendered lineup](Low-Poly-Fences-all-24.jpg) or [catalog](catalog.json). See it [assembled](Fence-Styles-Assembled.jpg). Built procedurally in Blender through the CLI-Anything Blender harness.

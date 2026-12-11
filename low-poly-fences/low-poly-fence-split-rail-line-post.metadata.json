@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2f5665eb-6ea7-5208-bc6d-6aec6e536b11",
+  "name": "Low-Poly Split Rail Line Post",
+  "slug": "low-poly-fence-split-rail-line-post",
+  "description": "Line post for the split rail fence. Place one at every joint between panels.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "outdoor",
+    "rural",
+    "rustic",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "fence",
+    "fence panel",
+    "fence post",
+    "yard fence",
+    "Split Rail Line Post"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.15,
+    "height": 1.13,
+    "depth": 0.129904,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.075,
+      0.0,
+      -0.064952
+    ],
+    "max": [
+      0.075,
+      1.13,
+      0.064952
+    ],
+    "center": [
+      0.0,
+      0.565,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.15,
+      1.13,
+      0.129904
+    ],
+    "offset": [
+      0.0,
+      0.565,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 24,
+    "vertex_count": 38,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 2616,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-fence-split-rail-line-post.glb",
+    "thumbnail": "low-poly-fence-split-rail-line-post.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "posts",
+      "node": "Posts"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Weathered wood · Split Rail Line Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly yard and street props (SR-LP)",
+      "tools/yard.py and tools/specs_fences.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "yard_props": {
+      "family": "low-poly-fences",
+      "design_id": "SR-LP",
+      "shape": "line-post",
+      "static": true,
+      "role": "post",
+      "system": "split-rail"
+    },
+    "fence_kit": {
+      "system": "split-rail",
+      "role": "post",
+      "alignment": "Run along +X from the origin, +Y up, ground at Y=0, front faces +Z. Snap span ends to post centers.",
+      "includes_end_posts": false,
+      "anchors": {
+        "snap": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-fence-split-rail-line-post-lod1.glb",
+      "triangle_count": 16,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-fence-split-rail-line-post-lod2.glb",
+      "triangle_count": 16,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-fences",
+    "collection_ids": [
+      "low-poly-fences"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "snap",
+      "type": "fence-split-rail",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "compatible_types": [
+        "fence-split-rail"
+      ],
+      "tolerance_m": 0.02
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "5398a53f-a619-54f1-84d2-5427ad5b696e",
+  "name": "Low-Poly Five-Bar Farm Gate",
+  "slug": "low-poly-gate-ranch-five-bar-farm-gate",
+  "description": "Wide five-bar wooden farm gate with a V brace, long strap hinges and a slide latch. Fills a 3.6 m (12 ft) opening, one and a half panels.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences",
+    "gates"
+  ],
+  "tags": [
+    "outdoor",
+    "rural",
+    "farm",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "gate",
+    "garden gate",
+    "driveway gate",
+    "fence gate",
+    "Five-Bar Farm Gate"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.479,
+    "height": 1.04,
+    "depth": 0.091794,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.046,
+      0.18,
+      -0.031794
+    ],
+    "max": [
+      3.525,
+      1.22,
+      0.06
+    ],
+    "center": [
+      1.7855,
+      0.7,
+      0.014103
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.479,
+      1.04,
+      0.091794
+    ],
+    "offset": [
+      1.7855,
+      0.7,
+      0.014103
+    ]
+  },
+  "geometry": {
+    "triangle_count": 460,
+    "vertex_count": 708,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 27604,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-gate-ranch-five-bar-farm-gate.glb",
+    "thumbnail": "low-poly-gate-ranch-five-bar-farm-gate.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "gate-leaf",
+      "node": "Gate leaf",
+      "pivot": [
+        0.075,
+        0.0,
+        -0.0
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stained wood · Five-Bar Farm Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Hardware · Five-Bar Farm Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly yard and street props (GT-FM)",
+      "tools/yard.py and tools/specs_fences.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "yard_props": {
+      "family": "low-poly-gates",
+      "design_id": "GT-FM",
+      "shape": "farm-gate",
+      "static": false,
+      "role": "gate",
+      "system": "ranch-rail",
+      "span": 3.6
+    },
+    "fence_kit": {
+      "system": "ranch-rail",
+      "role": "gate",
+      "alignment": "Run along +X from the origin, +Y up, ground at Y=0, front faces +Z. Snap span ends to post centers.",
+      "includes_end_posts": false,
+      "nominal_span_m": 3.6,
+      "anchors": {
+        "snap_start": [
+          0,
+          0,
+          0
+        ],
+        "snap_end": [
+          3.6,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-gate-ranch-five-bar-farm-gate-lod1.glb",
+      "triangle_count": 444,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-gate-ranch-five-bar-farm-gate-lod2.glb",
+      "triangle_count": 188,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-gates",
+    "collection_ids": [
+      "low-poly-gates"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "snap-start",
+      "type": "fence-ranch-rail",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "compatible_types": [
+        "fence-ranch-rail"
+      ],
+      "tolerance_m": 0.02
+    },
+    {
+      "id": "snap-end",
+      "type": "fence-ranch-rail",
+      "position": [
+        3.6,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "compatible_types": [
+        "fence-ranch-rail"
+      ],
+      "tolerance_m": 0.02
+    }
+  ],
+  "joints": [
+    {
+      "id": "gate-leaf-swing",
+      "node": "Gate leaf",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.075,
+        0.0,
+        -0.0
+      ],
+      "parent_part": null
+    }
+  ]
+}

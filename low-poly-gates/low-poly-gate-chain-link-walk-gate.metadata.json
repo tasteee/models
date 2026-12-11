@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "a755b960-24f1-5da5-927e-d00b44b8c08a",
+  "name": "Low-Poly Chain-Link Walk Gate",
+  "slug": "low-poly-gate-chain-link-walk-gate",
+  "description": "Galvanized chain-link walk gate: a tube frame filled with diamond mesh, hinges and a fork latch. Fills one 1.2 m span.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences",
+    "gates"
+  ],
+  "tags": [
+    "outdoor",
+    "suburban",
+    "utility",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "gate",
+    "garden gate",
+    "driveway gate",
+    "fence gate",
+    "Chain-Link Walk Gate"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.147,
+    "height": 1.152,
+    "depth": 0.131794,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.01,
+      0.044,
+      -0.031794
+    ],
+    "max": [
+      1.157,
+      1.196,
+      0.1
+    ],
+    "center": [
+      0.5835,
+      0.62,
+      0.034103
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.147,
+      1.152,
+      0.131794
+    ],
+    "offset": [
+      0.5835,
+      0.62,
+      0.034103
+    ]
+  },
+  "geometry": {
+    "triangle_count": 708,
+    "vertex_count": 1324,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 49704,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-gate-chain-link-walk-gate.glb",
+    "thumbnail": "low-poly-gate-chain-link-walk-gate.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "gate-leaf",
+      "node": "Gate leaf",
+      "pivot": [
+        0.039,
+        0.0,
+        -0.0
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Galvanized frame · Chain-Link Walk Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Wire mesh · Chain-Link Walk Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Hardware · Chain-Link Walk Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly yard and street props (GT-CL)",
+      "tools/yard.py and tools/specs_fences.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "yard_props": {
+      "family": "low-poly-gates",
+      "design_id": "GT-CL",
+      "shape": "walk-gate",
+      "static": false,
+      "role": "gate",
+      "system": "chain-link",
+      "span": 1.2
+    },
+    "fence_kit": {
+      "system": "chain-link",
+      "role": "gate",
+      "alignment": "Run along +X from the origin, +Y up, ground at Y=0, front faces +Z. Snap span ends to post centers.",
+      "includes_end_posts": false,
+      "nominal_span_m": 1.2,
+      "anchors": {
+        "snap_start": [
+          0,
+          0,
+          0
+        ],
+        "snap_end": [
+          1.2,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-gate-chain-link-walk-gate-lod1.glb",
+      "triangle_count": 540,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-gate-chain-link-walk-gate-lod2.glb",
+      "triangle_count": 404,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-gates",
+    "collection_ids": [
+      "low-poly-gates"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "snap-start",
+      "type": "fence-chain-link",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "compatible_types": [
+        "fence-chain-link"
+      ],
+      "tolerance_m": 0.02
+    },
+    {
+      "id": "snap-end",
+      "type": "fence-chain-link",
+      "position": [
+        1.2,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "compatible_types": [
+        "fence-chain-link"
+      ],
+      "tolerance_m": 0.02
+    }
+  ],
+  "joints": [
+    {
+      "id": "gate-leaf-swing",
+      "node": "Gate leaf",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.039,
+        0.0,
+        -0.0
+      ],
+      "parent_part": null
+    }
+  ]
+}
