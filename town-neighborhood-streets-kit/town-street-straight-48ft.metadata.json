@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "bf4c67ae-239c-59d3-af4a-1aec6288f0d0",
+  "slug": "town-street-straight-48ft",
+  "name": "Neighborhood street, 24×48 ft",
+  "description": "Two-way residential asphalt strip with no lane stripes and a pair of faded patch repairs.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Neighborhood Streets",
+    "24 foot neighborhood streets"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 7.3152,
+    "height": 0.101981,
+    "depth": 14.6304,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -3.6576,
+      -0.1016,
+      0.0
+    ],
+    "max": [
+      3.6576,
+      0.000381,
+      14.6304
+    ],
+    "center": [
+      0.0,
+      -0.050609,
+      7.3152
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "start-center",
+      "type": "attachment",
+      "node": "town-street-straight-48ft::start-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-center",
+      "type": "attachment",
+      "node": "town-street-straight-48ft::end-center",
+      "position": [
+        0.0,
+        0.0,
+        14.6304
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "start-left",
+      "type": "attachment",
+      "node": "town-street-straight-48ft::start-left",
+      "position": [
+        -3.6576,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "start-right",
+      "type": "attachment",
+      "node": "town-street-straight-48ft::start-right",
+      "position": [
+        3.6576,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-left",
+      "type": "attachment",
+      "node": "town-street-straight-48ft::end-left",
+      "position": [
+        -3.6576,
+        0.0,
+        14.6304
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-right",
+      "type": "attachment",
+      "node": "town-street-straight-48ft::end-right",
+      "position": [
+        3.6576,
+        0.0,
+        14.6304
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 14,
+    "vertex_count": 26,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 3640,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "town-street-straight-48ft.glb",
+    "thumbnail": "town-street-straight-48ft.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "24 ft width ±12 about centerline; open edges at both yawsafe ends; repeat every 48 ft. Surface at Y=0 in GLB, +Z is travel along straight portions. Cosmetic game art, not traffic-engineering geometry.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

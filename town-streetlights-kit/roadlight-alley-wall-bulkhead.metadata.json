@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "898b6b4b-771a-523f-9daf-314e1eaf3f45",
+  "slug": "roadlight-alley-wall-bulkhead",
+  "name": "Caged alley bulkhead wall lamp",
+  "description": "Weathered metal industrial wall light with sloped bracket, separate flat underside emitter behind a modeled protective cage. Distinct from old splayed gooseneck fixture.",
+  "category": "lighting",
+  "subcategories": [
+    "wall-lights"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "street lamp",
+    "streetlight",
+    "town lighting",
+    "alley-wall-bulkhead"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.338074,
+    "height": 0.358393,
+    "depth": 0.541528,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.169037,
+      -0.236219,
+      0.0
+    ],
+    "max": [
+      0.169037,
+      0.122174,
+      0.541528
+    ],
+    "center": [
+      0.0,
+      -0.057022,
+      0.270764
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-back-origin",
+      "type": "wall-mount",
+      "node": "roadlight-alley-wall-bulkhead::wall-back-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 512,
+    "vertex_count": 924,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 30556,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "roadlight-alley-wall-bulkhead.glb",
+    "thumbnail": "roadlight-alley-wall-bulkhead.webp"
+  },
+  "extensions": {
+    "emitter_datum": {
+      "node": "Light_Alley_Bulkhead",
+      "position_m": [
+        0.0,
+        -0.234188,
+        0.386334
+      ],
+      "direction_local_gltf": [
+        0,
+        -1,
+        0
+      ],
+      "kind": "locator_only",
+      "punctual_light_packed": false
+    },
+    "emission_control": {
+      "default": "off",
+      "live_light": false,
+      "channels": {
+        "luminaire": {
+          "face_nodes": [
+            "Roadlight_Alley_Face"
+          ],
+          "material_name": "Roadlight_Alley_Emission",
+          "example_on_hex": "#f6dfb5"
+        }
+      }
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

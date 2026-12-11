@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "637c9590-b78f-58b9-817b-07fdea201c5f",
+  "slug": "roadlight-highway-swept-arm",
+  "name": "Swept LED highway streetlight",
+  "description": "Modern illustrative highway street lamp with galvanized tapered pole, swept arm, slim LED cap and separately tintable underside. The original catalog Cobra models are not reused.",
+  "category": "lighting",
+  "subcategories": [
+    "streetlights"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "street lamp",
+    "streetlight",
+    "town lighting",
+    "highway-swept-arm"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.362452,
+    "height": 9.144,
+    "depth": 0.87884,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.42418,
+      0.0,
+      -0.43942
+    ],
+    "max": [
+      2.938272,
+      9.144,
+      0.43942
+    ],
+    "center": [
+      1.257046,
+      4.572,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground-base",
+      "type": "attachment",
+      "node": "roadlight-highway-swept-arm::ground-base",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "curbside-facing-arm",
+      "type": "attachment",
+      "node": "roadlight-highway-swept-arm::curbside-facing-arm",
+      "position": [
+        2.4384,
+        8.7376,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 688,
+    "vertex_count": 1244,
+    "mesh_count": 2,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 40140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "roadlight-highway-swept-arm.glb",
+    "thumbnail": "roadlight-highway-swept-arm.webp"
+  },
+  "extensions": {
+    "emitter_datum": {
+      "node": "Light_Highway_Head",
+      "position_m": [
+        2.58572,
+        8.735568,
+        0.0
+      ],
+      "direction_local_gltf": [
+        0,
+        -1,
+        0
+      ],
+      "kind": "locator_only",
+      "punctual_light_packed": false
+    },
+    "emission_control": {
+      "default": "off",
+      "live_light": false,
+      "channels": {
+        "luminaire": {
+          "face_nodes": [
+            "Roadlight_Highway_Face"
+          ],
+          "material_name": "Roadlight_Highway_Emission",
+          "example_on_hex": "#fae7bc"
+        }
+      }
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

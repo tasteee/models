@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4da3992c-bba1-574f-a0c1-f71b52b49e38",
+  "slug": "alley-mouth-24ft-road-transition",
+  "name": "24-ft Road Alley Mouth",
+  "description": "Flared paved junction for a 12-ft narrow lane off a 24-ft main street. Place its entry on the road edge.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "alley",
+    "Alleys & Service Lanes",
+    "Comanche",
+    "service lane",
+    "quarter-inch grid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.8768,
+    "height": 0.1524,
+    "depth": 3.6576,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.4384,
+      -0.1524,
+      0.0
+    ],
+    "max": [
+      2.4384,
+      0.0,
+      3.6576
+    ],
+    "center": [
+      0.0,
+      -0.0762,
+      1.8288
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "lane-entry-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "soil"
+  ],
+  "colors": [
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "entry-center",
+      "type": "attachment",
+      "node": "alley-mouth-24ft-road-transition::entry-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "entry-left",
+      "type": "attachment",
+      "node": "alley-mouth-24ft-road-transition::entry-left",
+      "position": [
+        -2.4384,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "entry-right",
+      "type": "attachment",
+      "node": "alley-mouth-24ft-road-transition::entry-right",
+      "position": [
+        2.4384,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "exit-center",
+      "type": "attachment",
+      "node": "alley-mouth-24ft-road-transition::exit-center",
+      "position": [
+        0.0,
+        0.0,
+        3.6576
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "exit-left",
+      "type": "attachment",
+      "node": "alley-mouth-24ft-road-transition::exit-left",
+      "position": [
+        -1.8288,
+        0.0,
+        3.6576
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "exit-right",
+      "type": "attachment",
+      "node": "alley-mouth-24ft-road-transition::exit-right",
+      "position": [
+        1.8288,
+        0.0,
+        3.6576
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 392,
+    "vertex_count": 443,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 19140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "alley-mouth-24ft-road-transition.glb",
+    "thumbnail": "alley-mouth-24ft-road-transition.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Input seam Z=0 attaches exactly to the edge of a straight 24-ft road, 12 ft from its centerline. Requires an existing 16-ft curb or edge opening; do not lay over an uncut curb.",
+      "surface": "ground"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  }
+}

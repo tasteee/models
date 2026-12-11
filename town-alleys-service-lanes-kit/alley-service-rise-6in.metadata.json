@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4b53ee12-2a70-587b-9bff-96c50ce1e6e4",
+  "slug": "alley-service-rise-6in",
+  "name": "6-in Service Apron Rise",
+  "description": "Eight-foot concrete approach from alley grade to a dock/service apron 6 in higher. Matches 12-ft alley geometry.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "alley",
+    "Alleys & Service Lanes",
+    "Comanche",
+    "service lane",
+    "quarter-inch grid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.6576,
+    "height": 0.3048,
+    "depth": 2.4384,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.8288,
+      -0.1524,
+      0.0
+    ],
+    "max": [
+      1.8288,
+      0.1524,
+      2.4384
+    ],
+    "center": [
+      0.0,
+      0.0,
+      1.2192
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "lane-entry-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "entry-center",
+      "type": "attachment",
+      "node": "alley-service-rise-6in::entry-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "entry-left",
+      "type": "attachment",
+      "node": "alley-service-rise-6in::entry-left",
+      "position": [
+        -1.8288,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "entry-right",
+      "type": "attachment",
+      "node": "alley-service-rise-6in::entry-right",
+      "position": [
+        1.8288,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "exit-center",
+      "type": "attachment",
+      "node": "alley-service-rise-6in::exit-center",
+      "position": [
+        0.0,
+        0.1524,
+        2.4384
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "exit-left",
+      "type": "attachment",
+      "node": "alley-service-rise-6in::exit-left",
+      "position": [
+        -1.8288,
+        0.1524,
+        2.4384
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "exit-right",
+      "type": "attachment",
+      "node": "alley-service-rise-6in::exit-right",
+      "position": [
+        1.8288,
+        0.1524,
+        2.4384
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 248,
+    "vertex_count": 333,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 14300,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "alley-service-rise-6in.glb",
+    "thumbnail": "alley-service-rise-6in.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Entry grade Y=0; raised exit at +3 or +6 in as indicated by markers. Position directly before a corresponding level apron. No dock geometry included.",
+      "surface": "ground"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  }
+}

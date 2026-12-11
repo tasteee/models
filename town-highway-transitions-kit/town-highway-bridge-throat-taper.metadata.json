@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "d2cda14b-9527-50cb-a20c-c0777cd90d69",
+  "slug": "town-highway-bridge-throat-taper",
+  "name": "Highway approach throat, 36 to 28 ft",
+  "description": "A distinct short transition into constrained crossings while retaining both travel lanes.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Highway Transitions",
+    "36 foot paved highway"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 10.9728,
+    "height": 0.101981,
+    "depth": 21.945601,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -5.4864,
+      -0.1016,
+      0.0
+    ],
+    "max": [
+      5.4864,
+      0.000381,
+      21.945601
+    ],
+    "center": [
+      0.0,
+      -0.050609,
+      10.9728
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "white",
+    "yellow"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "start-center",
+      "type": "attachment",
+      "node": "town-highway-bridge-throat-taper::start-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-center",
+      "type": "attachment",
+      "node": "town-highway-bridge-throat-taper::end-center",
+      "position": [
+        0.0,
+        0.0,
+        21.945601
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "start-left",
+      "type": "attachment",
+      "node": "town-highway-bridge-throat-taper::start-left",
+      "position": [
+        -5.4864,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "start-right",
+      "type": "attachment",
+      "node": "town-highway-bridge-throat-taper::start-right",
+      "position": [
+        5.4864,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-left",
+      "type": "attachment",
+      "node": "town-highway-bridge-throat-taper::end-left",
+      "position": [
+        -4.2672,
+        0.0,
+        21.945601
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-right",
+      "type": "attachment",
+      "node": "town-highway-bridge-throat-taper::end-right",
+      "position": [
+        4.2672,
+        0.0,
+        21.945601
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 26,
+    "vertex_count": 48,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 5392,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "town-highway-bridge-throat-taper.glb",
+    "thumbnail": "town-highway-bridge-throat-taper.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "72 ft along +Z. Origin 36 ft width; upper-width exit 28 ft. Specifically for narrower bridge/town constraints, not a replacement for the primary 24-to-36 taper. Surface at Y=0 in GLB, +Z is travel along straight portions. Cosmetic game art, not traffic-engineering geometry.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

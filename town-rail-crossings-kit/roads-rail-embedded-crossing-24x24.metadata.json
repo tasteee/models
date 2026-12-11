@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "18f2474d-71f1-5d25-b5e6-5269b0e0034a",
+  "slug": "roads-rail-embedded-crossing-24x24",
+  "name": "Embedded grade crossing • 24 × 24 ft",
+  "description": "Level asphalt road ends, isolated planked deck and actual recessed steel rail slots guide the crosswise rails. Deck-grade assets, not an operating route or collider.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Railroad Crossings",
+    "Comanche",
+    "civic recreation",
+    "ground road crossing"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 7.3152,
+    "height": 0.31115,
+    "depth": 7.3152,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -3.6576,
+      -0.31115,
+      0.0
+    ],
+    "max": [
+      3.6576,
+      0.0,
+      7.3152
+    ],
+    "center": [
+      0.0,
+      -0.155575,
+      3.6576
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "stone"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "road-start-center",
+      "type": "attachment",
+      "node": "roads-rail-embedded-crossing-24x24::road-start-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "road-end-center",
+      "type": "attachment",
+      "node": "roads-rail-embedded-crossing-24x24::road-end-center",
+      "position": [
+        0.0,
+        0.0,
+        7.3152
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "track-end-west",
+      "type": "attachment",
+      "node": "roads-rail-embedded-crossing-24x24::track-end-west",
+      "position": [
+        -3.6576,
+        0.0,
+        3.6576
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "track-end-east",
+      "type": "attachment",
+      "node": "roads-rail-embedded-crossing-24x24::track-end-east",
+      "position": [
+        3.6576,
+        0.0,
+        3.6576
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 440,
+    "vertex_count": 840,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 35896,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "roads-rail-embedded-crossing-24x24.glb",
+    "thumbnail": "roads-rail-embedded-crossing-24x24.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Road travels +Z and grade Y=0. Bounds X±144 in, road length 288 in. Track center at Z144; repeat at x±144 in."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

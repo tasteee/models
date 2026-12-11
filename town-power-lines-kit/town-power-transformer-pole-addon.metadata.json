@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7f0a3899-6687-583b-91b0-37947d73e0b2",
+  "slug": "town-power-transformer-pole-addon",
+  "name": "Standalone pole-mounted transformer accessory",
+  "description": "A compact finned tank and insulated terminal shapes attach to a nominated exterior pole face. This is a standalone cosmetic solid, not equipment installation guidance.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Power Poles & Overhead Lines",
+    "town infrastructure",
+    "utility pole",
+    "decorative line",
+    "wall mount utility prop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.570484,
+    "height": 0.98552,
+    "depth": 0.641604,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.285242,
+      -0.45212,
+      0.0
+    ],
+    "max": [
+      0.285242,
+      0.5334,
+      0.641604
+    ],
+    "center": [
+      0.0,
+      0.04064,
+      0.320802
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "pole-interface-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "ceramic"
+  ],
+  "colors": [
+    "brown",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "pole-interface",
+      "type": "attachment",
+      "node": "town-power-transformer-pole-addon::pole-interface",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1056,
+    "vertex_count": 1956,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 74232,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "town-power-transformer-pole-addon.glb",
+    "thumbnail": "town-power-transformer-pole-addon.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Align pole-interface with transformer-mount at Y=251 in and Z=5.54 in from pole ground origin. This kit houses no simulation.",
+      "status": "Generic period-compatible game-art proposal, not historically surveyed."
+    },
+    "town_power_lines_v1": {
+      "role": "pole-mounted-prop",
+      "pole_mount_offset_in": [
+        0,
+        251,
+        5.54
+      ],
+      "design_unit": "inches",
+      "coordinate_system": "GLB meters, +Y up, +X default span"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "172cb827-6d21-53ec-bad3-3532258b5985",
+  "slug": "town-street-bend-90deg",
+  "name": "Neighborhood street 90° bend",
+  "description": "24 ft paved sweep with 36 ft centerline radius and open quarter-turn edges.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Neighborhood Streets",
+    "24 foot neighborhood streets"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 14.6304,
+    "height": 0.101981,
+    "depth": 14.6304,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -3.6576,
+      -0.1016,
+      0.0
+    ],
+    "max": [
+      10.9728,
+      0.000381,
+      14.6304
+    ],
+    "center": [
+      3.6576,
+      -0.050609,
+      7.3152
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "start-center",
+      "type": "attachment",
+      "node": "town-street-bend-90deg::start-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "start-left",
+      "type": "attachment",
+      "node": "town-street-bend-90deg::start-left",
+      "position": [
+        -3.6576,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "start-right",
+      "type": "attachment",
+      "node": "town-street-bend-90deg::start-right",
+      "position": [
+        3.6576,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-center",
+      "type": "attachment",
+      "node": "town-street-bend-90deg::end-center",
+      "position": [
+        10.9728,
+        0.0,
+        10.9728
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-inner",
+      "type": "attachment",
+      "node": "town-street-bend-90deg::end-inner",
+      "position": [
+        10.9728,
+        0.0,
+        7.3152
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-outer",
+      "type": "attachment",
+      "node": "town-street-bend-90deg::end-outer",
+      "position": [
+        10.9728,
+        0.0,
+        14.6304
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 147,
+    "vertex_count": 225,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 10808,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "town-street-bend-90deg.glb",
+    "thumbnail": "town-street-bend-90deg.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Start ±12ft at origin; turns right to a +X tangent at (36,0,36) ft. Outlet spans Z24–48 ft at X36 ft. Use 90° yaw at straight seam. Surface at Y=0 in GLB, +Z is travel along straight portions. Cosmetic game art, not traffic-engineering geometry.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

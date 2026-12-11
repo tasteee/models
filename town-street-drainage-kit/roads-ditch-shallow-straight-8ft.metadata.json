@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "6c846097-2259-5fd8-9dd1-4e3eec58b224",
+  "slug": "roads-ditch-shallow-straight-8ft",
+  "name": "Shallow roadside swale • 8 ft",
+  "description": "Continuous 72-inch width terrain cut with a 24-inch flat invert and cut sides. 9 inches deep at the middle.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Street Drainage",
+    "Comanche",
+    "civic recreation",
+    "ground open ditch"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8288,
+    "height": 0.28448,
+    "depth": 2.4384,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9144,
+      -0.28448,
+      0.0
+    ],
+    "max": [
+      0.9144,
+      0.0,
+      2.4384
+    ],
+    "center": [
+      0.0,
+      -0.14224,
+      1.2192
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ditch-start",
+      "type": "attachment",
+      "node": "roads-ditch-shallow-straight-8ft::ditch-start",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ditch-end",
+      "type": "attachment",
+      "node": "roads-ditch-shallow-straight-8ft::ditch-end",
+      "position": [
+        0.0,
+        0.0,
+        2.4384
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ditch-invert",
+      "type": "attachment",
+      "node": "roads-ditch-shallow-straight-8ft::ditch-invert",
+      "position": [
+        0.0,
+        -0.2286,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 28,
+    "vertex_count": 48,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 3228,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "roads-ditch-shallow-straight-8ft.glb",
+    "thumbnail": "roads-ditch-shallow-straight-8ft.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Local grade origin; path +Z. Repeat each straight on a 96-in pitch in Z; maintain room below host terrain."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

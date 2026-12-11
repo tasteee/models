@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "00899a2f-dcae-52da-980c-3d8b038e5494",
+  "slug": "roads-ditch-culvert-link-apron",
+  "name": "Concrete culvert-to-swale apron",
+  "description": "Clear apron transitions from the earlier culvert discharge at the sleeve lip, ending at the shared ditch profile in 4 ft. No duplicate culvert is included.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Street Drainage",
+    "Comanche",
+    "civic recreation",
+    "ground open ditch connection"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8288,
+    "height": 0.414528,
+    "depth": 1.0668,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9144,
+      -0.28448,
+      0.1524
+    ],
+    "max": [
+      0.9144,
+      0.130048,
+      1.2192
+    ],
+    "center": [
+      0.0,
+      -0.077216,
+      0.6858
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "headwall-face",
+      "type": "wall-mount",
+      "node": "roads-ditch-culvert-link-apron::headwall-face",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "old-sleeve-invert",
+      "type": "attachment",
+      "node": "roads-ditch-culvert-link-apron::old-sleeve-invert",
+      "position": [
+        0.0,
+        0.13335,
+        0.1524
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ditch-end",
+      "type": "attachment",
+      "node": "roads-ditch-culvert-link-apron::ditch-end",
+      "position": [
+        0.0,
+        0.0,
+        1.2192
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 60,
+    "vertex_count": 104,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 5272,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "roads-ditch-culvert-link-apron.glb",
+    "thumbnail": "roads-ditch-culvert-link-apron.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Match old sleeve/headwall-face at grade; sleeve lip projects +6 in at Y5.25 invert. End connector +48 in matches new straight swale."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

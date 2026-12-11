@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "9da8c5da-c93b-58e3-85c9-2216a08a9c0a",
+  "slug": "alley-gravel-12ft-by-24ft",
+  "name": "12-ft Gravel Service Alley",
+  "description": "12 × 24 ft gravel alley block with subtly recessed wheelways, graded rear and front seams, and a muted crushed-gravel finish.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "alley",
+    "Alleys & Service Lanes",
+    "Comanche",
+    "service lane",
+    "quarter-inch grid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.6576,
+    "height": 0.1524,
+    "depth": 7.3152,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.8288,
+      -0.1524,
+      0.0
+    ],
+    "max": [
+      1.8288,
+      0.0,
+      7.3152
+    ],
+    "center": [
+      0.0,
+      -0.0762,
+      3.6576
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "lane-entry-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "soil"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "entry-center",
+      "type": "attachment",
+      "node": "alley-gravel-12ft-by-24ft::entry-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "entry-left",
+      "type": "attachment",
+      "node": "alley-gravel-12ft-by-24ft::entry-left",
+      "position": [
+        -1.8288,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "entry-right",
+      "type": "attachment",
+      "node": "alley-gravel-12ft-by-24ft::entry-right",
+      "position": [
+        1.8288,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "exit-center",
+      "type": "attachment",
+      "node": "alley-gravel-12ft-by-24ft::exit-center",
+      "position": [
+        0.0,
+        0.0,
+        7.3152
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "exit-left",
+      "type": "attachment",
+      "node": "alley-gravel-12ft-by-24ft::exit-left",
+      "position": [
+        -1.8288,
+        0.0,
+        7.3152
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "exit-right",
+      "type": "attachment",
+      "node": "alley-gravel-12ft-by-24ft::exit-right",
+      "position": [
+        1.8288,
+        0.0,
+        7.3152
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1976,
+    "vertex_count": 3349,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 98464,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "alley-gravel-12ft-by-24ft.glb",
+    "thumbnail": "alley-gravel-12ft-by-24ft.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin on input seam center at grade Y=0. +Z heads toward service. Match named entry/exit markers.",
+      "surface": "ground"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  }
+}

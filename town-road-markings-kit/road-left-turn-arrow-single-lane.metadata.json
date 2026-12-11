@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0e6282e1-2c9c-572a-81ab-5ffc9fdcead5",
+  "slug": "road-left-turn-arrow-single-lane",
+  "name": "Left-turn roadway lane arrow",
+  "description": "Single connected curve-and-head paint silhouette for a single left-turn lane.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Road Markings",
+    "Comanche",
+    "residential exterior",
+    "exterior pavement decal"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.478,
+    "height": 0.00066,
+    "depth": 2.003,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.33,
+      0.0,
+      -1.01
+    ],
+    "max": [
+      0.148,
+      0.00066,
+      0.993
+    ],
+    "center": [
+      -0.591,
+      0.00033,
+      -0.0085
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "in-lane-origin",
+      "type": "attachment",
+      "node": "Left-turn roadway lane arrow::in-lane-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "turn-left-point",
+      "type": "attachment",
+      "node": "Left-turn roadway lane arrow::turn-left-point",
+      "position": [
+        -1.33,
+        0.0,
+        0.637
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 55,
+    "vertex_count": 95,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 4740,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "road-left-turn-arrow-single-lane.glb",
+    "thumbnail": "road-left-turn-arrow-single-lane.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin on intended road plane. GLB +Z goes lane-forward, +Y goes up. Add a small positive offset above the receiver.",
+      "singleSidedUpFaces": true,
+      "artOnly": true,
+      "roadReceiver": "locally planar",
+      "recommendedReceiverOffsetMeters": 0.002
+    },
+    "authoredColorSlots": [
+      {
+        "id": "color",
+        "material": "old ivory pavement paint",
+        "label": "Primary pavement tint",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            0.8370000123977661,
+            0.8140000104904175,
+            0.7269999980926514,
+            1
+          ],
+          "roughness": 0.5799999833106995
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "color",
+      "material": "old ivory pavement paint",
+      "label": "Primary pavement tint",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          0.8370000123977661,
+          0.8140000104904175,
+          0.7269999980926514,
+          1
+        ],
+        "roughness": 0.5799999833106995
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

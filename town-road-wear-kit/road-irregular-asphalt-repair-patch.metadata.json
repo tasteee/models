@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4a6144ca-c9fc-5bf9-b3e5-e9d5643b9c49",
+  "slug": "road-irregular-asphalt-repair-patch",
+  "name": "Irregular asphalt repair patch",
+  "description": "Feathered hand-laid-looking charcoal repair area with mottled edge and aggregate, no modeled cavity or curb cut.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Road Wear and Repairs",
+    "Comanche",
+    "residential exterior",
+    "exterior pavement wear decal"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.555,
+    "height": 0.001203,
+    "depth": 1.038,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.789,
+      0.0,
+      -0.512
+    ],
+    "max": [
+      0.766,
+      0.001203,
+      0.526
+    ],
+    "center": [
+      -0.0115,
+      0.000601,
+      0.007
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 258,
+    "vertex_count": 437,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 16792,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "road-irregular-asphalt-repair-patch.glb",
+    "thumbnail": "road-irregular-asphalt-repair-patch.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin on intended road plane. GLB +Z goes lane-forward, +Y goes up. Add a small positive offset above the receiver.",
+      "singleSidedUpFaces": true,
+      "artOnly": true,
+      "roadReceiver": "locally planar",
+      "recommendedReceiverOffsetMeters": 0.002
+    },
+    "authoredColorSlots": [
+      {
+        "id": "color",
+        "material": "weathered town asphalt",
+        "label": "Primary pavement tint",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            0.22300000488758087,
+            0.23000000417232513,
+            0.21199999749660492,
+            1
+          ],
+          "roughness": 0.5799999833106995
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "color",
+      "material": "weathered town asphalt",
+      "label": "Primary pavement tint",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          0.22300000488758087,
+          0.23000000417232513,
+          0.21199999749660492,
+          1
+        ],
+        "roughness": 0.5799999833106995
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

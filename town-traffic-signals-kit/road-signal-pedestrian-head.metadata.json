@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "feb5bd2f-e279-5957-8c83-218daad151e3",
+  "slug": "road-signal-pedestrian-head",
+  "name": "Two-icon pedestrian signal head",
+  "description": "Decorative two-icon traffic box with independent raised switchable hand and walk meshes. Neither icon has functional timing.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "traffic signal",
+    "road fixture",
+    "pedestrian-head"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.43688,
+    "height": 0.450342,
+    "depth": 0.315849,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.21844,
+      -0.411988,
+      -0.103505
+    ],
+    "max": [
+      0.21844,
+      0.038354,
+      0.212344
+    ],
+    "center": [
+      0.0,
+      -0.186817,
+      0.05442
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "top-hanger",
+      "type": "attachment",
+      "node": "road-signal-pedestrian-head::top-hanger",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "signal-face",
+      "type": "attachment",
+      "node": "road-signal-pedestrian-head::signal-face",
+      "position": [
+        0.0,
+        -0.2032,
+        0.110236
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 210,
+    "vertex_count": 346,
+    "mesh_count": 4,
+    "primitive_count": 7,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 15832,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "road-signal-pedestrian-head.glb",
+    "thumbnail": "road-signal-pedestrian-head.webp"
+  },
+  "extensions": {
+    "emission_control": {
+      "default": "off",
+      "live_light": false,
+      "channels": {
+        "walk": {
+          "face_nodes": [
+            "Ped_Walk_Face",
+            "Ped_Walk_Icon_Head"
+          ],
+          "material_name": "Ped_Walk_Emission",
+          "example_on_hex": "#fff4db"
+        },
+        "hand": {
+          "face_nodes": [
+            "Ped_DontWalk_Face"
+          ],
+          "material_name": "Ped_DontWalk_Emission",
+          "example_on_hex": "#ff7a36"
+        }
+      }
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

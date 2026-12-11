@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c8384d1a-7d44-54b5-ade1-ed534df79bf5",
+  "slug": "road-branching-asphalt-crack",
+  "name": "Branching asphalt fatigue crack",
+  "description": "Thin multibranch unsealed fatigue crack silhouette; no damage data or model displaced underneath.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Road Wear and Repairs",
+    "Comanche",
+    "residential exterior",
+    "exterior pavement wear decal"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.84698,
+    "height": 0.00202,
+    "depth": 0.929023,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.941144,
+      0.0,
+      -0.522817
+    ],
+    "max": [
+      0.905836,
+      0.00202,
+      0.406206
+    ],
+    "center": [
+      -0.017654,
+      0.00101,
+      -0.058306
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 132,
+    "vertex_count": 228,
+    "mesh_count": 4,
+    "primitive_count": 8,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 11984,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "road-branching-asphalt-crack.glb",
+    "thumbnail": "road-branching-asphalt-crack.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin on intended road plane. GLB +Z goes lane-forward, +Y goes up. Add a small positive offset above the receiver.",
+      "singleSidedUpFaces": true,
+      "artOnly": true,
+      "roadReceiver": "locally planar",
+      "recommendedReceiverOffsetMeters": 0.002
+    },
+    "authoredColorSlots": [
+      {
+        "id": "color",
+        "material": "dark old repair inset tar",
+        "label": "Primary pavement tint",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            0.04899999871850014,
+            0.0560000017285347,
+            0.04600000008940697,
+            1
+          ],
+          "roughness": 0.5799999833106995
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "color",
+      "material": "dark old repair inset tar",
+      "label": "Primary pavement tint",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          0.04899999871850014,
+          0.0560000017285347,
+          0.04600000008940697,
+          1
+        ],
+        "roughness": 0.5799999833106995
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

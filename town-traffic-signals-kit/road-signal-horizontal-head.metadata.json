@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "246f93f7-0cb7-53e9-885e-608dc1eb5d3e",
+  "slug": "road-signal-horizontal-head",
+  "name": "Horizontal three-lamp road signal head",
+  "description": "Separate red, amber, and green controllable light faces behind darkened arc shades. Housing is a decorative modular fiction, not road-use equipment.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "traffic signal",
+    "road fixture",
+    "horizontal-head"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.98044,
+    "height": 0.436372,
+    "depth": 0.4191,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.49022,
+      -0.40386,
+      -0.141478
+    ],
+    "max": [
+      0.49022,
+      0.032512,
+      0.277622
+    ],
+    "center": [
+      0.0,
+      -0.185674,
+      0.068072
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "lens-red",
+      "type": "attachment",
+      "node": "road-signal-horizontal-head::lens-red",
+      "position": [
+        -0.30988,
+        -0.19812,
+        0.16129
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lens-amber",
+      "type": "attachment",
+      "node": "road-signal-horizontal-head::lens-amber",
+      "position": [
+        0.0,
+        -0.19812,
+        0.16129
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lens-green",
+      "type": "attachment",
+      "node": "road-signal-horizontal-head::lens-green",
+      "position": [
+        0.30988,
+        -0.19812,
+        0.16129
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "top-hanger",
+      "type": "attachment",
+      "node": "road-signal-horizontal-head::top-hanger",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "side-aim",
+      "type": "attachment",
+      "node": "road-signal-horizontal-head::side-aim",
+      "position": [
+        0.0,
+        -0.20193,
+        0.12446
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 888,
+    "vertex_count": 1644,
+    "mesh_count": 4,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 51224,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "road-signal-horizontal-head.glb",
+    "thumbnail": "road-signal-horizontal-head.webp"
+  },
+  "extensions": {
+    "emission_control": {
+      "default": "off",
+      "channels": {
+        "red": {
+          "face_nodes": [
+            "Signal_Horizontal_Red_Face"
+          ],
+          "material_name": "Signal_Red_Emission",
+          "example_on_hex": "#fa473c"
+        },
+        "amber": {
+          "face_nodes": [
+            "Signal_Horizontal_Amber_Face"
+          ],
+          "material_name": "Signal_Amber_Emission",
+          "example_on_hex": "#ffc541"
+        },
+        "green": {
+          "face_nodes": [
+            "Signal_Horizontal_Green_Face"
+          ],
+          "material_name": "Signal_Green_Emission",
+          "example_on_hex": "#64e691"
+        }
+      },
+      "live_light": false,
+      "timing_controller": "not included"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

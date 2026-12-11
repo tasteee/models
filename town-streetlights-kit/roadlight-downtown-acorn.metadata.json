@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a50b06c4-aaf8-5b6c-98a2-1a4ad6ebb4db",
+  "slug": "roadlight-downtown-acorn",
+  "name": "Fluted downtown acorn streetlight",
+  "description": "Turned bronze casting, fluted base, rounded acorn globe and physically modeled thin bronze globe ribs; not a re-export of old box lanterns.",
+  "category": "lighting",
+  "subcategories": [
+    "streetlights"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "street lamp",
+    "streetlight",
+    "town lighting",
+    "downtown-acorn"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.57912,
+    "height": 4.757674,
+    "depth": 0.57912,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.28956,
+      0.0,
+      -0.28956
+    ],
+    "max": [
+      0.28956,
+      4.757674,
+      0.28956
+    ],
+    "center": [
+      0.0,
+      2.378837,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground-base",
+      "type": "attachment",
+      "node": "roadlight-downtown-acorn::ground-base",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1928,
+    "vertex_count": 3674,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 102852,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "roadlight-downtown-acorn.glb",
+    "thumbnail": "roadlight-downtown-acorn.webp"
+  },
+  "extensions": {
+    "emitter_datum": {
+      "node": "Light_Downtown_Acorn",
+      "position_m": [
+        0.0,
+        4.1021,
+        0.0
+      ],
+      "direction_local_gltf": [
+        0,
+        -1,
+        0
+      ],
+      "kind": "locator_only",
+      "punctual_light_packed": false
+    },
+    "emission_control": {
+      "default": "off",
+      "live_light": false,
+      "channels": {
+        "luminaire": {
+          "face_nodes": [
+            "Roadlight_Downtown_Face"
+          ],
+          "material_name": "Roadlight_Downtown_Emission",
+          "example_on_hex": "#ffe5b5"
+        }
+      }
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

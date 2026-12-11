@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "8fe02bb7-556b-524f-9be6-6e19eb9557fb",
+  "slug": "roads-rail-crossing-gate-animated",
+  "name": "Animated railroad crossing gate",
+  "description": "Decorative boom gate with independent animated arm, double signal lights and a generic crossbuck.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Railroad Crossings",
+    "Comanche",
+    "civic recreation",
+    "ground rail crossing gate"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.11764,
+    "height": 5.03344,
+    "depth": 0.6096,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.526175,
+      0.0,
+      -0.3048
+    ],
+    "max": [
+      0.591465,
+      5.03344,
+      0.3048
+    ],
+    "center": [
+      0.032645,
+      2.51672,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "red",
+    "orange",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "grade-base",
+      "type": "attachment",
+      "node": "roads-rail-crossing-gate-animated::grade-base",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 636,
+    "vertex_count": 1122,
+    "mesh_count": 2,
+    "primitive_count": 11,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 39932,
+    "has_animations": true,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "roads-rail-crossing-gate-animated.glb",
+    "thumbnail": "roads-rail-crossing-gate-animated.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Grade-centered base. Automatic visual clip opens/closes/opens; GateArmPivot drives independent MovingGateArm. No rail logic or game collider is provided."
+    },
+    "gate_animation": {
+      "clip": "Gate_OpenClose",
+      "pivot": "GateArmPivot",
+      "arm": "MovingGateArm",
+      "times_s": [
+        0,
+        1,
+        2
+      ],
+      "z_degrees_glTF": [
+        82,
+        0,
+        82
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

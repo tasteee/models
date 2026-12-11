@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "98e9b7dd-5a65-51e7-b70b-e7ddabd4cad8",
+  "slug": "alley-edge-shallow-concrete-gutter-24ft",
+  "name": "24-ft Shallow Alley Gutter",
+  "description": "A 12 in wide and 24 ft long shallow drainage edge with flush joins; invert sits below the lane surface, not on top of it.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modular"
+  ],
+  "aliases": [
+    "alley",
+    "Alleys & Service Lanes",
+    "Comanche",
+    "service lane",
+    "quarter-inch grid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.3048,
+    "height": 0.1524,
+    "depth": 7.3152,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.1524,
+      0.0
+    ],
+    "max": [
+      0.3048,
+      0.0,
+      7.3152
+    ],
+    "center": [
+      0.1524,
+      -0.0762,
+      3.6576
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "lane-edge-entry",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "lane-edge-entry",
+      "type": "attachment",
+      "node": "alley-edge-shallow-concrete-gutter-24ft::lane-edge-entry",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "lane-edge-exit",
+      "type": "attachment",
+      "node": "alley-edge-shallow-concrete-gutter-24ft::lane-edge-exit",
+      "position": [
+        0.0,
+        0.0,
+        7.3152
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "outer-edge-entry",
+      "type": "attachment",
+      "node": "alley-edge-shallow-concrete-gutter-24ft::outer-edge-entry",
+      "position": [
+        0.3048,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "outer-edge-exit",
+      "type": "attachment",
+      "node": "alley-edge-shallow-concrete-gutter-24ft::outer-edge-exit",
+      "position": [
+        0.3048,
+        0.0,
+        7.3152
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 256,
+    "vertex_count": 241,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 11320,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "alley-edge-shallow-concrete-gutter-24ft.glb",
+    "thumbnail": "alley-edge-shallow-concrete-gutter-24ft.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin is the lane-side lip, X=0 Y=0. Align along the lane edge at X=±6 ft. For other side rotate 180 degrees and shift to the far seam. Invert is below grade.",
+      "surface": "ground"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  }
+}

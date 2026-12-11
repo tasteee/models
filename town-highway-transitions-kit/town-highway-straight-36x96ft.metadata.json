@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "18a17ef0-d067-525d-96c7-981593c69d07",
+  "slug": "town-highway-straight-36x96ft",
+  "name": "Shouldered highway section, 36×96 ft",
+  "description": "24 ft travel lane pair plus a 6 ft asphalt shoulder outside each white edge line.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Highway Transitions",
+    "36 foot paved highway"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 10.9728,
+    "height": 0.101981,
+    "depth": 29.260799,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -5.4864,
+      -0.1016,
+      0.0
+    ],
+    "max": [
+      5.4864,
+      0.000381,
+      29.260799
+    ],
+    "center": [
+      0.0,
+      -0.050609,
+      14.6304
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "white",
+    "yellow"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "start-center",
+      "type": "attachment",
+      "node": "town-highway-straight-36x96ft::start-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-center",
+      "type": "attachment",
+      "node": "town-highway-straight-36x96ft::end-center",
+      "position": [
+        0.0,
+        0.0,
+        29.260799
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "start-left",
+      "type": "attachment",
+      "node": "town-highway-straight-36x96ft::start-left",
+      "position": [
+        -5.4864,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "start-right",
+      "type": "attachment",
+      "node": "town-highway-straight-36x96ft::start-right",
+      "position": [
+        5.4864,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-left",
+      "type": "attachment",
+      "node": "town-highway-straight-36x96ft::end-left",
+      "position": [
+        -5.4864,
+        0.0,
+        29.260799
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-right",
+      "type": "attachment",
+      "node": "town-highway-straight-36x96ft::end-right",
+      "position": [
+        5.4864,
+        0.0,
+        29.260799
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 20,
+    "vertex_count": 40,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 5072,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "town-highway-straight-36x96ft.glb",
+    "thumbnail": "town-highway-straight-36x96ft.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Both matched ends span ±18 ft; origin at center. Open seams repeat every 96 ft. Surface at Y=0 in GLB, +Z is travel along straight portions. Cosmetic game art, not traffic-engineering geometry.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

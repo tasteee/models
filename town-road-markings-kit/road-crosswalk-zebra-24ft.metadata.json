@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "df599dd1-5f68-5a37-934e-f6660e5e0f12",
+  "slug": "road-crosswalk-zebra-24ft",
+  "name": "Zebra crosswalk overlay · 24 ft",
+  "description": "Nine worn off-white crosswalk stripes spanning exactly 24 ft across both lanes. No road or curb mesh included.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Road Markings",
+    "Comanche",
+    "residential exterior",
+    "exterior pavement decal"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 7.3152,
+    "height": 0.00066,
+    "depth": 2.4384,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -3.6576,
+      0.0,
+      -1.2192
+    ],
+    "max": [
+      3.6576,
+      0.00066,
+      1.2192
+    ],
+    "center": [
+      0.0,
+      0.00033,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "crosswalk-width-left",
+      "type": "attachment",
+      "node": "Zebra crosswalk overlay · 24 ft::crosswalk-width-left",
+      "position": [
+        -3.6576,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "crosswalk-width-right",
+      "type": "attachment",
+      "node": "Zebra crosswalk overlay · 24 ft::crosswalk-width-right",
+      "position": [
+        3.6576,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "near-road-entry",
+      "type": "attachment",
+      "node": "Zebra crosswalk overlay · 24 ft::near-road-entry",
+      "position": [
+        0.0,
+        0.0,
+        1.2192
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "far-road-entry",
+      "type": "attachment",
+      "node": "Zebra crosswalk overlay · 24 ft::far-road-entry",
+      "position": [
+        0.0,
+        0.0,
+        -1.2192
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 576,
+    "vertex_count": 990,
+    "mesh_count": 9,
+    "primitive_count": 18,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 34988,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "road-crosswalk-zebra-24ft.glb",
+    "thumbnail": "road-crosswalk-zebra-24ft.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center on the 24 ft road, +Z along the road rather than across it. Bounds 24 ft X × 8 ft depth.",
+      "singleSidedUpFaces": true,
+      "artOnly": true,
+      "roadReceiver": "locally planar",
+      "recommendedReceiverOffsetMeters": 0.002,
+      "exactWidthFeet": 24,
+      "exactDepthFeet": 8,
+      "stripeCount": 9
+    },
+    "authoredColorSlots": [
+      {
+        "id": "color",
+        "material": "old ivory pavement paint",
+        "label": "Primary pavement tint",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            0.8370000123977661,
+            0.8140000104904175,
+            0.7269999980926514,
+            1
+          ],
+          "roughness": 0.5799999833106995
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "color",
+      "material": "old ivory pavement paint",
+      "label": "Primary pavement tint",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          0.8370000123977661,
+          0.8140000104904175,
+          0.7269999980926514,
+          1
+        ],
+        "roughness": 0.5799999833106995
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

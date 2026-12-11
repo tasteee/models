@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "77a46519-a431-5024-8370-b32d84b20baf",
+  "slug": "road-utility-cut-overlay",
+  "name": "Utility cut asphalt overlay · 5 × 8 ft",
+  "description": "Rectangular discolored patch with thin cut seam and subdued scattered aggregate, 5 ft × 8 ft.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Road Wear and Repairs",
+    "Comanche",
+    "residential exterior",
+    "exterior pavement wear decal"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.524,
+    "height": 0.001188,
+    "depth": 2.4384,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.762,
+      0.0,
+      -1.2192
+    ],
+    "max": [
+      0.762,
+      0.001188,
+      1.2192
+    ],
+    "center": [
+      0.0,
+      0.000594,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "cut-near-midpoint",
+      "type": "attachment",
+      "node": "Utility cut asphalt overlay · 5 × 8 ft::cut-near-midpoint",
+      "position": [
+        0.0,
+        0.0,
+        1.2192
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "cut-far-midpoint",
+      "type": "attachment",
+      "node": "Utility cut asphalt overlay · 5 × 8 ft::cut-far-midpoint",
+      "position": [
+        0.0,
+        0.0,
+        -1.2192
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 294,
+    "vertex_count": 467,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 18312,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "road-utility-cut-overlay.glb",
+    "thumbnail": "road-utility-cut-overlay.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin on intended road plane. GLB +Z goes lane-forward, +Y goes up. Add a small positive offset above the receiver.",
+      "singleSidedUpFaces": true,
+      "artOnly": true,
+      "roadReceiver": "locally planar",
+      "recommendedReceiverOffsetMeters": 0.002,
+      "footprintMeters": [
+        1.524,
+        2.4384
+      ]
+    },
+    "authoredColorSlots": [
+      {
+        "id": "color",
+        "material": "warm old repair asphalt",
+        "label": "Primary pavement tint",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            0.17299999296665192,
+            0.16899999976158142,
+            0.15399999916553497,
+            1
+          ],
+          "roughness": 0.5799999833106995
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "color",
+      "material": "warm old repair asphalt",
+      "label": "Primary pavement tint",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          0.17299999296665192,
+          0.16899999976158142,
+          0.15399999916553497,
+          1
+        ],
+        "roughness": 0.5799999833106995
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

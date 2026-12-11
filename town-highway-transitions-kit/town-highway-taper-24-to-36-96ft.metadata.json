@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "17f788cf-d1cf-5399-be4e-7b5868680510",
+  "slug": "town-highway-taper-24-to-36-96ft",
+  "name": "Highway shoulder taper, 24 to 36 ft",
+  "description": "A 96 ft transition between a 24 ft local strip and a 36 ft paved highway. Travel lane centers stay consistent.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Highway Transitions",
+    "36 foot paved highway"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 10.9728,
+    "height": 0.101981,
+    "depth": 29.260799,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -5.4864,
+      -0.1016,
+      0.0
+    ],
+    "max": [
+      5.4864,
+      0.000381,
+      29.260799
+    ],
+    "center": [
+      0.0,
+      -0.050609,
+      14.6304
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "white",
+    "yellow"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "start-center",
+      "type": "attachment",
+      "node": "town-highway-taper-24-to-36-96ft::start-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-center",
+      "type": "attachment",
+      "node": "town-highway-taper-24-to-36-96ft::end-center",
+      "position": [
+        0.0,
+        0.0,
+        29.260799
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "start-left",
+      "type": "attachment",
+      "node": "town-highway-taper-24-to-36-96ft::start-left",
+      "position": [
+        -3.6576,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "start-right",
+      "type": "attachment",
+      "node": "town-highway-taper-24-to-36-96ft::start-right",
+      "position": [
+        3.6576,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-left",
+      "type": "attachment",
+      "node": "town-highway-taper-24-to-36-96ft::end-left",
+      "position": [
+        -5.4864,
+        0.0,
+        29.260799
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "end-right",
+      "type": "attachment",
+      "node": "town-highway-taper-24-to-36-96ft::end-right",
+      "position": [
+        5.4864,
+        0.0,
+        29.260799
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 28,
+    "vertex_count": 52,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 5548,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "town-highway-taper-24-to-36-96ft.glb",
+    "thumbnail": "town-highway-taper-24-to-36-96ft.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin at 24 ft end and +Z to 36 ft end. Width stays at 24 ft for the first 18 ft, then fans to full width by 96 ft. Reverse with 180° yaw and correct translation. Surface at Y=0 in GLB, +Z is travel along straight portions. Cosmetic game art, not traffic-engineering geometry.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

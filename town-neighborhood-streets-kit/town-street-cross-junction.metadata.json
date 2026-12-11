@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4a92d731-25c1-530e-97b7-e87907c8b58a",
+  "slug": "town-street-cross-junction",
+  "name": "Neighborhood 24 ft four-way crossing",
+  "description": "Unmarked cross intersection with four square street mates on the same 24 ft grid.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Neighborhood Streets",
+    "24 foot neighborhood streets"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 14.6304,
+    "height": 0.101981,
+    "depth": 14.6304,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -7.3152,
+      -0.1016,
+      0.0
+    ],
+    "max": [
+      7.3152,
+      0.000381,
+      14.6304
+    ],
+    "center": [
+      0.0,
+      -0.050609,
+      7.3152
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "start-center",
+      "type": "attachment",
+      "node": "town-street-cross-junction::start-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "through-center",
+      "type": "attachment",
+      "node": "town-street-cross-junction::through-center",
+      "position": [
+        0.0,
+        0.0,
+        14.6304
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "left-center",
+      "type": "attachment",
+      "node": "town-street-cross-junction::left-center",
+      "position": [
+        -7.3152,
+        0.0,
+        7.3152
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "right-center",
+      "type": "attachment",
+      "node": "town-street-cross-junction::right-center",
+      "position": [
+        7.3152,
+        0.0,
+        7.3152
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 42,
+    "vertex_count": 66,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 4932,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "town-street-cross-junction.glb",
+    "thumbnail": "town-street-cross-junction.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin on south through leg, north outlet (0,0,48), side outlets (±24,0,24) ft. Surface at Y=0 in GLB, +Z is travel along straight portions. Cosmetic game art, not traffic-engineering geometry.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

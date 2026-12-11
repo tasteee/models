@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "49d78ca0-7cca-59c2-911b-bfde122d8686",
+  "slug": "road-gravel-worn-edge-overlay",
+  "name": "Gravel at worn road edge",
+  "description": "Density-tapered scattered flat gravel clast paint for breaking up the road-to-shoulder transition.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Road Wear and Repairs",
+    "Comanche",
+    "residential exterior",
+    "exterior pavement wear decal"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.932169,
+    "height": 0.001382,
+    "depth": 2.419209,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.556918,
+      0.000583,
+      -1.224857
+    ],
+    "max": [
+      0.375251,
+      0.001965,
+      1.194352
+    ],
+    "center": [
+      -0.090834,
+      0.001274,
+      -0.015252
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "stone"
+  ],
+  "colors": [
+    "white",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "sidewalk-edge-guide",
+      "type": "attachment",
+      "node": "Gravel at worn road edge::sidewalk-edge-guide",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 606,
+    "vertex_count": 936,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 31272,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "road-gravel-worn-edge-overlay.glb",
+    "thumbnail": "road-gravel-worn-edge-overlay.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Orient GLB +Z along road travel; local X negative is the gritty shoulder side. Align by the edge guide node.",
+      "singleSidedUpFaces": true,
+      "artOnly": true,
+      "roadReceiver": "locally planar",
+      "recommendedReceiverOffsetMeters": 0.002
+    },
+    "authoredColorSlots": [
+      {
+        "id": "color",
+        "material": "light concrete",
+        "label": "Primary pavement tint",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            0.6800000071525574,
+            0.6700000166893005,
+            0.574999988079071,
+            1
+          ],
+          "roughness": 0.5799999833106995
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "color",
+      "material": "light concrete",
+      "label": "Primary pavement tint",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          0.6800000071525574,
+          0.6700000166893005,
+          0.574999988079071,
+          1
+        ],
+        "roughness": 0.5799999833106995
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}
