@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "7c3ab4a5-9e0a-5256-ac18-d21782e8a5ea",
+  "name": "Low-Poly Broken Column",
+  "slug": "low-poly-jungle-temple-broken-column",
+  "description": "Stub of a broken temple column on a square plinth with a jagged top, two fallen drum sections and a toppled block lying around it, moss, rubble and a fern.",
+  "category": "architecture",
+  "subcategories": [
+    "jungle-temple"
+  ],
+  "tags": [
+    "outdoor",
+    "jungle",
+    "temple",
+    "ruins",
+    "ancient",
+    "column",
+    "rubble",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "jungle temple",
+    "temple ruins",
+    "ancient ruins",
+    "lost temple",
+    "adventure",
+    "aztec",
+    "maya",
+    "Broken Column"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.356116,
+    "height": 1.520223,
+    "depth": 2.385114,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.178058,
+      0.0,
+      -1.192557
+    ],
+    "max": [
+      1.178058,
+      1.520223,
+      1.192557
+    ],
+    "center": [
+      0.0,
+      0.760112,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "moss"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.356116,
+      1.520223,
+      2.385114
+    ],
+    "offset": [
+      0.0,
+      0.760112,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1408,
+    "vertex_count": 2138,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 82452,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-jungle-temple-broken-column.glb",
+    "thumbnail": "low-poly-jungle-temple-broken-column.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stone dark · Broken Column",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Stone · Broken Column",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Moss · Broken Column",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Moss dark · Broken Column",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Leaves · Broken Column",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Vines · Broken Column",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Jungle Temple Ruins set (JT-BC)",
+      "tools/yard.py and tools/specs_jungle.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-jungle-temple",
+      "design_id": "JT-BC",
+      "shape": "column",
+      "static": true,
+      "role": "column"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-jungle-temple-broken-column-lod1.glb",
+      "triangle_count": 1216,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-jungle-temple-broken-column-lod2.glb",
+      "triangle_count": 1036,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-jungle-temple",
+    "collection_ids": [
+      "low-poly-jungle-temple"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "742165b1-fa0b-507c-bfbf-6f34dbee9c08",
+  "name": "Low-Poly Safe Deposit Box Wall",
+  "slug": "low-poly-bank-safe-deposit-box-wall",
+  "description": "Bank vault wall of 78 safe deposit boxes in small, medium and large sizes, brushed steel doors with twin brass keyholes and number plates, one box door standing open to show its box. The open door swings shut on its hinge.",
+  "category": "furniture",
+  "subcategories": [
+    "bank",
+    "post-office"
+  ],
+  "tags": [
+    "indoor",
+    "bank",
+    "vault",
+    "safe-deposit-box",
+    "lockers",
+    "security",
+    "wall-unit",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "bank",
+    "bank lobby",
+    "post office",
+    "mail",
+    "postal",
+    "vault",
+    "mailroom",
+    "teller",
+    "Safe Deposit Box Wall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.56,
+    "height": 2.48,
+    "depth": 0.845462,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.28,
+      0.0,
+      -0.422731
+    ],
+    "max": [
+      1.28,
+      2.48,
+      0.422731
+    ],
+    "center": [
+      0.0,
+      1.24,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "brass"
+  ],
+  "colors": [
+    "silver",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.56,
+      2.48,
+      0.845462
+    ],
+    "offset": [
+      0.0,
+      1.24,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 11436,
+    "vertex_count": 18752,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 676812,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-bank-safe-deposit-box-wall.glb",
+    "thumbnail": "low-poly-bank-safe-deposit-box-wall.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "box-door",
+      "node": "Box door",
+      "pivot": [
+        -0.392,
+        0.908,
+        0.0393
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Safe Deposit Box Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Recesses · Safe Deposit Box Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Brass · Safe Deposit Box Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Box doors · Safe Deposit Box Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Number plates · Safe Deposit Box Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Pulled box · Safe Deposit Box Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Bank and Post Office set (BK-SD)",
+      "tools/yard.py and tools/specs_bank.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-bank-post-office",
+      "design_id": "BK-SD",
+      "shape": "lockers",
+      "static": false,
+      "role": "lockers"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-bank-safe-deposit-box-wall-lod1.glb",
+      "triangle_count": 9564,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-bank-safe-deposit-box-wall-lod2.glb",
+      "triangle_count": 6972,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bank-post-office",
+    "collection_ids": [
+      "low-poly-bank-post-office"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "box-door-close",
+      "node": "Box door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.5,
+      "default": 0.0,
+      "pivot": [
+        -0.392,
+        0.908,
+        0.0393
+      ],
+      "parent_part": null
+    }
+  ]
+}

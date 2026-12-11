@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "5ed5883c-a61d-5f4b-a982-5cbae5310217",
+  "name": "Low-Poly Stack of Orange Hardware Buckets",
+  "slug": "low-poly-hardware-orange-bucket-stack",
+  "description": "Nested stack of six orange 5-gallon hardware buckets about 0.65 m tall with ribbed sides and wire bail handles, a shorter stack of three beside it and one bucket closed with a lid.",
+  "category": "containers",
+  "subcategories": [
+    "hardware-store"
+  ],
+  "tags": [
+    "indoor",
+    "outdoor",
+    "hardware-store",
+    "hardware",
+    "home-improvement",
+    "store",
+    "bucket",
+    "5-gallon-bucket",
+    "pail",
+    "stack",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "hardware store",
+    "home improvement store",
+    "lumber yard",
+    "diy store",
+    "builders merchant",
+    "hardware",
+    "Stack of Orange Hardware Buckets"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.736778,
+    "height": 0.759526,
+    "depth": 0.835,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.368389,
+      0.0,
+      -0.4175
+    ],
+    "max": [
+      0.368389,
+      0.759526,
+      0.4175
+    ],
+    "center": [
+      0.0,
+      0.379763,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "steel-wire"
+  ],
+  "colors": [
+    "orange"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.736778,
+      0.759526,
+      0.835
+    ],
+    "offset": [
+      0.0,
+      0.379763,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 8944,
+    "vertex_count": 9767,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 371024,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-hardware-orange-bucket-stack.glb",
+    "thumbnail": "low-poly-hardware-orange-bucket-stack.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Orange buckets · Stack of Orange Hardware Buckets",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bail handles · Stack of Orange Hardware Buckets",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bucket ribs · Stack of Orange Hardware Buckets",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Handle grip · Stack of Orange Hardware Buckets",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Bucket lid · Stack of Orange Hardware Buckets",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Hardware Store and Lumber Yard set (HW-BK)",
+      "tools/yard.py and tools/specs_hardware.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-hardware-store",
+      "design_id": "HW-BK",
+      "shape": "bucket",
+      "static": true,
+      "role": "bucket"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-hardware-orange-bucket-stack-lod1.glb",
+      "triangle_count": 6336,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-hardware-orange-bucket-stack-lod2.glb",
+      "triangle_count": 4304,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-hardware-store",
+    "collection_ids": [
+      "low-poly-hardware-store"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

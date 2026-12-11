@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f6c22bab-e6fb-5912-9775-0eb58dd2b48a",
+  "name": "Low-Poly Jellyfish Tank",
+  "slug": "low-poly-aquarium-jellyfish-tank",
+  "description": "Round floor-standing jellyfish tank 1.85 m tall: a glass cylinder of violet-lit water on a dark pedestal with a MOON JELLY plaque and an LED ring, holding seven glowing pink and violet moon jellies with trailing tentacles.",
+  "category": "decoration",
+  "subcategories": [
+    "zoo-aquarium"
+  ],
+  "tags": [
+    "indoor",
+    "zoo",
+    "aquarium",
+    "animals",
+    "wildlife",
+    "jellyfish",
+    "jellyfish-tank",
+    "cylinder-tank",
+    "glowing",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "zoo",
+    "aquarium",
+    "wildlife park",
+    "safari park",
+    "animal park",
+    "sea life center",
+    "oceanarium",
+    "Jellyfish Tank"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.0,
+    "height": 1.85,
+    "depth": 1.0,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5,
+      0.0,
+      -0.5
+    ],
+    "max": [
+      0.5,
+      1.85,
+      0.5
+    ],
+    "center": [
+      0.0,
+      0.925,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "water",
+    "metal"
+  ],
+  "colors": [
+    "violet",
+    "pink",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.0,
+      1.85,
+      1.0
+    ],
+    "offset": [
+      0.0,
+      0.925,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 6424,
+    "vertex_count": 8024,
+    "mesh_count": 4,
+    "primitive_count": 11,
+    "material_count": 11,
+    "texture_count": 0,
+    "file_size_bytes": 305516,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-aquarium-jellyfish-tank.glb",
+    "thumbnail": "low-poly-aquarium-jellyfish-tank.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    },
+    {
+      "id": "water",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Pedestal · Jellyfish Tank",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Chrome trim · Jellyfish Tank",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Plaque · Jellyfish Tank",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "White letters · Jellyfish Tank",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Tank glass · Jellyfish Tank",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "LED ring · Jellyfish Tank",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Top light · Jellyfish Tank",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Pink jelly · Jellyfish Tank",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Tentacles · Jellyfish Tank",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Violet jelly · Jellyfish Tank",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Jelly water · Jellyfish Tank",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Zoo and Aquarium set (ZA-JT)",
+      "tools/yard.py and tools/specs_zoo.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-zoo-aquarium",
+      "design_id": "ZA-JT",
+      "shape": "aquarium",
+      "static": true,
+      "role": "aquarium",
+      "glow_materials": [
+        "LED ring · Jellyfish Tank",
+        "Pink jelly · Jellyfish Tank",
+        "Tentacles · Jellyfish Tank",
+        "Top light · Jellyfish Tank",
+        "Violet jelly · Jellyfish Tank"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ],
+      "glass_nodes": [
+        "Glass",
+        "Water"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-aquarium-jellyfish-tank-lod1.glb",
+      "triangle_count": 5474,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-aquarium-jellyfish-tank-lod2.glb",
+      "triangle_count": 5008,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-zoo-aquarium",
+    "collection_ids": [
+      "low-poly-zoo-aquarium"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

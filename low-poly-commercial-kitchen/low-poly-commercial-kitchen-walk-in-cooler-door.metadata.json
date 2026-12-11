@@ -1,0 +1,404 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "232683df-4aec-5338-98e8-11f3289be27d",
+  "name": "Low-Poly Walk-In Cooler Door",
+  "slug": "low-poly-commercial-kitchen-walk-in-cooler-door",
+  "description": "Section of a walk-in cooler wall 1.8 m wide and 2.45 m tall in white insulated panels, with a thick stainless-framed door that has a viewing window, a diamond plate kick plate, a heavy latch and a WALK-IN COOLER sign, a clear strip curtain behind it and a temperature display above. The door swings out.",
+  "category": "architecture",
+  "subcategories": [
+    "commercial-kitchen"
+  ],
+  "tags": [
+    "indoor",
+    "commercial-kitchen",
+    "restaurant",
+    "kitchen",
+    "stainless-steel",
+    "food-service",
+    "walk-in-cooler",
+    "refrigeration",
+    "cold-storage",
+    "door",
+    "strip-curtain",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "restaurant kitchen",
+    "commercial kitchen",
+    "professional kitchen",
+    "back of house",
+    "cook line",
+    "kitchen line",
+    "diner kitchen",
+    "Walk-In Cooler Door"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8,
+    "height": 2.45,
+    "depth": 0.295,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9,
+      0.0,
+      -0.1475
+    ],
+    "max": [
+      0.9,
+      2.45,
+      0.1475
+    ],
+    "center": [
+      0.0,
+      1.225,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "aluminum",
+    "stainless-steel",
+    "pvc"
+  ],
+  "colors": [
+    "white",
+    "silver",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.8,
+      2.45,
+      0.295
+    ],
+    "offset": [
+      0.0,
+      1.225,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2252,
+    "vertex_count": 4103,
+    "mesh_count": 5,
+    "primitive_count": 19,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 158024,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-commercial-kitchen-walk-in-cooler-door.glb",
+    "thumbnail": "low-poly-commercial-kitchen-walk-in-cooler-door.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    },
+    {
+      "id": "door",
+      "node": "Door",
+      "pivot": [
+        -0.49,
+        0.0,
+        0.0625
+      ]
+    },
+    {
+      "id": "door-glass",
+      "node": "Door glass",
+      "pivot": [
+        -0.49,
+        0.0,
+        0.0625
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Insulated panels · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Panel seams · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Stainless steel · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Base trim · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Diamond plate · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Strip curtain · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Light switch · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Chrome · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Door skin · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Door gasket · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Door sign · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Sign letters · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Lock cylinder · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Window glass · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Pilot light · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-16",
+      "material": "Temperature display · Walk-In Cooler Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Commercial Kitchen set (CK-WC)",
+      "tools/yard.py and tools/specs_kitchen.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-commercial-kitchen",
+      "design_id": "CK-WC",
+      "shape": "door",
+      "static": false,
+      "role": "door",
+      "glow_materials": [
+        "Pilot light · Walk-In Cooler Door",
+        "Temperature display · Walk-In Cooler Door"
+      ],
+      "glow_nodes": [
+        "Screen",
+        "Glow"
+      ],
+      "glass_nodes": [
+        "Door glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-commercial-kitchen-walk-in-cooler-door-lod1.glb",
+      "triangle_count": 2168,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-commercial-kitchen-walk-in-cooler-door-lod2.glb",
+      "triangle_count": 1816,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-commercial-kitchen",
+    "collection_ids": [
+      "low-poly-commercial-kitchen"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "door-open",
+      "node": "Door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.7,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.49,
+        0.0,
+        0.0625
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "door-glass-open",
+      "node": "Door glass",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.7,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.49,
+        0.0,
+        0.0625
+      ],
+      "parent_part": null
+    }
+  ]
+}

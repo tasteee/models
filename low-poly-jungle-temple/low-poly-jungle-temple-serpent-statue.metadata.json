@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "bf968c2b-3655-5a85-87fc-1fad1fe67d1f",
+  "name": "Low-Poly Serpent Statue",
+  "slug": "low-poly-jungle-temple-serpent-statue",
+  "description": "Coiled stone serpent statue on a round plinth, two and a half coils rising to a raised head with open fanged jaws, jade eyes, a gold forked tongue and ridge scales.",
+  "category": "decoration",
+  "subcategories": [
+    "jungle-temple"
+  ],
+  "tags": [
+    "outdoor",
+    "jungle",
+    "temple",
+    "serpent",
+    "snake",
+    "statue",
+    "ancient",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "jungle temple",
+    "temple ruins",
+    "ancient ruins",
+    "lost temple",
+    "adventure",
+    "aztec",
+    "maya",
+    "Serpent Statue"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.735868,
+    "height": 1.592,
+    "depth": 1.654062,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.867934,
+      0.0,
+      -0.827031
+    ],
+    "max": [
+      0.867934,
+      1.592,
+      0.827031
+    ],
+    "center": [
+      0.0,
+      0.796,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "jade",
+    "gold"
+  ],
+  "colors": [
+    "green",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.735868,
+      1.592,
+      1.654062
+    ],
+    "offset": [
+      0.0,
+      0.796,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2244,
+    "vertex_count": 3094,
+    "mesh_count": 1,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 119980,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-jungle-temple-serpent-statue.glb",
+    "thumbnail": "low-poly-jungle-temple-serpent-statue.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stone dark · Serpent Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Serpent stone · Serpent Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Mouth · Serpent Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Jade eyes · Serpent Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Fangs · Serpent Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Gold tongue · Serpent Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Moss · Serpent Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Leaves · Serpent Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Vines · Serpent Statue",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Jungle Temple Ruins set (JT-SP)",
+      "tools/yard.py and tools/specs_jungle.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-jungle-temple",
+      "design_id": "JT-SP",
+      "shape": "statue",
+      "static": true,
+      "role": "statue"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-jungle-temple-serpent-statue-lod1.glb",
+      "triangle_count": 1774,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-jungle-temple-serpent-statue-lod2.glb",
+      "triangle_count": 1628,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-jungle-temple",
+    "collection_ids": [
+      "low-poly-jungle-temple"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

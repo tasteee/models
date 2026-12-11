@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f6b96c43-affe-59ef-9485-a03965b9811b",
+  "name": "Low-Poly Lit Mall Directory Sign",
+  "slug": "low-poly-mall-directory-sign",
+  "description": "Two-sided freestanding shopping mall directory pylon 2.1 m tall with a backlit floor map of colored store blocks, a red you-are-here dot, an info header and a color legend.",
+  "category": "signage",
+  "subcategories": [
+    "clothing-store",
+    "mall"
+  ],
+  "tags": [
+    "indoor",
+    "mall",
+    "shopping-mall",
+    "directory",
+    "wayfinding",
+    "map",
+    "sign",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "clothing store",
+    "boutique",
+    "fashion retail",
+    "apparel shop",
+    "shopping mall",
+    "department store",
+    "retail",
+    "Lit Mall Directory Sign"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.98,
+    "height": 2.12,
+    "depth": 0.36,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.49,
+      0.0,
+      -0.18
+    ],
+    "max": [
+      0.49,
+      2.12,
+      0.18
+    ],
+    "center": [
+      0.0,
+      1.06,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "acrylic"
+  ],
+  "colors": [
+    "white",
+    "teal",
+    "multicolor"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.98,
+      2.12,
+      0.36
+    ],
+    "offset": [
+      0.0,
+      1.06,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 856,
+    "vertex_count": 1456,
+    "mesh_count": 2,
+    "primitive_count": 15,
+    "material_count": 12,
+    "texture_count": 0,
+    "file_size_bytes": 56276,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-mall-directory-sign.glb",
+    "thumbnail": "low-poly-mall-directory-sign.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Base · Lit Mall Directory Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Pylon · Lit Mall Directory Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Map frame · Lit Mall Directory Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Header · Lit Mall Directory Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Coral stores · Lit Mall Directory Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Legend lines · Lit Mall Directory Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Purple stores · Lit Mall Directory Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Blue stores · Lit Mall Directory Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Map light · Lit Mall Directory Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Teal stores · Lit Mall Directory Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Yellow stores · Lit Mall Directory Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "You are here · Lit Mall Directory Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Clothing Store and Mall set (CS-DS)",
+      "tools/yard.py and tools/specs_clothing.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-clothing-store",
+      "design_id": "CS-DS",
+      "shape": "sign",
+      "static": true,
+      "role": "sign",
+      "glow_materials": [
+        "Blue stores · Lit Mall Directory Sign",
+        "Coral stores · Lit Mall Directory Sign",
+        "Map light · Lit Mall Directory Sign",
+        "Purple stores · Lit Mall Directory Sign",
+        "Teal stores · Lit Mall Directory Sign",
+        "Yellow stores · Lit Mall Directory Sign",
+        "You are here · Lit Mall Directory Sign"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-mall-directory-sign-lod1.glb",
+      "triangle_count": 744,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-mall-directory-sign-lod2.glb",
+      "triangle_count": 688,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-clothing-store",
+    "collection_ids": [
+      "low-poly-clothing-store"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

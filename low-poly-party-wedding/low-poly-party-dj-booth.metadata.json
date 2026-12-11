@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "20d6c24f-7f62-55a8-a31e-d762ec61dd5e",
+  "name": "Low-Poly DJ Booth",
+  "slug": "low-poly-party-dj-booth",
+  "description": "Party DJ booth 1.7 m wide with a white scrim front lit by purple and cyan LED strips and a ring, a two-deck controller with spinning platters and a mixer, a laptop on a stand, headphones, a light truss with four par cans and two floor speakers.",
+  "category": "electronics",
+  "subcategories": [
+    "party-wedding"
+  ],
+  "tags": [
+    "indoor",
+    "party",
+    "dj",
+    "music",
+    "wedding",
+    "turntables",
+    "lights",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "party",
+    "wedding",
+    "reception",
+    "celebration",
+    "birthday",
+    "event",
+    "banquet",
+    "DJ Booth"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.6,
+    "height": 2.391413,
+    "depth": 0.735,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.3,
+      0.0,
+      -0.3675
+    ],
+    "max": [
+      1.3,
+      2.391413,
+      0.3675
+    ],
+    "center": [
+      0.0,
+      1.195707,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "fabric"
+  ],
+  "colors": [
+    "black",
+    "purple",
+    "cyan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.6,
+      2.391413,
+      0.735
+    ],
+    "offset": [
+      0.0,
+      1.195707,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2816,
+    "vertex_count": 4108,
+    "mesh_count": 5,
+    "primitive_count": 20,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 159468,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-party-dj-booth.glb",
+    "thumbnail": "low-poly-party-dj-booth.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    },
+    {
+      "id": "platter-l",
+      "node": "Platter L",
+      "pivot": [
+        -0.36,
+        1.06,
+        0.0525
+      ]
+    },
+    {
+      "id": "platter-r",
+      "node": "Platter R",
+      "pivot": [
+        0.36,
+        1.06,
+        0.0525
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Booth · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Booth top · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Front scrim · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Controller · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Metal · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Mixer · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Knobs · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Laptop · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Speaker cones · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "LED strip · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "LED accent · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Pink light · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Cyan light · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Platters · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Platter labels · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-16",
+      "material": "Laptop screen · DJ Booth",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Party and Wedding set (PW-DJ)",
+      "tools/yard.py and tools/specs_party.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-party-wedding",
+      "design_id": "PW-DJ",
+      "shape": "booth",
+      "static": false,
+      "role": "booth",
+      "glow_materials": [
+        "Cyan light · DJ Booth",
+        "LED accent · DJ Booth",
+        "LED strip · DJ Booth",
+        "Laptop screen · DJ Booth",
+        "Pink light · DJ Booth"
+      ],
+      "glow_nodes": [
+        "Glow",
+        "Screen"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-party-dj-booth-lod1.glb",
+      "triangle_count": 2304,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-party-dj-booth-lod2.glb",
+      "triangle_count": 1784,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-party-wedding",
+    "collection_ids": [
+      "low-poly-party-wedding"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "platter-l-spin",
+      "node": "Platter L",
+      "type": "continuous",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        -0.36,
+        1.06,
+        0.0525
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "platter-r-spin",
+      "node": "Platter R",
+      "type": "continuous",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.36,
+        1.06,
+        0.0525
+      ],
+      "parent_part": null
+    }
+  ]
+}

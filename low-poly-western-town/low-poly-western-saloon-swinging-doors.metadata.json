@@ -1,0 +1,323 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "46059ec1-490f-50bc-91f0-568ff1f10cbe",
+  "name": "Low-Poly Saloon Swinging Doors",
+  "slug": "low-poly-western-saloon-swinging-doors",
+  "description": "Pair of western saloon batwing doors 1.5 m wide in a wooden frame with a sill and an arched pediment board with gold lettering. Each louvered leaf has a scalloped top and swings both ways on its strap hinges.",
+  "category": "architecture",
+  "subcategories": [
+    "western-town"
+  ],
+  "tags": [
+    "indoor",
+    "western",
+    "wild-west",
+    "saloon",
+    "swinging-doors",
+    "batwing-doors",
+    "cowboy",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "western",
+    "wild west",
+    "old west",
+    "cowboy",
+    "frontier town",
+    "saloon",
+    "Saloon Swinging Doors"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.84,
+    "height": 2.97,
+    "depth": 0.26,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.92,
+      0.0,
+      -0.13
+    ],
+    "max": [
+      0.92,
+      2.97,
+      0.13
+    ],
+    "center": [
+      0.0,
+      1.485,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "colors": [
+    "brown",
+    "red",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.84,
+      2.97,
+      0.26
+    ],
+    "offset": [
+      0.0,
+      1.485,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1824,
+    "vertex_count": 2776,
+    "mesh_count": 3,
+    "primitive_count": 13,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 105084,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-western-saloon-swinging-doors.glb",
+    "thumbnail": "low-poly-western-saloon-swinging-doors.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "door-left",
+      "node": "Door left",
+      "pivot": [
+        -0.63,
+        0.42,
+        -0.0
+      ]
+    },
+    {
+      "id": "door-right",
+      "node": "Door right",
+      "pivot": [
+        0.63,
+        0.42,
+        -0.0
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Door frame · Saloon Swinging Doors",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Trim · Saloon Swinging Doors",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Sill · Saloon Swinging Doors",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pediment board · Saloon Swinging Doors",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Gold lettering · Saloon Swinging Doors",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Door leaves · Saloon Swinging Doors",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Louvers · Saloon Swinging Doors",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Leaf trim · Saloon Swinging Doors",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Iron · Saloon Swinging Doors",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Western Town set (WT-SD)",
+      "tools/yard.py and tools/specs_western.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-western-town",
+      "design_id": "WT-SD",
+      "shape": "door",
+      "static": false,
+      "role": "door"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-western-saloon-swinging-doors-lod1.glb",
+      "triangle_count": 1824,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-western-saloon-swinging-doors-lod2.glb",
+      "triangle_count": 660,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-western-town",
+    "collection_ids": [
+      "low-poly-western-town"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "door-left-swing",
+      "node": "Door left",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.6,
+      "maximum": 1.6,
+      "default": 0.0,
+      "pivot": [
+        -0.63,
+        0.42,
+        -0.0
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "door-right-swing",
+      "node": "Door right",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.6,
+      "maximum": 1.6,
+      "default": 0.0,
+      "pivot": [
+        0.63,
+        0.42,
+        -0.0
+      ],
+      "parent_part": null
+    }
+  ]
+}

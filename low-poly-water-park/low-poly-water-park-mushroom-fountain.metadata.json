@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "26424e6b-7a44-54fc-b146-1da711abd30c",
+  "name": "Low-Poly Mushroom Umbrella Fountain",
+  "slug": "low-poly-water-park-mushroom-fountain",
+  "description": "Splash pad mushroom fountain about 3.3 m tall: a red cap with white spots on a cream stalk, rim nozzles pouring a round curtain of water to the pad, and two small mushroom stools beside it.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "water-park"
+  ],
+  "tags": [
+    "outdoor",
+    "water-park",
+    "mushroom",
+    "umbrella-fountain",
+    "splash-pad",
+    "kids",
+    "summer",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "water park",
+    "aquapark",
+    "water slide",
+    "splash pad",
+    "pool",
+    "summer",
+    "Mushroom Umbrella Fountain"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.88952,
+    "height": 3.309672,
+    "depth": 4.88952,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.44476,
+      0.0,
+      -2.44476
+    ],
+    "max": [
+      2.44476,
+      3.309672,
+      2.44476
+    ],
+    "center": [
+      0.0,
+      1.654836,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fiberglass",
+    "concrete",
+    "water"
+  ],
+  "colors": [
+    "red",
+    "white",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      4.88952,
+      3.309672,
+      4.88952
+    ],
+    "offset": [
+      0.0,
+      1.654836,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4172,
+    "vertex_count": 4280,
+    "mesh_count": 2,
+    "primitive_count": 11,
+    "material_count": 11,
+    "texture_count": 0,
+    "file_size_bytes": 171348,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-water-park-mushroom-fountain.glb",
+    "thumbnail": "low-poly-water-park-mushroom-fountain.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "water",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Pad surface · Mushroom Umbrella Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Pad edge · Mushroom Umbrella Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Pad ring · Mushroom Umbrella Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Stalk · Mushroom Umbrella Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Cap underside · Mushroom Umbrella Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Cap · Mushroom Umbrella Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Spots · Mushroom Umbrella Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Rim nozzles · Mushroom Umbrella Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Small cap orange · Mushroom Umbrella Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Small cap purple · Mushroom Umbrella Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Curtain water · Mushroom Umbrella Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Water Park set (WP-MU)",
+      "tools/yard.py and tools/specs_waterpark.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-water-park",
+      "design_id": "WP-MU",
+      "shape": "fountain",
+      "static": true,
+      "role": "fountain",
+      "glass_nodes": [
+        "Water"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-water-park-mushroom-fountain-lod1.glb",
+      "triangle_count": 2906,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-water-park-mushroom-fountain-lod2.glb",
+      "triangle_count": 2376,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-water-park",
+    "collection_ids": [
+      "low-poly-water-park"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

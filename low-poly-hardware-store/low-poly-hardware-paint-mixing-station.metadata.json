@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f3df174a-59fe-568c-bdc0-f92837428d2b",
+  "name": "Low-Poly Paint Mixing Station",
+  "slug": "low-poly-hardware-paint-mixing-station",
+  "description": "Paint desk 1.85 m wide: a counter with a cream tint dispenser carrying a turret of twelve colorant canisters over a can under its nozzle, a swatch chip board, a blue-gray paint shaker with a windowed door and timer, mixed cans and a cup of stir sticks. The turret turns and the shaker door opens.",
+  "category": "appliances",
+  "subcategories": [
+    "hardware-store"
+  ],
+  "tags": [
+    "indoor",
+    "hardware-store",
+    "hardware",
+    "home-improvement",
+    "store",
+    "paint",
+    "paint-mixing",
+    "tint-dispenser",
+    "paint-shaker",
+    "counter",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "hardware store",
+    "home improvement store",
+    "lumber yard",
+    "diy store",
+    "builders merchant",
+    "hardware",
+    "Paint Mixing Station"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.86,
+    "height": 1.93,
+    "depth": 0.7,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.93,
+      0.0,
+      -0.35
+    ],
+    "max": [
+      0.93,
+      1.93,
+      0.35
+    ],
+    "center": [
+      0.0,
+      0.965,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "laminate",
+    "plastic"
+  ],
+  "colors": [
+    "cream",
+    "blue-gray",
+    "multicolor"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.86,
+      1.93,
+      0.7
+    ],
+    "offset": [
+      0.0,
+      0.965,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4408,
+    "vertex_count": 6087,
+    "mesh_count": 4,
+    "primitive_count": 45,
+    "material_count": 37,
+    "texture_count": 0,
+    "file_size_bytes": 242280,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-hardware-paint-mixing-station.glb",
+    "thumbnail": "low-poly-hardware-paint-mixing-station.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "turret",
+      "node": "Turret",
+      "pivot": [
+        -0.58,
+        1.52,
+        -0.04
+      ]
+    },
+    {
+      "id": "door",
+      "node": "Door",
+      "pivot": [
+        0.23,
+        0.96,
+        0.26
+      ]
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Counter cabinet · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Plinth · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Cabinet doors · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Chrome · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Counter top · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Dispenser body · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Store orange · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Can grate · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Nozzle head · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Can tin · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Can labels · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Coral paint · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Keypad · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Green buttons · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Swatch display · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-16",
+      "material": "Red tint · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-17",
+      "material": "Sage paint · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-18",
+      "material": "Black tint · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-19",
+      "material": "Yellow tint · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-20",
+      "material": "Green tint · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-21",
+      "material": "Sky blue paint · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-22",
+      "material": "Sunny yellow paint · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-23",
+      "material": "Blue tint · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-24",
+      "material": "White tint · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-25",
+      "material": "Shaker cabinet · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-26",
+      "material": "Shaker interior · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-27",
+      "material": "Red button · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-28",
+      "material": "Vent · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-29",
+      "material": "Navy paint · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-30",
+      "material": "Bail wire · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-31",
+      "material": "Stick cup · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-32",
+      "material": "Stir sticks · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-33",
+      "material": "Shaker door · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-34",
+      "material": "Door window · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-35",
+      "material": "Dispenser screen · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-36",
+      "material": "Turret base · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-37",
+      "material": "Colorant canisters · Paint Mixing Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Hardware Store and Lumber Yard set (HW-PM)",
+      "tools/yard.py and tools/specs_hardware.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-hardware-store",
+      "design_id": "HW-PM",
+      "shape": "counter",
+      "static": false,
+      "role": "counter",
+      "glow_materials": [
+        "Dispenser screen · Paint Mixing Station"
+      ],
+      "glow_nodes": [
+        "Screen"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-hardware-paint-mixing-station-lod1.glb",
+      "triangle_count": 3534,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-hardware-paint-mixing-station-lod2.glb",
+      "triangle_count": 2546,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-hardware-store",
+    "collection_ids": [
+      "low-poly-hardware-store"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "turret-turn",
+      "node": "Turret",
+      "type": "continuous",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        -0.58,
+        1.52,
+        -0.04
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "door-open",
+      "node": "Door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.8,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.23,
+        0.96,
+        0.26
+      ],
+      "parent_part": null
+    }
+  ]
+}

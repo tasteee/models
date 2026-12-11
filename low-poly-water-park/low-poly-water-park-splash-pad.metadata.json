@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b1af378c-5141-55c4-92bc-443e21db256b",
+  "name": "Low-Poly Splash Pad",
+  "slug": "low-poly-water-park-splash-pad",
+  "description": "Round splash pad 6 m across with a sunburst pattern, a ring of ground jets arcing toward a center geyser, bubbler jets and a red spray arch raining water from five nozzles.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "water-park"
+  ],
+  "tags": [
+    "outdoor",
+    "water-park",
+    "splash-pad",
+    "spray-park",
+    "fountain",
+    "kids",
+    "summer",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "water park",
+    "aquapark",
+    "water slide",
+    "splash pad",
+    "pool",
+    "summer",
+    "Splash Pad"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 6.089422,
+    "height": 2.390156,
+    "depth": 6.089422,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -3.044711,
+      0.0,
+      -3.044711
+    ],
+    "max": [
+      3.044711,
+      2.390156,
+      3.044711
+    ],
+    "center": [
+      0.0,
+      1.195078,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "steel",
+    "water"
+  ],
+  "colors": [
+    "blue",
+    "yellow",
+    "red"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      6.089422,
+      2.390156,
+      6.089422
+    ],
+    "offset": [
+      0.0,
+      1.195078,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4916,
+    "vertex_count": 6316,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 240524,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-water-park-splash-pad.glb",
+    "thumbnail": "low-poly-water-park-splash-pad.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "water",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Pad surface · Splash Pad",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Pad edge · Splash Pad",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Sun center · Splash Pad",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Ring orange · Splash Pad",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Ring green · Splash Pad",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Nozzles · Splash Pad",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Spray arch · Splash Pad",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Arch nozzles · Splash Pad",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Drain grates · Splash Pad",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Spray water · Splash Pad",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Water Park set (WP-SP)",
+      "tools/yard.py and tools/specs_waterpark.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-water-park",
+      "design_id": "WP-SP",
+      "shape": "splash-pad",
+      "static": true,
+      "role": "splash-pad",
+      "glass_nodes": [
+        "Water"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-water-park-splash-pad-lod1.glb",
+      "triangle_count": 3766,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-water-park-splash-pad-lod2.glb",
+      "triangle_count": 3492,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-water-park",
+    "collection_ids": [
+      "low-poly-water-park"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

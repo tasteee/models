@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e6a1b7b6-bb2e-5007-b409-882080017ca2",
+  "name": "Low-Poly Stone Altar",
+  "slug": "low-poly-jungle-temple-stone-altar",
+  "description": "Carved stone sacrificial altar on a stepped platform, a slab with a carved channel and glyph frieze on two glyph-carved supports, a gold sun disc relief, a gold offering bowl and candles.",
+  "category": "architecture",
+  "subcategories": [
+    "jungle-temple"
+  ],
+  "tags": [
+    "outdoor",
+    "jungle",
+    "temple",
+    "altar",
+    "ruins",
+    "ancient",
+    "ritual",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "jungle temple",
+    "temple ruins",
+    "ancient ruins",
+    "lost temple",
+    "adventure",
+    "aztec",
+    "maya",
+    "Stone Altar"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.661332,
+    "height": 1.18803,
+    "depth": 2.047702,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.330666,
+      0.0,
+      -1.023851
+    ],
+    "max": [
+      1.330666,
+      1.18803,
+      1.023851
+    ],
+    "center": [
+      0.0,
+      0.594015,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "gold"
+  ],
+  "colors": [
+    "gray",
+    "green",
+    "gold"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.661332,
+      1.18803,
+      2.047702
+    ],
+    "offset": [
+      0.0,
+      0.594015,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1752,
+    "vertex_count": 2858,
+    "mesh_count": 1,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 110052,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-jungle-temple-stone-altar.glb",
+    "thumbnail": "low-poly-jungle-temple-stone-altar.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stone dark · Stone Altar",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Stone · Stone Altar",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Gold · Stone Altar",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Channel · Stone Altar",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Candles · Stone Altar",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Moss · Stone Altar",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Moss dark · Stone Altar",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Leaves · Stone Altar",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Vines · Stone Altar",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Jungle Temple Ruins set (JT-SA)",
+      "tools/yard.py and tools/specs_jungle.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-jungle-temple",
+      "design_id": "JT-SA",
+      "shape": "altar",
+      "static": true,
+      "role": "altar"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-jungle-temple-stone-altar-lod1.glb",
+      "triangle_count": 1612,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-jungle-temple-stone-altar-lod2.glb",
+      "triangle_count": 1392,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-jungle-temple",
+    "collection_ids": [
+      "low-poly-jungle-temple"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
