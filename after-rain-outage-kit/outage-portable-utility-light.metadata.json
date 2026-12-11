@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a72ec0d4-76b1-5167-9733-8afa5c38f63c",
+  "slug": "outage-portable-utility-light",
+  "name": "Portable utility light with separate emitter",
+  "description": "Attached portable stand, independent visual pivot, and separately tinted emitter panel without real operation.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Outage Window Stories",
+    "Comanche",
+    "residential exterior",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.264,
+    "height": 0.307787,
+    "depth": 0.312,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.132,
+      0.0,
+      -0.156
+    ],
+    "max": [
+      0.132,
+      0.307787,
+      0.156
+    ],
+    "center": [
+      0.0,
+      0.153893,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "glass",
+    "rubber",
+    "metal"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "orange",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "tilt-axle",
+      "type": "attachment",
+      "node": "outage-portable-utility-light::tilt-axle",
+      "position": [
+        0.0,
+        0.171,
+        0.009
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "emitter-panel",
+      "type": "attachment",
+      "node": "outage-portable-utility-light::emitter-panel",
+      "position": [
+        0.0,
+        0.168,
+        0.1
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "outage-portable-utility-light::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 596,
+    "vertex_count": 1226,
+    "mesh_count": 16,
+    "primitive_count": 16,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 54140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "outage-portable-utility-light.glb",
+    "thumbnail": "outage-portable-utility-light.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Attached portable stand, independent visual pivot, and separately tinted emitter panel without real operation.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "T04-08"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

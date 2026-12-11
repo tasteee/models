@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "d295f3a1-f62b-507d-a7a3-09fa32af7e57",
+  "slug": "rain-settled-sidewalk-joint",
+  "name": "Broken sidewalk puddle at a settled joint",
+  "description": "Broken sidewalk puddle at a settled joint. Raised rear concrete bank with a removable shallow water insert, no collision.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Town in Use",
+    "after the rain",
+    "water surface overlay",
+    "pavement settled joint depression",
+    "shallow concrete puddle"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.991,
+    "height": 0.028,
+    "depth": 0.704,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.507,
+      0.0,
+      -0.349
+    ],
+    "max": [
+      0.484,
+      0.028,
+      0.355
+    ],
+    "center": [
+      -0.0115,
+      0.014,
+      0.003
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "water",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "water-insert",
+      "type": "attachment",
+      "node": "rain-settled-sidewalk-joint::water-insert",
+      "position": [
+        0.0,
+        0.008,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "grade",
+      "type": "attachment",
+      "node": "rain-settled-sidewalk-joint::grade",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "high-joint-bank",
+      "type": "attachment",
+      "node": "rain-settled-sidewalk-joint::high-joint-bank",
+      "position": [
+        -0.21,
+        0.028,
+        -0.238
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 184,
+    "vertex_count": 332,
+    "mesh_count": 5,
+    "primitive_count": 6,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 15896,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rain-settled-sidewalk-joint.glb",
+    "thumbnail": "rain-settled-sidewalk-joint.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Raised rear concrete bank with a removable shallow water insert, no collision.",
+      "water_material": "Low shine cold water replacement material"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

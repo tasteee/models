@@ -6,72 +6,74 @@ Before building, check the current catalog. Reuse equivalent props, then choose 
 
 ## After the Rain
 
+**Kits T01–T05 shipped:** [After the Rain](after-the-rain.md) (50 models).
+
 Puddles and runoff first, then sheltered thresholds and cleanup. Stage a route from a house porch through a shop doorway to a creek overlook.
 
 ### T01 · Pavement after rain
 
-- [ ] `T01-01` Crowned curbside puddle strip
-- [ ] `T01-02` Broken sidewalk puddle at a settled joint
-- [ ] `T01-03` Gravel shoulder rut with twin pools
-- [ ] `T01-04` Pothole water insert with broken edge
-- [ ] `T01-05` Low ramp splashguard
-- [ ] `T01-06` Downhill parking-lot rill
-- [ ] `T01-07` Wet shop threshold strip
-- [ ] `T01-08` Waterlogged brick sill patch
-- [ ] `T01-09` Shallow crosswalk reflective patch
-- [ ] `T01-10` Circular grate water iris
+- [x] `T01-01` Crowned curbside puddle strip
+- [x] `T01-02` Broken sidewalk puddle at a settled joint
+- [x] `T01-03` Gravel shoulder rut with twin pools
+- [x] `T01-04` Pothole water insert with broken edge
+- [x] `T01-05` Low ramp splashguard
+- [x] `T01-06` Downhill parking-lot rill
+- [x] `T01-07` Wet shop threshold strip
+- [x] `T01-08` Waterlogged brick sill patch
+- [x] `T01-09` Shallow crosswalk reflective patch
+- [x] `T01-10` Circular grate water iris
 
 ### T02 · Rain on the porch
 
-- [ ] `T02-01` Canvas awning drip strip
-- [ ] `T02-02` Overflowing rain-chain cup insert
-- [ ] `T02-03` Storm shoe tray
-- [ ] `T02-04` Pooled umbrella stand
-- [ ] `T02-05` Folded wet umbrella with strap
-- [ ] `T02-06` Open umbrella hooked to rail
-- [ ] `T02-07` Rain-beaded newspaper sleeve
-- [ ] `T02-08` Clear porch tote rain cover
-- [ ] `T02-09` Crooked window deflector with runoff lip
-- [ ] `T02-10` Split boot mat with leaf trap
+- [x] `T02-01` Canvas awning drip strip
+- [x] `T02-02` Overflowing rain-chain cup insert
+- [x] `T02-03` Storm shoe tray
+- [x] `T02-04` Pooled umbrella stand
+- [x] `T02-05` Folded wet umbrella with strap
+- [x] `T02-06` Open umbrella hooked to rail
+- [x] `T02-07` Rain-beaded newspaper sleeve
+- [x] `T02-08` Clear porch tote rain cover
+- [x] `T02-09` Crooked window deflector with runoff lip
+- [x] `T02-10` Split boot mat with leaf trap
 
 ### T03 · Runoff and storm traces
 
-- [ ] `T03-01` Caught-leaf gutter wedge
-- [ ] `T03-02` Creek driftwood snarled on post
-- [ ] `T03-03` Long shallow ditch silt fan
-- [ ] `T03-04` Culvert-deposited pebble crescent
-- [ ] `T03-05` Bridge-stone scum-line patch
-- [ ] `T03-06` Fence-snagged rain sheet
-- [ ] `T03-07` Brush pile against grate
-- [ ] `T03-08` Washed-out gravel edge repeat
-- [ ] `T03-09` Fresh erosion seam
-- [ ] `T03-10` Creek waterline ribbon
+- [x] `T03-01` Caught-leaf gutter wedge
+- [x] `T03-02` Creek driftwood snarled on post
+- [x] `T03-03` Long shallow ditch silt fan
+- [x] `T03-04` Culvert-deposited pebble crescent
+- [x] `T03-05` Bridge-stone scum-line patch
+- [x] `T03-06` Fence-snagged rain sheet
+- [x] `T03-07` Brush pile against grate
+- [x] `T03-08` Washed-out gravel edge repeat
+- [x] `T03-09` Fresh erosion seam
+- [x] `T03-10` Creek waterline ribbon
 
 ### T04 · Outage window stories
 
-- [ ] `T04-01` Lantern-lit kitchen silhouette insert
-- [ ] `T04-02` Half-drawn blackout quilt frame
-- [ ] `T04-03` Suction window lantern hook
-- [ ] `T04-04` Flashlight tabletop tripod rest
-- [ ] `T04-05` Cardboard lampshade baffle
-- [ ] `T04-06` Candle set in canning jar
-- [ ] `T04-07` Backup light pack with indicator insert
-- [ ] `T04-08` Portable utility light with separate emitter
-- [ ] `T04-09` Power-outage notice in weighted frame
-- [ ] `T04-10` Dark shop window plane and display cards
+- [x] `T04-01` Lantern-lit kitchen silhouette insert
+- [x] `T04-02` Half-drawn blackout quilt frame
+- [x] `T04-03` Suction window lantern hook
+- [x] `T04-04` Flashlight tabletop tripod rest
+- [x] `T04-05` Cardboard lampshade baffle
+- [x] `T04-06` Candle set in canning jar
+- [x] `T04-07` Backup light pack with indicator insert
+- [x] `T04-08` Portable utility light with separate emitter
+- [x] `T04-09` Power-outage notice in weighted frame
+- [x] `T04-10` Dark shop window plane and display cards
 
 ### T05 · Cleanup morning
 
-- [ ] `T05-01` Brush and squeegee caddy
-- [ ] `T05-02` Two-wheel mop bucket with pull ring
-- [ ] `T05-03` Wet cloth tucked under door
-- [ ] `T05-04` Waterlogged cardboard box with inward folds
-- [ ] `T05-05` Rolled dry mat rack
-- [ ] `T05-06` Dripping rag over pail
-- [ ] `T05-07` Wet paper in wire tray
-- [ ] `T05-08` Traffic marker with water-weight base
-- [ ] `T05-09` Swept leaf pile against curb
-- [ ] `T05-10` Shop window cleanup tray
+- [x] `T05-01` Brush and squeegee caddy
+- [x] `T05-02` Two-wheel mop bucket with pull ring
+- [x] `T05-03` Wet cloth tucked under door
+- [x] `T05-04` Waterlogged cardboard box with inward folds
+- [x] `T05-05` Rolled dry mat rack
+- [x] `T05-06` Dripping rag over pail
+- [x] `T05-07` Wet paper in wire tray
+- [x] `T05-08` Traffic marker with water-weight base
+- [x] `T05-09` Swept leaf pile against curb
+- [x] `T05-10` Shop window cleanup tray
 
 ## Lives Between Rooms
 

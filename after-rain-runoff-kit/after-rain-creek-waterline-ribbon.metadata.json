@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b7ef50dd-09f5-55a3-b873-3fb8fc0e21b8",
+  "slug": "after-rain-creek-waterline-ribbon",
+  "name": "Creek waterline ribbon",
+  "description": "Creek waterline ribbon. Exact 2.000 m repeat and bank-waterline origin. Raise .002 m above contextual still water. Open-water side local -Y.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Runoff and Storm Traces",
+    "Comanche",
+    "residential exterior",
+    "waterline overlay",
+    "Runoff",
+    "Storm Traces",
+    "After Rain"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0,
+    "height": 0.0012,
+    "depth": 0.147456,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.0,
+      0.0,
+      0.035873
+    ],
+    "max": [
+      1.0,
+      0.0012,
+      0.183329
+    ],
+    "center": [
+      0.0,
+      0.0006,
+      0.109601
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "green",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "waterline-repeat-left",
+      "type": "attachment",
+      "node": "after-rain-creek-waterline-ribbon::waterline-repeat-left",
+      "position": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "waterline-repeat-right",
+      "type": "attachment",
+      "node": "after-rain-creek-waterline-ribbon::waterline-repeat-right",
+      "position": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bank-dry-side",
+      "type": "attachment",
+      "node": "after-rain-creek-waterline-ribbon::bank-dry-side",
+      "position": [
+        0.0,
+        0.0,
+        -0.038
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 418,
+    "vertex_count": 844,
+    "mesh_count": 10,
+    "primitive_count": 11,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 28852,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "after-rain-creek-waterline-ribbon.glb",
+    "thumbnail": "after-rain-creek-waterline-ribbon.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Exact 2.000 m repeat and bank-waterline origin. Raise .002 m above contextual still water. Open-water side local -Y.",
+      "repeat_x_m": 2.0,
+      "nominal_datum": "Blender z=0; raise 0.002 m above underlying water",
+      "compatible": "creek-bank-stepped-two-meter.glb"
+    },
+    "roadmap_key": "T03-10",
+    "visual_only": true
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "afdbc861-6c7f-5056-9ee3-178cd015c5a1",
+  "slug": "outage-dark-shop-window-display-plane",
+  "name": "Dark shop window plane and display cards",
+  "description": "Ninety-six by sixty inch shop insert with separate artificial reflection panel, cards, and shallow glazing overlays. Unoccupied and cold, not a warm winter shop variant.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Outage Window Stories",
+    "Comanche",
+    "residential exterior",
+    "attachment-point"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 1.524,
+    "depth": 0.1095,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2192,
+      0.0,
+      -0.044
+    ],
+    "max": [
+      1.2192,
+      1.524,
+      0.0655
+    ],
+    "center": [
+      0.0,
+      0.762,
+      0.01075
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "metal",
+    "paper"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "blue",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "one-lower-plane-centre",
+      "type": "attachment",
+      "node": "outage-dark-shop-window-display-plane::one-lower-plane-centre",
+      "position": [
+        0.0,
+        0.0,
+        0.04
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "swappable-art-zone",
+      "type": "attachment",
+      "node": "outage-dark-shop-window-display-plane::swappable-art-zone",
+      "position": [
+        0.0,
+        0.31,
+        0.023
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "outage-dark-shop-window-display-plane::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 784,
+    "vertex_count": 1688,
+    "mesh_count": 30,
+    "primitive_count": 30,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 80800,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "outage-dark-shop-window-display-plane.glb",
+    "thumbnail": "outage-dark-shop-window-display-plane.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ninety-six by sixty inch shop insert with separate artificial reflection panel, cards, and shallow glazing overlays. Unoccupied and cold, not a warm winter shop variant.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "T04-10"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0143f59a-01fd-54da-8902-11725a86c404",
+  "slug": "rain-downhill-parking-rill",
+  "name": "Downhill parking-lot rill",
+  "description": "Downhill parking-lot rill. Uniform 3 percent visual grade from Y +1.20 to -1.20, Blender. Align with existing ramp surface.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Town in Use",
+    "after the rain",
+    "water surface overlay",
+    "3 percent sloping parking flow",
+    "thin wet runoff ribbon"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.385126,
+    "height": 0.077,
+    "depth": 2.4,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.194872,
+      0.0,
+      -1.2
+    ],
+    "max": [
+      0.190255,
+      0.077,
+      1.2
+    ],
+    "center": [
+      -0.002309,
+      0.0385,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "water",
+    "stone"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "water-insert",
+      "type": "attachment",
+      "node": "rain-downhill-parking-rill::water-insert",
+      "position": [
+        0.0,
+        0.038,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "grade",
+      "type": "attachment",
+      "node": "rain-downhill-parking-rill::grade",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "upstream",
+      "type": "attachment",
+      "node": "rain-downhill-parking-rill::upstream",
+      "position": [
+        0.117624,
+        0.074,
+        -1.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "downstream",
+      "type": "attachment",
+      "node": "rain-downhill-parking-rill::downstream",
+      "position": [
+        0.0,
+        0.002,
+        1.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 216,
+    "vertex_count": 336,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 12052,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rain-downhill-parking-rill.glb",
+    "thumbnail": "rain-downhill-parking-rill.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Uniform 3 percent visual grade from Y +1.20 to -1.20, Blender. Align with existing ramp surface.",
+      "water_material": "Low shine cold water replacement material",
+      "grade_percent": 3.0
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

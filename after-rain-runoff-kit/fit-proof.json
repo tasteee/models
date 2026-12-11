@@ -1,0 +1,176 @@
+{
+  "units": "meters",
+  "purpose": "Static low-poly scenic props. No fluid, flood, damage or erosion simulation.",
+  "geometry": {
+    "bridge-stone-scum-line": {
+      "bounds_blender_m": [
+        [
+          -0.6380000114440918,
+          -0.003700000001117587,
+          -0.08195038884878159
+        ],
+        [
+          0.6389999985694885,
+          -0.0012072829995304346,
+          0.0729999989271164
+        ]
+      ]
+    },
+    "brush-against-grate": {
+      "bounds_blender_m": [
+        [
+          -0.3709999918937683,
+          -0.20600000023841858,
+          0.0
+        ],
+        [
+          0.4432383179664612,
+          0.20999999344348907,
+          0.09499210864305496
+        ]
+      ]
+    },
+    "caught-leaf-gutter-wedge": {
+      "bounds_blender_m": [
+        [
+          -0.3230000138282776,
+          -0.11964202672243118,
+          0.0
+        ],
+        [
+          0.3319999873638153,
+          0.0729999989271164,
+          0.05099770426750183
+        ]
+      ]
+    },
+    "creek-driftwood-on-post": {
+      "bounds_blender_m": [
+        [
+          -0.691287100315094,
+          -0.5252478122711182,
+          -0.35199999809265137
+        ],
+        [
+          0.5801354050636292,
+          0.21711169183254242,
+          0.4880000054836273
+        ]
+      ]
+    },
+    "creek-waterline-ribbon": {
+      "bounds_blender_m": [
+        [
+          -1.0,
+          -0.18332913517951965,
+          0.0
+        ],
+        [
+          1.0,
+          -0.03587297350168228,
+          0.0012000000569969416
+        ]
+      ]
+    },
+    "culvert-pebble-crescent": {
+      "bounds_blender_m": [
+        [
+          -0.5410000085830688,
+          -0.34200000762939453,
+          0.0
+        ],
+        [
+          0.5180000066757202,
+          0.0,
+          0.05725935101509094
+        ]
+      ]
+    },
+    "ditch-silt-fan": {
+      "bounds_blender_m": [
+        [
+          -0.8529999852180481,
+          -0.24500000476837158,
+          0.0
+        ],
+        [
+          0.8500000238418579,
+          0.24400000274181366,
+          0.029340220615267754
+        ]
+      ]
+    },
+    "fence-snagged-rain-sheet": {
+      "bounds_blender_m": [
+        [
+          -0.5209827423095703,
+          -0.16868677735328674,
+          -0.5319581627845764
+        ],
+        [
+          0.3660699725151062,
+          0.014848175458610058,
+          0.00817808136343956
+        ]
+      ]
+    },
+    "fresh-erosion-seam": {
+      "bounds_blender_m": [
+        [
+          -0.6359999775886536,
+          -0.32991325855255127,
+          0.0
+        ],
+        [
+          0.6320000290870667,
+          0.3260616958141327,
+          0.25200000405311584
+        ]
+      ]
+    },
+    "washed-out-gravel-edge": {
+      "bounds_blender_m": [
+        [
+          -1.0,
+          -0.29467537999153137,
+          0.0
+        ],
+        [
+          1.0,
+          0.11778689920902252,
+          0.05603829398751259
+        ]
+      ]
+    }
+  },
+  "fit_checks": {
+    "bridge-stone-scum-line": {
+      "epsilon_gap_from_wall_m": 0.0012072829995304346
+    },
+    "brush-against-grate": {
+      "through_gap_samples": 15
+    },
+    "fence-snagged-rain-sheet": {
+      "zero_plane_fence_knots": 3,
+      "drop_depth_m": -0.5319581627845764
+    },
+    "washed-out-gravel-edge": {
+      "mated_axis": "Blender X / glTF X",
+      "exact_repeat_m": 2.0,
+      "cross_seam_ray_pairs": 20,
+      "paired_adjacent_height_error_m": 5.2541494369506836e-05
+    },
+    "creek-waterline-ribbon": {
+      "mated_axis": "Blender X / glTF X",
+      "exact_repeat_m": 2.0,
+      "cross_seam_ray_pairs": 22,
+      "paired_adjacent_height_error_m": 4.470348358154297e-08
+    },
+    "existing-bank-test": {
+      "source_asset": "creek-bank-stepped-two-meter.glb",
+      "raised_above_nominal_waterline_m": 0.002,
+      "ribbon_to_bank_clearance_probes": 33,
+      "dry_side": "local +Y Blender"
+    }
+  }
+}

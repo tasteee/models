@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e9e4fd7a-550e-50a8-a5c0-222b351757e8",
+  "slug": "rain-circular-grate-iris",
+  "name": "Circular grate water iris",
+  "description": "Circular grate water iris. Water-only decorative iris leaves a clear .420 m diameter grate opening, no working drain.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Town in Use",
+    "after the rain",
+    "water surface overlay",
+    "water annulus around drainage grate",
+    "true clear circular aperture"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.646068,
+    "height": 0.013104,
+    "depth": 0.644718,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.323034,
+      -0.000552,
+      -0.307718
+    ],
+    "max": [
+      0.323034,
+      0.012552,
+      0.337
+    ],
+    "center": [
+      0.0,
+      0.006,
+      0.014641
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "water",
+    "stone"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "water-iris",
+      "type": "attachment",
+      "node": "rain-circular-grate-iris::water-iris",
+      "position": [
+        0.0,
+        0.007,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "grade",
+      "type": "attachment",
+      "node": "rain-circular-grate-iris::grade",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "grate-diameter-reference",
+      "type": "attachment",
+      "node": "rain-circular-grate-iris::grate-diameter-reference",
+      "position": [
+        0.21,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 612,
+    "vertex_count": 1404,
+    "mesh_count": 10,
+    "primitive_count": 10,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 50228,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rain-circular-grate-iris.glb",
+    "thumbnail": "rain-circular-grate-iris.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Water-only decorative iris leaves a clear .420 m diameter grate opening, no working drain.",
+      "water_material": "Low shine cold water replacement material",
+      "clear_aperture_diameter_m": 0.42
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

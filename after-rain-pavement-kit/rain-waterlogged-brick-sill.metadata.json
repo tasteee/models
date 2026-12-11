@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "8566cfb6-4b0c-558c-b488-a7890470d27d",
+  "slug": "rain-waterlogged-brick-sill",
+  "name": "Waterlogged brick sill patch",
+  "description": "Waterlogged brick sill patch. Rear at Y0. Set in a matched sill region. Four individual wet joint inserts.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Town in Use",
+    "after the rain",
+    "water surface overlay",
+    "mortar joint water",
+    "wet sill brick"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.86,
+    "height": 0.022,
+    "depth": 0.194,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.43,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.43,
+      0.022,
+      0.194
+    ],
+    "center": [
+      0.0,
+      0.011,
+      0.097
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "water",
+    "brick"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "water-recess-1",
+      "type": "attachment",
+      "node": "rain-waterlogged-brick-sill::water-recess-1",
+      "position": [
+        -0.2475,
+        0.02,
+        0.083
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "water-recess-2",
+      "type": "attachment",
+      "node": "rain-waterlogged-brick-sill::water-recess-2",
+      "position": [
+        -0.0825,
+        0.02,
+        0.083
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "water-recess-3",
+      "type": "attachment",
+      "node": "rain-waterlogged-brick-sill::water-recess-3",
+      "position": [
+        0.0825,
+        0.02,
+        0.083
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "water-recess-4",
+      "type": "attachment",
+      "node": "rain-waterlogged-brick-sill::water-recess-4",
+      "position": [
+        0.2475,
+        0.02,
+        0.083
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "grade",
+      "type": "attachment",
+      "node": "rain-waterlogged-brick-sill::grade",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "rear-sill",
+      "type": "attachment",
+      "node": "rain-waterlogged-brick-sill::rear-sill",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 440,
+    "vertex_count": 840,
+    "mesh_count": 10,
+    "primitive_count": 10,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 34772,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rain-waterlogged-brick-sill.glb",
+    "thumbnail": "rain-waterlogged-brick-sill.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Rear at Y0. Set in a matched sill region. Four individual wet joint inserts.",
+      "water_material": "Low shine cold water replacement material"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

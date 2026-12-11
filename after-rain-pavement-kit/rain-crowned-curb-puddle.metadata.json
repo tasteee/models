@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "93c14a84-2540-525e-ab4c-bf2567a2e691",
+  "slug": "rain-crowned-curb-puddle",
+  "name": "Crowned curbside puddle strip",
+  "description": "Crowned curbside puddle strip. Fit the rear mark to curb face Y0. Includes replaceable thin water insert and independent worn bank.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Town in Use",
+    "after the rain",
+    "water surface overlay",
+    "road gutter puddle",
+    "curb-face wet footprint"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.76,
+    "height": 0.02184,
+    "depth": 0.301,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.38,
+      -0.00692,
+      -0.007
+    ],
+    "max": [
+      1.38,
+      0.01492,
+      0.294
+    ],
+    "center": [
+      0.0,
+      0.004,
+      0.1435
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "water",
+    "stone"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "water-insert",
+      "type": "attachment",
+      "node": "rain-crowned-curb-puddle::water-insert",
+      "position": [
+        0.0,
+        0.006,
+        0.137
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "grade",
+      "type": "attachment",
+      "node": "rain-crowned-curb-puddle::grade",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "curb-rear",
+      "type": "attachment",
+      "node": "rain-crowned-curb-puddle::curb-rear",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 360,
+    "vertex_count": 800,
+    "mesh_count": 9,
+    "primitive_count": 10,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 33576,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rain-crowned-curb-puddle.glb",
+    "thumbnail": "rain-crowned-curb-puddle.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Fit the rear mark to curb face Y0. Includes replaceable thin water insert and independent worn bank.",
+      "water_material": "Low shine cold water replacement material"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

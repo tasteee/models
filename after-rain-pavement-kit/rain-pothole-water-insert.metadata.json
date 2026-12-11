@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0151a935-e133-5aa8-a06f-421887e75dca",
+  "slug": "rain-pothole-water-insert",
+  "name": "Pothole water insert with broken edge",
+  "description": "Pothole water insert with broken edge. Signed depth. Place only in an existing broken surface socket. Negative undercut and water independently removable.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Town in Use",
+    "after the rain",
+    "water surface overlay",
+    "below-grade pothole socket",
+    "broken road surface water"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.774865,
+    "height": 0.039,
+    "depth": 0.537551,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.381593,
+      -0.031,
+      -0.251844
+    ],
+    "max": [
+      0.393273,
+      0.008,
+      0.285707
+    ],
+    "center": [
+      0.00584,
+      -0.0115,
+      0.016932
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "water",
+    "stone"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "undercut-shell",
+      "type": "attachment",
+      "node": "rain-pothole-water-insert::undercut-shell",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "water-insert",
+      "type": "attachment",
+      "node": "rain-pothole-water-insert::water-insert",
+      "position": [
+        0.0,
+        -0.014,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "grade",
+      "type": "attachment",
+      "node": "rain-pothole-water-insert::grade",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "socket-bottom",
+      "type": "attachment",
+      "node": "rain-pothole-water-insert::socket-bottom",
+      "position": [
+        0.0,
+        -0.031,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 246,
+    "vertex_count": 444,
+    "mesh_count": 8,
+    "primitive_count": 9,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 20264,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rain-pothole-water-insert.glb",
+    "thumbnail": "rain-pothole-water-insert.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Signed depth. Place only in an existing broken surface socket. Negative undercut and water independently removable.",
+      "water_material": "Low shine cold water replacement material",
+      "socket_depth_m": 0.031,
+      "removable_undercut_node": "rain-pothole-water-insert::undercut-shell"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

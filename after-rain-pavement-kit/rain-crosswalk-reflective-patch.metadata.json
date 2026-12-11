@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "8ca7425d-cef2-5bc1-850c-1a8613893084",
+  "slug": "rain-crosswalk-reflective-patch",
+  "name": "Shallow crosswalk reflective patch",
+  "description": "Shallow crosswalk reflective patch. Local separate reflective sheet under removable water material. Cannot replace collision or roadway geometry.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Town in Use",
+    "after the rain",
+    "water surface overlay",
+    "damp crosswalk crossing paint",
+    "wet pavement reflection plate"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.662607,
+    "height": 0.015127,
+    "depth": 0.843954,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.808386,
+      0.0,
+      -0.393077
+    ],
+    "max": [
+      0.854221,
+      0.015127,
+      0.450878
+    ],
+    "center": [
+      0.022917,
+      0.007564,
+      0.0289
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "water",
+    "stone"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "water-insert",
+      "type": "attachment",
+      "node": "rain-crosswalk-reflective-patch::water-insert",
+      "position": [
+        0.0,
+        0.01,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "grade",
+      "type": "attachment",
+      "node": "rain-crosswalk-reflective-patch::grade",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "road-rotation",
+      "type": "attachment",
+      "node": "rain-crosswalk-reflective-patch::road-rotation",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 320,
+    "vertex_count": 624,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 26064,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rain-crosswalk-reflective-patch.glb",
+    "thumbnail": "rain-crosswalk-reflective-patch.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Local separate reflective sheet under removable water material. Cannot replace collision or roadway geometry.",
+      "water_material": "Low shine cold water replacement material"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
