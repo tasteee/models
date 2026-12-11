@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "8e816df1-f909-564f-8142-872f6f1d1f27",
+  "slug": "era-crt-tv",
+  "name": "Late CRT television",
+  "description": "Deep charcoal case with brushed silver bezel, curved 4:3 screen, vents and AV input details.",
+  "category": "electronics",
+  "subcategories": [
+    "televisions"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Living Room Electronics",
+    "Everyday Comanche",
+    "2008",
+    "2009",
+    "2010",
+    "Late CRT television"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.581,
+    "height": 0.479,
+    "depth": 0.457,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2905,
+      0.0,
+      -0.229
+    ],
+    "max": [
+      0.2905,
+      0.479,
+      0.228
+    ],
+    "center": [
+      0.0,
+      0.2395,
+      -0.0005
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "black",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "base",
+      "type": "attachment",
+      "node": "era-crt-tv::base",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "screen-center",
+      "type": "attachment",
+      "node": "era-crt-tv::screen-center",
+      "position": [
+        0.0,
+        0.279,
+        0.228
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 880,
+    "vertex_count": 1644,
+    "mesh_count": 32,
+    "primitive_count": 32,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 77788,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "era-crt-tv.glb",
+    "thumbnail": "era-crt-tv.webp"
+  },
+  "extensions": {
+    "placement": "Support at glTF Y=0; centered placement. Front glTF +Z; no physics.",
+    "replaceable_screen": {
+      "material": "EraCRT_Screen",
+      "mesh": "CRT_SCREEN_SURFACE",
+      "anchor": "era-crt-tv::screen-center",
+      "texture_uv": 0,
+      "separate_material": true,
+      "playback_included": false,
+      "aspect_artwork": "4:3",
+      "visibleWidth_m": 0.47,
+      "visibleHeight_m": 0.3525
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

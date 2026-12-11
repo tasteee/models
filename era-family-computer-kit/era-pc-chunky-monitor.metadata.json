@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "d329e92e-ccfc-5ebe-a98e-66d78ca56e70",
+  "slug": "era-pc-chunky-monitor",
+  "name": "Chunky beige CRT computer monitor",
+  "description": "Chunky beige CRT computer monitor inspired by late-2000s household objects; no specific manufacturer.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Chunky beige CRT computer monitor",
+    "2008 to 2010",
+    "retro",
+    "family desktop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.401,
+    "height": 0.411,
+    "depth": 0.3795,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2005,
+      0.0,
+      -0.191
+    ],
+    "max": [
+      0.2005,
+      0.411,
+      0.1885
+    ],
+    "center": [
+      0.0,
+      0.2055,
+      -0.00125
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "orange",
+    "brown",
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "screen",
+      "type": "attachment",
+      "node": "era-pc-chunky-monitor::screen",
+      "position": [
+        0.0,
+        0.248,
+        0.19
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 828,
+    "vertex_count": 1780,
+    "mesh_count": 19,
+    "primitive_count": 19,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 73584,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "era-pc-chunky-monitor.glb",
+    "thumbnail": "era-pc-chunky-monitor.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Support surface origin at base, Blender front −Y (glTF +Z).",
+      "static_art_only": true
+    },
+    "screen_surface": {
+      "node": "CRT_Picture_Surface",
+      "material": "CRT picture surface",
+      "anchor": "era-pc-chunky-monitor::screen",
+      "override_properties": [
+        "base-color",
+        "emissive"
+      ],
+      "video_playback_implemented": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "picture-screen",
+      "material": "CRT picture surface",
+      "label": "CRT picture glass",
+      "properties": [
+        "base-color",
+        "emissive-color",
+        "emissive-strength",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          0.07900000363588333,
+          0.1899999976158142,
+          0.19699999690055847,
+          1
+        ],
+        "roughness": 0.5799999833106995
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}

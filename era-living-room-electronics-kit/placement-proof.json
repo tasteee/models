@@ -1,0 +1,198 @@
+{
+  "glTF": "X right; Y up; Z front",
+  "models": [
+    {
+      "slug": "era-crt-tv",
+      "mounts": [
+        {
+          "id": "base",
+          "type": "attachment",
+          "node": "era-crt-tv::base",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "screen-center",
+          "type": "attachment",
+          "node": "era-crt-tv::screen-center",
+          "position": [
+            0.0,
+            0.279,
+            0.228
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "dimensions": {
+        "width": 0.581,
+        "height": 0.479,
+        "depth": 0.457,
+        "unit": "meters"
+      },
+      "screen": {
+        "material": "EraCRT_Screen",
+        "mesh": "CRT_SCREEN_SURFACE",
+        "anchor": "era-crt-tv::screen-center",
+        "texture_uv": 0,
+        "separate_material": true,
+        "playback_included": false,
+        "aspect_artwork": "4:3",
+        "visibleWidth_m": 0.47,
+        "visibleHeight_m": 0.3525
+      }
+    },
+    {
+      "slug": "era-dvd-player",
+      "mounts": [
+        {
+          "id": "base",
+          "type": "attachment",
+          "node": "era-dvd-player::base",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "dimensions": {
+        "width": 0.42,
+        "height": 0.06775,
+        "depth": 0.2384,
+        "unit": "meters"
+      },
+      "screen": null
+    },
+    {
+      "slug": "era-early-flat-screen-tv",
+      "mounts": [
+        {
+          "id": "base",
+          "type": "attachment",
+          "node": "era-early-flat-screen-tv::base",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "screen-center",
+          "type": "attachment",
+          "node": "era-early-flat-screen-tv::screen-center",
+          "position": [
+            0.0,
+            0.451,
+            0.066
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "dimensions": {
+        "width": 0.795,
+        "height": 0.695,
+        "depth": 0.238,
+        "unit": "meters"
+      },
+      "screen": {
+        "material": "EraLCD_Screen",
+        "mesh": "LCD_SCREEN_SURFACE",
+        "anchor": "era-early-flat-screen-tv::screen-center",
+        "texture_uv": 0,
+        "separate_material": true,
+        "playback_included": false,
+        "aspect_artwork": "16:9",
+        "visibleWidth_m": 0.735,
+        "visibleHeight_m": 0.413438
+      }
+    },
+    {
+      "slug": "era-remote-pair",
+      "mounts": [
+        {
+          "id": "base",
+          "type": "attachment",
+          "node": "era-remote-pair::base",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "dimensions": {
+        "width": 0.136,
+        "height": 0.027,
+        "depth": 0.1819,
+        "unit": "meters"
+      },
+      "screen": null
+    },
+    {
+      "slug": "era-wired-controller-coil",
+      "mounts": [
+        {
+          "id": "base",
+          "type": "attachment",
+          "node": "era-wired-controller-coil::base",
+          "position": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "dimensions": {
+        "width": 0.334917,
+        "height": 0.07,
+        "depth": 0.251471,
+        "unit": "meters"
+      },
+      "screen": null
+    }
+  ],
+  "staticArtOnly": true
+}

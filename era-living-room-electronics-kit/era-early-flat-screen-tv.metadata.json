@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ddecaeb7-4e37-5811-9894-96345b11e653",
+  "slug": "era-early-flat-screen-tv",
+  "name": "Early widescreen LCD television",
+  "description": "Glossy early widescreen LCD with a heavy pedestal, thick bezel and standby indicator.",
+  "category": "electronics",
+  "subcategories": [
+    "televisions"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Living Room Electronics",
+    "Everyday Comanche",
+    "2008",
+    "2009",
+    "2010",
+    "Early widescreen LCD television"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.795,
+    "height": 0.695,
+    "depth": 0.238,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3975,
+      0.0,
+      -0.115
+    ],
+    "max": [
+      0.3975,
+      0.695,
+      0.123
+    ],
+    "center": [
+      0.0,
+      0.3475,
+      0.004
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "black",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "base",
+      "type": "attachment",
+      "node": "era-early-flat-screen-tv::base",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "screen-center",
+      "type": "attachment",
+      "node": "era-early-flat-screen-tv::screen-center",
+      "position": [
+        0.0,
+        0.451,
+        0.066
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 450,
+    "vertex_count": 876,
+    "mesh_count": 13,
+    "primitive_count": 13,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 39280,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "era-early-flat-screen-tv.glb",
+    "thumbnail": "era-early-flat-screen-tv.webp"
+  },
+  "extensions": {
+    "placement": "Support at glTF Y=0; centered placement. Front glTF +Z; no physics.",
+    "replaceable_screen": {
+      "material": "EraLCD_Screen",
+      "mesh": "LCD_SCREEN_SURFACE",
+      "anchor": "era-early-flat-screen-tv::screen-center",
+      "texture_uv": 0,
+      "separate_material": true,
+      "playback_included": false,
+      "aspect_artwork": "16:9",
+      "visibleWidth_m": 0.735,
+      "visibleHeight_m": 0.413438
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

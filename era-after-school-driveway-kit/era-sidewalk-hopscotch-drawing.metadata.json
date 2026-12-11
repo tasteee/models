@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "39626f5b-f4d8-5a80-ae0f-458a032e76f9",
+  "slug": "era-sidewalk-hopscotch-drawing",
+  "name": "Hand-drawn chalk hopscotch",
+  "description": "Nine-number chalk hopscotch, separate artwork raised less than 2 mm; no collider.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "2008–2010",
+    "school",
+    "Hand-drawn chalk hopscotch"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.614362,
+    "height": 0.000608,
+    "depth": 2.112936,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.306962,
+      0.001141,
+      -1.047401
+    ],
+    "max": [
+      0.3074,
+      0.001749,
+      1.065535
+    ],
+    "center": [
+      0.000219,
+      0.001445,
+      0.009067
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "orange",
+    "red",
+    "blue",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-plane",
+      "type": "attachment",
+      "node": "era-sidewalk-hopscotch-drawing::support-plane",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1380,
+    "vertex_count": 2760,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 101744,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "era-sidewalk-hopscotch-drawing.glb",
+    "thumbnail": "era-sidewalk-hopscotch-drawing.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin: centered at support plane, front glTF +Z / Blender −Y. Thin non-colliding overlay; extend along negative glTF Z.",
+      "mount_node": "era-sidewalk-hopscotch-drawing::support-plane",
+      "original_period_inspired_art": true,
+      "static_art_only": true
+    },
+    "overlay": {
+      "collision": false,
+      "plane_offset_m": 0.0014,
+      "separate_mesh": true,
+      "material_channel": "chalk strokes"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
