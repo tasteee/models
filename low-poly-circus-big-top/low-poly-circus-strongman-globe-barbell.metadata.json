@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "1b03d8af-48a7-5b22-aa61-a677d57103ae",
+  "name": "Low-Poly Strongman Globe Barbell",
+  "slug": "low-poly-circus-strongman-globe-barbell",
+  "description": "Old-time strongman globe barbell 1.9 m long resting in steel cradles on two red and cream striped posts, its black globe ends banded in gold with gold stars, with a pair of globe dumbbells, a black kettlebell and a chalk tub on the floor.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "circus",
+    "performance"
+  ],
+  "tags": [
+    "indoor",
+    "circus",
+    "strongman",
+    "barbell",
+    "globe-barbell",
+    "dumbbell",
+    "kettlebell",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "circus",
+    "big top",
+    "circus tent",
+    "circus ring",
+    "ringmaster",
+    "trapeze",
+    "tightrope",
+    "human cannon",
+    "strongman",
+    "juggling",
+    "Strongman Globe Barbell"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.16,
+    "height": 1.092671,
+    "depth": 1.203828,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.08,
+      0.0,
+      -0.601914
+    ],
+    "max": [
+      1.08,
+      1.092671,
+      0.601914
+    ],
+    "center": [
+      0.0,
+      0.546335,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "iron",
+    "steel",
+    "paint"
+  ],
+  "colors": [
+    "black",
+    "gold",
+    "red",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.16,
+      1.092671,
+      1.203828
+    ],
+    "offset": [
+      0.0,
+      0.546335,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 5324,
+    "vertex_count": 5437,
+    "mesh_count": 2,
+    "primitive_count": 11,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 214920,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-circus-strongman-globe-barbell.glb",
+    "thumbnail": "low-poly-circus-strongman-globe-barbell.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "barbell",
+      "node": "Barbell"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Steel · Strongman Globe Barbell",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Dark iron · Strongman Globe Barbell",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Gold trim · Strongman Globe Barbell",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Black · Strongman Globe Barbell",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Royal blue · Strongman Globe Barbell",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Circus red · Strongman Globe Barbell",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Cream canvas · Strongman Globe Barbell",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Chalk · Strongman Globe Barbell",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Circus Big Top set (CB-SB)",
+      "tools/yard.py and tools/specs_circus.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-circus-big-top",
+      "design_id": "CB-SB",
+      "shape": "barbell",
+      "static": true,
+      "role": "barbell"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-circus-strongman-globe-barbell-lod1.glb",
+      "triangle_count": 3084,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-circus-strongman-globe-barbell-lod2.glb",
+      "triangle_count": 2084,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-circus-big-top",
+    "collection_ids": [
+      "low-poly-circus-big-top"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

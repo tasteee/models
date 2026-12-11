@@ -1,0 +1,428 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d670076c-15e9-5815-9840-7102dda54135",
+  "name": "Low-Poly Motel Snack Vending Machine",
+  "slug": "low-poly-motel-snack-vending-machine",
+  "description": "Generic glass-front snack vending machine 1.84 m tall in navy blue with a yellow side stripe: five shelves of chips, candy and crackers on spiral coils behind the glass, a lit SNACKS header, a control column with a green display, a keypad, coin and bill slots and a coin return, and a pickup bin with a push-in flap.",
+  "category": "appliances",
+  "subcategories": [
+    "motel",
+    "roadside"
+  ],
+  "tags": [
+    "outdoor",
+    "motel",
+    "vending-machine",
+    "snacks",
+    "coin-operated",
+    "retro",
+    "hallway",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "motel",
+    "roadside motel",
+    "motor inn",
+    "motor lodge",
+    "retro motel",
+    "route 66",
+    "road trip",
+    "vacancy",
+    "inn",
+    "mid-century",
+    "Motel Snack Vending Machine"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.946,
+    "height": 1.84,
+    "depth": 0.87,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.473,
+      0.0,
+      -0.435
+    ],
+    "max": [
+      0.473,
+      1.84,
+      0.435
+    ],
+    "center": [
+      0.0,
+      0.92,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "glass",
+    "plastic"
+  ],
+  "colors": [
+    "navy",
+    "yellow",
+    "multicolor"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.946,
+      1.84,
+      0.87
+    ],
+    "offset": [
+      0.0,
+      0.92,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 8204,
+    "vertex_count": 11730,
+    "mesh_count": 5,
+    "primitive_count": 23,
+    "material_count": 22,
+    "texture_count": 0,
+    "file_size_bytes": 424172,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-motel-snack-vending-machine.glb",
+    "thumbnail": "low-poly-motel-snack-vending-machine.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    },
+    {
+      "id": "flap",
+      "node": "Flap",
+      "pivot": [
+        0.0,
+        0.38,
+        0.42
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Black · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cabinet · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Side stripe · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Interior · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Shelves · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Price strips · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Red chips · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Coils · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Green snacks · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Blue snacks · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Orange crackers · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Candy bars · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Yellow snacks · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Trim · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Header text · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-16",
+      "material": "Control panel · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-17",
+      "material": "Buttons · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-18",
+      "material": "Chrome · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-19",
+      "material": "Pickup flap · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-20",
+      "material": "Front glass · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-21",
+      "material": "Lit header · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-22",
+      "material": "Display · Motel Snack Vending Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Roadside Motel set (RM-VM)",
+      "tools/yard.py and tools/specs_motel.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-roadside-motel",
+      "design_id": "RM-VM",
+      "shape": "machine",
+      "static": false,
+      "role": "machine",
+      "glow_materials": [
+        "Display · Motel Snack Vending Machine",
+        "Lit header · Motel Snack Vending Machine"
+      ],
+      "glow_nodes": [
+        "Glow",
+        "Screen"
+      ],
+      "glass_nodes": [
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-motel-snack-vending-machine-lod1.glb",
+      "triangle_count": 8204,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-motel-snack-vending-machine-lod2.glb",
+      "triangle_count": 6028,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-roadside-motel",
+    "collection_ids": [
+      "low-poly-roadside-motel"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "flap-push",
+      "node": "Flap",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        0.38,
+        0.42
+      ],
+      "parent_part": null
+    }
+  ]
+}

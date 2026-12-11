@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6514a46e-d846-509d-8a24-78038c796f20",
+  "name": "Low-Poly Retro Shell-back Lawn Chairs",
+  "slug": "low-poly-motel-shell-back-lawn-chairs",
+  "description": "Pair of retro stamped-steel motel lawn chairs about 0.85 m tall, one turquoise and one coral, with scalloped fan-shaped shell backs, rolled seat fronts and springy white tube frames with armrests, angled toward a little yellow side table with a paper cup.",
+  "category": "furniture",
+  "subcategories": [
+    "motel",
+    "roadside"
+  ],
+  "tags": [
+    "outdoor",
+    "motel",
+    "lawn-chair",
+    "retro",
+    "patio-chair",
+    "mid-century",
+    "outdoor-seating",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "motel",
+    "roadside motel",
+    "motor inn",
+    "motor lodge",
+    "retro motel",
+    "route 66",
+    "road trip",
+    "vacancy",
+    "inn",
+    "mid-century",
+    "Retro Shell-back Lawn Chairs"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.601996,
+    "height": 0.857182,
+    "depth": 0.971691,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.800998,
+      0.0,
+      -0.485846
+    ],
+    "max": [
+      0.800998,
+      0.857182,
+      0.485845
+    ],
+    "center": [
+      0.0,
+      0.428591,
+      -0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "enamel"
+  ],
+  "colors": [
+    "turquoise",
+    "coral",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.601996,
+      0.857182,
+      0.971691
+    ],
+    "offset": [
+      0.0,
+      0.428591,
+      -0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4664,
+    "vertex_count": 4960,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 191756,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-motel-shell-back-lawn-chairs.glb",
+    "thumbnail": "low-poly-motel-shell-back-lawn-chairs.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "White tube frame · Retro Shell-back Lawn Chairs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Turquoise shell · Retro Shell-back Lawn Chairs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Coral shell · Retro Shell-back Lawn Chairs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Side table · Retro Shell-back Lawn Chairs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Paper cup · Retro Shell-back Lawn Chairs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Cup lid · Retro Shell-back Lawn Chairs",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Roadside Motel set (RM-LC)",
+      "tools/yard.py and tools/specs_motel.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-roadside-motel",
+      "design_id": "RM-LC",
+      "shape": "chairs",
+      "static": true,
+      "role": "chairs"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-motel-shell-back-lawn-chairs-lod1.glb",
+      "triangle_count": 2694,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-motel-shell-back-lawn-chairs-lod2.glb",
+      "triangle_count": 1762,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-roadside-motel",
+    "collection_ids": [
+      "low-poly-roadside-motel"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

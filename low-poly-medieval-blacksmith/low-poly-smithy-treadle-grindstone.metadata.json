@@ -1,0 +1,351 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2ac04169-9320-5bff-91f2-31671927c4e8",
+  "name": "Low-Poly Treadle Grindstone",
+  "slug": "low-poly-smithy-treadle-grindstone",
+  "description": "Treadle-driven sandstone grinding wheel on a splayed oak frame 1.25 m tall: the wheel turns on an iron axle with a crank and hand handle, a rod runs down to a foot treadle, a water trough sits beneath the stone and a copper drip can hangs from a post above, with a sword leaning on the frame. The wheel spins and the treadle rocks.",
+  "category": "tools",
+  "subcategories": [
+    "blacksmith",
+    "smithy"
+  ],
+  "tags": [
+    "indoor",
+    "blacksmith",
+    "grindstone",
+    "sharpening",
+    "treadle",
+    "medieval",
+    "smithy",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "blacksmith",
+    "smithy",
+    "forge shop",
+    "medieval blacksmith",
+    "farrier",
+    "fantasy blacksmith",
+    "rpg smithy",
+    "armorer",
+    "Treadle Grindstone"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.96,
+    "height": 1.257127,
+    "depth": 1.121494,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.48,
+      0.0,
+      -0.560747
+    ],
+    "max": [
+      0.48,
+      1.257127,
+      0.560747
+    ],
+    "center": [
+      0.0,
+      0.628564,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "wood",
+    "iron",
+    "copper"
+  ],
+  "colors": [
+    "tan",
+    "brown",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.96,
+      1.257127,
+      1.121494
+    ],
+    "offset": [
+      0.0,
+      0.628564,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1796,
+    "vertex_count": 2416,
+    "mesh_count": 4,
+    "primitive_count": 15,
+    "material_count": 11,
+    "texture_count": 0,
+    "file_size_bytes": 100424,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-smithy-treadle-grindstone.glb",
+    "thumbnail": "low-poly-smithy-treadle-grindstone.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "wheel",
+      "node": "Wheel",
+      "pivot": [
+        -0.02,
+        0.7771,
+        0.0393
+      ]
+    },
+    {
+      "id": "treadle",
+      "node": "Treadle",
+      "pivot": [
+        0.4,
+        0.0671,
+        -0.4207
+      ]
+    },
+    {
+      "id": "water",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Dark oak · Treadle Grindstone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Oak · Treadle Grindstone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Pale oak · Treadle Grindstone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Wrought iron · Treadle Grindstone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Copper drip can · Treadle Grindstone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Polished steel · Treadle Grindstone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Leather · Treadle Grindstone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Brass · Treadle Grindstone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Trough water · Treadle Grindstone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Sandstone wheel · Treadle Grindstone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Forged iron · Treadle Grindstone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Medieval Blacksmith set (MB-GW)",
+      "tools/yard.py and tools/specs_smith.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-medieval-blacksmith",
+      "design_id": "MB-GW",
+      "shape": "grindstone",
+      "static": false,
+      "role": "grindstone",
+      "glass_nodes": [
+        "Water"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-smithy-treadle-grindstone-lod1.glb",
+      "triangle_count": 1492,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-smithy-treadle-grindstone-lod2.glb",
+      "triangle_count": 780,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-medieval-blacksmith",
+    "collection_ids": [
+      "low-poly-medieval-blacksmith"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "wheel-spin",
+      "node": "Wheel",
+      "type": "continuous",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        -0.02,
+        0.7771,
+        0.0393
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "treadle-rock",
+      "node": "Treadle",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -0.12,
+      "maximum": 0.12,
+      "default": 0.0,
+      "pivot": [
+        0.4,
+        0.0671,
+        -0.4207
+      ],
+      "parent_part": null
+    }
+  ]
+}

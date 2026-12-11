@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "17b3bb85-713b-5730-87c8-2cda354b1b78",
+  "name": "Low-Poly Chain Hoist on A-Frame",
+  "slug": "low-poly-smithy-chain-hoist-a-frame",
+  "description": "Oak A-frame gantry 2.5 m tall and 2.2 m wide with a chain block hung from the beam: a red-painted pulley block with a hanging hand-chain loop, and a red hook on the load chain lifting a chained bundle of iron bar stock. The hook and its load swing.",
+  "category": "machinery",
+  "subcategories": [
+    "blacksmith",
+    "smithy"
+  ],
+  "tags": [
+    "indoor",
+    "outdoor",
+    "blacksmith",
+    "chain-hoist",
+    "gantry",
+    "lifting",
+    "medieval",
+    "smithy",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "blacksmith",
+    "smithy",
+    "forge shop",
+    "medieval blacksmith",
+    "farrier",
+    "fantasy blacksmith",
+    "rpg smithy",
+    "armorer",
+    "Chain Hoist on A-Frame"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.24,
+    "height": 2.48,
+    "depth": 1.3,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.12,
+      0.0,
+      -0.65
+    ],
+    "max": [
+      1.12,
+      2.48,
+      0.65
+    ],
+    "center": [
+      0.0,
+      1.24,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "colors": [
+    "brown",
+    "black",
+    "red"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.24,
+      2.48,
+      1.3
+    ],
+    "offset": [
+      0.0,
+      1.24,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2468,
+    "vertex_count": 3988,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 150816,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-smithy-chain-hoist-a-frame.glb",
+    "thumbnail": "low-poly-smithy-chain-hoist-a-frame.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "hook",
+      "node": "Hook",
+      "pivot": [
+        0.0,
+        1.8,
+        -0.0
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Dark oak · Chain Hoist on A-Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Oak · Chain Hoist on A-Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Wrought iron · Chain Hoist on A-Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Forged iron · Chain Hoist on A-Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Red paint · Chain Hoist on A-Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Bar stock dark · Chain Hoist on A-Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Bar stock · Chain Hoist on A-Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Medieval Blacksmith set (MB-CH)",
+      "tools/yard.py and tools/specs_smith.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-medieval-blacksmith",
+      "design_id": "MB-CH",
+      "shape": "hoist",
+      "static": false,
+      "role": "hoist"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-smithy-chain-hoist-a-frame-lod1.glb",
+      "triangle_count": 2284,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-smithy-chain-hoist-a-frame-lod2.glb",
+      "triangle_count": 1668,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-medieval-blacksmith",
+    "collection_ids": [
+      "low-poly-medieval-blacksmith"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "hook-swing",
+      "node": "Hook",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -0.3,
+      "maximum": 0.3,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        1.8,
+        -0.0
+      ],
+      "parent_part": null
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "8d1644a2-a551-5ce6-a066-6ff6d4275337",
+  "name": "Low-Poly Juggling Prop Trunk",
+  "slug": "low-poly-circus-juggling-prop-trunk",
+  "description": "Juggler's prop trunk 1 m wide: a blue steamer trunk with wooden slats, brass corners, leather handles, stars and a red domed lid with a club resting on it, plus a stand of three striped juggling clubs, a gold bowl of juggling balls, loose balls on the floor and three juggling rings leaning on the front. The lid opens.",
+  "category": "containers",
+  "subcategories": [
+    "circus",
+    "performance"
+  ],
+  "tags": [
+    "indoor",
+    "circus",
+    "juggling",
+    "juggling-clubs",
+    "prop-trunk",
+    "steamer-trunk",
+    "clown",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "circus",
+    "big top",
+    "circus tent",
+    "circus ring",
+    "ringmaster",
+    "trapeze",
+    "tightrope",
+    "human cannon",
+    "strongman",
+    "juggling",
+    "Juggling Prop Trunk"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.01,
+    "height": 0.6597,
+    "depth": 1.008794,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.005,
+      0.0,
+      -0.504397
+    ],
+    "max": [
+      1.005,
+      0.6597,
+      0.504397
+    ],
+    "center": [
+      0.0,
+      0.32985,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "brass",
+    "leather"
+  ],
+  "colors": [
+    "blue",
+    "red",
+    "gold",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.01,
+      0.6597,
+      1.008794
+    ],
+    "offset": [
+      0.0,
+      0.32985,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4164,
+    "vertex_count": 4548,
+    "mesh_count": 2,
+    "primitive_count": 11,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 179604,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-circus-juggling-prop-trunk.glb",
+    "thumbnail": "low-poly-circus-juggling-prop-trunk.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "lid",
+      "node": "Lid",
+      "pivot": [
+        0.015,
+        0.48,
+        -0.4544
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Royal blue · Juggling Prop Trunk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Wood · Juggling Prop Trunk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Gold trim · Juggling Prop Trunk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Dark iron · Juggling Prop Trunk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Leather handles · Juggling Prop Trunk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Cream canvas · Juggling Prop Trunk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Circus red · Juggling Prop Trunk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Circus Big Top set (CB-JT)",
+      "tools/yard.py and tools/specs_circus.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-circus-big-top",
+      "design_id": "CB-JT",
+      "shape": "trunk",
+      "static": false,
+      "role": "trunk"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-circus-juggling-prop-trunk-lod1.glb",
+      "triangle_count": 2956,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-circus-juggling-prop-trunk-lod2.glb",
+      "triangle_count": 1992,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-circus-big-top",
+    "collection_ids": [
+      "low-poly-circus-big-top"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "lid-open",
+      "node": "Lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.7,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.015,
+        0.48,
+        -0.4544
+      ],
+      "parent_part": null
+    }
+  ]
+}

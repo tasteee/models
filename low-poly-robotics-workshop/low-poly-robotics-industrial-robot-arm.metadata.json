@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d5a027b8-2146-5cc8-88a6-22529cce7943",
+  "name": "Low-Poly Industrial Robot Arm",
+  "slug": "low-poly-robotics-industrial-robot-arm",
+  "description": "Six-axis industrial robot arm about 1.3 m tall on a bolted floor plate with a yellow and black safety border: a dark pedestal, an orange turret with shoulder cheeks and a side motor, an orange upper arm and forearm with black joint hubs and a rear motor, a cable along the arm, and a wrist with a two-finger gripper. A teach pendant with a lit screen and red e-stop hangs on the pedestal. The turret turns on the base, and the shoulder, elbow and wrist each bend, nested so the whole arm moves together.",
+  "category": "machinery",
+  "subcategories": [
+    "robotics-workshop",
+    "maker-lab"
+  ],
+  "tags": [
+    "indoor",
+    "robotics-workshop",
+    "robot-arm",
+    "industrial-robot",
+    "gripper",
+    "automation",
+    "manipulator",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "robotics",
+    "robot workshop",
+    "robot lab",
+    "maker space",
+    "hackerspace",
+    "robot arm",
+    "robot dog",
+    "engineering lab",
+    "3d printing",
+    "Industrial Robot Arm"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.96,
+    "height": 1.32869,
+    "depth": 1.368608,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.48,
+      0.0,
+      -0.684304
+    ],
+    "max": [
+      0.48,
+      1.32869,
+      0.684304
+    ],
+    "center": [
+      0.0,
+      0.664345,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "aluminum",
+    "plastic"
+  ],
+  "colors": [
+    "orange",
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.96,
+      1.32869,
+      1.368608
+    ],
+    "offset": [
+      0.0,
+      0.664345,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3296,
+    "vertex_count": 4319,
+    "mesh_count": 6,
+    "primitive_count": 26,
+    "material_count": 14,
+    "texture_count": 0,
+    "file_size_bytes": 171196,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-robotics-industrial-robot-arm.glb",
+    "thumbnail": "low-poly-robotics-industrial-robot-arm.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "turret",
+      "node": "Turret",
+      "pivot": [
+        0.0,
+        0.3437,
+        -0.1557
+      ]
+    },
+    {
+      "id": "upper-arm",
+      "node": "Upper arm",
+      "parent_part": "turret",
+      "pivot": [
+        0.0,
+        0.6287,
+        -0.1557
+      ]
+    },
+    {
+      "id": "forearm",
+      "node": "Forearm",
+      "parent_part": "upper-arm",
+      "pivot": [
+        0.0,
+        1.2287,
+        0.0443
+      ]
+    },
+    {
+      "id": "wrist",
+      "node": "Wrist",
+      "parent_part": "forearm",
+      "pivot": [
+        0.0,
+        1.1287,
+        0.6243
+      ]
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Floor plate · Industrial Robot Arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Safety tape yellow · Industrial Robot Arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Safety tape black · Industrial Robot Arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Steel · Industrial Robot Arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Pedestal · Industrial Robot Arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Dark plastic · Industrial Robot Arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Cables · Industrial Robot Arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Teach pendant · Industrial Robot Arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "E-stop button · Industrial Robot Arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Pendant screen · Industrial Robot Arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Robot orange · Industrial Robot Arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Grip pads · Industrial Robot Arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Motor housing · Industrial Robot Arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Black stripe · Industrial Robot Arm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Robotics Workshop set (RW-RA)",
+      "tools/yard.py and tools/specs_robotics.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-robotics-workshop",
+      "design_id": "RW-RA",
+      "shape": "robot-arm",
+      "static": false,
+      "role": "robot-arm",
+      "glow_materials": [
+        "Pendant screen · Industrial Robot Arm"
+      ],
+      "glow_nodes": [
+        "Screen"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-robotics-industrial-robot-arm-lod1.glb",
+      "triangle_count": 2438,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-robotics-industrial-robot-arm-lod2.glb",
+      "triangle_count": 1846,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-robotics-workshop",
+    "collection_ids": [
+      "low-poly-robotics-workshop"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "turret-turn",
+      "node": "Turret",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -2.6,
+      "maximum": 2.6,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        0.3437,
+        -0.1557
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "upper-arm-shoulder",
+      "node": "Upper arm",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -0.7,
+      "maximum": 0.9,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        0.6287,
+        -0.1557
+      ],
+      "parent_part": "turret"
+    },
+    {
+      "id": "forearm-elbow",
+      "node": "Forearm",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.0,
+      "maximum": 1.0,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        1.2287,
+        0.0443
+      ],
+      "parent_part": "upper-arm"
+    },
+    {
+      "id": "wrist-wrist",
+      "node": "Wrist",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.4,
+      "maximum": 1.4,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        1.1287,
+        0.6243
+      ],
+      "parent_part": "forearm"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "186a1642-02c6-53c5-b143-592b4cabf101",
+  "name": "Low-Poly Ice Swan Sculpture",
+  "slug": "low-poly-ice-rink-ice-swan-sculpture",
+  "description": "Carved ice swan sculpture about 1.6 m tall: a clear blue-tinted ice swan with raised layered wings, a tall curved neck and a pointed tail on a stepped ice plinth with frosted snowflake carvings, set in a snow mound lit by four blue uplights, with brass barrier posts and a blue velvet rope in front.",
+  "category": "decoration",
+  "subcategories": [
+    "ice-rink",
+    "winter-festival"
+  ],
+  "tags": [
+    "outdoor",
+    "ice-rink",
+    "winter-festival",
+    "ice-sculpture",
+    "swan",
+    "carved-ice",
+    "display",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "ice rink",
+    "skating rink",
+    "winter festival",
+    "ice skating",
+    "winter market",
+    "outdoor rink",
+    "skates",
+    "holiday rink",
+    "christmas market",
+    "Ice Swan Sculpture"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.04,
+    "height": 1.72,
+    "depth": 1.477212,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.02,
+      0.0,
+      -0.738606
+    ],
+    "max": [
+      1.02,
+      1.72,
+      0.738606
+    ],
+    "center": [
+      0.0,
+      0.86,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ice",
+    "snow",
+    "brass"
+  ],
+  "colors": [
+    "clear",
+    "blue",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.04,
+      1.72,
+      1.477212
+    ],
+    "offset": [
+      0.0,
+      0.86,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3600,
+    "vertex_count": 4424,
+    "mesh_count": 3,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 169840,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-ice-rink-ice-swan-sculpture.glb",
+    "thumbnail": "low-poly-ice-rink-ice-swan-sculpture.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Snow · Ice Swan Sculpture",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Lamp housings · Ice Swan Sculpture",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Frosted carving · Ice Swan Sculpture",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Barrier posts · Ice Swan Sculpture",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Velvet rope · Ice Swan Sculpture",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Carved ice · Ice Swan Sculpture",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Blue uplights · Ice Swan Sculpture",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Winter Festival Ice Rink set (WF-IS)",
+      "tools/yard.py and tools/specs_winter.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-winter-festival-ice-rink",
+      "design_id": "WF-IS",
+      "shape": "sculpture",
+      "static": true,
+      "role": "sculpture",
+      "glow_materials": [
+        "Blue uplights · Ice Swan Sculpture"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ],
+      "glass_nodes": [
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-ice-rink-ice-swan-sculpture-lod1.glb",
+      "triangle_count": 2430,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-ice-rink-ice-swan-sculpture-lod2.glb",
+      "triangle_count": 1938,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-winter-festival-ice-rink",
+    "collection_ids": [
+      "low-poly-winter-festival-ice-rink"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
