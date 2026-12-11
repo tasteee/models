@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "98ec6050-51c5-5253-92c5-e9c170870669",
+  "name": "Low-Poly Log Reindeer",
+  "slug": "low-poly-christmas-log-reindeer",
+  "description": "Rustic 1.3 m reindeer made of birch-style logs with stick legs, twig antlers and a red scarf.",
+  "category": "decoration",
+  "subcategories": [
+    "yard-decor",
+    "holiday-decor"
+  ],
+  "tags": [
+    "outdoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "reindeer",
+    "log",
+    "rustic",
+    "yard",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "christmas yard decoration",
+    "porch decor",
+    "sleigh",
+    "nutcracker",
+    "Log Reindeer"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.275722,
+    "height": 1.370101,
+    "depth": 0.416424,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.637861,
+      0.0,
+      -0.208212
+    ],
+    "max": [
+      0.637861,
+      1.370101,
+      0.208212
+    ],
+    "center": [
+      0.0,
+      0.685051,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "colors": [
+    "brown",
+    "tan",
+    "red"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.275722,
+      1.370101,
+      0.416424
+    ],
+    "offset": [
+      0.0,
+      0.685051,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 448,
+    "vertex_count": 682,
+    "mesh_count": 3,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 28660,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-log-reindeer.glb",
+    "thumbnail": "low-poly-christmas-log-reindeer.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "trim",
+      "node": "Trim"
+    },
+    {
+      "id": "details",
+      "node": "Details"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bark · Log Reindeer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Twig antlers · Log Reindeer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Scarf · Log Reindeer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Cut wood · Log Reindeer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XD-LR); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_home.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-yard-decor",
+      "design_id": "XD-LR",
+      "shape": "animal",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-log-reindeer-lod1.glb",
+      "triangle_count": 336,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-log-reindeer-lod2.glb",
+      "triangle_count": 324,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-yard-decor",
+    "collection_ids": [
+      "low-poly-christmas-yard-decor"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

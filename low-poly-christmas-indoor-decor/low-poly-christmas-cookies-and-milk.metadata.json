@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "7f59c525-d292-5bf4-9f56-9cd9e6c3d70e",
+  "name": "Low-Poly Cookies and Milk for Santa",
+  "slug": "low-poly-christmas-cookies-and-milk",
+  "description": "Plate of four chocolate chip cookies and a glass of milk left out for Santa.",
+  "category": "decoration",
+  "subcategories": [
+    "indoor-decor",
+    "holiday-decor"
+  ],
+  "tags": [
+    "indoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "cookies",
+    "milk",
+    "santa",
+    "tabletop",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "christmas decorations",
+    "mantel decor",
+    "holiday table",
+    "stocking",
+    "Cookies and Milk for Santa"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.324,
+    "height": 0.14,
+    "depth": 0.233982,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.162,
+      0.0,
+      -0.116991
+    ],
+    "max": [
+      0.162,
+      0.14,
+      0.116991
+    ],
+    "center": [
+      0.0,
+      0.07,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "food",
+    "ceramic",
+    "glass"
+  ],
+  "colors": [
+    "tan",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.324,
+      0.14,
+      0.233982
+    ],
+    "offset": [
+      0.0,
+      0.07,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1152,
+    "vertex_count": 1303,
+    "mesh_count": 3,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 53536,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-cookies-and-milk.glb",
+    "thumbnail": "low-poly-christmas-cookies-and-milk.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "trim",
+      "node": "Trim"
+    },
+    {
+      "id": "details",
+      "node": "Details"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Plate · Cookies and Milk for Santa",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Glass · Cookies and Milk for Santa",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Cookies · Cookies and Milk for Santa",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Chocolate chips · Cookies and Milk for Santa",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Milk · Cookies and Milk for Santa",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XN-CM); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_home.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-indoor-decor",
+      "design_id": "XN-CM",
+      "shape": "group",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-cookies-and-milk-lod1.glb",
+      "triangle_count": 992,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-cookies-and-milk-lod2.glb",
+      "triangle_count": 888,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-indoor-decor",
+    "collection_ids": [
+      "low-poly-christmas-indoor-decor"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

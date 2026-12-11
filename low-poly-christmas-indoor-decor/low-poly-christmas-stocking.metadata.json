@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2603fc99-3037-5f3b-b0d1-7a007d020cb1",
+  "name": "Low-Poly Christmas Stocking",
+  "slug": "low-poly-christmas-stocking",
+  "description": "Red felt 47 cm Christmas stocking with a white cuff, toe and hanging loop.",
+  "category": "decoration",
+  "subcategories": [
+    "indoor-decor",
+    "holiday-decor"
+  ],
+  "tags": [
+    "indoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "stocking",
+    "felt",
+    "mantel",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "christmas decorations",
+    "mantel decor",
+    "holiday table",
+    "stocking",
+    "Christmas Stocking"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.335,
+    "height": 0.533366,
+    "depth": 0.075,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1675,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.1675,
+      0.533366,
+      0.075
+    ],
+    "center": [
+      0.0,
+      0.266683,
+      0.0375
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "red",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.335,
+      0.533366,
+      0.075
+    ],
+    "offset": [
+      0.0,
+      0.266683,
+      0.0375
+    ]
+  },
+  "geometry": {
+    "triangle_count": 168,
+    "vertex_count": 254,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 12132,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-stocking.glb",
+    "thumbnail": "low-poly-christmas-stocking.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "trim",
+      "node": "Trim"
+    },
+    {
+      "id": "details",
+      "node": "Details"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stocking · Christmas Stocking",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cuff, heel and toe · Christmas Stocking",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XN-ST); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_home.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-indoor-decor",
+      "design_id": "XN-ST",
+      "shape": "stocking",
+      "static": true,
+      "mount": "hook-or-holder"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-stocking-lod1.glb",
+      "triangle_count": 168,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-stocking-lod2.glb",
+      "triangle_count": 104,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-indoor-decor",
+    "collection_ids": [
+      "low-poly-christmas-indoor-decor"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
