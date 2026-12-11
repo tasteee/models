@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "a4d747a8-e70d-57c1-8417-49e0cc7a340e",
+  "name": "Low-Poly Welded Livestock Panel, 10 ft",
+  "slug": "low-poly-farm-fence-livestock-panel-10ft",
+  "description": "Welded rod livestock panel with tighter spacing near the ground. One 3 m (10 ft) span, posts not included.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "outdoor",
+    "farm",
+    "rural",
+    "pen",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "barbed wire",
+    "field fence",
+    "livestock panel",
+    "t-post",
+    "farm gate",
+    "cattle guard",
+    "Welded Livestock Panel, 10 ft"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.011,
+    "height": 1.231,
+    "depth": 0.011,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.0055,
+      0.0445,
+      -0.0055
+    ],
+    "max": [
+      3.0055,
+      1.2755,
+      0.0055
+    ],
+    "center": [
+      1.5,
+      0.66,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.011,
+      1.231,
+      0.011
+    ],
+    "offset": [
+      1.5,
+      0.66,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 400,
+    "vertex_count": 650,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 24500,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-farm-fence-livestock-panel-10ft.glb",
+    "thumbnail": "low-poly-farm-fence-livestock-panel-10ft.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "wire",
+      "node": "Wire"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Welded rods · Welded Livestock Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly farm props (FF-LP)",
+      "tools/yard.py and tools/specs_farm.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "farm_props": {
+      "family": "low-poly-farm-fences",
+      "design_id": "FF-LP",
+      "shape": "wire-span",
+      "static": true,
+      "role": "panel",
+      "system": "farm-wire",
+      "span": 3.0
+    },
+    "fence_kit": {
+      "system": "farm-wire",
+      "role": "panel",
+      "alignment": "Run along +X from the origin, +Y up, ground at Y=0, front faces +Z. Snap span ends to post centers.",
+      "includes_end_posts": false,
+      "nominal_span_m": 3.0,
+      "anchors": {
+        "snap_start": [
+          0,
+          0,
+          0
+        ],
+        "snap_end": [
+          3.0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-farm-fence-livestock-panel-10ft-lod1.glb",
+      "triangle_count": 400,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-farm-fence-livestock-panel-10ft-lod2.glb",
+      "triangle_count": 272,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-farm-fences",
+    "collection_ids": [
+      "low-poly-farm-fences"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "snap-start",
+      "type": "fence-farm-wire",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "compatible_types": [
+        "fence-farm-wire"
+      ],
+      "tolerance_m": 0.02
+    },
+    {
+      "id": "snap-end",
+      "type": "fence-farm-wire",
+      "position": [
+        3.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "compatible_types": [
+        "fence-farm-wire"
+      ],
+      "tolerance_m": 0.02
+    }
+  ]
+}

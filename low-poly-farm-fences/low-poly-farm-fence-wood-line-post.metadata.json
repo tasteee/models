@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b2245f17-952f-59f2-b087-8e70f294bd9b",
+  "name": "Low-Poly Wood Line Post",
+  "slug": "low-poly-farm-fence-wood-line-post",
+  "description": "Round treated wood line post for the farm wire fences, with wire staples. Place one at every joint between spans.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "outdoor",
+    "farm",
+    "rural",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "barbed wire",
+    "field fence",
+    "livestock panel",
+    "t-post",
+    "farm gate",
+    "cattle guard",
+    "Wood Line Post"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.133068,
+    "height": 1.385,
+    "depth": 0.143245,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.07,
+      0.0,
+      -0.068245
+    ],
+    "max": [
+      0.063068,
+      1.385,
+      0.075
+    ],
+    "center": [
+      -0.003466,
+      0.6925,
+      0.003377
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "span-start",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.133068,
+      1.385,
+      0.143245
+    ],
+    "offset": [
+      -0.003466,
+      0.6925,
+      0.003377
+    ]
+  },
+  "geometry": {
+    "triangle_count": 118,
+    "vertex_count": 191,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 9772,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-farm-fence-wood-line-post.glb",
+    "thumbnail": "low-poly-farm-fence-wood-line-post.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "posts",
+      "node": "Posts"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Treated wood · Wood Line Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Post top · Wood Line Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Staples · Wood Line Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly farm props (FF-WP)",
+      "tools/yard.py and tools/specs_farm.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "farm_props": {
+      "family": "low-poly-farm-fences",
+      "design_id": "FF-WP",
+      "shape": "line-post",
+      "static": true,
+      "role": "post",
+      "system": "farm-wire"
+    },
+    "fence_kit": {
+      "system": "farm-wire",
+      "role": "post",
+      "alignment": "Run along +X from the origin, +Y up, ground at Y=0, front faces +Z. Snap span ends to post centers.",
+      "includes_end_posts": false,
+      "anchors": {
+        "snap": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-farm-fence-wood-line-post-lod1.glb",
+      "triangle_count": 98,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-farm-fence-wood-line-post-lod2.glb",
+      "triangle_count": 94,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-farm-fences",
+    "collection_ids": [
+      "low-poly-farm-fences"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "snap",
+      "type": "fence-farm-wire",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "compatible_types": [
+        "fence-farm-wire"
+      ],
+      "tolerance_m": 0.02
+    }
+  ]
+}

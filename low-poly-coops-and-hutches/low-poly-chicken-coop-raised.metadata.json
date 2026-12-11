@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ecd9f212-55f5-552e-aea2-d1ffa2ac94d2",
+  "name": "Low-Poly Raised Chicken Coop",
+  "slug": "low-poly-chicken-coop-raised",
+  "description": "Red chicken coop on legs with white trim, a cleaner door, a pop hole with a cleated ramp, a side window and a nesting box with a lid that lifts.",
+  "category": "architecture",
+  "subcategories": [
+    "farm-buildings",
+    "animal-housing"
+  ],
+  "tags": [
+    "outdoor",
+    "farm",
+    "backyard",
+    "chickens",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "chicken coop",
+    "hen house",
+    "rabbit hutch",
+    "calf hutch",
+    "Raised Chicken Coop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.209958,
+    "height": 2.134434,
+    "depth": 2.311828,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.104979,
+      0.0,
+      -1.155914
+    ],
+    "max": [
+      1.104979,
+      2.134434,
+      1.155914
+    ],
+    "center": [
+      0.0,
+      1.067217,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "red",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.209958,
+      2.134434,
+      2.311828
+    ],
+    "offset": [
+      0.0,
+      1.067217,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 448,
+    "vertex_count": 882,
+    "mesh_count": 6,
+    "primitive_count": 12,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 39048,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-chicken-coop-raised.glb",
+    "thumbnail": "low-poly-chicken-coop-raised.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "roof",
+      "node": "Roof"
+    },
+    {
+      "id": "trim",
+      "node": "Trim"
+    },
+    {
+      "id": "door-leaf",
+      "node": "Door leaf",
+      "pivot": [
+        -0.085,
+        0.73,
+        0.2241
+      ]
+    },
+    {
+      "id": "lid",
+      "node": "Lid",
+      "pivot": [
+        0.665,
+        1.15,
+        -0.4009
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Red siding · Raised Chicken Coop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Openings · Raised Chicken Coop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "White trim · Raised Chicken Coop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Door · Raised Chicken Coop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Legs · Raised Chicken Coop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Ramp · Raised Chicken Coop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Roof · Raised Chicken Coop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Handle · Raised Chicken Coop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Window · Raised Chicken Coop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly farm props (CH-RC)",
+      "tools/yard.py and tools/specs_farm.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "farm_props": {
+      "family": "low-poly-coops-and-hutches",
+      "design_id": "CH-RC",
+      "shape": "chicken-coop",
+      "static": false,
+      "role": "chicken-coop"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-chicken-coop-raised-lod1.glb",
+      "triangle_count": 448,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-chicken-coop-raised-lod2.glb",
+      "triangle_count": 448,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-coops-and-hutches",
+    "collection_ids": [
+      "low-poly-coops-and-hutches"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "door-leaf-swing",
+      "node": "Door leaf",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.085,
+        0.73,
+        0.2241
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "lid-open",
+      "node": "Lid",
+      "type": "revolute",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": -1.6,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.665,
+        1.15,
+        -0.4009
+      ],
+      "parent_part": null
+    }
+  ]
+}

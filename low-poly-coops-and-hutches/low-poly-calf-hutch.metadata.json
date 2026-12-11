@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b64802f7-da9f-57f1-adc4-b56b9de0123a",
+  "name": "Low-Poly Calf Hutch with Pen",
+  "slug": "low-poly-calf-hutch",
+  "description": "White plastic calf hutch with a round top, a front opening and a small wire pen with a bucket.",
+  "category": "architecture",
+  "subcategories": [
+    "farm-buildings",
+    "animal-housing"
+  ],
+  "tags": [
+    "outdoor",
+    "farm",
+    "dairy",
+    "cattle",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "chicken coop",
+    "hen house",
+    "rabbit hutch",
+    "calf hutch",
+    "Calf Hutch with Pen"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.26,
+    "height": 1.3,
+    "depth": 3.775148,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.63,
+      0.0,
+      -1.887574
+    ],
+    "max": [
+      0.63,
+      1.3,
+      1.887574
+    ],
+    "center": [
+      0.0,
+      0.65,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.26,
+      1.3,
+      3.775148
+    ],
+    "offset": [
+      0.0,
+      0.65,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 824,
+    "vertex_count": 1480,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 57032,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-calf-hutch.glb",
+    "thumbnail": "low-poly-calf-hutch.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "wire",
+      "node": "Wire"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Plastic shell · Calf Hutch with Pen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Openings · Calf Hutch with Pen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Wire pen · Calf Hutch with Pen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Bucket · Calf Hutch with Pen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Water · Calf Hutch with Pen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly farm props (CH-CH)",
+      "tools/yard.py and tools/specs_farm.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "farm_props": {
+      "family": "low-poly-coops-and-hutches",
+      "design_id": "CH-CH",
+      "shape": "calf-hutch",
+      "static": true,
+      "role": "calf-hutch"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-calf-hutch-lod1.glb",
+      "triangle_count": 776,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-calf-hutch-lod2.glb",
+      "triangle_count": 480,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-coops-and-hutches",
+    "collection_ids": [
+      "low-poly-coops-and-hutches"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

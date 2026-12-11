@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ecfdfbc6-ebc9-5e95-8b4c-67eaeb38cb88",
+  "name": "Low-Poly Round Bale Stack",
+  "slug": "low-poly-hay-bale-round-stack",
+  "description": "Pyramid of five round bales: three on the ground and two nested on top.",
+  "category": "natural-objects",
+  "subcategories": [
+    "hay"
+  ],
+  "tags": [
+    "outdoor",
+    "farm",
+    "hay",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "hay bale",
+    "straw bale",
+    "round bale",
+    "square bale",
+    "Round Bale Stack"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.552,
+    "height": 2.812,
+    "depth": 1.216,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.276,
+      0.0,
+      -0.608
+    ],
+    "max": [
+      2.276,
+      2.812,
+      0.608
+    ],
+    "center": [
+      0.0,
+      1.406,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "hay"
+  ],
+  "colors": [
+    "yellow",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      4.552,
+      2.812,
+      1.216
+    ],
+    "offset": [
+      0.0,
+      1.406,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3040,
+    "vertex_count": 3160,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 122380,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-hay-bale-round-stack.glb",
+    "thumbnail": "low-poly-hay-bale-round-stack.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Hay · Round Bale Stack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bale ends · Round Bale Stack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Twine · Round Bale Stack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly farm props (HB-RS)",
+      "tools/yard.py and tools/specs_farm.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "farm_props": {
+      "family": "low-poly-hay-bales",
+      "design_id": "HB-RS",
+      "shape": "bale-stack",
+      "static": true,
+      "role": "bale-stack"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-hay-bale-round-stack-lod1.glb",
+      "triangle_count": 2080,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-hay-bale-round-stack-lod2.glb",
+      "triangle_count": 1320,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-hay-bales",
+    "collection_ids": [
+      "low-poly-hay-bales"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,327 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "0878c1c4-b97c-5ce4-9df7-2cc2be795a1d",
+  "name": "Low-Poly Rabbit Hutch",
+  "slug": "low-poly-rabbit-hutch",
+  "description": "Two-room rabbit hutch on legs: a wire-front run and a closed sleeping room, each with its own door, under a sloped roof.",
+  "category": "architecture",
+  "subcategories": [
+    "farm-buildings",
+    "animal-housing"
+  ],
+  "tags": [
+    "outdoor",
+    "farm",
+    "backyard",
+    "rabbits",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "chicken coop",
+    "hen house",
+    "rabbit hutch",
+    "calf hutch",
+    "Rabbit Hutch"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.7,
+    "height": 1.299942,
+    "depth": 0.923034,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.85,
+      0.0,
+      -0.461517
+    ],
+    "max": [
+      0.85,
+      1.299942,
+      0.461517
+    ],
+    "center": [
+      0.0,
+      0.649971,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "tan",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.7,
+      1.299942,
+      0.923034
+    ],
+    "offset": [
+      0.0,
+      0.649971,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 504,
+    "vertex_count": 968,
+    "mesh_count": 5,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 40764,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-rabbit-hutch.glb",
+    "thumbnail": "low-poly-rabbit-hutch.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "roof",
+      "node": "Roof"
+    },
+    {
+      "id": "left-door-leaf",
+      "node": "Left door leaf",
+      "pivot": [
+        -0.71,
+        0.61,
+        0.35
+      ]
+    },
+    {
+      "id": "right-door-leaf",
+      "node": "Right door leaf",
+      "pivot": [
+        0.71,
+        0.61,
+        0.355
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Hutch boxes · Rabbit Hutch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Back wall · Rabbit Hutch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Straw · Rabbit Hutch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Legs · Rabbit Hutch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Door frame · Rabbit Hutch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Wire mesh · Rabbit Hutch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Door · Rabbit Hutch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Latch · Rabbit Hutch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Roof · Rabbit Hutch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly farm props (CH-RH)",
+      "tools/yard.py and tools/specs_farm.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "farm_props": {
+      "family": "low-poly-coops-and-hutches",
+      "design_id": "CH-RH",
+      "shape": "rabbit-hutch",
+      "static": false,
+      "role": "rabbit-hutch"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-rabbit-hutch-lod1.glb",
+      "triangle_count": 504,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-rabbit-hutch-lod2.glb",
+      "triangle_count": 372,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-coops-and-hutches",
+    "collection_ids": [
+      "low-poly-coops-and-hutches"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "left-door-leaf-swing",
+      "node": "Left door leaf",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 1.75,
+      "default": 0.0,
+      "pivot": [
+        -0.71,
+        0.61,
+        0.35
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "right-door-leaf-swing",
+      "node": "Right door leaf",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 1.75,
+      "default": 0.0,
+      "pivot": [
+        0.71,
+        0.61,
+        0.355
+      ],
+      "parent_part": null
+    }
+  ]
+}

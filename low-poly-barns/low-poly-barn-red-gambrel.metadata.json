@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b1e79944-ff05-5151-bf20-e44bcd3a1036",
+  "name": "Low-Poly Red Gambrel Barn",
+  "slug": "low-poly-barn-red-gambrel",
+  "description": "Classic red gambrel-roof barn with white trim, two big cross-braced front doors, a hayloft door under a hay hood, side windows and a cupola on the ridge.",
+  "category": "architecture",
+  "subcategories": [
+    "farm-buildings"
+  ],
+  "tags": [
+    "outdoor",
+    "farm",
+    "rural",
+    "barn",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "barn",
+    "shed",
+    "farm building",
+    "outbuilding",
+    "Red Gambrel Barn"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 8.629838,
+    "height": 8.6,
+    "depth": 11.505,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -4.314919,
+      0.0,
+      -5.7525
+    ],
+    "max": [
+      4.314919,
+      8.6,
+      5.7525
+    ],
+    "center": [
+      0.0,
+      4.3,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "red",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      8.629838,
+      8.6,
+      11.505
+    ],
+    "offset": [
+      0.0,
+      4.3,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1148,
+    "vertex_count": 2234,
+    "mesh_count": 6,
+    "primitive_count": 16,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 86092,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-barn-red-gambrel.glb",
+    "thumbnail": "low-poly-barn-red-gambrel.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "roof",
+      "node": "Roof"
+    },
+    {
+      "id": "trim",
+      "node": "Trim"
+    },
+    {
+      "id": "left-door-leaf",
+      "node": "Left door leaf",
+      "pivot": [
+        -1.7,
+        0.27,
+        4.6425
+      ]
+    },
+    {
+      "id": "right-door-leaf",
+      "node": "Right door leaf",
+      "pivot": [
+        1.7,
+        0.27,
+        4.6425
+      ]
+    },
+    {
+      "id": "hayloft-door-leaf",
+      "node": "Hayloft door leaf",
+      "pivot": [
+        -0.75,
+        4.27,
+        4.6425
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Foundation · Red Gambrel Barn",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Red siding · Red Gambrel Barn",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Openings · Red Gambrel Barn",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Doors · Red Gambrel Barn",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "White trim · Red Gambrel Barn",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Roof · Red Gambrel Barn",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Hay hook · Red Gambrel Barn",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Window glass · Red Gambrel Barn",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly farm props (BA-RG)",
+      "tools/yard.py and tools/specs_farm.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "farm_props": {
+      "family": "low-poly-barns",
+      "design_id": "BA-RG",
+      "shape": "gambrel-barn",
+      "static": false,
+      "role": "gambrel-barn"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-barn-red-gambrel-lod1.glb",
+      "triangle_count": 1140,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-barn-red-gambrel-lod2.glb",
+      "triangle_count": 1140,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-barns",
+    "collection_ids": [
+      "low-poly-barns"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "left-door-leaf-swing",
+      "node": "Left door leaf",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -1.7,
+        0.27,
+        4.6425
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "right-door-leaf-swing",
+      "node": "Right door leaf",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.75,
+      "default": 0.0,
+      "pivot": [
+        1.7,
+        0.27,
+        4.6425
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "hayloft-door-leaf-swing",
+      "node": "Hayloft door leaf",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.75,
+        4.27,
+        4.6425
+      ],
+      "parent_part": null
+    }
+  ]
+}
