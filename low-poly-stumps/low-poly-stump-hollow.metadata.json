@@ -1,0 +1,265 @@
+{
+  "date_added": "2026-12-11T01:15:58Z",
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "bf9dcc8b-82db-5e01-b21c-58080b76a289",
+  "name": "Low-Poly Stump — Hollow",
+  "slug": "low-poly-stump-hollow",
+  "description": "Hollow stump: a tree stump with surface roots, left where a tree was cut or broke.",
+  "category": "natural-objects",
+  "subcategories": [
+    "logs"
+  ],
+  "tags": [
+    "stump",
+    "deadwood",
+    "forest-floor",
+    "outdoor",
+    "hollow",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "tree stump",
+    "cut stump"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.370752,
+    "height": 0.704516,
+    "depth": 1.35415
+  },
+  "bounds": {
+    "min": [
+      -0.685376,
+      -0.104516,
+      -0.677075
+    ],
+    "max": [
+      0.685376,
+      0.6,
+      0.677075
+    ],
+    "center": [
+      0.0,
+      0.247742,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "bark"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.7,
+    "max_scale": 1.4
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.823,
+      0.705,
+      0.812
+    ],
+    "offset": [
+      0,
+      0.352,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 381,
+    "vertex_count": 699,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 27444,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-stump-hollow.glb",
+    "thumbnail": "low-poly-stump-hollow.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-forest",
+      "woodland",
+      "meadow"
+    ],
+    "seasons": [
+      "all"
+    ],
+    "condition": "weathered"
+  },
+  "material_slots": [
+    {
+      "id": "bark",
+      "material": "Bark",
+      "label": "Bark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "hollow",
+      "material": "Hollow",
+      "label": "Hollow",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "end-grain",
+      "material": "End grain",
+      "label": "End grain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "low-poly-ground-cover-stumps",
+    "collection_ids": [
+      "low-poly-stumps",
+      "low-poly-ground-cover"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "shape": "d",
+    "shape_name": "Hollow stump"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "forest floor",
+      "clearings",
+      "yards",
+      "trail edges"
+    ],
+    "companion_categories": [
+      "trees",
+      "logs",
+      "grasses",
+      "rocks"
+    ],
+    "minimum_spacing_m": 0.82,
+    "preferred_spacing_m": 2.06,
+    "distribution": "scatter",
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-stump-hollow-lod1.glb",
+      "triangle_count": 246,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-stump-hollow-lod2.glb",
+      "triangle_count": 146,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 74",
+      "ground-cover tools gc.py and gc_recipes.py (low-poly ground cover generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
