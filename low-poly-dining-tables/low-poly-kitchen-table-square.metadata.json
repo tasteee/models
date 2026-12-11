@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "49668ec5-cf12-50d2-a647-fba997f8d954",
+  "name": "Low-Poly Square Kitchen Table",
+  "slug": "low-poly-kitchen-table-square",
+  "description": "36-inch square kitchen table with a pine top on sage tapered legs; seats four.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "farmhouse",
+    "kitchen",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "kitchen table",
+    "square table",
+    "breakfast table",
+    "Square Kitchen Table"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.91,
+    "height": 0.76,
+    "depth": 0.91,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.455,
+      0.0,
+      -0.455
+    ],
+    "max": [
+      0.455,
+      0.76,
+      0.455
+    ],
+    "center": [
+      0.0,
+      0.38,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "tan",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.91,
+      0.76,
+      0.91
+    ],
+    "offset": [
+      0.0,
+      0.38,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 180,
+    "vertex_count": 296,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 12428,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-kitchen-table-square.glb",
+    "thumbnail": "low-poly-kitchen-table-square.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Aprons"
+    },
+    {
+      "id": "part-2",
+      "node": "Legs"
+    },
+    {
+      "id": "part-3",
+      "node": "Top"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Aprons · Square Kitchen Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Legs · Square Kitchen Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Top · Square Kitchen Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly beds and tables round",
+      "low-poly-beds-tables/src/low-poly-kitchen-table-square.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "kitchen-tables",
+      "design_id": "DT-07",
+      "shape": "square",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.76,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-kitchen-table-square-lod1.glb",
+      "triangle_count": 140,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-kitchen-table-square-lod2.glb",
+      "triangle_count": 108,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-dining-tables",
+    "collection_ids": [
+      "low-poly-dining-tables"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

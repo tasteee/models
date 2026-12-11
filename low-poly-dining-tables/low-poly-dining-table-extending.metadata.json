@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "26b807e1-0747-5354-a885-e53346e25d18",
+  "name": "Low-Poly Extending Dining Table",
+  "slug": "low-poly-dining-table-extending",
+  "description": "Walnut extending dining table shown open with its center leaf in, on tapered legs; seats eight.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "mid-century",
+    "dining-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "extending table",
+    "extendable table",
+    "dining table with leaf",
+    "Extending Dining Table"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.04,
+    "height": 0.76,
+    "depth": 1.02,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.02,
+      0.0,
+      -0.51
+    ],
+    "max": [
+      1.02,
+      0.76,
+      0.51
+    ],
+    "center": [
+      0.0,
+      0.38,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.04,
+      0.76,
+      1.02
+    ],
+    "offset": [
+      0.0,
+      0.38,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 196,
+    "vertex_count": 328,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 14328,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-dining-table-extending.glb",
+    "thumbnail": "low-poly-dining-table-extending.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Aprons"
+    },
+    {
+      "id": "part-2",
+      "node": "Leaf"
+    },
+    {
+      "id": "part-3",
+      "node": "Legs"
+    },
+    {
+      "id": "part-4",
+      "node": "Top"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Aprons · Extending Dining Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Leaf · Extending Dining Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Legs · Extending Dining Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Top · Extending Dining Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly beds and tables round",
+      "low-poly-beds-tables/src/low-poly-dining-table-extending.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "dining-room",
+      "family": "dining-tables",
+      "design_id": "DT-04",
+      "shape": "extending",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.76,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-dining-table-extending-lod1.glb",
+      "triangle_count": 164,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-dining-table-extending-lod2.glb",
+      "triangle_count": 132,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-dining-tables",
+    "collection_ids": [
+      "low-poly-dining-tables"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

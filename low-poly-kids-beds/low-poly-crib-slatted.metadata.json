@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c6f5ddd0-b726-53ea-997e-529b0a9a2d6e",
+  "name": "Low-Poly Crib",
+  "slug": "low-poly-crib-slatted",
+  "description": "White slatted crib with a standard crib mattress, a blush fitted sheet and a folded cream blanket.",
+  "category": "furniture",
+  "subcategories": [
+    "beds"
+  ],
+  "tags": [
+    "indoor",
+    "kids",
+    "nursery",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "crib",
+    "baby crib",
+    "cot",
+    "Crib"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.851,
+    "height": 0.92,
+    "depth": 1.466,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4255,
+      0.0,
+      -0.733
+    ],
+    "max": [
+      0.4255,
+      0.92,
+      0.733
+    ],
+    "center": [
+      0.0,
+      0.46,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "colors": [
+    "white",
+    "pink"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.851,
+      0.92,
+      1.466
+    ],
+    "offset": [
+      0.0,
+      0.46,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 696,
+    "vertex_count": 1392,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 48964,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-crib-slatted.glb",
+    "thumbnail": "low-poly-crib-slatted.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Mattress base"
+    },
+    {
+      "id": "part-2",
+      "node": "Blanket"
+    },
+    {
+      "id": "part-3",
+      "node": "Mattress"
+    },
+    {
+      "id": "part-4",
+      "node": "Posts"
+    },
+    {
+      "id": "part-5",
+      "node": "Rails"
+    },
+    {
+      "id": "part-6",
+      "node": "Sheet"
+    },
+    {
+      "id": "part-7",
+      "node": "Slats"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Mattress base · Crib",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Blanket · Crib",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Mattress · Crib",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Posts · Crib",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Rails · Crib",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Sheet · Crib",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Slats · Crib",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly beds and tables round",
+      "low-poly-beds-tables/src/low-poly-crib-slatted.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "nursery",
+      "family": "cribs",
+      "design_id": "KB-03",
+      "shape": "slatted",
+      "static": true,
+      "placement_anchors_m": {
+        "sleep_surface": [
+          0,
+          0.49,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-crib-slatted-lod1.glb",
+      "triangle_count": 648,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-crib-slatted-lod2.glb",
+      "triangle_count": 648,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-kids-beds",
+    "collection_ids": [
+      "low-poly-kids-beds"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

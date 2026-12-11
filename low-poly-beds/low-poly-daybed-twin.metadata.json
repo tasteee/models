@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2f835355-104a-51f6-9e68-7df59e2268dc",
+  "name": "Low-Poly Twin Daybed",
+  "slug": "low-poly-daybed-twin",
+  "description": "Charcoal twin daybed with a slatted back and arms, an oatmeal cover, three green back cushions and two mustard pillows.",
+  "category": "furniture",
+  "subcategories": [
+    "beds",
+    "sofas"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "bedroom",
+    "living-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "daybed",
+    "day bed",
+    "guest bed",
+    "Twin Daybed"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.085,
+    "height": 1.01329,
+    "depth": 1.145,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.0425,
+      -0.0,
+      -0.5725
+    ],
+    "max": [
+      1.0425,
+      1.01329,
+      0.5725
+    ],
+    "center": [
+      0.0,
+      0.506645,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "colors": [
+    "gray",
+    "green",
+    "yellow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.085,
+      1.01329,
+      1.145
+    ],
+    "offset": [
+      0.0,
+      0.506645,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1376,
+    "vertex_count": 2080,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 72444,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-daybed-twin.glb",
+    "thumbnail": "low-poly-daybed-twin.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Accent pillows"
+    },
+    {
+      "id": "part-2",
+      "node": "Bed base"
+    },
+    {
+      "id": "part-3",
+      "node": "Cover"
+    },
+    {
+      "id": "part-4",
+      "node": "Back cushions"
+    },
+    {
+      "id": "part-5",
+      "node": "Frame"
+    },
+    {
+      "id": "part-6",
+      "node": "Mattress"
+    },
+    {
+      "id": "part-7",
+      "node": "Posts"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Accent pillows · Twin Daybed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bed base · Twin Daybed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Cover · Twin Daybed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Back cushions · Twin Daybed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Frame · Twin Daybed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Mattress · Twin Daybed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Posts · Twin Daybed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly beds and tables round",
+      "low-poly-beds-tables/src/low-poly-daybed-twin.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "daybeds",
+      "design_id": "BD-12",
+      "shape": "twin",
+      "static": true,
+      "placement_anchors_m": {
+        "seat_surface": [
+          0,
+          0.55,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-daybed-twin-lod1.glb",
+      "triangle_count": 1024,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-daybed-twin-lod2.glb",
+      "triangle_count": 944,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-beds",
+    "collection_ids": [
+      "low-poly-beds"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

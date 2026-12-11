@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "36934697-e8f4-55c3-b876-3b1bbbf675bd",
+  "name": "Low-Poly Rectangular Dining Table",
+  "slug": "low-poly-dining-table-rectangular",
+  "description": "Six-foot light-oak dining table with square legs and aprons; seats six.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "dining-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "dining table",
+    "kitchen table",
+    "table",
+    "Rectangular Dining Table"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.83,
+    "height": 0.76,
+    "depth": 0.97,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.915,
+      0.0,
+      -0.485
+    ],
+    "max": [
+      0.915,
+      0.76,
+      0.485
+    ],
+    "center": [
+      0.0,
+      0.38,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.83,
+      0.76,
+      0.97
+    ],
+    "offset": [
+      0.0,
+      0.38,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 116,
+    "vertex_count": 200,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 9348,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-dining-table-rectangular.glb",
+    "thumbnail": "low-poly-dining-table-rectangular.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Aprons"
+    },
+    {
+      "id": "part-2",
+      "node": "Legs"
+    },
+    {
+      "id": "part-3",
+      "node": "Top"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Aprons · Rectangular Dining Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Legs · Rectangular Dining Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Top · Rectangular Dining Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly beds and tables round",
+      "low-poly-beds-tables/src/low-poly-dining-table-rectangular.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "dining-room",
+      "family": "dining-tables",
+      "design_id": "DT-01",
+      "shape": "rectangular",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.76,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-dining-table-rectangular-lod1.glb",
+      "triangle_count": 108,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-dining-table-rectangular-lod2.glb",
+      "triangle_count": 108,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-dining-tables",
+    "collection_ids": [
+      "low-poly-dining-tables"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

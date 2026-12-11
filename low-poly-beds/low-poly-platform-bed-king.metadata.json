@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "73e292ce-b80d-54cc-bdb1-d8196cc4ca4e",
+  "name": "Low-Poly King Platform Bed",
+  "slug": "low-poly-platform-bed-king",
+  "description": "Light-oak king platform bed with a slab headboard, two king pillows, a gray blanket and a terracotta throw.",
+  "category": "furniture",
+  "subcategories": [
+    "beds"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "bedroom",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "king bed",
+    "platform bed",
+    "large bed",
+    "King Platform Bed"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.07,
+    "height": 0.74,
+    "depth": 2.152,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.035,
+      0.0,
+      -1.086
+    ],
+    "max": [
+      1.035,
+      0.74,
+      1.066
+    ],
+    "center": [
+      0.0,
+      0.37,
+      -0.01
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "colors": [
+    "tan",
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.07,
+      0.74,
+      2.152
+    ],
+    "offset": [
+      0.0,
+      0.37,
+      -0.01
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 248,
+    "vertex_count": 496,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 20480,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-platform-bed-king.glb",
+    "thumbnail": "low-poly-platform-bed-king.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Blanket"
+    },
+    {
+      "id": "part-2",
+      "node": "Frame"
+    },
+    {
+      "id": "part-3",
+      "node": "Headboard"
+    },
+    {
+      "id": "part-4",
+      "node": "Mattress"
+    },
+    {
+      "id": "part-5",
+      "node": "Pillows"
+    },
+    {
+      "id": "part-6",
+      "node": "Plinth"
+    },
+    {
+      "id": "part-7",
+      "node": "Sheet"
+    },
+    {
+      "id": "part-8",
+      "node": "Throw"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Blanket · King Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Frame · King Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Headboard · King Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Mattress · King Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Pillows · King Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Plinth · King Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Sheet · King Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Throw · King Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly beds and tables round",
+      "low-poly-beds-tables/src/low-poly-platform-bed-king.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "platform-beds",
+      "design_id": "BD-04",
+      "shape": "king",
+      "static": true,
+      "placement_anchors_m": {
+        "sleep_surface": [
+          0,
+          0.51,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-platform-bed-king-lod1.glb",
+      "triangle_count": 120,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-platform-bed-king-lod2.glb",
+      "triangle_count": 120,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-beds",
+    "collection_ids": [
+      "low-poly-beds"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

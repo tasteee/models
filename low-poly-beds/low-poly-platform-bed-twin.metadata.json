@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "7ea1e7fb-e574-57d5-a2c7-e1b7ed121802",
+  "name": "Low-Poly Twin Platform Bed",
+  "slug": "low-poly-platform-bed-twin",
+  "description": "Pine twin platform bed with a slab headboard and a recessed plinth, made up with a gray sheet, one pillow and a navy blanket.",
+  "category": "furniture",
+  "subcategories": [
+    "beds"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "bedroom",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "twin bed",
+    "platform bed",
+    "single bed",
+    "Twin Platform Bed"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.105,
+    "height": 0.74,
+    "depth": 2.025,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5525,
+      0.0,
+      -1.0225
+    ],
+    "max": [
+      0.5525,
+      0.74,
+      1.0025
+    ],
+    "center": [
+      0.0,
+      0.37,
+      -0.01
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "colors": [
+    "tan",
+    "blue",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.105,
+      0.74,
+      2.025
+    ],
+    "offset": [
+      0.0,
+      0.37,
+      -0.01
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 184,
+    "vertex_count": 360,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 16204,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-platform-bed-twin.glb",
+    "thumbnail": "low-poly-platform-bed-twin.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Blanket"
+    },
+    {
+      "id": "part-2",
+      "node": "Frame"
+    },
+    {
+      "id": "part-3",
+      "node": "Headboard"
+    },
+    {
+      "id": "part-4",
+      "node": "Mattress"
+    },
+    {
+      "id": "part-5",
+      "node": "Pillows"
+    },
+    {
+      "id": "part-6",
+      "node": "Plinth"
+    },
+    {
+      "id": "part-7",
+      "node": "Sheet"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Blanket · Twin Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Frame · Twin Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Headboard · Twin Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Mattress · Twin Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Pillows · Twin Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Plinth · Twin Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Sheet · Twin Platform Bed",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly beds and tables round",
+      "low-poly-beds-tables/src/low-poly-platform-bed-twin.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "platform-beds",
+      "design_id": "BD-01",
+      "shape": "twin",
+      "static": true,
+      "placement_anchors_m": {
+        "sleep_surface": [
+          0,
+          0.51,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-platform-bed-twin-lod1.glb",
+      "triangle_count": 96,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-platform-bed-twin-lod2.glb",
+      "triangle_count": 96,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-beds",
+    "collection_ids": [
+      "low-poly-beds"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
