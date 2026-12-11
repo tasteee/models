@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "60aa6cff-f71a-5370-a6bf-ab582571048e",
+  "name": "Low-Poly Football Goal Post",
+  "slug": "low-poly-stadium-football-goal-post",
+  "description": "Yellow single-post gooseneck football goal post about 10 m tall: a padded post set behind the end line curving forward to a 5.6 m crossbar at 3 m, two tall uprights with orange wind ribbons, and a painted end line.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "stadium"
+  ],
+  "tags": [
+    "outdoor",
+    "stadium",
+    "football",
+    "goal-post",
+    "uprights",
+    "field-goal",
+    "sports",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "stadium",
+    "arena",
+    "ballpark",
+    "football field",
+    "sports venue",
+    "grandstand",
+    "game day",
+    "Football Goal Post"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 6.044472,
+    "height": 10.08,
+    "depth": 2.25,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -3.022236,
+      0.0,
+      -1.125
+    ],
+    "max": [
+      3.022236,
+      10.08,
+      1.125
+    ],
+    "center": [
+      0.0,
+      5.04,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "foam"
+  ],
+  "colors": [
+    "yellow",
+    "blue",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      6.044472,
+      10.08,
+      2.25
+    ],
+    "offset": [
+      0.0,
+      5.04,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 796,
+    "vertex_count": 986,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 41204,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-stadium-football-goal-post.glb",
+    "thumbnail": "low-poly-stadium-football-goal-post.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Concrete · Football Goal Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Goal post · Football Goal Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Padding · Football Goal Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pad straps · Football Goal Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Wind ribbons · Football Goal Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "End line · Football Goal Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Stadium set (ST-GP)",
+      "tools/yard.py and tools/specs_stadium.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-stadium",
+      "design_id": "ST-GP",
+      "shape": "goal-post",
+      "static": true,
+      "role": "goal-post"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-stadium-football-goal-post-lod1.glb",
+      "triangle_count": 542,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-stadium-football-goal-post-lod2.glb",
+      "triangle_count": 408,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-stadium",
+    "collection_ids": [
+      "low-poly-stadium"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

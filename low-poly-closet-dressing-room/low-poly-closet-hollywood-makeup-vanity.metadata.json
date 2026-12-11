@@ -1,0 +1,441 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "fc04c4a7-d075-543b-b154-c9aca02d8294",
+  "name": "Low-Poly Hollywood Makeup Vanity",
+  "slug": "low-poly-closet-hollywood-makeup-vanity",
+  "description": "Blush makeup vanity desk 1.1 m wide on tapered legs with brass feet, three drawers (the middle one slides out), a Hollywood mirror ringed with twelve glowing bulbs, and makeup on top: a brush cup, an eyeshadow palette, lipsticks, perfume bottles, a ring dish and a hand mirror.",
+  "category": "furniture",
+  "subcategories": [
+    "closet-dressing-room"
+  ],
+  "tags": [
+    "indoor",
+    "vanity",
+    "makeup",
+    "dressing-room",
+    "hollywood-mirror",
+    "bulbs",
+    "desk",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "closet",
+    "walk-in closet",
+    "dressing room",
+    "wardrobe",
+    "boudoir",
+    "clothes storage",
+    "dressing area",
+    "Hollywood Makeup Vanity"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.1,
+    "height": 1.48,
+    "depth": 0.48,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.55,
+      0.0,
+      -0.24
+    ],
+    "max": [
+      0.55,
+      1.48,
+      0.24
+    ],
+    "center": [
+      0.0,
+      0.74,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "blush",
+    "white",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.1,
+      1.48,
+      0.48
+    ],
+    "offset": [
+      0.0,
+      0.74,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3916,
+    "vertex_count": 5136,
+    "mesh_count": 4,
+    "primitive_count": 27,
+    "material_count": 25,
+    "texture_count": 0,
+    "file_size_bytes": 205064,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-closet-hollywood-makeup-vanity.glb",
+    "thumbnail": "low-poly-closet-hollywood-makeup-vanity.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    },
+    {
+      "id": "drawer",
+      "node": "Drawer",
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Vanity top · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Vanity body · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Brass · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Drawers · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Mirror frame · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Mirror · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Brush cup · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Brush handles · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Bristles · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Dark bristles · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Palette · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Shadow pink · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Shadow gold · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Shadow plum · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Shadow taupe · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-16",
+      "material": "Shadow bronze · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-17",
+      "material": "Shadow peach · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-18",
+      "material": "Red lipstick · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-19",
+      "material": "Pink lipstick · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-20",
+      "material": "Nude lipstick · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-21",
+      "material": "Perfume pink · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-22",
+      "material": "Perfume amber · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-23",
+      "material": "Drawer inside · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-24",
+      "material": "Perfume glass · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-25",
+      "material": "Bulbs · Hollywood Makeup Vanity",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Closet and Dressing Room set (CD-MV)",
+      "tools/yard.py and tools/specs_closet.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-closet-dressing-room",
+      "design_id": "CD-MV",
+      "shape": "vanity",
+      "static": false,
+      "role": "vanity",
+      "glow_materials": [
+        "Bulbs · Hollywood Makeup Vanity"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ],
+      "glass_nodes": [
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-closet-hollywood-makeup-vanity-lod1.glb",
+      "triangle_count": 2582,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-closet-hollywood-makeup-vanity-lod2.glb",
+      "triangle_count": 2082,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-closet-dressing-room",
+    "collection_ids": [
+      "low-poly-closet-dressing-room"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "drawer-slide",
+      "node": "Drawer",
+      "type": "prismatic",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "meters",
+      "minimum": 0.0,
+      "maximum": 0.3,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "parent_part": null
+    }
+  ]
+}

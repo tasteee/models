@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "dd63726c-3ee5-57dc-ac00-800c1fa6c1f9",
+  "name": "Low-Poly Rotating Shoe Tower",
+  "slug": "low-poly-closet-rotating-shoe-tower",
+  "description": "Rotating shoe tower 1.55 m tall: five round white tiers on a chrome pole above a dark base, each tier ringed with a rail and loaded with heels, sneakers or boots in red, white, black, pink, blue and tan, toes outward. The whole carousel spins.",
+  "category": "furniture",
+  "subcategories": [
+    "closet-dressing-room"
+  ],
+  "tags": [
+    "indoor",
+    "closet",
+    "shoes",
+    "shoe-rack",
+    "carousel",
+    "storage",
+    "dressing-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "closet",
+    "walk-in closet",
+    "dressing room",
+    "wardrobe",
+    "boudoir",
+    "clothes storage",
+    "dressing area",
+    "Rotating Shoe Tower"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.641526,
+    "height": 1.56,
+    "depth": 0.641526,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.320763,
+      0.0,
+      -0.320763
+    ],
+    "max": [
+      0.320763,
+      1.56,
+      0.320763
+    ],
+    "center": [
+      0.0,
+      0.78,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "leather"
+  ],
+  "colors": [
+    "white",
+    "chrome",
+    "multicolor"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.641526,
+      1.56,
+      0.641526
+    ],
+    "offset": [
+      0.0,
+      0.78,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 7004,
+    "vertex_count": 8416,
+    "mesh_count": 2,
+    "primitive_count": 11,
+    "material_count": 11,
+    "texture_count": 0,
+    "file_size_bytes": 321252,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-closet-rotating-shoe-tower.glb",
+    "thumbnail": "low-poly-closet-rotating-shoe-tower.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "carousel",
+      "node": "Carousel",
+      "pivot": [
+        0.0,
+        0.05,
+        -0.0
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Base · Rotating Shoe Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Pole · Rotating Shoe Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Tiers · Rotating Shoe Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Rails · Rotating Shoe Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Soles · Rotating Shoe Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Red shoes · Rotating Shoe Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "White shoes · Rotating Shoe Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Black shoes · Rotating Shoe Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Pink shoes · Rotating Shoe Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Blue shoes · Rotating Shoe Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Tan shoes · Rotating Shoe Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Closet and Dressing Room set (CD-ST)",
+      "tools/yard.py and tools/specs_closet.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-closet-dressing-room",
+      "design_id": "CD-ST",
+      "shape": "shoe-tower",
+      "static": false,
+      "role": "shoe-tower"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-closet-rotating-shoe-tower-lod1.glb",
+      "triangle_count": 4796,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-closet-rotating-shoe-tower-lod2.glb",
+      "triangle_count": 3496,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-closet-dressing-room",
+    "collection_ids": [
+      "low-poly-closet-dressing-room"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "carousel-spin",
+      "node": "Carousel",
+      "type": "continuous",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        0.05,
+        -0.0
+      ],
+      "parent_part": null
+    }
+  ]
+}

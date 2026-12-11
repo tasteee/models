@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "10eea955-5a57-5256-998b-82ea70600cd4",
+  "name": "Low-Poly Soft-serve Machine",
+  "slug": "low-poly-ice-cream-soft-serve-machine",
+  "description": "Floor-standing soft-serve machine 1.5 m tall in stainless steel on casters: two flavor spouts and a twist spout with pull handles that tilt, a drip tray with a swirled vanilla cone under it, a pink band, a lit control display, two hopper lids and a clear cone dispenser on the side.",
+  "category": "appliances",
+  "subcategories": [
+    "candy-ice-cream-shop"
+  ],
+  "tags": [
+    "indoor",
+    "ice-cream",
+    "soft-serve",
+    "machine",
+    "frozen-yogurt",
+    "dessert",
+    "appliance",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "candy shop",
+    "ice cream shop",
+    "ice cream parlor",
+    "sweet shop",
+    "scoop shop",
+    "soda fountain",
+    "dessert",
+    "Soft-serve Machine"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.735,
+    "height": 1.478042,
+    "depth": 0.94,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3675,
+      0.0,
+      -0.47
+    ],
+    "max": [
+      0.3675,
+      1.478042,
+      0.47
+    ],
+    "center": [
+      0.0,
+      0.739021,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stainless-steel",
+    "plastic"
+  ],
+  "colors": [
+    "silver",
+    "pink",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.735,
+      1.478042,
+      0.94
+    ],
+    "offset": [
+      0.0,
+      0.739021,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2432,
+    "vertex_count": 3280,
+    "mesh_count": 6,
+    "primitive_count": 18,
+    "material_count": 14,
+    "texture_count": 0,
+    "file_size_bytes": 127976,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-ice-cream-soft-serve-machine.glb",
+    "thumbnail": "low-poly-ice-cream-soft-serve-machine.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    },
+    {
+      "id": "handle-1",
+      "node": "Handle 1",
+      "pivot": [
+        -0.2225,
+        1.138,
+        0.345
+      ]
+    },
+    {
+      "id": "handle-2",
+      "node": "Handle 2",
+      "pivot": [
+        -0.0525,
+        1.138,
+        0.345
+      ]
+    },
+    {
+      "id": "handle-3",
+      "node": "Handle 3",
+      "pivot": [
+        0.1175,
+        1.138,
+        0.345
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stainless steel · Soft-serve Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Casters · Soft-serve Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Louvers · Soft-serve Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pink band · Soft-serve Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Freezer door · Soft-serve Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Chrome · Soft-serve Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Waffle cones · Soft-serve Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Vanilla soft serve · Soft-serve Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Mint button · Soft-serve Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Yellow button · Soft-serve Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Cone tube glass · Soft-serve Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Strawberry knob · Soft-serve Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Chocolate knob · Soft-serve Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Display · Soft-serve Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Candy and Ice Cream Shop set (CI-SS)",
+      "tools/yard.py and tools/specs_candy.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-candy-ice-cream-shop",
+      "design_id": "CI-SS",
+      "shape": "machine",
+      "static": false,
+      "role": "machine",
+      "glow_materials": [
+        "Display · Soft-serve Machine"
+      ],
+      "glow_nodes": [
+        "Screen"
+      ],
+      "glass_nodes": [
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-ice-cream-soft-serve-machine-lod1.glb",
+      "triangle_count": 1760,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-ice-cream-soft-serve-machine-lod2.glb",
+      "triangle_count": 1528,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-candy-ice-cream-shop",
+    "collection_ids": [
+      "low-poly-candy-ice-cream-shop"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "handle-1-pull",
+      "node": "Handle 1",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -0.6,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.2225,
+        1.138,
+        0.345
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "handle-2-pull",
+      "node": "Handle 2",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -0.6,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.0525,
+        1.138,
+        0.345
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "handle-3-pull",
+      "node": "Handle 3",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -0.6,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.1175,
+        1.138,
+        0.345
+      ],
+      "parent_part": null
+    }
+  ]
+}

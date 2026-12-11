@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "eb742dc1-5cb7-5e7c-b12b-2e50d7d41675",
+  "name": "Low-Poly Zen Gravel Garden",
+  "slug": "low-poly-japanese-garden-zen-gravel-bed",
+  "description": "Raked zen gravel garden bed 3.1 by 2.1 m in a dark wooden curb: straight raked ridges flowing around three mossy rock islands, each ringed by concentric raked circles.",
+  "category": "terrain",
+  "subcategories": [
+    "japanese-garden",
+    "teahouse"
+  ],
+  "tags": [
+    "outdoor",
+    "japanese-garden",
+    "zen-garden",
+    "karesansui",
+    "raked-gravel",
+    "rocks",
+    "meditation",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "japanese garden",
+    "zen garden",
+    "teahouse",
+    "tea house",
+    "japan",
+    "shrine",
+    "torii",
+    "koi",
+    "bonsai",
+    "sakura",
+    "Zen Gravel Garden"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.12,
+    "height": 0.644,
+    "depth": 2.12,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.56,
+      0.0,
+      -1.06
+    ],
+    "max": [
+      1.56,
+      0.644,
+      1.06
+    ],
+    "center": [
+      0.0,
+      0.322,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "gravel",
+    "stone",
+    "wood"
+  ],
+  "colors": [
+    "white",
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.12,
+      0.644,
+      2.12
+    ],
+    "offset": [
+      0.0,
+      0.322,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 5388,
+    "vertex_count": 6673,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 251304,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-japanese-garden-zen-gravel-bed.glb",
+    "thumbnail": "low-poly-japanese-garden-zen-gravel-bed.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Dark wood curb · Zen Gravel Garden",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Gravel · Zen Gravel Garden",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Raked ridges · Zen Gravel Garden",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Moss · Zen Gravel Garden",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Granite dark · Zen Gravel Garden",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Granite · Zen Gravel Garden",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Japanese Garden and Teahouse set (JG-ZG)",
+      "tools/yard.py and tools/specs_japanese.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-japanese-garden",
+      "design_id": "JG-ZG",
+      "shape": "garden-bed",
+      "static": true,
+      "role": "garden-bed"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-japanese-garden-zen-gravel-bed-lod1.glb",
+      "triangle_count": 3636,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-japanese-garden-zen-gravel-bed-lod2.glb",
+      "triangle_count": 3508,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-japanese-garden",
+    "collection_ids": [
+      "low-poly-japanese-garden"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

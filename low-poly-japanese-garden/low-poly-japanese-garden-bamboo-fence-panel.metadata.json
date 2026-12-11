@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "8c5ed03f-7861-5ddd-b259-8409b96243b3",
+  "name": "Low-Poly Bamboo Fence Panel",
+  "slug": "low-poly-japanese-garden-bamboo-fence-panel",
+  "description": "Japanese bamboo garden fence panel 2 m wide and 1.65 m tall: thick corner posts with nodes, a tight wall of vertical bamboo poles, three split-bamboo rails tied with black rope knots and a capped top rail, on a row of small stones with moss.",
+  "category": "architecture",
+  "subcategories": [
+    "japanese-garden",
+    "teahouse"
+  ],
+  "tags": [
+    "outdoor",
+    "japanese-garden",
+    "bamboo-fence",
+    "fence-panel",
+    "screen",
+    "bamboo",
+    "rope-ties",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "japanese garden",
+    "zen garden",
+    "teahouse",
+    "tea house",
+    "japan",
+    "shrine",
+    "torii",
+    "koi",
+    "bonsai",
+    "sakura",
+    "Bamboo Fence Panel"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0232,
+    "height": 1.627,
+    "depth": 0.298238,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.0116,
+      0.0,
+      -0.149119
+    ],
+    "max": [
+      1.0116,
+      1.627,
+      0.149119
+    ],
+    "center": [
+      0.0,
+      0.8135,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bamboo",
+    "rope"
+  ],
+  "colors": [
+    "green",
+    "yellow",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.0232,
+      1.627,
+      0.298238
+    ],
+    "offset": [
+      0.0,
+      0.8135,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4400,
+    "vertex_count": 6972,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 255968,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-japanese-garden-bamboo-fence-panel.glb",
+    "thumbnail": "low-poly-japanese-garden-bamboo-fence-panel.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bamboo · Bamboo Fence Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bamboo nodes · Bamboo Fence Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Cut ends · Bamboo Fence Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pale bamboo · Bamboo Fence Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Black rope ties · Bamboo Fence Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Granite · Bamboo Fence Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Moss · Bamboo Fence Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Japanese Garden and Teahouse set (JG-BF)",
+      "tools/yard.py and tools/specs_japanese.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-japanese-garden",
+      "design_id": "JG-BF",
+      "shape": "fence",
+      "static": true,
+      "role": "fence"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-japanese-garden-bamboo-fence-panel-lod1.glb",
+      "triangle_count": 3816,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-japanese-garden-bamboo-fence-panel-lod2.glb",
+      "triangle_count": 3760,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-japanese-garden",
+    "collection_ids": [
+      "low-poly-japanese-garden"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

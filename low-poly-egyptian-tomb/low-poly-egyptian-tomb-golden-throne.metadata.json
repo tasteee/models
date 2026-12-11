@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "8ba96450-508e-503c-bf4e-8a1df3649aff",
+  "name": "Low-Poly Golden Throne",
+  "slug": "low-poly-egyptian-tomb-golden-throne",
+  "description": "Gilded pharaoh throne 1.55 m tall on four lion legs with paws and lion heads, a red cushion, inlaid lapis, turquoise and carnelian armrest wings, a tall tilted backrest with a sun disc scene and a row of gold cobras, and a matching footstool.",
+  "category": "furniture",
+  "subcategories": [
+    "egyptian-tomb"
+  ],
+  "tags": [
+    "indoor",
+    "egyptian-tomb",
+    "throne",
+    "pharaoh",
+    "gold",
+    "royal-chair",
+    "treasure",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "egypt",
+    "egyptian",
+    "tomb",
+    "pharaoh",
+    "pyramid",
+    "mummy",
+    "ancient egypt",
+    "hieroglyphs",
+    "Golden Throne"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.68,
+    "height": 1.552203,
+    "depth": 0.99753,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.34,
+      0.0,
+      -0.498765
+    ],
+    "max": [
+      0.34,
+      1.552203,
+      0.498765
+    ],
+    "center": [
+      0.0,
+      0.776101,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "gold",
+    "lapis",
+    "fabric"
+  ],
+  "colors": [
+    "gold",
+    "blue",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.68,
+      1.552203,
+      0.99753
+    ],
+    "offset": [
+      0.0,
+      0.776101,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3988,
+    "vertex_count": 5622,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 208508,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-egyptian-tomb-golden-throne.glb",
+    "thumbnail": "low-poly-egyptian-tomb-golden-throne.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Gold · Golden Throne",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Lapis blue · Golden Throne",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Turquoise · Golden Throne",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Carnelian red · Golden Throne",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Red cushion · Golden Throne",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Egyptian Tomb set (EG-GT)",
+      "tools/yard.py and tools/specs_egypt.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-egyptian-tomb",
+      "design_id": "EG-GT",
+      "shape": "throne",
+      "static": true,
+      "role": "throne"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-egyptian-tomb-golden-throne-lod1.glb",
+      "triangle_count": 3200,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-egyptian-tomb-golden-throne-lod2.glb",
+      "triangle_count": 3060,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-egyptian-tomb",
+    "collection_ids": [
+      "low-poly-egyptian-tomb"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

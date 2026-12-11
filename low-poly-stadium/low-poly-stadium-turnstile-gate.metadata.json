@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ad4afb23-1abb-58b8-88eb-93a7ddd8b5d0",
+  "name": "Low-Poly Stadium Turnstile Gate",
+  "slug": "low-poly-stadium-turnstile-gate",
+  "description": "Two-lane stadium entry turnstile: stainless waist-high cabinets with ticket scanners and green go arrows, tripod rotors with three arms that turn, a lane rail and a navy overhead frame with a red GATE A sign.",
+  "category": "infrastructure",
+  "subcategories": [
+    "stadium"
+  ],
+  "tags": [
+    "indoor",
+    "outdoor",
+    "stadium",
+    "turnstile",
+    "gate",
+    "entry",
+    "tickets",
+    "access-control",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "stadium",
+    "arena",
+    "ballpark",
+    "football field",
+    "sports venue",
+    "grandstand",
+    "game day",
+    "Stadium Turnstile Gate"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.62,
+    "height": 3.25,
+    "depth": 1.16,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.31,
+      0.0,
+      -0.58
+    ],
+    "max": [
+      1.31,
+      3.25,
+      0.58
+    ],
+    "center": [
+      0.0,
+      1.625,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stainless-steel",
+    "steel"
+  ],
+  "colors": [
+    "silver",
+    "navy",
+    "red",
+    "green"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.62,
+      3.25,
+      1.16
+    ],
+    "offset": [
+      0.0,
+      1.625,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1628,
+    "vertex_count": 2516,
+    "mesh_count": 4,
+    "primitive_count": 14,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 100828,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-stadium-turnstile-gate.glb",
+    "thumbnail": "low-poly-stadium-turnstile-gate.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    },
+    {
+      "id": "rotor-1",
+      "node": "Rotor 1",
+      "pivot": [
+        -0.6,
+        0.92,
+        -0.0
+      ]
+    },
+    {
+      "id": "rotor-2",
+      "node": "Rotor 2",
+      "pivot": [
+        0.3,
+        0.92,
+        -0.0
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cabinets · Stadium Turnstile Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cabinet tops · Stadium Turnstile Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bases · Stadium Turnstile Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Black trim · Stadium Turnstile Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Rails · Stadium Turnstile Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Gate frame · Stadium Turnstile Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Gate sign · Stadium Turnstile Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Lettering · Stadium Turnstile Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Scanner screens · Stadium Turnstile Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Go arrows · Stadium Turnstile Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Stadium set (ST-TG)",
+      "tools/yard.py and tools/specs_stadium.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-stadium",
+      "design_id": "ST-TG",
+      "shape": "turnstile",
+      "static": false,
+      "role": "turnstile",
+      "glow_materials": [
+        "Go arrows · Stadium Turnstile Gate",
+        "Scanner screens · Stadium Turnstile Gate"
+      ],
+      "glow_nodes": [
+        "Screen"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-stadium-turnstile-gate-lod1.glb",
+      "triangle_count": 1440,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-stadium-turnstile-gate-lod2.glb",
+      "triangle_count": 1188,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-stadium",
+    "collection_ids": [
+      "low-poly-stadium"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "rotor-1-spin",
+      "node": "Rotor 1",
+      "type": "continuous",
+      "axis": [
+        0.7071,
+        -0.7071,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        -0.6,
+        0.92,
+        -0.0
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "rotor-2-spin",
+      "node": "Rotor 2",
+      "type": "continuous",
+      "axis": [
+        0.7071,
+        -0.7071,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.3,
+        0.92,
+        -0.0
+      ],
+      "parent_part": null
+    }
+  ]
+}

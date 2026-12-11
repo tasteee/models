@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ab1bef3d-0e66-5a3b-b3d1-d123bd262560",
+  "name": "Low-Poly Stadium Scoreboard",
+  "slug": "low-poly-stadium-scoreboard",
+  "description": "Stadium scoreboard 6.6 m wide on two steel legs, about 8 m tall: a navy cabinet with gold trim and a red crest with stars, an LED face showing HOME 21 and GUEST 14 in amber dot digits, a red game clock and quarter, timeout lights, a GO TEAM ad panel between the legs and a service catwalk and ladder behind.",
+  "category": "electronics",
+  "subcategories": [
+    "stadium"
+  ],
+  "tags": [
+    "outdoor",
+    "stadium",
+    "scoreboard",
+    "score",
+    "led",
+    "football",
+    "sports",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "stadium",
+    "arena",
+    "ballpark",
+    "football field",
+    "sports venue",
+    "grandstand",
+    "game day",
+    "Stadium Scoreboard"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 6.7,
+    "height": 8.05,
+    "depth": 1.365,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -3.35,
+      0.0,
+      -0.6825
+    ],
+    "max": [
+      3.35,
+      8.05,
+      0.6825
+    ],
+    "center": [
+      0.0,
+      4.025,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "led",
+    "aluminum"
+  ],
+  "colors": [
+    "navy",
+    "amber",
+    "red",
+    "gold"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      6.7,
+      8.05,
+      1.365
+    ],
+    "offset": [
+      0.0,
+      4.025,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4236,
+    "vertex_count": 7752,
+    "mesh_count": 2,
+    "primitive_count": 14,
+    "material_count": 14,
+    "texture_count": 0,
+    "file_size_bytes": 283424,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-stadium-scoreboard.glb",
+    "thumbnail": "low-poly-stadium-scoreboard.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Concrete · Stadium Scoreboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Steel · Stadium Scoreboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Cabinet · Stadium Scoreboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Ad panel · Stadium Scoreboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Ad text · Stadium Scoreboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Trim · Stadium Scoreboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Crest · Stadium Scoreboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Stars · Stadium Scoreboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Rails · Stadium Scoreboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "LED screen · Stadium Scoreboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "LED labels · Stadium Scoreboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Digit wells · Stadium Scoreboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "LED digits · Stadium Scoreboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "LED clock · Stadium Scoreboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Stadium set (ST-SB)",
+      "tools/yard.py and tools/specs_stadium.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-stadium",
+      "design_id": "ST-SB",
+      "shape": "scoreboard",
+      "static": true,
+      "role": "scoreboard",
+      "glow_materials": [
+        "Digit wells · Stadium Scoreboard",
+        "LED clock · Stadium Scoreboard",
+        "LED digits · Stadium Scoreboard",
+        "LED labels · Stadium Scoreboard",
+        "LED screen · Stadium Scoreboard"
+      ],
+      "glow_nodes": [
+        "Screen"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-stadium-scoreboard-lod1.glb",
+      "triangle_count": 4148,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-stadium-scoreboard-lod2.glb",
+      "triangle_count": 3908,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-stadium",
+    "collection_ids": [
+      "low-poly-stadium"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

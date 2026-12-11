@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "007052d0-c596-5701-a0c0-3ae1161e9cf0",
+  "name": "Low-Poly Papyrus Column",
+  "slug": "low-poly-egyptian-tomb-papyrus-column",
+  "description": "Bundled papyrus column 4.05 m tall on a round base: a lobed sandstone shaft with painted leaf sheaths, a colored frieze and tied bands, an open papyrus-flower capital in green with blue and gold sepals, and a square abacus block.",
+  "category": "architecture",
+  "subcategories": [
+    "egyptian-tomb"
+  ],
+  "tags": [
+    "indoor",
+    "egyptian-tomb",
+    "column",
+    "papyrus",
+    "pillar",
+    "temple",
+    "ancient-egypt",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "egypt",
+    "egyptian",
+    "tomb",
+    "pharaoh",
+    "pyramid",
+    "mummy",
+    "ancient egypt",
+    "hieroglyphs",
+    "Papyrus Column"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.474836,
+    "height": 4.05,
+    "depth": 1.474836,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.737418,
+      0.0,
+      -0.737418
+    ],
+    "max": [
+      0.737418,
+      4.05,
+      0.737418
+    ],
+    "center": [
+      0.0,
+      2.025,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "paint"
+  ],
+  "colors": [
+    "tan",
+    "green",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.474836,
+      4.05,
+      1.474836
+    ],
+    "offset": [
+      0.0,
+      2.025,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2936,
+    "vertex_count": 3219,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 126128,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-egyptian-tomb-papyrus-column.glb",
+    "thumbnail": "low-poly-egyptian-tomb-papyrus-column.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Sandstone shade · Papyrus Column",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Sandstone · Papyrus Column",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Malachite green · Papyrus Column",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Lapis blue · Papyrus Column",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Carnelian red · Papyrus Column",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Gold · Papyrus Column",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Egyptian Tomb set (EG-PC)",
+      "tools/yard.py and tools/specs_egypt.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-egyptian-tomb",
+      "design_id": "EG-PC",
+      "shape": "column",
+      "static": true,
+      "role": "column"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-egyptian-tomb-papyrus-column-lod1.glb",
+      "triangle_count": 2282,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-egyptian-tomb-papyrus-column-lod2.glb",
+      "triangle_count": 1762,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-egyptian-tomb",
+    "collection_ids": [
+      "low-poly-egyptian-tomb"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

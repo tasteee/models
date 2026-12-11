@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c0bd8922-8bc5-5db0-a155-d71fefa86b85",
+  "name": "Low-Poly Caged Roof Ladder",
+  "slug": "low-poly-rooftop-caged-fixed-ladder",
+  "description": "Fixed steel roof access ladder 4.3 m tall in safety yellow: side rails with round rungs and wall brackets, a hooped safety cage on the upper half, gooseneck walk-through rails at the top and a lockable gray guard door over the lower rungs. The guard door swings open.",
+  "category": "infrastructure",
+  "subcategories": [
+    "rooftop"
+  ],
+  "tags": [
+    "outdoor",
+    "rooftop",
+    "ladder",
+    "fixed-ladder",
+    "safety-cage",
+    "roof-access",
+    "industrial",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "rooftop",
+    "roof",
+    "roof props",
+    "hvac",
+    "flat roof",
+    "city roof",
+    "building top",
+    "Caged Roof Ladder"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.75,
+    "height": 4.32166,
+    "depth": 1.127366,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.375,
+      0.0,
+      -0.563683
+    ],
+    "max": [
+      0.375,
+      4.32166,
+      0.563683
+    ],
+    "center": [
+      0.0,
+      2.16083,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel"
+  ],
+  "colors": [
+    "yellow",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.75,
+      4.32166,
+      1.127366
+    ],
+    "offset": [
+      0.0,
+      2.16083,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1504,
+    "vertex_count": 2324,
+    "mesh_count": 2,
+    "primitive_count": 9,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 91404,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-rooftop-caged-fixed-ladder.glb",
+    "thumbnail": "low-poly-rooftop-caged-fixed-ladder.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "guard",
+      "node": "Guard",
+      "pivot": [
+        -0.28,
+        0.0,
+        -0.0733
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Ladder rails · Caged Roof Ladder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Base plates · Caged Roof Ladder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Rungs · Caged Roof Ladder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Safety cage · Caged Roof Ladder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Hinges · Caged Roof Ladder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Guard door · Caged Roof Ladder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Guard ribs · Caged Roof Ladder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Padlock · Caged Roof Ladder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Rooftop Props set (RT-LD)",
+      "tools/yard.py and tools/specs_rooftop.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-rooftop",
+      "design_id": "RT-LD",
+      "shape": "ladder",
+      "static": false,
+      "role": "ladder"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-rooftop-caged-fixed-ladder-lod1.glb",
+      "triangle_count": 1248,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-rooftop-caged-fixed-ladder-lod2.glb",
+      "triangle_count": 1184,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-rooftop",
+    "collection_ids": [
+      "low-poly-rooftop"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "guard-open",
+      "node": "Guard",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.6,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.28,
+        0.0,
+        -0.0733
+      ],
+      "parent_part": null
+    }
+  ]
+}

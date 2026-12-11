@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "fa5e4e70-c62d-5fda-b012-6f42d62ed9f5",
+  "name": "Low-Poly Hipped Glass Skylight",
+  "slug": "low-poly-rooftop-hipped-glass-skylight",
+  "description": "Hipped glass roof skylight 1.6 by 1.2 m and 0.85 m tall: a pyramid-ridge glass lantern with white aluminum hip, ridge and glazing bars on an insulated curb with sloped flashing.",
+  "category": "architecture",
+  "subcategories": [
+    "rooftop"
+  ],
+  "tags": [
+    "outdoor",
+    "rooftop",
+    "skylight",
+    "roof-lantern",
+    "glass",
+    "daylight",
+    "roof-window",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "rooftop",
+    "roof",
+    "roof props",
+    "hvac",
+    "flat roof",
+    "city roof",
+    "building top",
+    "Hipped Glass Skylight"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0,
+    "height": 0.874249,
+    "depth": 1.6,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.0,
+      0.0,
+      -0.8
+    ],
+    "max": [
+      1.0,
+      0.874249,
+      0.8
+    ],
+    "center": [
+      0.0,
+      0.437125,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "aluminum"
+  ],
+  "colors": [
+    "white",
+    "light-blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.0,
+      0.874249,
+      1.6
+    ],
+    "offset": [
+      0.0,
+      0.437125,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 292,
+    "vertex_count": 522,
+    "mesh_count": 2,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 22316,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-rooftop-hipped-glass-skylight.glb",
+    "thumbnail": "low-poly-rooftop-hipped-glass-skylight.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Flashing · Hipped Glass Skylight",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Curb · Hipped Glass Skylight",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Aluminum frame · Hipped Glass Skylight",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Glass · Hipped Glass Skylight",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Rooftop Props set (RT-SK)",
+      "tools/yard.py and tools/specs_rooftop.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-rooftop",
+      "design_id": "RT-SK",
+      "shape": "skylight",
+      "static": true,
+      "role": "skylight",
+      "glass_nodes": [
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-rooftop-hipped-glass-skylight-lod1.glb",
+      "triangle_count": 284,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-rooftop-hipped-glass-skylight-lod2.glb",
+      "triangle_count": 220,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-rooftop",
+    "collection_ids": [
+      "low-poly-rooftop"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

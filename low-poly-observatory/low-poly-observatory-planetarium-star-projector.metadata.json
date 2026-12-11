@@ -1,0 +1,294 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c7409067-deb6-5be1-948c-07a6c9da105a",
+  "name": "Low-Poly Planetarium Star Projector",
+  "slug": "low-poly-observatory-planetarium-star-projector",
+  "description": "Classic dumbbell planetarium star projector about 2.4 m long and 1.9 m tall: two dark star globes studded with glowing lenses on a planet projector barrel with a ring of lenses, held in a fork on a round base. The projector tilts on its fork.",
+  "category": "electronics",
+  "subcategories": [
+    "observatory",
+    "space-center"
+  ],
+  "tags": [
+    "indoor",
+    "observatory",
+    "planetarium",
+    "star-projector",
+    "astronomy",
+    "space-center",
+    "museum",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "observatory",
+    "space center",
+    "astronomy",
+    "planetarium",
+    "telescope",
+    "space museum",
+    "stargazing",
+    "Planetarium Star Projector"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.131018,
+    "height": 1.889804,
+    "depth": 1.6,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.565509,
+      0.0,
+      -0.8
+    ],
+    "max": [
+      1.565509,
+      1.889804,
+      0.8
+    ],
+    "center": [
+      0.0,
+      0.944902,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "glass",
+    "aluminum"
+  ],
+  "colors": [
+    "black",
+    "silver",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.131018,
+      1.889804,
+      1.6
+    ],
+    "offset": [
+      0.0,
+      0.944902,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3964,
+    "vertex_count": 5276,
+    "mesh_count": 2,
+    "primitive_count": 9,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 200864,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-observatory-planetarium-star-projector.glb",
+    "thumbnail": "low-poly-observatory-planetarium-star-projector.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "projector",
+      "node": "Projector",
+      "pivot": [
+        -0.0003,
+        1.5,
+        -0.0
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Base · Planetarium Star Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Base drum · Planetarium Star Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Chrome trim · Planetarium Star Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Floor lamps · Planetarium Star Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Projector body · Planetarium Star Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Lens rims · Planetarium Star Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Star globes · Planetarium Star Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Star lenses · Planetarium Star Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Observatory and Space Center set (OB-PP)",
+      "tools/yard.py and tools/specs_observatory.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-observatory",
+      "design_id": "OB-PP",
+      "shape": "projector",
+      "static": false,
+      "role": "projector",
+      "glow_materials": [
+        "Floor lamps · Planetarium Star Projector",
+        "Star lenses · Planetarium Star Projector"
+      ],
+      "glow_nodes": []
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-observatory-planetarium-star-projector-lod1.glb",
+      "triangle_count": 2504,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-observatory-planetarium-star-projector-lod2.glb",
+      "triangle_count": 1700,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-observatory",
+    "collection_ids": [
+      "low-poly-observatory"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "projector-tilt",
+      "node": "Projector",
+      "type": "revolute",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": -0.75,
+      "maximum": 0.75,
+      "default": 0.0,
+      "pivot": [
+        -0.0003,
+        1.5,
+        -0.0
+      ],
+      "parent_part": null
+    }
+  ]
+}

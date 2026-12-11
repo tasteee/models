@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6665c556-419b-52e1-8135-68c8b8527762",
+  "name": "Low-Poly Star Chart Board",
+  "slug": "low-poly-observatory-star-chart-board",
+  "description": "Freestanding star chart display board 1.85 m wide and 1.95 m tall: a navy panel in a gold frame with a round sky map of glowing stars, constellation lines, coordinate circles and a star brightness legend.",
+  "category": "signage",
+  "subcategories": [
+    "observatory",
+    "space-center"
+  ],
+  "tags": [
+    "indoor",
+    "observatory",
+    "star-chart",
+    "constellations",
+    "astronomy",
+    "display-board",
+    "museum",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "observatory",
+    "space center",
+    "astronomy",
+    "planetarium",
+    "telescope",
+    "space museum",
+    "stargazing",
+    "Star Chart Board"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.96,
+    "height": 1.95,
+    "depth": 0.6,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.98,
+      0.0,
+      -0.3
+    ],
+    "max": [
+      0.98,
+      1.95,
+      0.3
+    ],
+    "center": [
+      0.0,
+      0.975,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "steel",
+    "print"
+  ],
+  "colors": [
+    "navy",
+    "gold",
+    "yellow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.96,
+      1.95,
+      0.6
+    ],
+    "offset": [
+      0.0,
+      0.975,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2704,
+    "vertex_count": 4132,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 156380,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-observatory-star-chart-board.glb",
+    "thumbnail": "low-poly-observatory-star-chart-board.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Posts · Star Chart Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Frame · Star Chart Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Board · Star Chart Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Header · Star Chart Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Header stripes · Star Chart Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Sky map · Star Chart Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Grid lines · Star Chart Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Constellation lines · Star Chart Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Legend panel · Star Chart Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Stars · Star Chart Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Observatory and Space Center set (OB-SC)",
+      "tools/yard.py and tools/specs_observatory.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-observatory",
+      "design_id": "OB-SC",
+      "shape": "sign",
+      "static": true,
+      "role": "sign",
+      "glow_materials": [
+        "Stars · Star Chart Board"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-observatory-star-chart-board-lod1.glb",
+      "triangle_count": 2396,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-observatory-star-chart-board-lod2.glb",
+      "triangle_count": 2040,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-observatory",
+    "collection_ids": [
+      "low-poly-observatory"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
