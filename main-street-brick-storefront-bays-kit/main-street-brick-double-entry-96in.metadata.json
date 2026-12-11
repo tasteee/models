@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "d3f38e25-3e1d-535e-a2cc-8cc74b9aadac",
+  "slug": "main-street-brick-double-entry-96in",
+  "name": "Main Street brick double-door bay",
+  "description": "A single weathered brick and plaster shell with a true 76×84 inch cutout and separate masonry reveals. This is a visual module, not a storefront survey.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Brick Storefront Bays",
+    "Main Street",
+    "historic storefront",
+    "floor masonry bay"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 3.3528,
+    "depth": 0.1524,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -0.1524
+    ],
+    "max": [
+      2.4384,
+      3.3528,
+      0.0
+    ],
+    "center": [
+      1.2192,
+      1.6764,
+      -0.0762
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "facade-span-left-at-finished-floor",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "brick",
+    "plaster"
+  ],
+  "colors": [
+    "brown",
+    "red",
+    "gray"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "bay-start-exterior",
+      "type": "attachment",
+      "node": "main-street-brick-double-entry-96in::bay-start-exterior",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bay-end-exterior",
+      "type": "attachment",
+      "node": "main-street-brick-double-entry-96in::bay-end-exterior",
+      "position": [
+        2.4384,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "opening-bottom-exterior",
+      "type": "attachment",
+      "node": "main-street-brick-double-entry-96in::opening-bottom-exterior",
+      "position": [
+        1.2192,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "insert-mount",
+      "type": "attachment",
+      "node": "main-street-brick-double-entry-96in::insert-mount",
+      "position": [
+        1.2192,
+        0.0,
+        -0.0762
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "opening-bottom-left",
+      "type": "attachment",
+      "node": "main-street-brick-double-entry-96in::opening-bottom-left",
+      "position": [
+        0.254,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "opening-top-right",
+      "type": "attachment",
+      "node": "main-street-brick-double-entry-96in::opening-top-right",
+      "position": [
+        2.1844,
+        2.1336,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 44,
+    "vertex_count": 64,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 2,
+    "file_size_bytes": 87400,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "main-street-brick-double-entry-96in.glb",
+    "thumbnail": "main-street-brick-double-entry-96in.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "From bay start, place original insert at (48,0,−3) inches. True opening 76×84 inches.",
+      "status": "Generic period-compatible game-art proposal, not historically surveyed."
+    },
+    "main_street_v1": {
+      "span_in": 96,
+      "depth_in": 6,
+      "height_in": 132,
+      "facade_boundary_z_in": 0,
+      "interior_boundary_z_in": -6,
+      "role": "brick-opening-host",
+      "opening": {
+        "left_in": 10,
+        "right_in": 86,
+        "sill_in": 0,
+        "head_in": 84,
+        "width_in": 76,
+        "height_in": 84,
+        "insert_mount_in": [
+          48.0,
+          0,
+          -3
+        ]
+      },
+      "design_unit": "inches",
+      "coordinate_system": "GLB meters, +Y up, +Z exterior"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

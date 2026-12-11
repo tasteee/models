@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "efb0b089-779e-527a-9bdb-4727dba2192e",
+  "slug": "main-street-commercial-20ft-deep-floor",
+  "name": "20-ft Commercial Sealed Floor",
+  "description": "20 × 30 ft continuous commercial slab, sealed concrete above and painted underside.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "modular"
+  ],
+  "aliases": [
+    "commercial",
+    "Storefront Floors & Mezzanines",
+    "Comanche",
+    "shop floor",
+    "quarter-inch grid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 6.096,
+    "height": 0.1524,
+    "depth": 9.144,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -3.048,
+      -0.1524,
+      -9.144
+    ],
+    "max": [
+      3.048,
+      0.0,
+      0.0
+    ],
+    "center": [
+      0.0,
+      -0.0762,
+      -4.572
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "facade-story-grade-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "plaster"
+  ],
+  "colors": [
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "story-grade-front-cente",
+      "type": "attachment",
+      "node": "main-street-commercial-20ft-deep-floor::story-grade-front-cente",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "facade-left",
+      "type": "attachment",
+      "node": "main-street-commercial-20ft-deep-floor::facade-left",
+      "position": [
+        -3.048,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "facade-right",
+      "type": "attachment",
+      "node": "main-street-commercial-20ft-deep-floor::facade-right",
+      "position": [
+        3.048,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "back-left",
+      "type": "attachment",
+      "node": "main-street-commercial-20ft-deep-floor::back-left",
+      "position": [
+        -3.048,
+        0.0,
+        -9.144
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "back-right",
+      "type": "attachment",
+      "node": "main-street-commercial-20ft-deep-floor::back-right",
+      "position": [
+        3.048,
+        0.0,
+        -9.144
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      6.096,
+      0.1524,
+      9.144
+    ],
+    "offset": [
+      0.0,
+      -0.0762,
+      -4.572
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 136,
+    "vertex_count": 157,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 10664,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "main-street-commercial-20ft-deep-floor.glb",
+    "thumbnail": "main-street-commercial-20ft-deep-floor.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Finished floor or the base of a floor-placed shell at Y=0. +Z points outward across the main join, +Y up.",
+      "surface": "floor"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original stylized Blender game geometry; representative late-2000s fixtures, not a verified historic reconstruction."
+  }
+}

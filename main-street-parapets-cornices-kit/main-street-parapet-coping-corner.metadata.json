@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "2c04c99e-3dfb-582b-b807-bc1c10a6bc95",
+  "slug": "main-street-parapet-coping-corner",
+  "name": "Mitered limestone coping return • 12 in legs",
+  "description": "One L-shaped visible return with exact mitred physical continuity; this module owns both corner legs.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Parapets and Cornices",
+    "Comanche",
+    "civic recreation",
+    "roof parapet or roof fitting"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.326644,
+    "height": 0.5588,
+    "depth": 0.326644,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.021844,
+      0.0,
+      -0.3048
+    ],
+    "max": [
+      0.3048,
+      0.5588,
+      0.021844
+    ],
+    "center": [
+      0.141478,
+      0.2794,
+      -0.141478
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "white",
+    "orange",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "splice-x",
+      "type": "attachment",
+      "node": "main-street-parapet-coping-corner::splice-x",
+      "position": [
+        0.3048,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "splice-y",
+      "type": "attachment",
+      "node": "main-street-parapet-coping-corner::splice-y",
+      "position": [
+        0.0,
+        0.0,
+        -0.3048
+      ],
+      "rotation": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 104,
+    "vertex_count": 164,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 1,
+    "file_size_bytes": 48880,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "main-street-parapet-coping-corner.glb",
+    "thumbnail": "main-street-parapet-coping-corner.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Exterior corner origin at roof rim; 12 in legs follow +X/+Y. Start the next straight module only at its corresponding splice."
+    },
+    "roof_rim_origin": true,
+    "bend_corner_owns_tails": false
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

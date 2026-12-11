@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "5eded48a-999a-548c-b14a-124ac32c58ed",
+  "slug": "mainstreet-offset-sign-mount-12",
+  "name": "Offset sign mount · 12 in",
+  "description": "Compact unlettered metal spacer mount with disconnect-free flanges and hidden open rear. Reuse as an adapter under existing sign art in wider bays.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Awning and Sign Mounts",
+    "Comanche",
+    "residential exterior",
+    "exterior wall sign mounting trim"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.3048,
+    "height": 0.1651,
+    "depth": 0.0635,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1524,
+      -0.08255,
+      0.0
+    ],
+    "max": [
+      0.1524,
+      0.08255,
+      0.0635
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.03175
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "Offset sign mount · 12 in::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "sign-face-center",
+      "type": "attachment",
+      "node": "Offset sign mount · 12 in::sign-face-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0635
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "standoff-top",
+      "type": "attachment",
+      "node": "Offset sign mount · 12 in::standoff-top",
+      "position": [
+        0.0,
+        0.047752,
+        0.0635
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 170,
+    "vertex_count": 296,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 13140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mainstreet-offset-sign-mount-12.glb",
+    "thumbnail": "mainstreet-offset-sign-mount-12.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin at wall plane center. Artwork front mount datum is +2.50 in depth.",
+      "openRear": true,
+      "cullBackfaces": true,
+      "wallPlaneLocalGlbZ": 0.0
+    },
+    "authoredColorSlots": [
+      {
+        "id": "paint",
+        "material": "olive pewter steel",
+        "label": "Bracket paint",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            0.2849999964237213,
+            0.3449999988079071,
+            0.3149999976158142,
+            1
+          ],
+          "roughness": 0.5799999833106995
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "olive pewter steel",
+      "label": "Bracket paint",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          0.2849999964237213,
+          0.3449999988079071,
+          0.3149999976158142,
+          1
+        ],
+        "roughness": 0.5799999833106995
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

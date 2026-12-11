@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "73d18ec3-9076-54bf-8b88-2eac239e315e",
+  "slug": "mainstreet-corner-chamfer-portal",
+  "name": "45-degree clipped storefront corner portal",
+  "description": "Six-inch clipped-corner side piers and integrated masonry head for the published 38×84 door, with matching fascia datum for two perpendicular storefront faces.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "45 degree door",
+    "diagonal storefront",
+    "chamfered corner"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.724209,
+    "height": 2.743708,
+    "depth": 0.180848,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.862105,
+      0.0,
+      -0.1524
+    ],
+    "max": [
+      0.862105,
+      2.743708,
+      0.028448
+    ],
+    "center": [
+      0.0,
+      1.371854,
+      -0.061976
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "concrete"
+  ],
+  "colors": [
+    "brown",
+    "green",
+    "cream"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "attachment_points": [
+    {
+      "id": "corner-face-origin",
+      "type": "attachment",
+      "node": "mainstreet-corner-chamfer-portal::corner-face-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "door-frame-anchor",
+      "type": "attachment",
+      "node": "mainstreet-corner-chamfer-portal::door-frame-anchor",
+      "position": [
+        0.0,
+        0.0,
+        -0.0762
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "door-left-hinge",
+      "type": "attachment",
+      "node": "mainstreet-corner-chamfer-portal::door-left-hinge",
+      "position": [
+        -0.4572,
+        0.028575,
+        -0.08255
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "door-right-hinge",
+      "type": "attachment",
+      "node": "mainstreet-corner-chamfer-portal::door-right-hinge",
+      "position": [
+        0.4572,
+        0.028575,
+        -0.08255
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "exterior-chamfer-left",
+      "type": "attachment",
+      "node": "mainstreet-corner-chamfer-portal::exterior-chamfer-left",
+      "position": [
+        -0.862105,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "exterior-chamfer-right",
+      "type": "attachment",
+      "node": "mainstreet-corner-chamfer-portal::exterior-chamfer-right",
+      "position": [
+        0.862105,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 480,
+    "vertex_count": 960,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 39348,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mainstreet-corner-chamfer-portal.glb",
+    "thumbnail": "mainstreet-corner-chamfer-portal.webp"
+  },
+  "extensions": {
+    "catalog_profile_reference": {
+      "collection": "commercial-openings",
+      "frame": "storefront-single-frame",
+      "leaf": "storefront-single-glass-leaf",
+      "rough_opening_inches": [
+        38,
+        84
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

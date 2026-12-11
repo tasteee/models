@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3dc746d1-6e76-557d-8cb2-2d092e3f5095",
+  "slug": "main-street-low-slope-deck-corner-240x360",
+  "name": "Low-slope membrane deck • 240 × 360 in clipped corner",
+  "description": "Single shaped low-slope membrane deck with exposed drain core and no overlapping top surfaces.",
+  "category": "architecture",
+  "subcategories": [
+    "roofs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Low-Slope Roofs",
+    "Comanche",
+    "civic recreation",
+    "roof parapet or roof fitting"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 6.096,
+    "height": 0.1397,
+    "depth": 9.144,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.1397,
+      -9.144
+    ],
+    "max": [
+      6.096,
+      0.0,
+      0.0
+    ],
+    "center": [
+      3.048,
+      -0.06985,
+      -4.572
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "white",
+    "brown",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "rim-origin",
+      "type": "attachment",
+      "node": "main-street-low-slope-deck-corner-240x360::rim-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "drain-seat",
+      "type": "attachment",
+      "node": "main-street-low-slope-deck-corner-240x360::drain-seat",
+      "position": [
+        3.048,
+        -0.061383,
+        -6.096
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "clip-front",
+      "type": "attachment",
+      "node": "main-street-low-slope-deck-corner-240x360::clip-front",
+      "position": [
+        4.8768,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "clip-right",
+      "type": "attachment",
+      "node": "main-street-low-slope-deck-corner-240x360::clip-right",
+      "position": [
+        6.096,
+        0.0,
+        -1.2192
+      ],
+      "rotation": [
+        0.0,
+        0.707107,
+        0.0,
+        0.707107
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 88,
+    "vertex_count": 122,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 1,
+    "file_size_bytes": 51424,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "main-street-low-slope-deck-corner-240x360.glb",
+    "thumbnail": "main-street-low-slope-deck-corner-240x360.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Local high roof rim Z=0 on all outer bounds. 48-in clip at storefront right; same origin as matched diagonal coping. Place cast drain at drain-seat; throughput hole is 8×8 in."
+    },
+    "roof_rim_origin": true,
+    "bend_corner_owns_tails": false
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

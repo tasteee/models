@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "abb39f76-4c79-5a16-8236-61600fcedda8",
+  "slug": "main-street-loading-dock-platform-8ft",
+  "name": "Eight-foot raised loading dock",
+  "description": "Thick loading platform with steel impact edge and paired connected layered bumpers.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Rear Service Fronts",
+    "main street alley"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 1.0668,
+    "depth": 1.60782,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2192,
+      0.0,
+      0.0
+    ],
+    "max": [
+      1.2192,
+      1.0668,
+      1.60782
+    ],
+    "center": [
+      0.0,
+      0.5334,
+      0.80391
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber",
+    "concrete"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "green",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "rear-dock-flush",
+      "type": "attachment",
+      "node": "main-street-loading-dock-platform-8ft::rear-dock-flush",
+      "position": [
+        0.0,
+        1.0668,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "truck-face",
+      "type": "attachment",
+      "node": "main-street-loading-dock-platform-8ft::truck-face",
+      "position": [
+        0.0,
+        1.0668,
+        1.524
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "dock-left",
+      "type": "attachment",
+      "node": "main-street-loading-dock-platform-8ft::dock-left",
+      "position": [
+        -1.2192,
+        1.0668,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "dock-right",
+      "type": "attachment",
+      "node": "main-street-loading-dock-platform-8ft::dock-right",
+      "position": [
+        1.2192,
+        1.0668,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 320,
+    "vertex_count": 588,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 25312,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "main-street-loading-dock-platform-8ft.glb",
+    "thumbnail": "main-street-loading-dock-platform-8ft.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Top +42 in above modeled grade. 96 in across, 60 in deck projection. Match freight-bay dock-center to rear-dock-flush. No loading physics.",
+      "status": "Generic period-compatible game representation; not historically confirmed."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

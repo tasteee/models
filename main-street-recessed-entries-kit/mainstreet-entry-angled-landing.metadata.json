@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "90d4c2d4-3cf7-5ec6-84dc-87607772405d",
+  "slug": "mainstreet-entry-angled-landing",
+  "name": "Tapered recessed storefront landing",
+  "description": "Separate flush stone/terrazzo surface for its equal-width vestibule shell; border stays flat and no door/glass is included.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "angled vestibule floor",
+    "tapered entry",
+    "recessed landing"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.829816,
+    "height": 0.058953,
+    "depth": 1.2192,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.914908,
+      -0.058928,
+      -1.2192
+    ],
+    "max": [
+      0.914908,
+      2.5e-05,
+      0.0
+    ],
+    "center": [
+      0.0,
+      -0.029451,
+      -0.6096
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "concrete"
+  ],
+  "colors": [
+    "cream",
+    "gray"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "attachment_points": [
+    {
+      "id": "frontage-origin",
+      "type": "attachment",
+      "node": "mainstreet-entry-angled-landing::frontage-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "finished-walk-plane",
+      "type": "attachment",
+      "node": "mainstreet-entry-angled-landing::finished-walk-plane",
+      "position": [
+        0.0,
+        0.0,
+        -0.5842
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 60,
+    "vertex_count": 120,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 7320,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mainstreet-entry-angled-landing.glb",
+    "thumbnail": "mainstreet-entry-angled-landing.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Attach at shell origin on finished walking plane; supports and collision remain game-side."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "66098006-6815-5c5c-8bc8-a7d9c8610ce0",
+  "slug": "mainstreet-awning-knee-bracket",
+  "name": "Awning knee-bracket decoration",
+  "description": "Triangular painted bracket with connected diagonal, visual seat under a separate canopy edge, and concealed no-back plate.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Awning and Sign Mounts",
+    "Comanche",
+    "residential exterior",
+    "exterior wall architecture trim"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.120904,
+    "height": 0.309372,
+    "depth": 0.347599,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.060452,
+      -0.23876,
+      0.0
+    ],
+    "max": [
+      0.060452,
+      0.070612,
+      0.347599
+    ],
+    "center": [
+      0.0,
+      -0.084074,
+      0.173799
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "Awning knee-bracket decoration::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "canopy-underside-pad",
+      "type": "attachment",
+      "node": "Awning knee-bracket decoration::canopy-underside-pad",
+      "position": [
+        0.0,
+        0.051295,
+        0.311912
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 166,
+    "vertex_count": 296,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 13644,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mainstreet-awning-knee-bracket.glb",
+    "thumbnail": "mainstreet-awning-knee-bracket.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall-plane center origin. Upper pad marker shows visual contact for a separately modeled fascia or shallow cover.",
+      "openRear": true,
+      "cullBackfaces": true,
+      "wallPlaneLocalGlbZ": 0.0
+    },
+    "authoredColorSlots": [
+      {
+        "id": "paint",
+        "material": "green enamel steel",
+        "label": "Bracket enamel",
+        "properties": [
+          "base-color",
+          "roughness"
+        ],
+        "defaults": {
+          "base-color": [
+            0.11900000274181366,
+            0.2460000067949295,
+            0.1979999989271164,
+            1
+          ],
+          "roughness": 0.5799999833106995
+        }
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "green enamel steel",
+      "label": "Bracket enamel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ],
+      "defaults": {
+        "base-color": [
+          0.11900000274181366,
+          0.2460000067949295,
+          0.1979999989271164,
+          1
+        ],
+        "roughness": 0.5799999833106995
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  }
+}

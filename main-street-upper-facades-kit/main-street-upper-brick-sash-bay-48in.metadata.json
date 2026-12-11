@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "257d4ecf-5a0c-56ef-a72f-c8e25cc58447",
+  "slug": "main-street-upper-brick-sash-bay-48in",
+  "name": "Main Street upper brick sash bay",
+  "description": "A single weathered brick and plaster shell with a true 36×48 inch cutout and separate masonry reveals. This is a visual module, not a storefront survey.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche",
+    "Upper Façades",
+    "Main Street",
+    "upper facade",
+    "floor masonry bay"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2192,
+    "height": 3.048,
+    "depth": 0.1524,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -0.1524
+    ],
+    "max": [
+      1.2192,
+      3.048,
+      0.0
+    ],
+    "center": [
+      0.6096,
+      1.524,
+      -0.0762
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "facade-span-left-at-finished-floor",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "brick",
+    "plaster"
+  ],
+  "colors": [
+    "brown",
+    "red",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "bay-start-exterior",
+      "type": "attachment",
+      "node": "main-street-upper-brick-sash-bay-48in::bay-start-exterior",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bay-end-exterior",
+      "type": "attachment",
+      "node": "main-street-upper-brick-sash-bay-48in::bay-end-exterior",
+      "position": [
+        1.2192,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "opening-bottom-exterior",
+      "type": "attachment",
+      "node": "main-street-upper-brick-sash-bay-48in::opening-bottom-exterior",
+      "position": [
+        0.6096,
+        0.9144,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "insert-mount",
+      "type": "attachment",
+      "node": "main-street-upper-brick-sash-bay-48in::insert-mount",
+      "position": [
+        0.6096,
+        0.9144,
+        -0.0762
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "opening-bottom-left",
+      "type": "attachment",
+      "node": "main-street-upper-brick-sash-bay-48in::opening-bottom-left",
+      "position": [
+        0.1524,
+        0.9144,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "opening-top-right",
+      "type": "attachment",
+      "node": "main-street-upper-brick-sash-bay-48in::opening-top-right",
+      "position": [
+        1.0668,
+        2.1336,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 64,
+    "vertex_count": 80,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 2,
+    "file_size_bytes": 88124,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "main-street-upper-brick-sash-bay-48in.glb",
+    "thumbnail": "main-street-upper-brick-sash-bay-48in.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "From bay start, place original insert at (24,36,−3) inches. True opening 36×48 inches.",
+      "status": "Generic period-compatible game-art proposal, not historically surveyed."
+    },
+    "main_street_v1": {
+      "span_in": 48,
+      "depth_in": 6,
+      "height_in": 120,
+      "facade_boundary_z_in": 0,
+      "interior_boundary_z_in": -6,
+      "role": "brick-opening-host",
+      "opening": {
+        "left_in": 6,
+        "right_in": 42,
+        "sill_in": 36,
+        "head_in": 84,
+        "width_in": 36,
+        "height_in": 48,
+        "insert_mount_in": [
+          24.0,
+          36,
+          -3
+        ]
+      },
+      "design_unit": "inches",
+      "coordinate_system": "GLB meters, +Y up, +Z exterior"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}
