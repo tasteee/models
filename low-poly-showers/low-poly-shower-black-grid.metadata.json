@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "4846cc92-d5b8-5a7d-be8f-513639970246",
+  "name": "Low-Poly Black Grid Shower",
+  "slug": "low-poly-shower-black-grid",
+  "description": "48 by 36 inch shower with industrial black grid glass: a fixed panel and a door hinged at the wall, both with black mullions, and black fixtures.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "industrial",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "grid shower",
+    "industrial shower",
+    "crittall shower",
+    "Black Grid Shower"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.339,
+    "height": 2.05,
+    "depth": 0.995,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6695,
+      0.0,
+      -0.517
+    ],
+    "max": [
+      0.6695,
+      2.05,
+      0.478
+    ],
+    "center": [
+      0.0,
+      1.025,
+      -0.0195
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic",
+    "tile",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.339,
+      2.05,
+      0.995
+    ],
+    "offset": [
+      0.0,
+      1.025,
+      -0.0195
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 888,
+    "vertex_count": 1215,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 46616,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-shower-black-grid.glb",
+    "thumbnail": "low-poly-shower-black-grid.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Shower base"
+    },
+    {
+      "id": "part-2",
+      "node": "Door glass",
+      "pivot": [
+        0.6045,
+        0.1,
+        0.427
+      ]
+    },
+    {
+      "id": "part-3",
+      "node": "Door grid and pull",
+      "parent_part": "part-2"
+    },
+    {
+      "id": "part-4",
+      "node": "Drain"
+    },
+    {
+      "id": "part-5",
+      "node": "Fixed glass"
+    },
+    {
+      "id": "part-6",
+      "node": "Fixed panel grid"
+    },
+    {
+      "id": "part-7",
+      "node": "Shower head and valve"
+    },
+    {
+      "id": "part-8",
+      "node": "Tile walls"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Shower base · Black Grid Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Door glass · Black Grid Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Door grid and pull · Black Grid Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Drain · Black Grid Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Fixed glass · Black Grid Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Fixed panel grid · Black Grid Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Shower head and valve · Black Grid Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Tile walls · Black Grid Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-shower-black-grid.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "showers",
+      "design_id": "SH-15",
+      "shape": "grid-glass",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          2.05,
+          0
+        ]
+      },
+      "water_spouts": [
+        {
+          "node": "Shower head and valve",
+          "position": [
+            -0.2,
+            1.93,
+            -0.297
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "glass_nodes": [
+        "Fixed glass",
+        "Door glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-shower-black-grid-lod1.glb",
+      "triangle_count": 846,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-shower-black-grid-lod2.glb",
+      "triangle_count": 794,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-showers",
+    "collection_ids": [
+      "low-poly-showers"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-2-door",
+      "node": "Door glass",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.75,
+      "default": 0.0,
+      "pivot": [
+        0.6045,
+        0.1,
+        0.427
+      ],
+      "parent_part": null
+    }
+  ]
+}

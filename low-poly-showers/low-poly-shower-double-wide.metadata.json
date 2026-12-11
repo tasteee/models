@@ -1,0 +1,423 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ba53a22a-6fe8-53e2-b191-b322359bb521",
+  "name": "Low-Poly Double-Wide Shower",
+  "slug": "low-poly-shower-double-wide",
+  "description": "6-foot marble shower for two with twin rain heads and valves, a linear drain, two fixed glass panels and center French doors hinged on each side.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "luxury",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "double shower",
+    "two person shower",
+    "his and hers shower",
+    "Double-Wide Shower"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.95,
+    "height": 2.2,
+    "depth": 0.975,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.975,
+      -0.0,
+      -0.517
+    ],
+    "max": [
+      0.975,
+      2.2,
+      0.458
+    ],
+    "center": [
+      0.0,
+      1.1,
+      -0.0295
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "marble",
+    "tile",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "gray",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.95,
+      2.2,
+      0.975
+    ],
+    "offset": [
+      0.0,
+      1.1,
+      -0.0295
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 870,
+    "vertex_count": 1358,
+    "mesh_count": 12,
+    "primitive_count": 12,
+    "material_count": 12,
+    "texture_count": 0,
+    "file_size_bytes": 50604,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-shower-double-wide.glb",
+    "thumbnail": "low-poly-shower-double-wide.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Curb"
+    },
+    {
+      "id": "part-2",
+      "node": "Left door glass",
+      "pivot": [
+        -0.325,
+        0.105,
+        0.407
+      ]
+    },
+    {
+      "id": "part-3",
+      "node": "Right door glass",
+      "pivot": [
+        0.325,
+        0.105,
+        0.407
+      ]
+    },
+    {
+      "id": "part-4",
+      "node": "Linear drain"
+    },
+    {
+      "id": "part-5",
+      "node": "Fixed glass"
+    },
+    {
+      "id": "part-6",
+      "node": "Shower floor"
+    },
+    {
+      "id": "part-7",
+      "node": "Glass hinges and clamps"
+    },
+    {
+      "id": "part-8",
+      "node": "Left rain head and valve"
+    },
+    {
+      "id": "part-9",
+      "node": "Right rain head and valve"
+    },
+    {
+      "id": "part-10",
+      "node": "Left door pull",
+      "parent_part": "part-2"
+    },
+    {
+      "id": "part-11",
+      "node": "Right door pull",
+      "parent_part": "part-3"
+    },
+    {
+      "id": "part-12",
+      "node": "Marble walls"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Curb · Double-Wide Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Left door glass · Double-Wide Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Right door glass · Double-Wide Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Linear drain · Double-Wide Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Fixed glass · Double-Wide Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Shower floor · Double-Wide Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Glass hinges and clamps · Double-Wide Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Left rain head and valve · Double-Wide Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Right rain head and valve · Double-Wide Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Left door pull · Double-Wide Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Right door pull · Double-Wide Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Marble walls · Double-Wide Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-shower-double-wide.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "showers",
+      "design_id": "SH-08",
+      "shape": "double-wide",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          2.2,
+          0
+        ]
+      },
+      "water_spouts": [
+        {
+          "node": "Left rain head and valve",
+          "position": [
+            -0.55,
+            2.013,
+            -0.097
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "node": "Right rain head and valve",
+          "position": [
+            0.55,
+            2.013,
+            -0.097
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "glass_nodes": [
+        "Fixed glass",
+        "Left door glass",
+        "Right door glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-shower-double-wide-lod1.glb",
+      "triangle_count": 762,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-shower-double-wide-lod2.glb",
+      "triangle_count": 674,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-showers",
+    "collection_ids": [
+      "low-poly-showers"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-2-door_left",
+      "node": "Left door glass",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.325,
+        0.105,
+        0.407
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "part-3-door_right",
+      "node": "Right door glass",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.75,
+      "default": 0.0,
+      "pivot": [
+        0.325,
+        0.105,
+        0.407
+      ],
+      "parent_part": null
+    }
+  ]
+}

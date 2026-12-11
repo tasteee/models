@@ -1,0 +1,334 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "0445c38e-ae43-5725-8cc3-5eadd20acfa4",
+  "name": "Low-Poly Barn Door Shower",
+  "slug": "low-poly-shower-barn-door",
+  "description": "Subway tile shower with a barn-style glass door that rolls on an exposed matte black rail past a fixed panel, plus a black rain head.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "farmhouse",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "barn door shower",
+    "sliding shower door",
+    "farmhouse shower",
+    "Barn Door Shower"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.644,
+    "height": 2.2,
+    "depth": 1.01,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.822,
+      -0.0,
+      -0.517
+    ],
+    "max": [
+      0.822,
+      2.2,
+      0.493
+    ],
+    "center": [
+      0.0,
+      1.1,
+      -0.012
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "tile",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.644,
+      2.2,
+      1.01
+    ],
+    "offset": [
+      0.0,
+      1.1,
+      -0.012
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 706,
+    "vertex_count": 1082,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 40772,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-shower-barn-door.glb",
+    "thumbnail": "low-poly-shower-barn-door.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Curb"
+    },
+    {
+      "id": "part-2",
+      "node": "Sliding door glass",
+      "pivot": [
+        -0.752,
+        0.105,
+        0.442
+      ]
+    },
+    {
+      "id": "part-3",
+      "node": "Rollers and pull",
+      "parent_part": "part-2"
+    },
+    {
+      "id": "part-4",
+      "node": "Fixed glass"
+    },
+    {
+      "id": "part-5",
+      "node": "Shower floor"
+    },
+    {
+      "id": "part-6",
+      "node": "Shower head and valve"
+    },
+    {
+      "id": "part-7",
+      "node": "Black rail and channel"
+    },
+    {
+      "id": "part-8",
+      "node": "Tile walls"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Curb · Barn Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Sliding door glass · Barn Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Rollers and pull · Barn Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Fixed glass · Barn Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Shower floor · Barn Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Shower head and valve · Barn Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Black rail and channel · Barn Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Tile walls · Barn Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-shower-barn-door.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "showers",
+      "design_id": "SH-14",
+      "shape": "barn-sliding",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          2.2,
+          0
+        ]
+      },
+      "water_spouts": [
+        {
+          "node": "Shower head and valve",
+          "position": [
+            -0.3,
+            1.993,
+            -0.097
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "glass_nodes": [
+        "Fixed glass",
+        "Sliding door glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-shower-barn-door-lod1.glb",
+      "triangle_count": 604,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-shower-barn-door-lod2.glb",
+      "triangle_count": 516,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-showers",
+    "collection_ids": [
+      "low-poly-showers"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-2-slide",
+      "node": "Sliding door glass",
+      "type": "prismatic",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "meters",
+      "minimum": 0.0,
+      "maximum": 0.7,
+      "default": 0.0,
+      "pivot": [
+        -0.752,
+        0.105,
+        0.442
+      ],
+      "parent_part": null
+    }
+  ]
+}

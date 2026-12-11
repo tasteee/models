@@ -1,0 +1,431 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d6bfa906-d199-591d-a420-f8130b1ec6d3",
+  "name": "Low-Poly Steam Shower",
+  "slug": "low-poly-shower-steam",
+  "description": "Fully enclosed steam shower: tiled walls and ceiling, a glass front with a transom and hinged door, a teak-topped bench, a ceiling rain head and light, a steam outlet and a control panel screen.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "luxury",
+    "spa",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "steam room",
+    "steam shower",
+    "spa shower",
+    "Steam Shower"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.644,
+    "height": 2.35,
+    "depth": 1.128,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.822,
+      0.0,
+      -0.5935
+    ],
+    "max": [
+      0.822,
+      2.35,
+      0.5345
+    ],
+    "center": [
+      0.0,
+      1.175,
+      -0.0295
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "tile",
+    "wood",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.644,
+      2.35,
+      1.128
+    ],
+    "offset": [
+      0.0,
+      1.175,
+      -0.0295
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 552,
+    "vertex_count": 901,
+    "mesh_count": 15,
+    "primitive_count": 15,
+    "material_count": 15,
+    "texture_count": 0,
+    "file_size_bytes": 39360,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-shower-steam.glb",
+    "thumbnail": "low-poly-shower-steam.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Tile bench"
+    },
+    {
+      "id": "part-2",
+      "node": "Teak bench top"
+    },
+    {
+      "id": "part-3",
+      "node": "Steam control panel"
+    },
+    {
+      "id": "part-4",
+      "node": "Curb"
+    },
+    {
+      "id": "part-5",
+      "node": "Door glass",
+      "pivot": [
+        0.555,
+        0.105,
+        0.4835
+      ]
+    },
+    {
+      "id": "part-6",
+      "node": "Fixed glass"
+    },
+    {
+      "id": "part-7",
+      "node": "Shower floor"
+    },
+    {
+      "id": "part-8",
+      "node": "Header and hinges"
+    },
+    {
+      "id": "part-9",
+      "node": "Ceiling light"
+    },
+    {
+      "id": "part-10",
+      "node": "Door pull",
+      "parent_part": "part-5"
+    },
+    {
+      "id": "part-11",
+      "node": "Ceiling rain head and valve"
+    },
+    {
+      "id": "part-12",
+      "node": "Control screen"
+    },
+    {
+      "id": "part-13",
+      "node": "Steam outlet"
+    },
+    {
+      "id": "part-14",
+      "node": "Glass transom"
+    },
+    {
+      "id": "part-15",
+      "node": "Tile walls and ceiling"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Tile bench · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Teak bench top · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Steam control panel · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Curb · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Door glass · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Fixed glass · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Shower floor · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Header and hinges · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Ceiling light · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Door pull · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Ceiling rain head and valve · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Control screen · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Steam outlet · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Glass transom · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Tile walls and ceiling · Steam Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-shower-steam.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "showers",
+      "design_id": "SH-11",
+      "shape": "steam-enclosed",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          2.35,
+          0
+        ]
+      },
+      "screens": [
+        {
+          "node": "Control screen",
+          "material": "Control screen · Steam Shower",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ],
+      "water_spouts": [
+        {
+          "node": "Ceiling rain head and valve",
+          "position": [
+            -0.15,
+            2.175,
+            0.05
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "glass_nodes": [
+        "Fixed glass",
+        "Glass transom",
+        "Door glass"
+      ],
+      "emissive_materials": [
+        "Ceiling light · Steam Shower"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-shower-steam-lod1.glb",
+      "triangle_count": 476,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-shower-steam-lod2.glb",
+      "triangle_count": 420,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-showers",
+    "collection_ids": [
+      "low-poly-showers"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-5-door",
+      "node": "Door glass",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.75,
+      "default": 0.0,
+      "pivot": [
+        0.555,
+        0.105,
+        0.4835
+      ],
+      "parent_part": null
+    }
+  ]
+}

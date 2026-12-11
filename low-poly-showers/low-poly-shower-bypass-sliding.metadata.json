@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "8c16747e-8552-5672-9386-dfbce3dd379b",
+  "name": "Low-Poly Bypass Sliding Door Shower",
+  "slug": "low-poly-shower-bypass-sliding",
+  "description": "60 by 32 inch tiled alcove shower with two bypass glass doors on chrome tracks; each door slides on its own joint with its pull and rollers.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "sliding door shower",
+    "bypass shower",
+    "tub shower doors",
+    "Bypass Sliding Door Shower"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.644,
+    "height": 2.05,
+    "depth": 0.901,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.822,
+      0.0,
+      -0.4665
+    ],
+    "max": [
+      0.822,
+      2.05,
+      0.4345
+    ],
+    "center": [
+      0.0,
+      1.025,
+      -0.016
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "tile",
+    "acrylic",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.644,
+      2.05,
+      0.901
+    ],
+    "offset": [
+      0.0,
+      1.025,
+      -0.016
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 638,
+    "vertex_count": 1016,
+    "mesh_count": 9,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 40336,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-shower-bypass-sliding.glb",
+    "thumbnail": "low-poly-shower-bypass-sliding.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Shower base"
+    },
+    {
+      "id": "part-2",
+      "node": "Back sliding glass",
+      "pivot": [
+        -0.757,
+        0.115,
+        0.3595
+      ]
+    },
+    {
+      "id": "part-3",
+      "node": "Back door pull and rollers",
+      "parent_part": "part-2"
+    },
+    {
+      "id": "part-4",
+      "node": "Front sliding glass",
+      "pivot": [
+        0.757,
+        0.115,
+        0.3835
+      ]
+    },
+    {
+      "id": "part-5",
+      "node": "Front door pull and rollers",
+      "parent_part": "part-4"
+    },
+    {
+      "id": "part-6",
+      "node": "Drain"
+    },
+    {
+      "id": "part-7",
+      "node": "Shower head and valve"
+    },
+    {
+      "id": "part-8",
+      "node": "Track"
+    },
+    {
+      "id": "part-9",
+      "node": "Tile walls"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Shower base · Bypass Sliding Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Back sliding glass · Bypass Sliding Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Back door pull and rollers · Bypass Sliding Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Front sliding glass · Bypass Sliding Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Front door pull and rollers · Bypass Sliding Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Drain · Bypass Sliding Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Shower head and valve · Bypass Sliding Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Track · Bypass Sliding Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Tile walls · Bypass Sliding Door Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-shower-bypass-sliding.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "showers",
+      "design_id": "SH-07",
+      "shape": "bypass-sliding",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          2.05,
+          0
+        ]
+      },
+      "water_spouts": [
+        {
+          "node": "Shower head and valve",
+          "position": [
+            -0.4,
+            1.93,
+            -0.2465
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "glass_nodes": [
+        "Back sliding glass",
+        "Front sliding glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-shower-bypass-sliding-lod1.glb",
+      "triangle_count": 564,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-shower-bypass-sliding-lod2.glb",
+      "triangle_count": 464,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-showers",
+    "collection_ids": [
+      "low-poly-showers"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-2-slide_back",
+      "node": "Back sliding glass",
+      "type": "prismatic",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "meters",
+      "minimum": 0.0,
+      "maximum": 0.66,
+      "default": 0.0,
+      "pivot": [
+        -0.757,
+        0.115,
+        0.3595
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "part-4-slide_front",
+      "node": "Front sliding glass",
+      "type": "prismatic",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "unit": "meters",
+      "minimum": 0.0,
+      "maximum": 0.66,
+      "default": 0.0,
+      "pivot": [
+        0.757,
+        0.115,
+        0.3835
+      ],
+      "parent_part": null
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "5d24e19f-2852-5ef2-9f73-11cd65db3e39",
+  "name": "Low-Poly Quadrant Corner Shower",
+  "slug": "low-poly-shower-quadrant",
+  "description": "Quarter-round corner shower with curved fixed glass, two curved doors that slide apart around the arc, chrome rails and a fold-up teak seat.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "corner shower",
+    "curved shower",
+    "round shower",
+    "Quadrant Corner Shower"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.96,
+    "height": 2.05,
+    "depth": 0.96,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.45,
+      0.0,
+      -0.51
+    ],
+    "max": [
+      0.51,
+      2.05,
+      0.45
+    ],
+    "center": [
+      0.03,
+      1.025,
+      -0.03
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "acrylic",
+    "tile",
+    "wood",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "gray",
+    "brown",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.96,
+      2.05,
+      0.96
+    ],
+    "offset": [
+      0.03,
+      1.025,
+      -0.03
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 870,
+    "vertex_count": 1258,
+    "mesh_count": 12,
+    "primitive_count": 12,
+    "material_count": 12,
+    "texture_count": 0,
+    "file_size_bytes": 50704,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-shower-quadrant.glb",
+    "thumbnail": "low-poly-shower-quadrant.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Shower base"
+    },
+    {
+      "id": "part-2",
+      "node": "Curved door glass A",
+      "pivot": [
+        0.45,
+        0.115,
+        -0.45
+      ]
+    },
+    {
+      "id": "part-3",
+      "node": "Curved door glass B",
+      "pivot": [
+        0.45,
+        0.115,
+        -0.45
+      ]
+    },
+    {
+      "id": "part-4",
+      "node": "Drain"
+    },
+    {
+      "id": "part-5",
+      "node": "Fixed curved glass"
+    },
+    {
+      "id": "part-6",
+      "node": "Shower head and valve"
+    },
+    {
+      "id": "part-7",
+      "node": "Door A pull",
+      "parent_part": "part-2"
+    },
+    {
+      "id": "part-8",
+      "node": "Door B pull",
+      "parent_part": "part-3"
+    },
+    {
+      "id": "part-9",
+      "node": "Curved rails"
+    },
+    {
+      "id": "part-10",
+      "node": "Folding teak seat",
+      "pivot": [
+        0.23,
+        0.465,
+        -0.44
+      ]
+    },
+    {
+      "id": "part-11",
+      "node": "Seat brackets"
+    },
+    {
+      "id": "part-12",
+      "node": "Tile walls"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Shower base · Quadrant Corner Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Curved door glass A · Quadrant Corner Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Curved door glass B · Quadrant Corner Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Drain · Quadrant Corner Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Fixed curved glass · Quadrant Corner Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Shower head and valve · Quadrant Corner Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Door A pull · Quadrant Corner Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Door B pull · Quadrant Corner Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Curved rails · Quadrant Corner Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Folding teak seat · Quadrant Corner Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Seat brackets · Quadrant Corner Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Tile walls · Quadrant Corner Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-shower-quadrant.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "showers",
+      "design_id": "SH-13",
+      "shape": "quadrant",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          2.05,
+          0
+        ]
+      },
+      "water_spouts": [
+        {
+          "node": "Shower head and valve",
+          "position": [
+            -0.1,
+            1.93,
+            -0.29
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "glass_nodes": [
+        "Fixed curved glass",
+        "Curved door glass A",
+        "Curved door glass B"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-shower-quadrant-lod1.glb",
+      "triangle_count": 812,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-shower-quadrant-lod2.glb",
+      "triangle_count": 752,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-showers",
+    "collection_ids": [
+      "low-poly-showers"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-2-slide_a",
+      "node": "Curved door glass A",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -0.3,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.45,
+        0.115,
+        -0.45
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "part-3-slide_b",
+      "node": "Curved door glass B",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 0.3,
+      "default": 0.0,
+      "pivot": [
+        0.45,
+        0.115,
+        -0.45
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "part-10-seat",
+      "node": "Folding teak seat",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.57,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.23,
+        0.465,
+        -0.44
+      ],
+      "parent_part": null
+    }
+  ]
+}
