@@ -148,72 +148,74 @@ Build small period-flexible things that show who lives here. Stage a porch, fami
 
 ## A Town Opens and Closes
 
+**Kits T11–T15 shipped:** [A Town Opens and Closes](town-shift.md) (50 models).
+
 Props for delivery, restocking, closing up, and everyday errands.
 
 ### T11 · Shop delivery morning
 
-- [ ] `T11-01` Door wedge loop outside stockroom
-- [ ] `T11-02` Broken-down boxes tied into bale
-- [ ] `T11-03` Nesting return crate with fold-down sides
-- [ ] `T11-04` Parcel transfer table with manifest clip
-- [ ] `T11-05` Stack of drink flats
-- [ ] `T11-06` Rolling carton sort rack
-- [ ] `T11-07` Shelf restock walkway spacer
-- [ ] `T11-08` Detached shelving pricing strip
-- [ ] `T11-09` Empty deli trays in a tote
-- [ ] `T11-10` Stockroom lint tray
+- [x] `T11-01` Door wedge loop outside stockroom
+- [x] `T11-02` Broken-down boxes tied into bale
+- [x] `T11-03` Nesting return crate with fold-down sides
+- [x] `T11-04` Parcel transfer table with manifest clip
+- [x] `T11-05` Stack of drink flats
+- [x] `T11-06` Rolling carton sort rack
+- [x] `T11-07` Shelf restock walkway spacer
+- [x] `T11-08` Detached shelving pricing strip
+- [x] `T11-09` Empty deli trays in a tote
+- [x] `T11-10` Stockroom lint tray
 
 ### T12 · Food prep side of the counter
 
-- [ ] `T12-01` Restaurant order clip rail
-- [ ] `T12-02` Spoon rest near kettle stand
-- [ ] `T12-03` Daily-special plastic sleeve
-- [ ] `T12-04` Dish rack drip tray insert
-- [ ] `T12-05` Lidded condiment pail rack
-- [ ] `T12-06` Pie-slice display cover
-- [ ] `T12-07` Grease pencil board over prep shelf
-- [ ] `T12-08` Folded soup cup sleeves
-- [ ] `T12-09` Condiment bottle return caddy
-- [ ] `T12-10` Half-curled pastry display liner
+- [x] `T12-01` Restaurant order clip rail
+- [x] `T12-02` Spoon rest near kettle stand
+- [x] `T12-03` Daily-special plastic sleeve
+- [x] `T12-04` Dish rack drip tray insert
+- [x] `T12-05` Lidded condiment pail rack
+- [x] `T12-06` Pie-slice display cover
+- [x] `T12-07` Grease pencil board over prep shelf
+- [x] `T12-08` Folded soup cup sleeves
+- [x] `T12-09` Condiment bottle return caddy
+- [x] `T12-10` Half-curled pastry display liner
 
 ### T13 · End-of-shift store
 
-- [ ] `T13-01` Hinged till tray counting mat
-- [ ] `T13-02` Closed-out card receipt basket
-- [ ] `T13-03` Shop coat hook with apron
-- [ ] `T13-04` Checkout lane rope with floor bases
-- [ ] `T13-05` Throw cloth over a carton
-- [ ] `T13-06` Freezer-stock dividers
-- [ ] `T13-07` Half-boxed display placard
-- [ ] `T13-08` Taped chalkboard cover
-- [ ] `T13-09` Folded register dust cover
-- [ ] `T13-10` Coin-roll sorting tray
+- [x] `T13-01` Hinged till tray counting mat
+- [x] `T13-02` Closed-out card receipt basket
+- [x] `T13-03` Shop coat hook with apron
+- [x] `T13-04` Checkout lane rope with floor bases
+- [x] `T13-05` Throw cloth over a carton
+- [x] `T13-06` Freezer-stock dividers
+- [x] `T13-07` Half-boxed display placard
+- [x] `T13-08` Taped chalkboard cover
+- [x] `T13-09` Folded register dust cover
+- [x] `T13-10` Coin-roll sorting tray
 
 ### T14 · Lots between destinations
 
-- [ ] `T14-01` Paving stencil laydown prop
-- [ ] `T14-02` Skewed directional sign base
-- [ ] `T14-03` Fence pocket litter catcher
-- [ ] `T14-04` Curb-edge paint insert
-- [ ] `T14-05` Cart rope pickup loop display
-- [ ] `T14-06` Dumped roadside paper stack tie
-- [ ] `T14-07` Parking crate tied to rail
-- [ ] `T14-08` Painted visitor space number block
-- [ ] `T14-09` Pass-through service-lot gate
-- [ ] `T14-10` Pavement-level reflector cap
+- [x] `T14-01` Paving stencil laydown prop
+- [x] `T14-02` Skewed directional sign base
+- [x] `T14-03` Fence pocket litter catcher
+- [x] `T14-04` Curb-edge paint insert
+- [x] `T14-05` Cart rope pickup loop display
+- [x] `T14-06` Dumped roadside paper stack tie
+- [x] `T14-07` Parking crate tied to rail
+- [x] `T14-08` Painted visitor space number block
+- [x] `T14-09` Pass-through service-lot gate
+- [x] `T14-10` Pavement-level reflector cap
 
 ### T15 · Small errands that tell stories
 
-- [ ] `T15-01` Grocery-cart toddler-seat blanket
-- [ ] `T15-02` Greeting card left by counter
-- [ ] `T15-03` Takeout box on passenger seat
-- [ ] `T15-04` Clear lost-and-found folding tray
-- [ ] `T15-05` Old phone card display rack
-- [ ] `T15-06` Paint sample tabs on key ring
-- [ ] `T15-07` Taxi-call chalkboard notes
-- [ ] `T15-08` Counter house-key envelope
-- [ ] `T15-09` Porch ticket under doormat
-- [ ] `T15-10` Clear window drawing sheet
+- [x] `T15-01` Grocery-cart toddler-seat blanket
+- [x] `T15-02` Greeting card left by counter
+- [x] `T15-03` Takeout box on passenger seat
+- [x] `T15-04` Clear lost-and-found folding tray
+- [x] `T15-05` Old phone card display rack
+- [x] `T15-06` Paint sample tabs on key ring
+- [x] `T15-07` Taxi-call chalkboard notes
+- [x] `T15-08` Counter house-key envelope
+- [x] `T15-09` Porch ticket under doormat
+- [x] `T15-10` Clear window drawing sheet
 
 ## Memory Routes
 

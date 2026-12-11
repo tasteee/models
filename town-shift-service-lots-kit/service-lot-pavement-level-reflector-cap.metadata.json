@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "9f2ae18b-2fab-531e-9e17-793674433799",
+  "slug": "service-lot-pavement-level-reflector-cap",
+  "name": "Pavement-level reflector cap",
+  "description": "Very shallow independent decorative amber cap and attachment seat; no live wayfinding behavior or road rating.",
+  "category": "signage",
+  "subcategories": [
+    "labels"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Lots Between Destinations",
+    "Comanche",
+    "residential exterior",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.105,
+    "height": 0.01743,
+    "depth": 0.097,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.053,
+      0.0,
+      -0.051
+    ],
+    "max": [
+      0.052,
+      0.01743,
+      0.046
+    ],
+    "center": [
+      -0.0005,
+      0.008715,
+      -0.0025
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "road-seating-datum",
+      "type": "attachment",
+      "node": "service-lot-pavement-level-reflector-cap::road-seating-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "amber-cap-seat",
+      "type": "attachment",
+      "node": "service-lot-pavement-level-reflector-cap::amber-cap-seat",
+      "position": [
+        0.0,
+        0.0174,
+        0.015
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "service-lot-pavement-level-reflector-cap::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 152,
+    "vertex_count": 334,
+    "mesh_count": 22,
+    "primitive_count": 23,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 24560,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "service-lot-pavement-level-reflector-cap.glb",
+    "thumbnail": "service-lot-pavement-level-reflector-cap.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Very shallow independent decorative amber cap and attachment seat; no live wayfinding behavior or road rating.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "T14-10"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

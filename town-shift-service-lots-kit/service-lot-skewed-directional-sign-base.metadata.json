@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f72ead4f-7cbe-52b6-a30d-ff5223f1ea35",
+  "slug": "service-lot-skewed-directional-sign-base",
+  "name": "Skewed directional sign base",
+  "description": "Kicked-off crooked signpost with stable concrete footing, asymmetrical mounting details and replaceable generic arrow art. Not a road control.",
+  "category": "signage",
+  "subcategories": [
+    "road-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Lots Between Destinations",
+    "Comanche",
+    "residential exterior",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.578398,
+    "height": 0.827961,
+    "depth": 0.325975,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.380807,
+      0.0,
+      -0.163489
+    ],
+    "max": [
+      0.197591,
+      0.827961,
+      0.162486
+    ],
+    "center": [
+      -0.091608,
+      0.413981,
+      -0.000501
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground-base",
+      "type": "attachment",
+      "node": "service-lot-skewed-directional-sign-base::ground-base",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "paint-panel-skew-datu",
+      "type": "attachment",
+      "node": "service-lot-skewed-directional-sign-base::paint-panel-skew-datu",
+      "position": [
+        -0.142,
+        0.695,
+        -0.037
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "service-lot-skewed-directional-sign-base::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 380,
+    "vertex_count": 794,
+    "mesh_count": 10,
+    "primitive_count": 11,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 34808,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "service-lot-skewed-directional-sign-base.glb",
+    "thumbnail": "service-lot-skewed-directional-sign-base.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Kicked-off crooked signpost with stable concrete footing, asymmetrical mounting details and replaceable generic arrow art. Not a road control.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "T14-02"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

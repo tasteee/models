@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "d2162919-d08d-54dc-af85-5a59c5f4420c",
+  "slug": "service-lot-pass-through-gate",
+  "name": "Pass-through service-lot gate",
+  "description": "Permanently open scenic gate with separate panel hinge datum and a true nominal four-foot clear opening. No gate controls, animation, or collisions.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Lots Between Destinations",
+    "Comanche",
+    "residential exterior",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.4592,
+    "height": 1.19,
+    "depth": 0.8086,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.7296,
+      0.0,
+      -0.096
+    ],
+    "max": [
+      0.7296,
+      1.19,
+      0.7126
+    ],
+    "center": [
+      0.0,
+      0.595,
+      0.3083
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "clear-passage-left",
+      "type": "attachment",
+      "node": "service-lot-pass-through-gate::clear-passage-left",
+      "position": [
+        -0.6096,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "clear-passage-right",
+      "type": "attachment",
+      "node": "service-lot-pass-through-gate::clear-passage-right",
+      "position": [
+        0.6096,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "nominal-pass-through-center",
+      "type": "attachment",
+      "node": "service-lot-pass-through-gate::nominal-pass-through-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "decorative-hinge-axis",
+      "type": "attachment",
+      "node": "service-lot-pass-through-gate::decorative-hinge-axis",
+      "position": [
+        -0.6696,
+        0.157,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "service-lot-pass-through-gate::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 736,
+    "vertex_count": 1374,
+    "mesh_count": 21,
+    "primitive_count": 21,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 64300,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "service-lot-pass-through-gate.glb",
+    "thumbnail": "service-lot-pass-through-gate.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Permanently open scenic gate with separate panel hinge datum and a true nominal four-foot clear opening. No gate controls, animation, or collisions.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "T14-09"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

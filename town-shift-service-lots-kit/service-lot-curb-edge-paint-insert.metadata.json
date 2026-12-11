@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e1c1556d-b3c9-532b-ae83-b2731d8b4965",
+  "slug": "service-lot-curb-edge-paint-insert",
+  "name": "Curb-edge paint insert",
+  "description": "Forty-eight inch thin paint-capture zone carried by real curb-shaped support, with true matched strip datums. No pavement behavior.",
+  "category": "infrastructure",
+  "subcategories": [
+    "sidewalks"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Lots Between Destinations",
+    "Comanche",
+    "residential exterior",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2192,
+    "height": 0.13075,
+    "depth": 0.265,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6096,
+      0.0,
+      -0.132
+    ],
+    "max": [
+      0.6096,
+      0.13075,
+      0.133
+    ],
+    "center": [
+      0.0,
+      0.065375,
+      0.0005
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "curb-repeat-left",
+      "type": "attachment",
+      "node": "service-lot-curb-edge-paint-insert::curb-repeat-left",
+      "position": [
+        -0.6096,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "curb-repeat-right",
+      "type": "attachment",
+      "node": "service-lot-curb-edge-paint-insert::curb-repeat-right",
+      "position": [
+        0.6096,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "paint-capture-plane",
+      "type": "attachment",
+      "node": "service-lot-curb-edge-paint-insert::paint-capture-plane",
+      "position": [
+        0.0,
+        0.13075,
+        0.041
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "service-lot-curb-edge-paint-insert::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 66,
+    "vertex_count": 142,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 10140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "service-lot-curb-edge-paint-insert.glb",
+    "thumbnail": "service-lot-curb-edge-paint-insert.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Forty-eight inch thin paint-capture zone carried by real curb-shaped support, with true matched strip datums. No pavement behavior.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "T14-04"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
