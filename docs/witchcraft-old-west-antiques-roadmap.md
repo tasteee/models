@@ -14,6 +14,8 @@ For the game: witchcraft goes from ordinary cottage tools to understated superna
 
 **Kits 16–20 shipped:** [Ranch and Backcountry](ranch-and-backcountry.md) (50 models).
 
+**Kits 21–30 shipped:** [Rooms That Remember and the Antique Shop](rooms-that-remember-and-antique-shop.md) (100 models).
+
 | Kits | Wave | First assembly to test |
 | --- | --- | --- |
 | 01–05 | Witch’s workroom | Altar → herb table → potion bench → card reading → writing desk. |
@@ -359,76 +361,76 @@ Make heirlooms people might actually keep; then fill the resale shop, workshop, 
 
 Choose silhouettes distinguishable from already published modern sofas and armchairs.
 
-- [ ] `K21-01` **Curved fainting couch.** upholstered recamier shape with one raised end.
-- [ ] `K21-02` **Cane seat rocking chair.** open lower rails and balanced curved rockers.
-- [ ] `K21-03` **Pedestal sewing table.** small octagonal fold-up top and rotating support.
-- [ ] `K21-04` **Glass-front curio secretary.** fold-down writing front and arched upper cabinet.
-- [ ] `K21-05` **Corner display etagere.** triangular shallow shelves and fitted turned posts.
-- [ ] `K21-06` **Drop-leaf hall table.** independently hinged wings and move-ready supports.
-- [ ] `K21-07` **Tufted square piano stool.** central screw-post silhouette and padded top.
-- [ ] `K21-08` **Wind-up mantel clock.** rounded wood case, hinged face, and dial artwork slot.
-- [ ] `K21-09` **Cameo tabletop frame.** oval bezel and rear support leg that reaches the floor or table.
-- [ ] `K21-10` **Stained-glass table lamp.** segmented colored shade and removable bulb mesh.
+- [x] `K21-01` **Curved fainting couch.** upholstered recamier shape with one raised end.
+- [x] `K21-02` **Cane seat rocking chair.** open lower rails and balanced curved rockers.
+- [x] `K21-03` **Pedestal sewing table.** small octagonal fold-up top and rotating support.
+- [x] `K21-04` **Glass-front curio secretary.** fold-down writing front and arched upper cabinet.
+- [x] `K21-05` **Corner display etagere.** triangular shallow shelves and fitted turned posts.
+- [x] `K21-06` **Drop-leaf hall table.** independently hinged wings and move-ready supports.
+- [x] `K21-07` **Tufted square piano stool.** central screw-post silhouette and padded top.
+- [x] `K21-08` **Wind-up mantel clock.** rounded wood case, hinged face, and dial artwork slot.
+- [x] `K21-09` **Cameo tabletop frame.** oval bezel and rear support leg that reaches the floor or table.
+- [x] `K21-10` **Stained-glass table lamp.** segmented colored shade and removable bulb mesh.
 
 #### Kit 22: Old kitchen and pantry
 
 Model years of use through materials, not bent geometry on every item.
 
-- [ ] `K22-01` **Hand-crank wall coffee grinder.** glass hopper, crank pivot, and catch cup.
-- [ ] `K22-02` **Wood insulated icebox.** ice compartment, thick doors, and latching hardware.
-- [ ] `K22-03` **Stand-up butter churn.** large crock shape with tall removable dasher.
-- [ ] `K22-04` **Hand-crank kitchen mincer.** decorative countertop clamp and rounded body.
-- [ ] `K22-05` **Enamel bread box.** curved hinged lid and stamped vent field.
-- [ ] `K22-06` **Wire pie safe.** three shelves with swappable punched sheet panels.
-- [ ] `K22-07` **Jelly mold.** scalloped recess and sharply readable rim when inverted.
-- [ ] `K22-08` **Hanging copper swan kettle.** long curved spout and high loop handle.
-- [ ] `K22-09` **Comb-front enamel stove.** separate hinged doors and removable stove plates.
-- [ ] `K22-10` **Pantry stoneware jar with clamp lid.** glazed stoneware body and metal bail.
+- [x] `K22-01` **Hand-crank wall coffee grinder.** glass hopper, crank pivot, and catch cup.
+- [x] `K22-02` **Wood insulated icebox.** ice compartment, thick doors, and latching hardware.
+- [x] `K22-03` **Stand-up butter churn.** large crock shape with tall removable dasher.
+- [x] `K22-04` **Hand-crank kitchen mincer.** decorative countertop clamp and rounded body.
+- [x] `K22-05` **Enamel bread box.** curved hinged lid and stamped vent field.
+- [x] `K22-06` **Wire pie safe.** three shelves with swappable punched sheet panels.
+- [x] `K22-07` **Jelly mold.** scalloped recess and sharply readable rim when inverted.
+- [x] `K22-08` **Hanging copper swan kettle.** long curved spout and high loop handle.
+- [x] `K22-09` **Comb-front enamel stove.** separate hinged doors and removable stove plates.
+- [x] `K22-10` **Pantry stoneware jar with clamp lid.** glazed stoneware body and metal bail.
 
 #### Kit 23: Washday, sewing, and mending
 
 Keep interfaces shared with existing household clutter while adding period mechanisms.
 
-- [ ] `K23-01` **Treadle sewing machine cabinet.** working-scale tabletop and separate belt geometry.
-- [ ] `K23-02` **Foldaway ironing board stand.** X-shaped legs and fitted slip cover.
-- [ ] `K23-03` **Wood washboard.** corrugated center inset and handhold at the top.
-- [ ] `K23-04` **Hand-crank wringer over a tub.** independent rounded rollers and crank, display only.
-- [ ] `K23-05` **Lidded tin iron with handle.** iron-shaped body and separate hinged cap.
-- [ ] `K23-06` **Thread bobbin display spindle.** loop support with several removable spools.
-- [ ] `K23-07` **Hinged sewing basket.** wicker shell, cloth liner, and internal tool tray.
-- [ ] `K23-08` **Tailor's dress form on a stand.** fabric-covered wearable reference dummy, no rig.
-- [ ] `K23-09` **Spring embroidery hoop.** paired rings and replaceable fabric plane.
-- [ ] `K23-10` **Gravity iron rest.** asymmetrical cast platform with raised stand-off points.
+- [x] `K23-01` **Treadle sewing machine cabinet.** working-scale tabletop and separate belt geometry.
+- [x] `K23-02` **Foldaway ironing board stand.** X-shaped legs and fitted slip cover.
+- [x] `K23-03` **Wood washboard.** corrugated center inset and handhold at the top.
+- [x] `K23-04` **Hand-crank wringer over a tub.** independent rounded rollers and crank, display only.
+- [x] `K23-05` **Lidded tin iron with handle.** iron-shaped body and separate hinged cap.
+- [x] `K23-06` **Thread bobbin display spindle.** loop support with several removable spools.
+- [x] `K23-07` **Hinged sewing basket.** wicker shell, cloth liner, and internal tool tray.
+- [x] `K23-08` **Tailor's dress form on a stand.** fabric-covered wearable reference dummy, no rig.
+- [x] `K23-09` **Spring embroidery hoop.** paired rings and replaceable fabric plane.
+- [x] `K23-10` **Gravity iron rest.** asymmetrical cast platform with raised stand-off points.
 
 #### Kit 24: Attic trunks and family papers
 
 Make inserts reusable so the same photograph can show up elsewhere in game.
 
-- [ ] `K24-01` **Domed steamer trunk.** curved lid, narrow straps, and rounded chest corners.
-- [ ] `K24-02` **Flat quilt chest.** supported feet, small recessed key plate, and deep interior.
-- [ ] `K24-03` **Ice-skate carrying box.** slim long proportions and removable slotted divider.
-- [ ] `K24-04` **Window-side hatbox.** round paper cylinder and separate pull-off lid.
-- [ ] `K24-05` **Photo album with corner tabs.** open surfaces ready for family photos.
-- [ ] `K24-06` **Framed silhouette portrait.** recessed oval passe-partout with swap-in picture.
-- [ ] `K24-07` **Nested ribbon bundles in a tin.** separate ribbon insert and sliding tin lid.
-- [ ] `K24-08` **Shoebox of letters.** fitted lid, independently removable folded-paper packet.
-- [ ] `K24-09` **Calligraphy certificate on a board.** replaceable text texture and curled paper corners.
-- [ ] `K24-10` **Canvas travel case.** strapped asymmetric handle and removable label tag.
+- [x] `K24-01` **Domed steamer trunk.** curved lid, narrow straps, and rounded chest corners.
+- [x] `K24-02` **Flat quilt chest.** supported feet, small recessed key plate, and deep interior.
+- [x] `K24-03` **Ice-skate carrying box.** slim long proportions and removable slotted divider.
+- [x] `K24-04` **Window-side hatbox.** round paper cylinder and separate pull-off lid.
+- [x] `K24-05` **Photo album with corner tabs.** open surfaces ready for family photos.
+- [x] `K24-06` **Framed silhouette portrait.** recessed oval passe-partout with swap-in picture.
+- [x] `K24-07` **Nested ribbon bundles in a tin.** separate ribbon insert and sliding tin lid.
+- [x] `K24-08` **Shoebox of letters.** fitted lid, independently removable folded-paper packet.
+- [x] `K24-09` **Calligraphy certificate on a board.** replaceable text texture and curled paper corners.
+- [x] `K24-10` **Canvas travel case.** strapped asymmetric handle and removable label tag.
 
 #### Kit 25: Analog sight and sound
 
 Use screen and label slots; do not duplicate the existing late-2000s electronics.
 
-- [ ] `K25-01` **External-horn gramophone.** flared horn, supported tonearm, and round plinth.
-- [ ] `K25-02` **Cabinet record player.** flip-up cover, record bed, and separate speaker panel.
-- [ ] `K25-03` **Cathedral tube radio.** arched grille and replaceable dial face.
-- [ ] `K25-04` **Bakelite rotary desk phone.** separate handset and turnable dial.
-- [ ] `K25-05` **Wall crank telephone.** hanging receiver and horizontal lever mounting point.
-- [ ] `K25-06` **Folding bellows camera.** expandable bellows and detachable lens cap.
-- [ ] `K25-07` **Box brownie-style camera.** leatherette shell with two visible viewfinder windows.
-- [ ] `K25-08` **Slide projector with ring tray.** distinct round magazine and replaceable slide image.
-- [ ] `K25-09` **Reel-to-reel tape deck.** independently rotating hubs and removable reel faces.
-- [ ] `K25-10` **Mechanical adding machine.** raised keys and a visible paper roll channel.
+- [x] `K25-01` **External-horn gramophone.** flared horn, supported tonearm, and round plinth.
+- [x] `K25-02` **Cabinet record player.** flip-up cover, record bed, and separate speaker panel.
+- [x] `K25-03` **Cathedral tube radio.** arched grille and replaceable dial face.
+- [x] `K25-04` **Bakelite rotary desk phone.** separate handset and turnable dial.
+- [x] `K25-05` **Wall crank telephone.** hanging receiver and horizontal lever mounting point.
+- [x] `K25-06` **Folding bellows camera.** expandable bellows and detachable lens cap.
+- [x] `K25-07` **Box brownie-style camera.** leatherette shell with two visible viewfinder windows.
+- [x] `K25-08` **Slide projector with ring tray.** distinct round magazine and replaceable slide image.
+- [x] `K25-09` **Reel-to-reel tape deck.** independently rotating hubs and removable reel faces.
+- [x] `K25-10` **Mechanical adding machine.** raised keys and a visible paper roll channel.
 
 ### Repair shops and collections
 
@@ -436,73 +438,73 @@ Use screen and label slots; do not duplicate the existing late-2000s electronics
 
 Prioritize recognizable old bench meters over more standard modern hand tools.
 
-- [ ] `K26-01` **Cast iron bench scale with weights.** sliding beam and shaped weight tray.
-- [ ] `K26-02` **Hanging spring scale.** long body, number panel, and two anchor loops.
-- [ ] `K26-03` **Folding carpenter's rule.** short sections with visible brass pins.
-- [ ] `K26-04` **Wood-and-brass survey level.** barrel, removable tube, and vintage tripod interface.
-- [ ] `K26-05` **Wood hand-crank drill brace.** broad D sweep and visible center stem.
-- [ ] `K26-06` **Hand-operated bench drill press.** wheel crank and exposed frame, display asset.
-- [ ] `K26-07` **Lapidary display vise.** hinged jaw and small thumb screw profile.
-- [ ] `K26-08` **Saw set display tool.** cast clamp silhouette and shallow open mouth.
-- [ ] `K26-09` **Wheelwright's gauge.** long measuring arms and a readable central hinge.
-- [ ] `K26-10` **Enclosed workshop oil can.** flex-stem silhouette and removable finger lever.
+- [x] `K26-01` **Cast iron bench scale with weights.** sliding beam and shaped weight tray.
+- [x] `K26-02` **Hanging spring scale.** long body, number panel, and two anchor loops.
+- [x] `K26-03` **Folding carpenter's rule.** short sections with visible brass pins.
+- [x] `K26-04` **Wood-and-brass survey level.** barrel, removable tube, and vintage tripod interface.
+- [x] `K26-05` **Wood hand-crank drill brace.** broad D sweep and visible center stem.
+- [x] `K26-06` **Hand-operated bench drill press.** wheel crank and exposed frame, display asset.
+- [x] `K26-07` **Lapidary display vise.** hinged jaw and small thumb screw profile.
+- [x] `K26-08` **Saw set display tool.** cast clamp silhouette and shallow open mouth.
+- [x] `K26-09` **Wheelwright's gauge.** long measuring arms and a readable central hinge.
+- [x] `K26-10` **Enclosed workshop oil can.** flex-stem silhouette and removable finger lever.
 
 #### Kit 27: Vintage stores and service counters
 
 Build a recognizable resale shop frontage with reusable real-scale props.
 
-- [ ] `K27-01` **Curved glass candy counter.** glass dome and accessible trays.
-- [ ] `K27-02` **Pull-knob parts cabinet.** banks of steel drawers with replaceable label tags.
-- [ ] `K27-03` **Wall time-recorder clock.** paper entry slot and readable clockface.
-- [ ] `K27-04` **Antique brass cash register.** scalable mechanical keys and openable cash drawer.
-- [ ] `K27-05` **Belt-drive corner shop fan.** separate fan rotor inside supported guard contacts.
-- [ ] `K27-06` **Coin-op tabletop fortune viewer.** closed housing and replaceable message window.
-- [ ] `K27-07` **Key-cutting display cabinet.** printed rack back, slots, and removable examples.
-- [ ] `K27-08` **Cast sidewalk scale with dial.** step platform and separated dial cabinet.
-- [ ] `K27-09` **Feed-store oil display rack.** drip pan, propped shelf, and swappable labels.
-- [ ] `K27-10` **Rounded-front service-station cabinet.** old enamel face with replaceable lettering.
+- [x] `K27-01` **Curved glass candy counter.** glass dome and accessible trays.
+- [x] `K27-02` **Pull-knob parts cabinet.** banks of steel drawers with replaceable label tags.
+- [x] `K27-03` **Wall time-recorder clock.** paper entry slot and readable clockface.
+- [x] `K27-04` **Antique brass cash register.** scalable mechanical keys and openable cash drawer.
+- [x] `K27-05` **Belt-drive corner shop fan.** separate fan rotor inside supported guard contacts.
+- [x] `K27-06` **Coin-op tabletop fortune viewer.** closed housing and replaceable message window.
+- [x] `K27-07` **Key-cutting display cabinet.** printed rack back, slots, and removable examples.
+- [x] `K27-08` **Cast sidewalk scale with dial.** step platform and separated dial cabinet.
+- [x] `K27-09` **Feed-store oil display rack.** drip pan, propped shelf, and swappable labels.
+- [x] `K27-10` **Rounded-front service-station cabinet.** old enamel face with replaceable lettering.
 
 #### Kit 28: Vintage travel and roadside finds
 
 Stage this beside the freight and town kits; avoid ordinary new cars or furnishings.
 
-- [ ] `K28-01` **Rounded travel trailer shell.** separate door, tongue, and wheel nodes.
-- [ ] `K28-02` **Hardshell vanity travel case.** double curved shell and fitted inner mirror.
-- [ ] `K28-03` **Hinged windshield visor assembly.** metal surround and detachable fabric panel.
-- [ ] `K28-04` **Wall-mounted bicycle pump.** handle, bracket, and flexible-looking hose.
-- [ ] `K28-05` **Classic step-through bicycle.** separate wheels and pedal spindle.
-- [ ] `K28-06` **Whitewall pull-wagon.** low red bed and independently jointed handle.
-- [ ] `K28-07` **Leather toolbox roll.** open pockets and an adjustable closing strap.
-- [ ] `K28-08` **Aluminum roadside picnic hamper.** removable fitted dividers and folding handles.
-- [ ] `K28-09` **Glass globe oil display cabinet.** interchangeable globe and embossed steel shell, decor only.
-- [ ] `K28-10` **Footed enamel arrow sign.** bracketed direction face and swappable fictional paint.
+- [x] `K28-01` **Rounded travel trailer shell.** separate door, tongue, and wheel nodes.
+- [x] `K28-02` **Hardshell vanity travel case.** double curved shell and fitted inner mirror.
+- [x] `K28-03` **Hinged windshield visor assembly.** metal surround and detachable fabric panel.
+- [x] `K28-04` **Wall-mounted bicycle pump.** handle, bracket, and flexible-looking hose.
+- [x] `K28-05` **Classic step-through bicycle.** separate wheels and pedal spindle.
+- [x] `K28-06` **Whitewall pull-wagon.** low red bed and independently jointed handle.
+- [x] `K28-07` **Leather toolbox roll.** open pockets and an adjustable closing strap.
+- [x] `K28-08` **Aluminum roadside picnic hamper.** removable fitted dividers and folding handles.
+- [x] `K28-09` **Glass globe oil display cabinet.** interchangeable globe and embossed steel shell, decor only.
+- [x] `K28-10` **Footed enamel arrow sign.** bracketed direction face and swappable fictional paint.
 
 #### Kit 29: Collections, toys, and curios
 
 Make old objects feel handled. Let open and closed parts share the same mesh asset.
 
-- [ ] `K29-01` **Mechanical tin wind-up bird.** articulated wings and key socket, no baked behavior.
-- [ ] `K29-02` **Cast ride-on toy tractor.** separate rear wheels and turnable steering bar.
-- [ ] `K29-03` **Spinning tin top with loop handle.** narrow tip and supported display cradle.
-- [ ] `K29-04` **Wood toy train locomotive.** coupled wheel rods and named wheel pivots.
-- [ ] `K29-05` **Roller-style pull duck.** rocking body on a pair of offset cams.
-- [ ] `K29-06` **Music box with pinned barrel.** a lid, hinged top, and separate cylinder.
-- [ ] `K29-07` **Shadow lantern with moving silhouette slot.** paper insert and visible frame.
-- [ ] `K29-08` **Double glass snow globe souvenir.** dome, swap-in sculpt, and grounded base.
-- [ ] `K29-09` **Coin collection fold-out.** staggered pockets with generic removable tokens.
-- [ ] `K29-10` **Pull-string marionette on a stand.** decorative puppet and visually attached cords.
+- [x] `K29-01` **Mechanical tin wind-up bird.** articulated wings and key socket, no baked behavior.
+- [x] `K29-02` **Cast ride-on toy tractor.** separate rear wheels and turnable steering bar.
+- [x] `K29-03` **Spinning tin top with loop handle.** narrow tip and supported display cradle.
+- [x] `K29-04` **Wood toy train locomotive.** coupled wheel rods and named wheel pivots.
+- [x] `K29-05` **Roller-style pull duck.** rocking body on a pair of offset cams.
+- [x] `K29-06` **Music box with pinned barrel.** a lid, hinged top, and separate cylinder.
+- [x] `K29-07` **Shadow lantern with moving silhouette slot.** paper insert and visible frame.
+- [x] `K29-08` **Double glass snow globe souvenir.** dome, swap-in sculpt, and grounded base.
+- [x] `K29-09` **Coin collection fold-out.** staggered pockets with generic removable tokens.
+- [x] `K29-10` **Pull-string marionette on a stand.** decorative puppet and visually attached cords.
 
 #### Kit 30: Salvage and weathered architectural details
 
 Build these to snap onto earlier shell kits; age is a material variant unless geometry really changes.
 
-- [ ] `K30-01` **Reclaimed iron radiating vent cover.** framed open grille and mounting flange.
-- [ ] `K30-02` **Scroll-cast shelf bracket.** real screw regions and an uninterrupted support surface.
-- [ ] `K30-03` **Ornate mortise lock door plate.** separate decorative knob and backplate.
-- [ ] `K30-04` **Old sash window weight display.** cast body and connected cord eye.
-- [ ] `K30-05` **Potbelly wall stove guard rail.** curved repeat segment with matching ends.
-- [ ] `K30-06` **Patinated stained-glass transom insert.** replaceable panes on a measured rectangular frame.
-- [ ] `K30-07` **Pair of crossed ceiling tin sample panels.** repeating raised stamped pattern with flat mounting faces.
-- [ ] `K30-08` **Cast porcelain clawfoot tub foot.** mounting tab and seated ground underside.
-- [ ] `K30-09` **Fretwork corner spandrel.** joined scroll silhouette sized to a modular post and beam.
-- [ ] `K30-10` **Reclaimed stained-glass cabinet door.** opens on a named hinge with editable panel design.
+- [x] `K30-01` **Reclaimed iron radiating vent cover.** framed open grille and mounting flange.
+- [x] `K30-02` **Scroll-cast shelf bracket.** real screw regions and an uninterrupted support surface.
+- [x] `K30-03` **Ornate mortise lock door plate.** separate decorative knob and backplate.
+- [x] `K30-04` **Old sash window weight display.** cast body and connected cord eye.
+- [x] `K30-05` **Potbelly wall stove guard rail.** curved repeat segment with matching ends.
+- [x] `K30-06` **Patinated stained-glass transom insert.** replaceable panes on a measured rectangular frame.
+- [x] `K30-07` **Pair of crossed ceiling tin sample panels.** repeating raised stamped pattern with flat mounting faces.
+- [x] `K30-08` **Cast porcelain clawfoot tub foot.** mounting tab and seated ground underside.
+- [x] `K30-09` **Fretwork corner spandrel.** joined scroll silhouette sized to a modular post and beam.
+- [x] `K30-10` **Reclaimed stained-glass cabinet door.** opens on a named hinge with editable panel design.
