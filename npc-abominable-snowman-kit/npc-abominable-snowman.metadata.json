@@ -107,7 +107,7 @@
     "primitive_count": 11,
     "material_count": 11,
     "texture_count": 0,
-    "file_size_bytes": 453872,
+    "file_size_bytes": 583896,
     "has_animations": true,
     "has_skinning": true,
     "uses_transparency": false,
@@ -381,6 +381,80 @@
       },
       "outfitColors": {},
       "storage": "Per instance appearance state; no duplicate color GLBs."
+    },
+    "battleAnimation": {
+      "formatVersion": 1,
+      "source": "battle-cues.json",
+      "rootMotion": "in-place",
+      "clips": [
+        {
+          "name": "Battle_Idle",
+          "durationSeconds": 1.8,
+          "loop": true,
+          "eventsSeconds": {
+            "ready": 0.0,
+            "breath_peak": 0.8333,
+            "loop": 1.8
+          },
+          "detail": ""
+        },
+        {
+          "name": "Battle_Flinch",
+          "durationSeconds": 0.86667,
+          "loop": false,
+          "eventsSeconds": {
+            "windup": 0.0333,
+            "strike": 0.1333,
+            "recoil_peak": 0.2667,
+            "recovery": 0.5333,
+            "end": 0.8667
+          },
+          "detail": ""
+        },
+        {
+          "name": "Battle_Down",
+          "durationSeconds": 2.16667,
+          "loop": false,
+          "eventsSeconds": {
+            "windup": 0.1,
+            "first_knee_drops": 0.5333,
+            "strike": 1.0667,
+            "recovery": 1.4,
+            "end": 2.1667
+          },
+          "detail": ""
+        },
+        {
+          "name": "Yeti_StompRoar",
+          "durationSeconds": 2.46667,
+          "loop": false,
+          "eventsSeconds": {
+            "windup": 0.3333,
+            "raised_foot": 0.7333,
+            "strike": 1.1,
+            "roar_start": 1.3667,
+            "roar_peak": 1.5667,
+            "recovery": 1.9667,
+            "end": 2.4667
+          },
+          "detail": ""
+        },
+        {
+          "name": "Yeti_OverheadSlam",
+          "durationSeconds": 2.2,
+          "loop": false,
+          "eventsSeconds": {
+            "windup": 0.2667,
+            "overhead_hold_start": 0.7667,
+            "overhead_hold_end": 0.9,
+            "strike": 1.2333,
+            "recoil": 1.4667,
+            "recovery": 1.7667,
+            "end": 2.2
+          },
+          "detail": ""
+        }
+      ]
     }
   },
   "license": {

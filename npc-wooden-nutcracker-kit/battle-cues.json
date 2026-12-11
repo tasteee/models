@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "assetId": "f44aa800-4127-539b-9bb9-ae65a2b83252",
+  "coordinate": "glTF +Y up, +Z forward",
+  "rootMotion": "in-place",
+  "clips": [
+    {
+      "name": "Battle_Idle",
+      "durationSeconds": 1.6,
+      "loop": true,
+      "eventsSeconds": {
+        "ready": 0.0,
+        "clockwork_peak": 0.7,
+        "loop": 1.6
+      },
+      "detail": ""
+    },
+    {
+      "name": "Battle_Flinch",
+      "durationSeconds": 0.8,
+      "loop": false,
+      "eventsSeconds": {
+        "contact": 0.0667,
+        "recoil_peak": 0.1667,
+        "recover": 0.5,
+        "done": 0.8
+      },
+      "detail": ""
+    },
+    {
+      "name": "Battle_Down",
+      "durationSeconds": 1.56667,
+      "loop": false,
+      "eventsSeconds": {
+        "stagger": 0.2,
+        "tip": 0.4333,
+        "contact": 0.8667,
+        "settle": 1.2667,
+        "done": 1.5667
+      },
+      "detail": ""
+    },
+    {
+      "name": "Nutcracker_WindupSmash",
+      "durationSeconds": 1.26667,
+      "loop": false,
+      "eventsSeconds": {
+        "windup": 0.1667,
+        "cocked": 0.3667,
+        "commit": 0.5333,
+        "contact": 0.7,
+        "recover": 0.9667,
+        "done": 1.2667
+      },
+      "detail": ""
+    },
+    {
+      "name": "Nutcracker_SpringKick",
+      "durationSeconds": 1.2,
+      "loop": false,
+      "eventsSeconds": {
+        "coil": 0.2667,
+        "launch": 0.4,
+        "contact": 0.6,
+        "land": 0.8667,
+        "recover": 0.9667,
+        "done": 1.2
+      },
+      "detail": ""
+    }
+  ]
+}

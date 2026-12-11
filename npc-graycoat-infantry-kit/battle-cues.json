@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "assetId": "6fb5383e-97cb-549d-9c26-c14d752788f6",
+  "coordinate": "glTF +Y up, +Z forward",
+  "rootMotion": "in-place",
+  "clips": [
+    {
+      "name": "Battle_Idle",
+      "durationSeconds": 1.6,
+      "loop": true,
+      "eventsSeconds": {
+        "ready": 0.0,
+        "breath_peak": 0.8,
+        "loop": 1.6
+      },
+      "detail": ""
+    },
+    {
+      "name": "Battle_Flinch",
+      "durationSeconds": 0.83333,
+      "loop": false,
+      "eventsSeconds": {
+        "contact": 0.1,
+        "recoil_peak": 0.2,
+        "recover": 0.5333,
+        "done": 0.8333
+      },
+      "detail": ""
+    },
+    {
+      "name": "Battle_Down",
+      "durationSeconds": 1.73333,
+      "loop": false,
+      "eventsSeconds": {
+        "stagger": 0.2,
+        "collapse": 0.5333,
+        "contact": 1.0667,
+        "settle": 1.3667,
+        "done": 1.7333
+      },
+      "detail": ""
+    },
+    {
+      "name": "Graycoat_ShoulderRush",
+      "durationSeconds": 1.1,
+      "loop": false,
+      "eventsSeconds": {
+        "windup": 0.2333,
+        "drive": 0.3667,
+        "contact": 0.5333,
+        "recover": 0.8,
+        "done": 1.1
+      },
+      "detail": ""
+    },
+    {
+      "name": "Graycoat_WideSwing",
+      "durationSeconds": 1.2,
+      "loop": false,
+      "eventsSeconds": {
+        "windup": 0.3333,
+        "commit": 0.5,
+        "contact": 0.6667,
+        "recover": 0.9333,
+        "done": 1.2
+      },
+      "detail": ""
+    }
+  ]
+}
