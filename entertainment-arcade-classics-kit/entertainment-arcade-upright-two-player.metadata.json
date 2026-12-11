@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "fc0e0acb-e920-5739-84d1-2016d50cf633",
+  "slug": "entertainment-arcade-upright-two-player",
+  "name": "Full upright two-player CRT arcade cabinet",
+  "description": "Full upright two-player CRT arcade cabinet with era-inspired fictional painted graphic accents; no manufacturer or playable game embedded.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Full upright two-player CRT arcade cabinet",
+    "retro arcade",
+    "arcade game cabinet",
+    "coin op"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.756,
+    "height": 1.929,
+    "depth": 0.885461,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.378,
+      0.0,
+      -0.3945
+    ],
+    "max": [
+      0.378,
+      1.929,
+      0.490961
+    ],
+    "center": [
+      0.0,
+      0.9645,
+      0.048231
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "black",
+    "blue",
+    "orange",
+    "red",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "screen",
+      "type": "attachment",
+      "node": "entertainment-arcade-upright-two-player::screen",
+      "position": [
+        0.0,
+        1.345,
+        0.358
+      ],
+      "rotation": [
+        -0.089879,
+        0.0,
+        0.0,
+        0.995953
+      ]
+    },
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "entertainment-arcade-upright-two-player::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1958,
+    "vertex_count": 3954,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 148660,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "entertainment-arcade-upright-two-player.glb",
+    "thumbnail": "entertainment-arcade-upright-two-player.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor-centered, glTF +Z toward principal player, glTF +Y up. Texture slot uses full rectangular UV0. Static visual prop only.",
+      "visual_only": true
+    },
+    "screen_surface": {
+      "node": "Upright_CRT_Screen",
+      "material": "Upright CRT independent screen",
+      "anchor": "entertainment-arcade-upright-two-player::screen",
+      "has_full_quad_uv0": true,
+      "video_playback_implemented": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "screen",
+      "material": "Upright CRT independent screen",
+      "label": "Replaceable screen",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "emissive-color",
+        "emissive-strength"
+      ],
+      "defaults": {
+        "base-color": [
+          0.05400000140070915,
+          0.17100000381469727,
+          0.20000000298023224,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "88dcfd65-3e39-56b8-8092-e36527e78c7c",
+  "slug": "cinema-countertop-popcorn-popper",
+  "name": "Glass-sided countertop popcorn machine",
+  "description": "Hollow cabinet with named separate glass and kettle. Art only, no heat or animation.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Cinema Concessions and Popcorn",
+    "Comanche",
+    "residential home",
+    "tabletop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.585,
+    "height": 0.6775,
+    "depth": 0.4655,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2925,
+      0.0,
+      -0.2245
+    ],
+    "max": [
+      0.2925,
+      0.6775,
+      0.241
+    ],
+    "center": [
+      0.0,
+      0.33875,
+      0.00825
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "red",
+    "gray",
+    "orange",
+    "green",
+    "black",
+    "yellow",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "countertop",
+      "type": "attachment",
+      "node": "cinema-countertop-popcorn-popper::countertop",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "kettle-pivot",
+      "type": "attachment",
+      "node": "cinema-countertop-popcorn-popper::kettle-pivot",
+      "position": [
+        0.158,
+        0.446,
+        -0.056
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "cinema-countertop-popcorn-popper::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2324,
+    "vertex_count": 4964,
+    "mesh_count": 58,
+    "primitive_count": 58,
+    "material_count": 12,
+    "texture_count": 0,
+    "file_size_bytes": 209740,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "cinema-countertop-popcorn-popper.glb",
+    "thumbnail": "cinema-countertop-popcorn-popper.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Base center, glTF +Z is front. Hollow cabinet with named separate glass and kettle. Art only, no heat or animation.",
+      "static_visual_only": true
+    },
+    "glazing": {
+      "material": "Cinema independent clear glazing",
+      "exportedSeparately": true
+    },
+    "kettle": {
+      "node": "Hinged kettle - separate visual shell",
+      "pivot": "cinema-countertop-popcorn-popper::kettle-pivot",
+      "motionIncluded": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

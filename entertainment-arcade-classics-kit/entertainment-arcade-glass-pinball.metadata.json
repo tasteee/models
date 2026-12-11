@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0deb2bcc-de0e-5c86-9453-336b2f9a1f0f",
+  "slug": "entertainment-arcade-glass-pinball",
+  "name": "Glass-top arcade pinball cabinet",
+  "description": "Glass-top arcade pinball cabinet with era-inspired fictional painted graphic accents; no manufacturer or playable game embedded.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Glass-top arcade pinball cabinet",
+    "retro arcade",
+    "arcade game cabinet",
+    "coin op"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.706,
+    "height": 1.651947,
+    "depth": 1.375558,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.353,
+      -0.000947,
+      -0.6725
+    ],
+    "max": [
+      0.353,
+      1.651,
+      0.703058
+    ],
+    "center": [
+      0.0,
+      0.825026,
+      0.015279
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "blue",
+    "gray",
+    "black",
+    "orange",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "score-screen",
+      "type": "attachment",
+      "node": "entertainment-arcade-glass-pinball::score-screen",
+      "position": [
+        0.0,
+        1.394,
+        -0.404
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "entertainment-arcade-glass-pinball::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1616,
+    "vertex_count": 3356,
+    "mesh_count": 3,
+    "primitive_count": 12,
+    "material_count": 12,
+    "texture_count": 0,
+    "file_size_bytes": 129496,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "entertainment-arcade-glass-pinball.glb",
+    "thumbnail": "entertainment-arcade-glass-pinball.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor-centered, glTF +Z toward principal player, glTF +Y up. Texture slot uses full rectangular UV0. Static visual prop only.",
+      "visual_only": true,
+      "separate_alpha_blend_glass": true
+    },
+    "screen_surface": {
+      "node": "Pinball_Backbox_Display",
+      "material": "Pinball backbox independent screen",
+      "anchor": "entertainment-arcade-glass-pinball::score-screen",
+      "has_full_quad_uv0": true,
+      "video_playback_implemented": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "screen",
+      "material": "Pinball backbox independent screen",
+      "label": "Replaceable screen",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "emissive-color",
+        "emissive-strength"
+      ],
+      "defaults": {
+        "base-color": [
+          0.18400000035762787,
+          0.07599999755620956,
+          0.11999999731779099,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}

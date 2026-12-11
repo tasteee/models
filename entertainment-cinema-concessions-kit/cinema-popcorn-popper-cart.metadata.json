@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "bc609355-b714-574a-b6bc-6d3f8d77e22b",
+  "slug": "cinema-popcorn-popper-cart",
+  "name": "Brass-wheel popcorn machine cart",
+  "description": "Full countertop at 0.889 m, defined top seat and separately authored vintage wheel geometry.",
+  "category": "furniture",
+  "subcategories": [
+    "storage"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Cinema Concessions and Popcorn",
+    "Comanche",
+    "residential home",
+    "ground"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.769,
+    "height": 0.889,
+    "depth": 0.514,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.357,
+      0.0,
+      -0.257
+    ],
+    "max": [
+      0.412,
+      0.889,
+      0.257
+    ],
+    "center": [
+      0.0275,
+      0.4445,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "orange",
+    "red",
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "machine-seat",
+      "type": "attachment",
+      "node": "cinema-popcorn-popper-cart::machine-seat",
+      "position": [
+        0.0,
+        0.889,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "cinema-popcorn-popper-cart::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1508,
+    "vertex_count": 2832,
+    "mesh_count": 43,
+    "primitive_count": 43,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 130420,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "cinema-popcorn-popper-cart.glb",
+    "thumbnail": "cinema-popcorn-popper-cart.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Base center, glTF +Z is front. Full countertop at 0.889 m, defined top seat and separately authored vintage wheel geometry.",
+      "static_visual_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

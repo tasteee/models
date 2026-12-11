@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e90e3fe1-c168-5c7c-94da-653e776e62c2",
+  "slug": "entertainment-arcade-cocktail-two-side",
+  "name": "Seated cocktail two-side arcade table",
+  "description": "Seated cocktail two-side arcade table with era-inspired fictional painted graphic accents; no manufacturer or playable game embedded.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Seated cocktail two-side arcade table",
+    "retro arcade",
+    "arcade game cabinet",
+    "coin op"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.846,
+    "height": 0.722,
+    "depth": 0.715,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.423,
+      -0.0,
+      -0.3575
+    ],
+    "max": [
+      0.423,
+      0.722,
+      0.3575
+    ],
+    "center": [
+      0.0,
+      0.361,
+      -0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber",
+    "wood"
+  ],
+  "colors": [
+    "gray",
+    "black",
+    "brown",
+    "blue",
+    "red",
+    "orange",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "screen-up",
+      "type": "attachment",
+      "node": "entertainment-arcade-cocktail-two-side::screen-up",
+      "position": [
+        0.0,
+        0.683,
+        0.0
+      ],
+      "rotation": [
+        -0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ]
+    },
+    {
+      "id": "player-one",
+      "type": "attachment",
+      "node": "entertainment-arcade-cocktail-two-side::player-one",
+      "position": [
+        0.0,
+        0.633,
+        0.302
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "player-two",
+      "type": "attachment",
+      "node": "entertainment-arcade-cocktail-two-side::player-two",
+      "position": [
+        0.0,
+        0.633,
+        -0.302
+      ],
+      "rotation": [
+        -1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "entertainment-arcade-cocktail-two-side::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1514,
+    "vertex_count": 3124,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 117696,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "entertainment-arcade-cocktail-two-side.glb",
+    "thumbnail": "entertainment-arcade-cocktail-two-side.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor-centered, glTF +Z toward principal player, glTF +Y up. Texture slot uses full rectangular UV0. Static visual prop only.",
+      "visual_only": true
+    },
+    "screen_surface": {
+      "node": "Cocktail_Table_Screen",
+      "material": "Cocktail independent screen",
+      "anchor": "entertainment-arcade-cocktail-two-side::screen-up",
+      "has_full_quad_uv0": true,
+      "video_playback_implemented": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "screen",
+      "material": "Cocktail independent screen",
+      "label": "Replaceable screen",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "emissive-color",
+        "emissive-strength"
+      ],
+      "defaults": {
+        "base-color": [
+          0.041999999433755875,
+          0.1899999976158142,
+          0.164000004529953,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}

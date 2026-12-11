@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7e918df1-0905-5c10-9727-a09fddb4fd8f",
+  "slug": "mall-atrium-static-escalator",
+  "name": "Static mall escalator, three-meter rise",
+  "description": "Static mall escalator, three-meter rise. Original fictional mall game art.",
+  "category": "architecture",
+  "subcategories": [
+    "stairs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Shopping Mall Atrium",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.428,
+    "height": 3.971,
+    "depth": 6.8,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.714,
+      -0.047,
+      -6.8
+    ],
+    "max": [
+      0.714,
+      3.924,
+      0.0
+    ],
+    "center": [
+      0.0,
+      1.9385,
+      -3.4
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber",
+    "glass"
+  ],
+  "colors": [
+    "blue",
+    "orange",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "lower-landing",
+      "type": "attachment",
+      "node": "mall-atrium-static-escalator::lower-landing",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "upper-landing",
+      "type": "attachment",
+      "node": "mall-atrium-static-escalator::upper-landing",
+      "position": [
+        0.0,
+        3.0,
+        -6.8
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lower-tread",
+      "type": "attachment",
+      "node": "mall-atrium-static-escalator::lower-tread",
+      "position": [
+        0.0,
+        0.15,
+        -0.7
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "upper-tread",
+      "type": "attachment",
+      "node": "mall-atrium-static-escalator::upper-tread",
+      "position": [
+        0.0,
+        3.0,
+        -6.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2172,
+    "vertex_count": 4480,
+    "mesh_count": 124,
+    "primitive_count": 124,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 240044,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-atrium-static-escalator.glb",
+    "thumbnail": "mall-atrium-static-escalator.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Lower landing at origin, goes away from front along glTF −Z. Upper landing at (0,3.0,−6.8) m glTF. No physics, motion or person transport included.",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "04b5584d-061f-5f6c-a592-73743a04aeae",
+  "slug": "mall-cinema-aisle-step-edge-light",
+  "name": "Three-foot cinema step-edge light",
+  "description": "Low-profile black nosing strip with independently colored amber emissive sections and three-foot repeat datums.",
+  "category": "lighting",
+  "subcategories": [
+    "wall-lights"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Three-foot cinema step-edge light",
+    "Movie theater",
+    "Cinema",
+    "Mall entertainment",
+    "Auditorium"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.9144,
+    "height": 0.052,
+    "depth": 0.09485,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4572,
+      -0.052,
+      -0.0345
+    ],
+    "max": [
+      0.4572,
+      0.0,
+      0.06035
+    ],
+    "center": [
+      0.0,
+      -0.026,
+      0.012925
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "step-edge-top",
+      "type": "attachment",
+      "node": "mall-cinema-aisle-step-edge-light::step-edge-top",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "repeat-left",
+      "type": "attachment",
+      "node": "mall-cinema-aisle-step-edge-light::repeat-left",
+      "position": [
+        -0.4572,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "repeat-right",
+      "type": "attachment",
+      "node": "mall-cinema-aisle-step-edge-light::repeat-right",
+      "position": [
+        0.4572,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 440,
+    "vertex_count": 960,
+    "mesh_count": 10,
+    "primitive_count": 10,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 40412,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-cinema-aisle-step-edge-light.glb",
+    "thumbnail": "mall-cinema-aisle-step-edge-light.webp"
+  },
+  "extensions": {
+    "staticGameArt": true,
+    "forward": "+Z glTF",
+    "renderLightingOrPlaybackIncluded": false,
+    "seamRepeat_m": 0.9144,
+    "emissionPreset": "Aisle amber LED diffuser",
+    "mountNote": "Set origin at upper tread front edge; wraps 52 mm below tread. No embedded light objects."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

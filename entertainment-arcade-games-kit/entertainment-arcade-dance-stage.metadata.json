@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "8ae75656-6e64-5c8a-8963-c1ce7af31bae",
+  "slug": "entertainment-arcade-dance-stage",
+  "name": "Two-player dance rhythm stage",
+  "description": "A two-player dance cabinet with arrow tiles, anchored rear rails and independent screen.",
+  "category": "toys",
+  "subcategories": [
+    "games"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Two-player dance rhythm stage",
+    "arcade",
+    "entertainment",
+    "late 2000s"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.838,
+    "height": 1.927,
+    "depth": 1.5185,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.919,
+      0.0,
+      -0.7905
+    ],
+    "max": [
+      0.919,
+      1.927,
+      0.728
+    ],
+    "center": [
+      0.0,
+      0.9635,
+      -0.03125
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "blue",
+    "red",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "screen",
+      "type": "attachment",
+      "node": "entertainment-arcade-dance-stage::screen",
+      "position": [
+        0.0,
+        1.499,
+        -0.271
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "left-player-center",
+      "type": "attachment",
+      "node": "entertainment-arcade-dance-stage::left-player-center",
+      "position": [
+        -0.476,
+        0.131,
+        0.267
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "right-player-center",
+      "type": "attachment",
+      "node": "entertainment-arcade-dance-stage::right-player-center",
+      "position": [
+        0.476,
+        0.131,
+        0.267
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "entertainment-arcade-dance-stage::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2176,
+    "vertex_count": 4814,
+    "mesh_count": 1,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 177672,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "entertainment-arcade-dance-stage.glb",
+    "thumbnail": "entertainment-arcade-dance-stage.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ground-centered. Functions shown are art only. +Y up and +Z forward in glTF, −Y forward in Blender.",
+      "static_art_only": true
+    },
+    "screen": {
+      "material": "Rhythm_Screen",
+      "anchor": "entertainment-arcade-dance-stage::screen",
+      "preserve_uv": false,
+      "replace_by": "Material change, procedural mapping or player-facing plane at datum. No media player included."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

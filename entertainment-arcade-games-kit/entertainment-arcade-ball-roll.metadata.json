@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "5fb55762-9577-54ac-98c2-68affd135e37",
+  "slug": "entertainment-arcade-ball-roll",
+  "name": "Ramp ball-roll arcade cabinet",
+  "description": "A shallow visual launch ramp with five open ring portals into recessed catch cups.",
+  "category": "toys",
+  "subcategories": [
+    "games"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Ramp ball-roll arcade cabinet",
+    "arcade",
+    "entertainment",
+    "late 2000s"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.771,
+    "height": 1.682,
+    "depth": 2.09,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3855,
+      0.0,
+      -1.048
+    ],
+    "max": [
+      0.3855,
+      1.682,
+      1.042
+    ],
+    "center": [
+      0.0,
+      0.841,
+      -0.003
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "black",
+    "orange",
+    "gray",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "score-screen",
+      "type": "attachment",
+      "node": "entertainment-arcade-ball-roll::score-screen",
+      "position": [
+        0.0,
+        1.607,
+        -0.671
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ball-return",
+      "type": "attachment",
+      "node": "entertainment-arcade-ball-roll::ball-return",
+      "position": [
+        0.0,
+        0.755,
+        1.004
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "entertainment-arcade-ball-roll::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2352,
+    "vertex_count": 4436,
+    "mesh_count": 1,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 165408,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "entertainment-arcade-ball-roll.glb",
+    "thumbnail": "entertainment-arcade-ball-roll.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ground-centered. Functions shown are art only. +Y up and +Z forward in glTF, −Y forward in Blender.",
+      "static_art_only": true
+    },
+    "screen": {
+      "material": "BallRoll_Score_Display",
+      "anchor": "entertainment-arcade-ball-roll::score-screen",
+      "preserve_uv": false,
+      "replace_by": "Material change, procedural mapping or player-facing plane at datum. No media player included."
+    },
+    "ball_target_openings": {
+      "portals": 5,
+      "actual_recess": true,
+      "not_a_simulation": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

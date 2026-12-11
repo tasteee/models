@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "69cff490-a66f-5399-9862-c5e8ba461ab1",
+  "slug": "mall-cinema-screen-16x9",
+  "name": "Modular 16:9 cinema screen",
+  "description": "True 6.4 × 3.6 m UV-mapped active area, with a separately replaceable display material; no playback is included.",
+  "category": "electronics",
+  "subcategories": [
+    "televisions"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Modular 16:9 cinema screen",
+    "Movie theater",
+    "Cinema",
+    "Mall entertainment",
+    "Auditorium"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 6.56,
+    "height": 3.762,
+    "depth": 0.064,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -3.28,
+      -0.001,
+      0.0
+    ],
+    "max": [
+      3.28,
+      3.761,
+      0.064
+    ],
+    "center": [
+      0.0,
+      1.88,
+      0.032
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "black",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "mall-cinema-screen-16x9::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "display-center",
+      "type": "attachment",
+      "node": "mall-cinema-screen-16x9::display-center",
+      "position": [
+        0.0,
+        1.88,
+        0.0515
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "image-bottom-left",
+      "type": "attachment",
+      "node": "mall-cinema-screen-16x9::image-bottom-left",
+      "position": [
+        -3.2,
+        0.08,
+        0.0515
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "image-top-right",
+      "type": "attachment",
+      "node": "mall-cinema-screen-16x9::image-top-right",
+      "position": [
+        3.2,
+        3.68,
+        0.0515
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 222,
+    "vertex_count": 484,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 21652,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-cinema-screen-16x9.glb",
+    "thumbnail": "mall-cinema-screen-16x9.webp"
+  },
+  "extensions": {
+    "staticGameArt": true,
+    "forward": "+Z glTF",
+    "renderLightingOrPlaybackIncluded": false,
+    "surfaceNode": "CINEMA_SCREEN_SURFACE",
+    "material": "CinemaScreen_Display",
+    "uvChannel": 0,
+    "displayWidth_m": 6.4,
+    "displayHeight_m": 3.6,
+    "wallMount": "mall-cinema-screen-16x9::wall-mount",
+    "wallMountNote": "Place zero at centered bottom edge of its opaque backing."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

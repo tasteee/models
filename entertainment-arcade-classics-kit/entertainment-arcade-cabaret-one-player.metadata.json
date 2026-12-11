@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7e1527b3-58aa-5f60-8c8e-48ebd6085ad8",
+  "slug": "entertainment-arcade-cabaret-one-player",
+  "name": "Compact cabaret one-player cabinet",
+  "description": "Compact cabaret one-player cabinet with era-inspired fictional painted graphic accents; no manufacturer or playable game embedded.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Compact cabaret one-player cabinet",
+    "retro arcade",
+    "arcade game cabinet",
+    "coin op"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.503,
+    "height": 1.465,
+    "depth": 0.672757,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2515,
+      0.0,
+      -0.303
+    ],
+    "max": [
+      0.2515,
+      1.465,
+      0.369757
+    ],
+    "center": [
+      0.0,
+      0.7325,
+      0.033378
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber",
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "black",
+    "orange",
+    "blue",
+    "gray",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "screen",
+      "type": "attachment",
+      "node": "entertainment-arcade-cabaret-one-player::screen",
+      "position": [
+        0.0,
+        1.134,
+        0.301
+      ],
+      "rotation": [
+        -0.07493,
+        0.0,
+        0.0,
+        0.997189
+      ]
+    },
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "entertainment-arcade-cabaret-one-player::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1278,
+    "vertex_count": 2684,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 103904,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "entertainment-arcade-cabaret-one-player.glb",
+    "thumbnail": "entertainment-arcade-cabaret-one-player.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor-centered, glTF +Z toward principal player, glTF +Y up. Texture slot uses full rectangular UV0. Static visual prop only.",
+      "visual_only": true
+    },
+    "screen_surface": {
+      "node": "Cabaret_CRT_Screen",
+      "material": "Cabaret CRT independent screen",
+      "anchor": "entertainment-arcade-cabaret-one-player::screen",
+      "has_full_quad_uv0": true,
+      "video_playback_implemented": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "screen",
+      "material": "Cabaret CRT independent screen",
+      "label": "Replaceable screen",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "emissive-color",
+        "emissive-strength"
+      ],
+      "defaults": {
+        "base-color": [
+          0.10499999672174454,
+          0.14499999582767487,
+          0.23800000548362732,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f62432f6-b782-5a3f-975e-7700c26db769",
+  "slug": "mall-cinema-poster-lightbox",
+  "name": "Framed fictional poster lightbox",
+  "description": "Brass-frame poster holder with a replaceable 2:3 UV artwork plane. Fictional unlicensed title artwork is original to this model.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Framed fictional poster lightbox",
+    "Movie theater",
+    "Cinema",
+    "Mall entertainment",
+    "Auditorium"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.782,
+    "height": 1.137,
+    "depth": 0.071,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.391,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.391,
+      1.137,
+      0.071
+    ],
+    "center": [
+      0.0,
+      0.5685,
+      0.0355
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "black",
+    "brown",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "mall-cinema-poster-lightbox::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "artwork-center",
+      "type": "attachment",
+      "node": "mall-cinema-poster-lightbox::artwork-center",
+      "position": [
+        0.0,
+        0.571,
+        0.071
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 222,
+    "vertex_count": 484,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 3,
+    "texture_count": 2,
+    "file_size_bytes": 131252,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-cinema-poster-lightbox.glb",
+    "thumbnail": "mall-cinema-poster-lightbox.webp"
+  },
+  "extensions": {
+    "staticGameArt": true,
+    "forward": "+Z glTF",
+    "renderLightingOrPlaybackIncluded": false,
+    "surfaceNode": "CINEMA_POSTER_FACE",
+    "material": "CinemaPoster_ReplaceableArt",
+    "uvChannel": 0,
+    "originalFallbackArt": "The Last Light, fictional"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

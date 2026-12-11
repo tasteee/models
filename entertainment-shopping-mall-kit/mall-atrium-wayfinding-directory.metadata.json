@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a24fb421-f47e-59cb-9b4d-8fedd8b279bc",
+  "slug": "mall-atrium-wayfinding-directory",
+  "name": "Atrium wayfinding map and directory",
+  "description": "Atrium wayfinding map and directory. Original fictional mall game art.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Shopping Mall Atrium",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.7,
+    "height": 1.59,
+    "depth": 0.49,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.35,
+      0.0,
+      -0.245
+    ],
+    "max": [
+      0.35,
+      1.59,
+      0.245
+    ],
+    "center": [
+      0.0,
+      0.795,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "paper",
+    "glass"
+  ],
+  "colors": [
+    "blue",
+    "red",
+    "green",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "sign-face",
+      "type": "attachment",
+      "node": "mall-atrium-wayfinding-directory::sign-face",
+      "position": [
+        0.0,
+        1.22,
+        0.159
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "floor-center",
+      "type": "attachment",
+      "node": "mall-atrium-wayfinding-directory::floor-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 823,
+    "vertex_count": 1455,
+    "mesh_count": 16,
+    "primitive_count": 16,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 64372,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-atrium-wayfinding-directory.glb",
+    "thumbnail": "mall-atrium-wayfinding-directory.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor centered; graphic and header meshes can be repainted separately.",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

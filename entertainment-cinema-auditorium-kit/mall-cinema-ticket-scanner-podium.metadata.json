@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "fc48c576-bb6f-5d8e-8f78-51d547303c31",
+  "slug": "mall-cinema-ticket-scanner-podium",
+  "name": "Cinema ticket-scanner podium",
+  "description": "Floor-standing kiosk with angled scanner, indicator and plaque. No reading logic or animation included.",
+  "category": "electronics",
+  "subcategories": [
+    "point-of-sale"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Cinema ticket-scanner podium",
+    "Movie theater",
+    "Cinema",
+    "Mall entertainment",
+    "Auditorium"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.47,
+    "height": 1.109196,
+    "depth": 0.365,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.235,
+      0.0,
+      -0.1825
+    ],
+    "max": [
+      0.235,
+      1.109196,
+      0.1825
+    ],
+    "center": [
+      0.0,
+      0.554598,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "black",
+    "red",
+    "gray",
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "floor-center",
+      "type": "attachment",
+      "node": "mall-cinema-ticket-scanner-podium::floor-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "scanner-face",
+      "type": "attachment",
+      "node": "mall-cinema-ticket-scanner-podium::scanner-face",
+      "position": [
+        0.0,
+        1.046,
+        0.06
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 417,
+    "vertex_count": 851,
+    "mesh_count": 9,
+    "primitive_count": 9,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 36836,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-cinema-ticket-scanner-podium.glb",
+    "thumbnail": "mall-cinema-ticket-scanner-podium.webp"
+  },
+  "extensions": {
+    "staticGameArt": true,
+    "forward": "+Z glTF",
+    "renderLightingOrPlaybackIncluded": false
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
