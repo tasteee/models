@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ec50110c-f1a4-52ec-abeb-d228d3163379",
+  "name": "Low-Poly Fir Mature C",
+  "slug": "low-poly-fir-mature-c",
+  "description": "A mature fir with a tall narrow symmetrical cone, dense short horizontal needle tiers, a pointed spire top, and a tall bark trunk. Low-poly stylized fir, about 2.90 m wide, 8.00 m tall. Prototype low-poly version; not the main Fir collection.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "conifers",
+    "evergreens"
+  ],
+  "tags": [
+    "fir",
+    "low-poly",
+    "evergreen",
+    "conifer",
+    "tree",
+    "outdoor",
+    "mature",
+    "forest",
+    "garden",
+    "prototype",
+    "muse"
+  ],
+  "aliases": [
+    "mature fir c",
+    "fir tree c",
+    "evergreen fir",
+    "low-poly fir mature c"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.9032,
+    "height": 8.0,
+    "depth": 3.0008
+  },
+  "bounds": {
+    "min": [
+      -1.3781,
+      0.0,
+      -1.5427
+    ],
+    "max": [
+      1.5251,
+      8.0,
+      1.4581
+    ],
+    "center": [
+      0.0735,
+      4.0,
+      -0.0423
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage",
+    "bark"
+  ],
+  "colors": [
+    "green",
+    "dark-green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "min_scale": 0.5,
+    "max_scale": 2.0,
+    "grid_increment_m": 0.05,
+    "grid_snap": false,
+    "allow_terrain_intersection": true,
+    "minimum_clearance_m": 0.0
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      2.66,
+      7.22,
+      2.66
+    ],
+    "offset": [
+      0,
+      4.0,
+      0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2556,
+    "vertex_count": 6738,
+    "mesh_count": 2,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 181680,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-fir-mature-c.glb",
+    "thumbnail": "low-poly-fir-mature-c.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "room_types": [],
+    "building_types": [],
+    "biomes": [
+      "temperate",
+      "boreal"
+    ],
+    "regions": [],
+    "periods": [],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "weather_conditions": [],
+    "condition": "healthy"
+  },
+  "footprint": {
+    "polygon": [
+      [
+        -1.3781,
+        -1.5427
+      ],
+      [
+        1.5251,
+        -1.5427
+      ],
+      [
+        1.5251,
+        1.4581
+      ],
+      [
+        -1.3781,
+        1.4581
+      ]
+    ],
+    "area_m2": 8.7119
+  },
+  "clearance_volumes": [],
+  "parts": [
+    {
+      "id": "foliage",
+      "node": "Foliage",
+      "parent_part": null
+    },
+    {
+      "id": "trunk",
+      "node": "Trunk",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "foliage-mid",
+      "material": "FirFoliageMid",
+      "label": "Foliage (mid)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage-light",
+      "material": "FirFoliageLight",
+      "label": "Foliage (light)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "foliage-dark",
+      "material": "FirFoliageDark",
+      "label": "Foliage (dark)",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "bark",
+      "material": "FirBark",
+      "label": "Trunk bark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "73452931-2a7f-59c8-831f-1ac3bedb7289",
+    "collection_ids": [
+      "low-poly-firs"
+    ],
+    "variant_group_id": "ec50110c-f1a4-52ec-abeb-d228d3163379",
+    "parent_asset_id": null,
+    "related_asset_ids": [
+      "98760213-6775-59c9-aae8-99cd6f420a60",
+      "616733cc-2f0e-5a01-899f-19bd1f5c85dc",
+      "84479410-45b6-5a99-85e0-64fe4e14ed41",
+      "9871ad28-2c5c-5aa5-a57c-b61bbfe372ef",
+      "00b75733-07bc-5888-9a3f-2d82b0026818",
+      "06d89377-fc92-5929-b05f-589972c80e4d",
+      "dc4ae394-7472-5a32-9d95-877c97dde714",
+      "825d1069-c133-5067-a79f-7356158fc0ea",
+      "ac79cd4a-f957-54d3-8ea6-61a7f76abcdc",
+      "8598a3b0-6bf6-57e0-a1db-884276cc72e3",
+      "baa31658-0073-536e-aa02-fb4943d94af7",
+      "d169d30a-940e-542e-9fa7-7a5d0d5da192",
+      "56f62049-a650-5501-adb9-ded9507c91b2",
+      "83478240-c3db-5dfc-b852-05511dfc1db2",
+      "69c9de36-0b38-5b88-8436-e925da3920f4"
+    ]
+  },
+  "variant_attributes": {
+    "stage": "mature",
+    "shape": "c",
+    "species": "fir",
+    "snow": false
+  },
+  "variants": [
+    {
+      "id": "snow",
+      "asset_id": "00b75733-07bc-5888-9a3f-2d82b0026818",
+      "attributes": {
+        "snow": true
+      }
+    }
+  ],
+  "extensions": {
+    "fir_collection": {
+      "stage": "mature",
+      "shape": "c",
+      "species": "fir",
+      "snow": false,
+      "low_poly": true,
+      "prototype": true,
+      "collection": "low-poly-firs"
+    }
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "center_of_mass": null,
+    "friction": null,
+    "restitution": null,
+    "linear_damping": null,
+    "angular_damping": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false,
+    "walkable_surfaces": [],
+    "connections": [],
+    "exclusion_volumes": []
+  },
+  "procedural": {
+    "typical_locations": [
+      "forest",
+      "garden",
+      "park",
+      "mountain"
+    ],
+    "companion_categories": [
+      "vegetation",
+      "terrain"
+    ],
+    "companion_asset_ids": [],
+    "minimum_spacing_m": 3.601,
+    "preferred_spacing_m": 6.002,
+    "distribution": "scattered",
+    "clustering": "grouped",
+    "rarity": null,
+    "randomization": {
+      "rotation": [
+        "y"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-fir-mature-c-lod1.glb",
+      "triangle_count": 1470,
+      "screen_coverage_threshold": 0.15
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": null,
+    "creation_method": "Procedural Blender geometry, hand-directed low-poly fir shapes",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "timestamps": {
+    "created_at": "2026-12-10T12:00:00Z",
+    "updated_at": "2026-12-11T00:15:56Z"
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial demo build (low-poly)",
+      "Renamed to low-poly-fir-mature-c prototype collection; new UUIDv5 ID; added prototype and muse tags"
+    ]
+  },
+  "content_hashes": {
+    "model.glb": "b4ac0a05770a5a28a84e68d8f3eebd5ae22c999b08292f682bec8fc9df37ce22"
+  }
+}
