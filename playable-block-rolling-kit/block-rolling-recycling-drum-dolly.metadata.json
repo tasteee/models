@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0fe3d1bf-d991-535c-8bce-f02a236c009c",
+  "slug": "block-rolling-recycling-drum-dolly",
+  "name": "Recycling drum dolly",
+  "description": "Open rolling barrel on a separate vertical swivel with spring-free visual nodes.",
+  "category": "containers",
+  "subcategories": [
+    "boxes"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Rolling and Pivoting Set Pieces",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.579,
+    "height": 0.826,
+    "depth": 0.58,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2895,
+      0.0,
+      -0.29
+    ],
+    "max": [
+      0.2895,
+      0.826,
+      0.29
+    ],
+    "center": [
+      0.0,
+      0.413,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "blue",
+    "gray",
+    "green",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "block-rolling-recycling-drum-dolly::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-0",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-0",
+      "position": [
+        0.237,
+        0.088,
+        -0.202
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-1",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-1",
+      "position": [
+        -0.237,
+        0.088,
+        -0.202
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-2",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-2",
+      "position": [
+        0.237,
+        0.088,
+        0.202
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-3",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-3",
+      "position": [
+        -0.237,
+        0.088,
+        0.202
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-swing-z-turntable",
+      "type": "pivot",
+      "node": "motion-swing-z-turntable",
+      "position": [
+        0,
+        0.254,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1998,
+    "vertex_count": 3384,
+    "mesh_count": 40,
+    "primitive_count": 40,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 142104,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-rolling-recycling-drum-dolly.glb",
+    "thumbnail": "block-rolling-recycling-drum-dolly.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Open rolling barrel on a separate vertical swivel with spring-free visual nodes.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "block-rolling-recycling-drum-dolly"
+    },
+    "motion": {
+      "visual_pose_only": true,
+      "static_export": true,
+      "actuators": [
+        {
+          "node": "motion-wheel-axis-x-0",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-wheel-axis-x-1",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-wheel-axis-x-2",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-wheel-axis-x-3",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-swing-z-turntable",
+          "type": "pivot",
+          "authored_blender_axis": "Z",
+          "gltf_local_axis": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

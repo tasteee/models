@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0df82f65-221b-5a30-8662-d7147fb318fa",
+  "slug": "block-hinges-folding-wall-shelf",
+  "name": "Folding wall shelf",
+  "description": "Joined timber ledge and two rear mounting plates. The ledge can be posed up around a shared pivot.",
+  "category": "furniture",
+  "subcategories": [
+    "shelving"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Swing and Sliding Fixtures",
+    "Comanche",
+    "residential home",
+    "wall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.626,
+    "height": 0.478421,
+    "depth": 0.434845,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.313,
+      -0.4025,
+      0.0
+    ],
+    "max": [
+      0.313,
+      0.075921,
+      0.434845
+    ],
+    "center": [
+      0.0,
+      -0.16329,
+      0.217423
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "block-hinges-folding-wall-shelf::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "motion-swing-x",
+      "type": "pivot",
+      "node": "motion-swing-x",
+      "position": [
+        0,
+        0,
+        0.04
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 448,
+    "vertex_count": 840,
+    "mesh_count": 12,
+    "primitive_count": 12,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 40080,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-hinges-folding-wall-shelf.glb",
+    "thumbnail": "block-hinges-folding-wall-shelf.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Joined timber ledge and two rear mounting plates. The ledge can be posed up around a shared pivot.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "block-hinges-folding-wall-shelf"
+    },
+    "motion": {
+      "visual_pose_only": true,
+      "static_export": true,
+      "actuators": [
+        {
+          "node": "motion-swing-x",
+          "type": "pivot",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

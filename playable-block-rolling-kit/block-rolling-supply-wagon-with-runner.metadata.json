@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3c3188f1-84f8-5932-a194-b7b6323746d3",
+  "slug": "block-rolling-supply-wagon-with-runner",
+  "name": "Supply wagon with runner",
+  "description": "Utility wagon with rear wheels and an old fixed double-sled toe in front.",
+  "category": "containers",
+  "subcategories": [
+    "crates"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Rolling and Pivoting Set Pieces",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.716,
+    "height": 0.659,
+    "depth": 0.874199,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.358,
+      0.0,
+      -0.496972
+    ],
+    "max": [
+      0.358,
+      0.659,
+      0.377227
+    ],
+    "center": [
+      0.0,
+      0.3295,
+      -0.059873
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "brown",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "block-rolling-supply-wagon-with-runner::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-0",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-0",
+      "position": [
+        -0.322,
+        0.13,
+        -0.19
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-1",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-1",
+      "position": [
+        0.322,
+        0.13,
+        -0.19
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1336,
+    "vertex_count": 2798,
+    "mesh_count": 29,
+    "primitive_count": 29,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 112312,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-rolling-supply-wagon-with-runner.glb",
+    "thumbnail": "block-rolling-supply-wagon-with-runner.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Utility wagon with rear wheels and an old fixed double-sled toe in front.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "block-rolling-supply-wagon-with-runner"
+    },
+    "motion": {
+      "visual_pose_only": true,
+      "static_export": true,
+      "actuators": [
+        {
+          "node": "motion-wheel-axis-x-0",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-wheel-axis-x-1",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

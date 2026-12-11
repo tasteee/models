@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "9605d5fe-a2ed-590f-ae91-406873f95208",
+  "slug": "block-hinges-slide-open-counter-glass",
+  "name": "Slide-open counter glass",
+  "description": "Two glazing leaves with independent authored slider origins and offset running channels, no gameplay.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Swing and Sliding Fixtures",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.122,
+    "height": 0.5835,
+    "depth": 0.115348,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.561,
+      0.007,
+      -0.0125
+    ],
+    "max": [
+      0.561,
+      0.5905,
+      0.102848
+    ],
+    "center": [
+      0.0,
+      0.29875,
+      0.045174
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "block-hinges-slide-open-counter-glass::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "motion-slider-x-left",
+      "type": "slider",
+      "node": "motion-slider-x-left",
+      "position": [
+        -0.263,
+        0.298,
+        0.054
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-slider-x-right",
+      "type": "slider",
+      "node": "motion-slider-x-right",
+      "position": [
+        0.263,
+        0.298,
+        0.022
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 984,
+    "vertex_count": 2052,
+    "mesh_count": 24,
+    "primitive_count": 24,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 87032,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-hinges-slide-open-counter-glass.glb",
+    "thumbnail": "block-hinges-slide-open-counter-glass.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Two glazing leaves with independent authored slider origins and offset running channels, no gameplay.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "block-hinges-slide-open-counter-glass"
+    },
+    "motion": {
+      "visual_pose_only": true,
+      "static_export": true,
+      "actuators": [
+        {
+          "node": "motion-slider-x-left",
+          "type": "slider",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-slider-x-right",
+          "type": "slider",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

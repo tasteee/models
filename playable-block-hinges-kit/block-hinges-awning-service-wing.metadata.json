@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "58c78158-a531-5caf-a655-0e3dad2f9293",
+  "slug": "block-hinges-awning-service-wing",
+  "name": "Awning service wing",
+  "description": "Fold-away weathered awning with alternating cloth bands and visual length axis at hinge.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Swing and Sliding Fixtures",
+    "Comanche",
+    "residential home",
+    "wall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.649303,
+    "height": 0.309,
+    "depth": 0.6785,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4055,
+      -0.1545,
+      0.0
+    ],
+    "max": [
+      0.243803,
+      0.1545,
+      0.6785
+    ],
+    "center": [
+      -0.080849,
+      0.0,
+      0.33925
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "green",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "block-hinges-awning-service-wing::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "motion-swing-y-wing",
+      "type": "pivot",
+      "node": "motion-swing-y-wing",
+      "position": [
+        -0.25,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 320,
+    "vertex_count": 576,
+    "mesh_count": 8,
+    "primitive_count": 9,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 28088,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-hinges-awning-service-wing.glb",
+    "thumbnail": "block-hinges-awning-service-wing.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Fold-away weathered awning with alternating cloth bands and visual length axis at hinge.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "block-hinges-awning-service-wing"
+    },
+    "motion": {
+      "visual_pose_only": true,
+      "static_export": true,
+      "actuators": [
+        {
+          "node": "motion-swing-y-wing",
+          "type": "pivot",
+          "authored_blender_axis": "Y",
+          "gltf_local_axis": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

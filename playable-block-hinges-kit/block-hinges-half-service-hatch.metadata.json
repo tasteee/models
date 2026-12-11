@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a7d3776a-e00b-590b-8a55-566f2db039e9",
+  "slug": "block-hinges-half-service-hatch",
+  "name": "Half service hatch",
+  "description": "Split height decorative cafe panel with nominal sheltered 0.68 m opening and a horizontal hinge.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Swing and Sliding Fixtures",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.802,
+    "height": 0.6005,
+    "depth": 0.137848,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.401,
+      0.001,
+      -0.058
+    ],
+    "max": [
+      0.401,
+      0.6015,
+      0.079848
+    ],
+    "center": [
+      0.0,
+      0.30125,
+      0.010924
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "black",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall",
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "block-hinges-half-service-hatch::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "motion-swing-x",
+      "type": "pivot",
+      "node": "motion-swing-x",
+      "position": [
+        0,
+        0.31,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 476,
+    "vertex_count": 954,
+    "mesh_count": 12,
+    "primitive_count": 12,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 43204,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-hinges-half-service-hatch.glb",
+    "thumbnail": "block-hinges-half-service-hatch.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Split height decorative cafe panel with nominal sheltered 0.68 m opening and a horizontal hinge.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "block-hinges-half-service-hatch"
+    },
+    "motion": {
+      "visual_pose_only": true,
+      "static_export": true,
+      "actuators": [
+        {
+          "node": "motion-swing-x",
+          "type": "pivot",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

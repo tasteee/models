@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "689e0c4a-f761-5af1-b913-2786073df8fd",
+  "slug": "block-hinges-rear-service-dutch-flaps",
+  "name": "Rear service Dutch flaps",
+  "description": "Distinct independently hinged lower and upper weathered service-door leaves; no entry or occupancy behavior.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Swing and Sliding Fixtures",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.858,
+    "height": 1.84,
+    "depth": 0.155848,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.429,
+      -0.002,
+      -0.061
+    ],
+    "max": [
+      0.429,
+      1.838,
+      0.094848
+    ],
+    "center": [
+      0.0,
+      0.918,
+      0.016924
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "block-hinges-rear-service-dutch-flaps::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "motion-swing-z-bottom",
+      "type": "pivot",
+      "node": "motion-swing-z-bottom",
+      "position": [
+        -0.35,
+        0.019,
+        0.033
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-swing-z-top",
+      "type": "pivot",
+      "node": "motion-swing-z-top",
+      "position": [
+        -0.35,
+        0.892,
+        0.033
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1172,
+    "vertex_count": 2388,
+    "mesh_count": 29,
+    "primitive_count": 29,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 102580,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-hinges-rear-service-dutch-flaps.glb",
+    "thumbnail": "block-hinges-rear-service-dutch-flaps.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Distinct independently hinged lower and upper weathered service-door leaves; no entry or occupancy behavior.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "block-hinges-rear-service-dutch-flaps"
+    },
+    "motion": {
+      "visual_pose_only": true,
+      "static_export": true,
+      "actuators": [
+        {
+          "node": "motion-swing-z-bottom",
+          "type": "pivot",
+          "authored_blender_axis": "Z",
+          "gltf_local_axis": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "node": "motion-swing-z-top",
+          "type": "pivot",
+          "authored_blender_axis": "Z",
+          "gltf_local_axis": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

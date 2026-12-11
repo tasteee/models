@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "863b4905-e326-5c5b-abe3-de362662cba4",
+  "slug": "block-roof-parapet-hook-ladder",
+  "name": "Parapet hook ladder dressage",
+  "description": "Parapet hook ladder dressage. Visual hooks hold to top datum with a .2032 m roof-side overhang; rungs below.",
+  "category": "architecture",
+  "subcategories": [
+    "stairs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "One Playable Block",
+    "level art",
+    "decorative hooked roof ladder",
+    "roof route modular"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.525,
+    "height": 1.000763,
+    "depth": 0.3475,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2625,
+      -0.969,
+      -0.215
+    ],
+    "max": [
+      0.2625,
+      0.031763,
+      0.1325
+    ],
+    "center": [
+      0.0,
+      -0.468619,
+      -0.04125
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "parapet-top",
+      "type": "attachment",
+      "node": "block-roof-parapet-hook-ladder::parapet-top",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-rear",
+      "type": "wall-mount",
+      "node": "block-roof-parapet-hook-ladder::wall-rear",
+      "position": [
+        0.0,
+        0.0,
+        -0.185
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bottom-rung",
+      "type": "attachment",
+      "node": "block-roof-parapet-hook-ladder::bottom-rung",
+      "position": [
+        0.0,
+        -0.8568,
+        0.11
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 772,
+    "vertex_count": 1616,
+    "mesh_count": 14,
+    "primitive_count": 14,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 61424,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-roof-parapet-hook-ladder.glb",
+    "thumbnail": "block-roof-parapet-hook-ladder.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Visual hooks hold to top datum with a .2032 m roof-side overhang; rungs below.",
+      "art_only": true,
+      "no_live_physics": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

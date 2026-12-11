@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "01133a48-a2f6-5523-96e3-969b5d30a8b7",
+  "slug": "block-rolling-two-sided-sign-wagon",
+  "name": "Two-sided sign wagon",
+  "description": "Flat handcart and reversible display faces on straight axles; wheels independently pivot.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Rolling and Pivoting Set Pieces",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.624,
+    "height": 1.068,
+    "depth": 0.65,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.312,
+      0.0,
+      -0.325
+    ],
+    "max": [
+      0.312,
+      1.068,
+      0.325
+    ],
+    "center": [
+      0.0,
+      0.534,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "brown",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "block-rolling-two-sided-sign-wagon::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-0",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-0",
+      "position": [
+        0.284,
+        0.115,
+        -0.21
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-1",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-1",
+      "position": [
+        -0.284,
+        0.115,
+        -0.21
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-2",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-2",
+      "position": [
+        0.284,
+        0.115,
+        0.21
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-3",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-3",
+      "position": [
+        -0.284,
+        0.115,
+        0.21
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1464,
+    "vertex_count": 2590,
+    "mesh_count": 37,
+    "primitive_count": 37,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 118372,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-rolling-two-sided-sign-wagon.glb",
+    "thumbnail": "block-rolling-two-sided-sign-wagon.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Flat handcart and reversible display faces on straight axles; wheels independently pivot.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "block-rolling-two-sided-sign-wagon"
+    },
+    "motion": {
+      "visual_pose_only": true,
+      "static_export": true,
+      "actuators": [
+        {
+          "node": "motion-wheel-axis-x-0",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-wheel-axis-x-1",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-wheel-axis-x-2",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-wheel-axis-x-3",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

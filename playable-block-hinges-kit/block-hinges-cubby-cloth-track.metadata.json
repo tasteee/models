@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "d0be808b-95c2-501d-be2f-8cd60abf3c91",
+  "slug": "block-hinges-cubby-cloth-track",
+  "name": "Cubby cloth track",
+  "description": "Curtain on rings sculpted with scalloped fold depth and a separately parented lateral slider.",
+  "category": "furniture",
+  "subcategories": [
+    "storage"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Swing and Sliding Fixtures",
+    "Comanche",
+    "residential home",
+    "wall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.801,
+    "height": 0.399998,
+    "depth": 0.108404,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4005,
+      -0.357998,
+      0.0
+    ],
+    "max": [
+      0.4005,
+      0.042,
+      0.108404
+    ],
+    "center": [
+      0.0,
+      -0.157999,
+      0.054202
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "block-hinges-cubby-cloth-track::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "motion-slider-x-cloth",
+      "type": "slider",
+      "node": "motion-slider-x-cloth",
+      "position": [
+        0,
+        0,
+        0.078
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1500,
+    "vertex_count": 3516,
+    "mesh_count": 18,
+    "primitive_count": 19,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 114584,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-hinges-cubby-cloth-track.glb",
+    "thumbnail": "block-hinges-cubby-cloth-track.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Curtain on rings sculpted with scalloped fold depth and a separately parented lateral slider.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "block-hinges-cubby-cloth-track"
+    },
+    "motion": {
+      "visual_pose_only": true,
+      "static_export": true,
+      "actuators": [
+        {
+          "node": "motion-slider-x-cloth",
+          "type": "slider",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "896c02d3-7cf4-5797-a314-e1f6926e1c0f",
+  "slug": "block-hinges-louvered-cupboard-pair",
+  "name": "Louvered cupboard pair",
+  "description": "Openable two matching cupboard shutters with distinct manual poses and separated authentic-looking louvers.",
+  "category": "furniture",
+  "subcategories": [
+    "cabinets"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Swing and Sliding Fixtures",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.738,
+    "height": 0.702,
+    "depth": 0.469348,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.369,
+      0.0,
+      -0.3805
+    ],
+    "max": [
+      0.369,
+      0.702,
+      0.088848
+    ],
+    "center": [
+      0.0,
+      0.351,
+      -0.145826
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "brown",
+    "orange",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "block-hinges-louvered-cupboard-pair::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "motion-swing-z-left",
+      "type": "pivot",
+      "node": "motion-swing-z-left",
+      "position": [
+        -0.31,
+        0,
+        0.034
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-swing-z-right",
+      "type": "pivot",
+      "node": "motion-swing-z-right",
+      "position": [
+        0.31,
+        0,
+        0.034
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1920,
+    "vertex_count": 4020,
+    "mesh_count": 46,
+    "primitive_count": 46,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 169660,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-hinges-louvered-cupboard-pair.glb",
+    "thumbnail": "block-hinges-louvered-cupboard-pair.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Openable two matching cupboard shutters with distinct manual poses and separated authentic-looking louvers.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "block-hinges-louvered-cupboard-pair"
+    },
+    "motion": {
+      "visual_pose_only": true,
+      "static_export": true,
+      "actuators": [
+        {
+          "node": "motion-swing-z-left",
+          "type": "pivot",
+          "authored_blender_axis": "Z",
+          "gltf_local_axis": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "node": "motion-swing-z-right",
+          "type": "pivot",
+          "authored_blender_axis": "Z",
+          "gltf_local_axis": [
+            0,
+            1,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

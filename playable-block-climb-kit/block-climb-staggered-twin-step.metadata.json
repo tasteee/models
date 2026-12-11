@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7b102442-14a6-5433-aedd-808846bbb321",
+  "slug": "block-climb-staggered-twin-step",
+  "name": "Staggered twin porch transition step",
+  "description": "Staggered twin porch transition step. Two offset rectangular treads at .1524 and .3048 m.",
+  "category": "architecture",
+  "subcategories": [
+    "stairs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "One Playable Block",
+    "level art",
+    "staggered low foot path step",
+    "climb route modular"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.9144,
+    "height": 0.3058,
+    "depth": 0.81064,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6096,
+      0.0,
+      -0.3606
+    ],
+    "max": [
+      0.3048,
+      0.3058,
+      0.45004
+    ],
+    "center": [
+      -0.1524,
+      0.1529,
+      0.04472
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "green",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "block-climb-staggered-twin-step::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tread-1",
+      "type": "attachment",
+      "node": "block-climb-staggered-twin-step::tread-1",
+      "position": [
+        -0.3048,
+        0.1524,
+        0.24384
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tread-2",
+      "type": "attachment",
+      "node": "block-climb-staggered-twin-step::tread-2",
+      "position": [
+        0.0,
+        0.3048,
+        -0.132
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "upper-edge",
+      "type": "attachment",
+      "node": "block-climb-staggered-twin-step::upper-edge",
+      "position": [
+        0.0,
+        0.3048,
+        -0.3606
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 224,
+    "vertex_count": 480,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 23672,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-climb-staggered-twin-step.glb",
+    "thumbnail": "block-climb-staggered-twin-step.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Two offset rectangular treads at .1524 and .3048 m.",
+      "art_only": true,
+      "no_live_physics": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

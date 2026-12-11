@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7750cb12-3c4a-5974-a6d3-51352ffe16ed",
+  "slug": "block-rolling-parcel-balance-bar",
+  "name": "Parcel balance bar",
+  "description": "Single board rocking on a balanced stationary base. Visual pivot only, not a mechanical device.",
+  "category": "furniture",
+  "subcategories": [
+    "shelving"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Rolling and Pivoting Set Pieces",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.18,
+    "height": 0.671,
+    "depth": 0.441,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.59,
+      0.0,
+      -0.2205
+    ],
+    "max": [
+      0.59,
+      0.671,
+      0.2205
+    ],
+    "center": [
+      0.0,
+      0.3355,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "block-rolling-parcel-balance-bar::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "motion-swing-y-balance",
+      "type": "pivot",
+      "node": "motion-swing-y-balance",
+      "position": [
+        0,
+        0.58,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 416,
+    "vertex_count": 852,
+    "mesh_count": 10,
+    "primitive_count": 10,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 38228,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-rolling-parcel-balance-bar.glb",
+    "thumbnail": "block-rolling-parcel-balance-bar.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Single board rocking on a balanced stationary base. Visual pivot only, not a mechanical device.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "block-rolling-parcel-balance-bar"
+    },
+    "motion": {
+      "visual_pose_only": true,
+      "static_export": true,
+      "actuators": [
+        {
+          "node": "motion-swing-y-balance",
+          "type": "pivot",
+          "authored_blender_axis": "Y",
+          "gltf_local_axis": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "00ff09e4-b657-5e98-87b3-4eb3afd1082f",
+  "slug": "block-rolling-bread-tray-tower",
+  "name": "Bread tray tower",
+  "description": "Five fitted bread trays in a vertical commercial tower, with four separate caster spin nodes.",
+  "category": "furniture",
+  "subcategories": [
+    "shelving"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Rolling and Pivoting Set Pieces",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.535,
+    "height": 1.254,
+    "depth": 0.6,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2675,
+      0.0,
+      -0.3
+    ],
+    "max": [
+      0.2675,
+      1.254,
+      0.3
+    ],
+    "center": [
+      0.0,
+      0.627,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "blue",
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "block-rolling-bread-tray-tower::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-0",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-0",
+      "position": [
+        0.23,
+        0.08,
+        -0.22
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-1",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-1",
+      "position": [
+        -0.23,
+        0.08,
+        -0.22
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-2",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-2",
+      "position": [
+        0.23,
+        0.08,
+        0.22
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-3",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-3",
+      "position": [
+        -0.23,
+        0.08,
+        0.22
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2064,
+    "vertex_count": 3744,
+    "mesh_count": 88,
+    "primitive_count": 88,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 194888,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-rolling-bread-tray-tower.glb",
+    "thumbnail": "block-rolling-bread-tray-tower.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Five fitted bread trays in a vertical commercial tower, with four separate caster spin nodes.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "block-rolling-bread-tray-tower"
+    },
+    "motion": {
+      "visual_pose_only": true,
+      "static_export": true,
+      "actuators": [
+        {
+          "node": "motion-wheel-axis-x-0",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-wheel-axis-x-1",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-wheel-axis-x-2",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-wheel-axis-x-3",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

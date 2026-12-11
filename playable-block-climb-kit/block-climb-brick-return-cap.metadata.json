@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "192e323f-1462-58a8-9f0a-7443241e4aed",
+  "slug": "block-climb-brick-return-cap",
+  "name": "Brick return corner cap",
+  "description": "Brick return corner cap. L-shaped brick seam cap, tight corner landing datum .1524 m.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "One Playable Block",
+    "level art",
+    "offset lip brick cap",
+    "climb route modular"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6096,
+    "height": 0.1524,
+    "depth": 0.4998,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3048,
+      0.0,
+      -0.3048
+    ],
+    "max": [
+      0.3048,
+      0.1524,
+      0.195
+    ],
+    "center": [
+      0.0,
+      0.0762,
+      -0.0549
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "brick",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "block-climb-brick-return-cap::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "cap-upper",
+      "type": "attachment",
+      "node": "block-climb-brick-return-cap::cap-upper",
+      "position": [
+        0.0,
+        0.1524,
+        -0.12
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 504,
+    "vertex_count": 1092,
+    "mesh_count": 12,
+    "primitive_count": 12,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 45656,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-climb-brick-return-cap.glb",
+    "thumbnail": "block-climb-brick-return-cap.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "L-shaped brick seam cap, tight corner landing datum .1524 m.",
+      "art_only": true,
+      "no_live_physics": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

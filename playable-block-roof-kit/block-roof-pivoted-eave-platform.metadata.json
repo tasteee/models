@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ee8923bb-9944-55f3-8e83-59ac4883e001",
+  "slug": "block-roof-pivoted-eave-platform",
+  "name": "Pivoted eave transfer platform",
+  "description": "Pivoted eave transfer platform. True .6096 m width deck and separate hardware around its authored hinge node.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "One Playable Block",
+    "level art",
+    "fold-out eave mount artwork",
+    "roof route modular"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6096,
+    "height": 0.18212,
+    "depth": 0.6108,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3048,
+      -0.12812,
+      0.0
+    ],
+    "max": [
+      0.3048,
+      0.054,
+      0.6108
+    ],
+    "center": [
+      0.0,
+      -0.03706,
+      0.3054
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "green",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "panel-hinge",
+      "type": "attachment",
+      "node": "block-roof-pivoted-eave-platform::panel-hinge",
+      "position": [
+        0.0,
+        -0.018,
+        0.029
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "block-roof-pivoted-eave-platform::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "platform-open",
+      "type": "attachment",
+      "node": "block-roof-pivoted-eave-platform::platform-open",
+      "position": [
+        0.0,
+        0.0,
+        0.357
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 620,
+    "vertex_count": 1272,
+    "mesh_count": 17,
+    "primitive_count": 17,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 53316,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-roof-pivoted-eave-platform.glb",
+    "thumbnail": "block-roof-pivoted-eave-platform.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "True .6096 m width deck and separate hardware around its authored hinge node.",
+      "art_only": true,
+      "no_live_physics": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

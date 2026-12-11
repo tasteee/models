@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b491f661-71c4-5f58-ac91-387966febdee",
+  "slug": "block-roof-gable-topout-tread",
+  "name": "Gable top-out tread",
+  "description": "Gable top-out tread. Externally supported single tread with usable top plane at wall-mount Z0.",
+  "category": "architecture",
+  "subcategories": [
+    "stairs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "One Playable Block",
+    "level art",
+    "flat one-tread gable bracket",
+    "roof route modular"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6096,
+    "height": 0.300249,
+    "depth": 0.351306,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3048,
+      -0.269249,
+      -0.005806
+    ],
+    "max": [
+      0.3048,
+      0.031,
+      0.3455
+    ],
+    "center": [
+      0.0,
+      -0.119124,
+      0.169847
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "block-roof-gable-topout-tread::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "step-top",
+      "type": "attachment",
+      "node": "block-roof-gable-topout-tread::step-top",
+      "position": [
+        0.0,
+        0.0,
+        0.169
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "outer-lip",
+      "type": "attachment",
+      "node": "block-roof-gable-topout-tread::outer-lip",
+      "position": [
+        0.0,
+        0.0,
+        0.345
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 444,
+    "vertex_count": 888,
+    "mesh_count": 13,
+    "primitive_count": 13,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 37540,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-roof-gable-topout-tread.glb",
+    "thumbnail": "block-roof-gable-topout-tread.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Externally supported single tread with usable top plane at wall-mount Z0.",
+      "art_only": true,
+      "no_live_physics": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

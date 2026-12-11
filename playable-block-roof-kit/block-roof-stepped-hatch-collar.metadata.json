@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e3d7f9fb-a31e-5402-abee-088f0fe5fc31",
+  "slug": "block-roof-stepped-hatch-collar",
+  "name": "Flat-stepped open rooftop hatch collar",
+  "description": "Flat-stepped open rooftop hatch collar. Open .6096 m square void, separated lid and neighboring stepped rim .1524 m.",
+  "category": "architecture",
+  "subcategories": [
+    "roofs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "One Playable Block",
+    "level art",
+    "flat rim open roof square hatch",
+    "roof route modular"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.8535,
+    "height": 0.6865,
+    "depth": 0.87375,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.42675,
+      0.0,
+      -0.447
+    ],
+    "max": [
+      0.42675,
+      0.6865,
+      0.42675
+    ],
+    "center": [
+      0.0,
+      0.34325,
+      -0.010125
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "green",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "hinged-hatch-leaf",
+      "type": "attachment",
+      "node": "block-roof-stepped-hatch-collar::hinged-hatch-leaf",
+      "position": [
+        0.0,
+        0.1524,
+        -0.416
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "block-roof-stepped-hatch-collar::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "hatch-center-void",
+      "type": "attachment",
+      "node": "block-roof-stepped-hatch-collar::hatch-center-void",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "standing-lip",
+      "type": "attachment",
+      "node": "block-roof-stepped-hatch-collar::standing-lip",
+      "position": [
+        0.0,
+        0.1524,
+        0.374
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 412,
+    "vertex_count": 888,
+    "mesh_count": 13,
+    "primitive_count": 13,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 40812,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-roof-stepped-hatch-collar.glb",
+    "thumbnail": "block-roof-stepped-hatch-collar.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Open .6096 m square void, separated lid and neighboring stepped rim .1524 m.",
+      "art_only": true,
+      "no_live_physics": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

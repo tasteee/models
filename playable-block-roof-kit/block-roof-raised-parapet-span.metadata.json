@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "055684f8-9fbc-5437-9cb2-0bd54fd84019",
+  "slug": "block-roof-raised-parapet-span",
+  "name": "Raised parapet transfer span",
+  "description": "Raised parapet transfer span. 1.2192m north-south modular span with real underpass and top .4572 m.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "One Playable Block",
+    "level art",
+    "raised transfer over 1-foot parapet",
+    "roof route modular"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.7112,
+    "height": 0.5205,
+    "depth": 1.2192,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3556,
+      0.0,
+      -0.6096
+    ],
+    "max": [
+      0.3556,
+      0.5205,
+      0.6096
+    ],
+    "center": [
+      0.0,
+      0.26025,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "block-roof-raised-parapet-span::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "south-deck",
+      "type": "attachment",
+      "node": "block-roof-raised-parapet-span::south-deck",
+      "position": [
+        0.0,
+        0.4572,
+        0.6096
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "north-deck",
+      "type": "attachment",
+      "node": "block-roof-raised-parapet-span::north-deck",
+      "position": [
+        0.0,
+        0.4572,
+        -0.6096
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "parapet-void",
+      "type": "attachment",
+      "node": "block-roof-raised-parapet-span::parapet-void",
+      "position": [
+        0.0,
+        0.431,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 540,
+    "vertex_count": 1176,
+    "mesh_count": 13,
+    "primitive_count": 13,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 49872,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-roof-raised-parapet-span.glb",
+    "thumbnail": "block-roof-raised-parapet-span.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "1.2192m north-south modular span with real underpass and top .4572 m.",
+      "art_only": true,
+      "no_live_physics": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

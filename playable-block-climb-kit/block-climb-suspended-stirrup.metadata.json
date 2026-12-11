@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ded374f9-5fa3-5894-9f82-83b44de8b707",
+  "slug": "block-climb-suspended-stirrup",
+  "name": "Suspended low stirrup step",
+  "description": "Suspended low stirrup step. Nominal overhead plane Z0; tread hangs below -.4572 m.",
+  "category": "architecture",
+  "subcategories": [
+    "stairs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "One Playable Block",
+    "level art",
+    "low hanging tread furniture",
+    "climb route modular"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.575,
+    "height": 0.5022,
+    "depth": 0.212,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2875,
+      -0.5022,
+      -0.066
+    ],
+    "max": [
+      0.2875,
+      0.0,
+      0.146
+    ],
+    "center": [
+      0.0,
+      -0.2511,
+      0.04
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "overhead-support",
+      "type": "attachment",
+      "node": "block-climb-suspended-stirrup::overhead-support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tread",
+      "type": "attachment",
+      "node": "block-climb-suspended-stirrup::tread",
+      "position": [
+        0.0,
+        -0.4572,
+        0.035
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 564,
+    "vertex_count": 1152,
+    "mesh_count": 15,
+    "primitive_count": 15,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 47184,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-climb-suspended-stirrup.glb",
+    "thumbnail": "block-climb-suspended-stirrup.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Nominal overhead plane Z0; tread hangs below -.4572 m.",
+      "art_only": true,
+      "no_live_physics": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

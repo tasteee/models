@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c685d549-c43b-5abd-bac4-417edd9fa567",
+  "slug": "block-roof-pitch-saddle-landing",
+  "name": "Pitch-saddle flat roof landing",
+  "description": "Pitch-saddle flat roof landing. Visual underside fits 4:12 local Y pitch; top clears at .2667 m. Attach directly to roof only at matching slope.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "One Playable Block",
+    "level art",
+    "4:12 fit conditional deck",
+    "roof route modular"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6096,
+    "height": 0.3881,
+    "depth": 0.6096,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3048,
+      -0.1016,
+      -0.3048
+    ],
+    "max": [
+      0.3048,
+      0.2865,
+      0.3048
+    ],
+    "center": [
+      0.0,
+      0.09245,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "pitch-center",
+      "type": "attachment",
+      "node": "block-roof-pitch-saddle-landing::pitch-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "walk-top",
+      "type": "attachment",
+      "node": "block-roof-pitch-saddle-landing::walk-top",
+      "position": [
+        0.0,
+        0.2667,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "slope-low",
+      "type": "attachment",
+      "node": "block-roof-pitch-saddle-landing::slope-low",
+      "position": [
+        0.0,
+        -0.1016,
+        0.3048
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "slope-high",
+      "type": "attachment",
+      "node": "block-roof-pitch-saddle-landing::slope-high",
+      "position": [
+        0.0,
+        0.1016,
+        -0.3048
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 420,
+    "vertex_count": 912,
+    "mesh_count": 11,
+    "primitive_count": 11,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 39752,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-roof-pitch-saddle-landing.glb",
+    "thumbnail": "block-roof-pitch-saddle-landing.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Visual underside fits 4:12 local Y pitch; top clears at .2667 m. Attach directly to roof only at matching slope.",
+      "art_only": true,
+      "no_live_physics": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

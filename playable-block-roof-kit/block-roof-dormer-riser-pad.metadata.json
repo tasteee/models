@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "bd273bc7-4740-568b-967c-0de427f6c855",
+  "slug": "block-roof-dormer-riser-pad",
+  "name": "Dormer horseshoe riser pad",
+  "description": "Dormer horseshoe riser pad. Horseshoe notch around a dormer sill, raised .1524 m.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "One Playable Block",
+    "level art",
+    "horseshoe shaped dormer foot pad",
+    "roof route modular"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6096,
+    "height": 0.1545,
+    "depth": 0.5463,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3048,
+      0.0,
+      -0.3048
+    ],
+    "max": [
+      0.3048,
+      0.1545,
+      0.2415
+    ],
+    "center": [
+      0.0,
+      0.07725,
+      -0.03165
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "stone"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "block-roof-dormer-riser-pad::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "pad-top",
+      "type": "attachment",
+      "node": "block-roof-dormer-riser-pad::pad-top",
+      "position": [
+        0.0,
+        0.1524,
+        0.11
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "dormer-recess",
+      "type": "attachment",
+      "node": "block-roof-dormer-riser-pad::dormer-recess",
+      "position": [
+        0.0,
+        0.1524,
+        -0.175
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 88,
+    "vertex_count": 168,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 11104,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-roof-dormer-riser-pad.glb",
+    "thumbnail": "block-roof-dormer-riser-pad.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Horseshoe notch around a dormer sill, raised .1524 m.",
+      "art_only": true,
+      "no_live_physics": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

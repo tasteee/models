@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "cefc41f1-6374-5563-8ffb-806f74731e58",
+  "slug": "block-rolling-roof-plant-caddy",
+  "name": "Roof plant caddy",
+  "description": "A low ribbed custom tray with four small floor-contact caster pivots, rendered empty.",
+  "category": "containers",
+  "subcategories": [
+    "boxes"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Rolling and Pivoting Set Pieces",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.555,
+    "height": 0.242657,
+    "depth": 0.584,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2775,
+      0.0,
+      -0.292
+    ],
+    "max": [
+      0.2775,
+      0.242657,
+      0.292
+    ],
+    "center": [
+      0.0,
+      0.121329,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "blue",
+    "gray",
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "block-rolling-roof-plant-caddy::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-0",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-0",
+      "position": [
+        0.22,
+        0.073,
+        -0.219
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-1",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-1",
+      "position": [
+        -0.22,
+        0.073,
+        -0.219
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-2",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-2",
+      "position": [
+        0.22,
+        0.073,
+        0.219
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "motion-wheel-axis-x-3",
+      "type": "axle",
+      "node": "motion-wheel-axis-x-3",
+      "position": [
+        -0.22,
+        0.073,
+        0.219
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1900,
+    "vertex_count": 3684,
+    "mesh_count": 46,
+    "primitive_count": 46,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 155256,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-rolling-roof-plant-caddy.glb",
+    "thumbnail": "block-rolling-roof-plant-caddy.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "A low ribbed custom tray with four small floor-contact caster pivots, rendered empty.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "block-rolling-roof-plant-caddy"
+    },
+    "motion": {
+      "visual_pose_only": true,
+      "static_export": true,
+      "actuators": [
+        {
+          "node": "motion-wheel-axis-x-0",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-wheel-axis-x-1",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-wheel-axis-x-2",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "node": "motion-wheel-axis-x-3",
+          "type": "axle",
+          "authored_blender_axis": "X",
+          "gltf_local_axis": [
+            1,
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

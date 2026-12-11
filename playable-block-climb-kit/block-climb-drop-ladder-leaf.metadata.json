@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "812a6237-fa75-53be-8cfb-9436ea486994",
+  "slug": "block-climb-drop-ladder-leaf",
+  "name": "Lower drop ladder leaf and visual pivot",
+  "description": "Lower drop ladder leaf and visual pivot. Wall rear Y0, independent drop-leaf node and top pivot.",
+  "category": "architecture",
+  "subcategories": [
+    "stairs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "One Playable Block",
+    "level art",
+    "hinged decorative ladder leaf",
+    "climb route modular"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.533,
+    "height": 0.98894,
+    "depth": 0.1175,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2665,
+      -0.9465,
+      0.0
+    ],
+    "max": [
+      0.2665,
+      0.04244,
+      0.1175
+    ],
+    "center": [
+      0.0,
+      -0.45203,
+      0.05875
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "drop-leaf-hinge",
+      "type": "attachment",
+      "node": "block-climb-drop-ladder-leaf::drop-leaf-hinge",
+      "position": [
+        0.0,
+        0.0,
+        0.051
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "block-climb-drop-ladder-leaf::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lower-rung",
+      "type": "attachment",
+      "node": "block-climb-drop-ladder-leaf::lower-rung",
+      "position": [
+        0.0,
+        -0.807,
+        0.095
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 624,
+    "vertex_count": 1248,
+    "mesh_count": 20,
+    "primitive_count": 20,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 53404,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-climb-drop-ladder-leaf.glb",
+    "thumbnail": "block-climb-drop-ladder-leaf.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall rear Y0, independent drop-leaf node and top pivot.",
+      "art_only": true,
+      "no_live_physics": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

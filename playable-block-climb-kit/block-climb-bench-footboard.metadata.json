@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a9e6d258-77c9-50a4-87c5-331adc73adde",
+  "slug": "block-climb-bench-footboard",
+  "name": "Bench-to-porch footboard",
+  "description": "Bench-to-porch footboard. .6096 m wide with grounded front supports and bench apron Y0 rear contact.",
+  "category": "architecture",
+  "subcategories": [
+    "stairs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "One Playable Block",
+    "level art",
+    "bench apron tread",
+    "climb route modular"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6096,
+    "height": 0.3078,
+    "depth": 0.284,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3048,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.3048,
+      0.3078,
+      0.284
+    ],
+    "center": [
+      0.0,
+      0.1539,
+      0.142
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "block-climb-bench-footboard::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bench-apron",
+      "type": "attachment",
+      "node": "block-climb-bench-footboard::bench-apron",
+      "position": [
+        0.0,
+        0.268,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "step-top",
+      "type": "attachment",
+      "node": "block-climb-bench-footboard::step-top",
+      "position": [
+        0.0,
+        0.3048,
+        0.14
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 496,
+    "vertex_count": 1080,
+    "mesh_count": 12,
+    "primitive_count": 12,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 45960,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-climb-bench-footboard.glb",
+    "thumbnail": "block-climb-bench-footboard.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": ".6096 m wide with grounded front supports and bench apron Y0 rear contact.",
+      "art_only": true,
+      "no_live_physics": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

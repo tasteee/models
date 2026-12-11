@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ab401aad-870f-57cb-b0d0-813d10e714ca",
+  "slug": "block-hinges-slide-under-display-drawer",
+  "name": "Slide-under display drawer",
+  "description": "Low countertop under which an independent open-topped drawer slides out from a pair of visual runners.",
+  "category": "furniture",
+  "subcategories": [
+    "storage"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Swing and Sliding Fixtures",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.857,
+    "height": 0.8085,
+    "depth": 0.632348,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4285,
+      0.0005,
+      -0.3005
+    ],
+    "max": [
+      0.4285,
+      0.809,
+      0.331848
+    ],
+    "center": [
+      0.0,
+      0.40475,
+      0.015674
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "block-hinges-slide-under-display-drawer::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "motion-slider-y-drawer",
+      "type": "slider",
+      "node": "motion-slider-y-drawer",
+      "position": [
+        0,
+        0.592,
+        0.261
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 580,
+    "vertex_count": 1218,
+    "mesh_count": 14,
+    "primitive_count": 14,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 52504,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "block-hinges-slide-under-display-drawer.glb",
+    "thumbnail": "block-hinges-slide-under-display-drawer.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Low countertop under which an independent open-topped drawer slides out from a pair of visual runners.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "block-hinges-slide-under-display-drawer"
+    },
+    "motion": {
+      "visual_pose_only": true,
+      "static_export": true,
+      "actuators": [
+        {
+          "node": "motion-slider-y-drawer",
+          "type": "slider",
+          "authored_blender_axis": "Y",
+          "gltf_local_axis": [
+            0,
+            0,
+            -1
+          ]
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "date_added": "2026-12-11T15:16:07Z"
+}

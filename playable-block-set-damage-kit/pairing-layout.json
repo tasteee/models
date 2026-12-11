@@ -1,0 +1,15 @@
+{
+  "artOnly": true,
+  "states": {"before": "existing scene art authored separately", "after": "one supplied independently placeable static GLB"},
+  "swapRule": "Use the same authored neutral-placement pivot when replacing a prop. These GLBs do not apply a physical event; scene registration remains independent.",
+  "independentOptionalComponents": {
+    "block-damage-snapped-crate-corner": ["Retained crate body static post-state", "Optional visible crate fragments local ground"],
+    "block-damage-split-shipping-skid": ["Retained split shipping skid", "Optional detached wood splint"]
+  },
+  "nominalArtDatumsBlenderMetres": {
+    "wallFacingPositiveY": ["block-damage-sagged-service-door-skin", "block-damage-dislodged-shelf-bracket", "block-damage-swollen-storefront-kickboard"],
+    "groundZ0": ["block-damage-snapped-crate-corner", "block-damage-folded-stock-dolly", "block-damage-split-shipping-skid", "block-damage-crumpled-table-corner", "block-damage-crushed-parcel-corner", "block-damage-buckled-wire-basket"],
+    "upperHemZ0": ["block-damage-torn-awning-return"]
+  },
+  "behaviourAndCollisionIncluded": false
+}
