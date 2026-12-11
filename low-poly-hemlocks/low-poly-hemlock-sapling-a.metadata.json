@@ -1,0 +1,271 @@
+{
+  "date_added": "2026-12-11T01:19:51Z",
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2e6fb1d0-2cab-5243-b9a8-5e07b05fbe43",
+  "name": "Low-Poly Hemlock Sapling A — Evergreen",
+  "slug": "low-poly-hemlock-sapling-a",
+  "description": "A sapling low-poly hemlock with a nodding sapling form, with soft, drooping dark-green tiers and a nodding top.",
+  "category": "vegetation",
+  "subcategories": [
+    "trees",
+    "conifers",
+    "evergreens"
+  ],
+  "tags": [
+    "hemlock",
+    "evergreen",
+    "conifer",
+    "tree",
+    "outdoor",
+    "shade-tree",
+    "sapling",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "hemlock",
+    "hemlock tree",
+    "eastern hemlock",
+    "western hemlock",
+    "low-poly hemlock"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.615053,
+    "height": 1.037772,
+    "depth": 0.588691
+  },
+  "bounds": {
+    "min": [
+      -0.320217,
+      -0.062272,
+      -0.293685
+    ],
+    "max": [
+      0.294836,
+      0.9755,
+      0.295006
+    ],
+    "center": [
+      -0.01269,
+      0.456614,
+      0.000661
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "trunk-base",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "bark",
+    "foliage"
+  ],
+  "colors": [
+    "dark-green",
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "cylinder",
+    "is_solid": true,
+    "dimensions": [
+      0.128,
+      0.86,
+      0.128
+    ],
+    "offset": [
+      0,
+      0.43,
+      0
+    ],
+    "rotation": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "geometry": {
+    "triangle_count": 275,
+    "vertex_count": 797,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 24968,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-hemlock-sapling-a.glb",
+    "thumbnail": "low-poly-hemlock-sapling-a.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-coniferous-forest",
+      "temperate-rainforest",
+      "temperate-woodland"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn",
+      "winter"
+    ],
+    "condition": "healthy"
+  },
+  "material_slots": [
+    {
+      "id": "hemlock-needles-dark-green",
+      "material": "Hemlock needles · dark green",
+      "label": "Hemlock needles · dark green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "hemlock-needles-soft-green",
+      "material": "Hemlock needles · soft green",
+      "label": "Hemlock needles · soft green",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "hemlock",
+    "collection_ids": [
+      "low-poly-hemlocks",
+      "greenery-evergreens"
+    ],
+    "variant_group_id": "low-poly-hemlock-sapling-a",
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "growth_stage": "sapling",
+    "shape": "A",
+    "shape_name": "Nodding sapling",
+    "variant": "green"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "forest",
+      "ravine",
+      "park",
+      "creek-side",
+      "mountain"
+    ],
+    "companion_categories": [
+      "trees",
+      "grasses",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.31,
+    "preferred_spacing_m": 0.65,
+    "distribution": null,
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-hemlock-sapling-a-lod1.glb",
+      "triangle_count": 145,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-hemlock-sapling-a-lod2.glb",
+      "triangle_count": 55,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 5701",
+      "tools/tree.py and tools/tree_species.py (low-poly tree generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
