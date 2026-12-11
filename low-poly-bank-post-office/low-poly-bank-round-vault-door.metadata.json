@@ -6,7 +6,7 @@
   "id": "1f9eede3-f10c-502c-ae03-291aba4f75bb",
   "name": "Low-Poly Round Bank Vault Door",
   "slug": "low-poly-bank-round-vault-door",
-  "description": "Round steel bank vault door 2.4 m across in a thick wall with a stepped plug face, a ring of bolt heads, a combination dial, a brass spoked wheel handle and a massive side hinge, with gold bars on a shelf inside. The door swings open on its hinge and the wheel spins.",
+  "description": "Round steel bank vault door 2.4 m across in a thick wall with a stepped plug face, a ring of bolt heads, a combination dial, a brass spoked wheel handle and a massive side hinge, with gold bars on a shelf inside. The door swings open on its hinge, and the wheel spins on the door and swings with it.",
   "category": "architecture",
   "subcategories": [
     "bank",
@@ -125,7 +125,7 @@
     "primitive_count": 12,
     "material_count": 9,
     "texture_count": 0,
-    "file_size_bytes": 197644,
+    "file_size_bytes": 197660,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -153,6 +153,7 @@
     {
       "id": "wheel",
       "node": "Wheel",
+      "parent_part": "door",
       "pivot": [
         0.0,
         1.35,
@@ -203,7 +204,7 @@
     },
     {
       "id": "finish-6",
-      "material": "Door steel · Round Bank Vault Door",
+      "material": "Brass · Round Bank Vault Door",
       "properties": [
         "base-color",
         "roughness"
@@ -211,7 +212,7 @@
     },
     {
       "id": "finish-7",
-      "material": "Bolt heads · Round Bank Vault Door",
+      "material": "Door steel · Round Bank Vault Door",
       "properties": [
         "base-color",
         "roughness"
@@ -219,7 +220,7 @@
     },
     {
       "id": "finish-8",
-      "material": "Combination dial · Round Bank Vault Door",
+      "material": "Bolt heads · Round Bank Vault Door",
       "properties": [
         "base-color",
         "roughness"
@@ -227,7 +228,7 @@
     },
     {
       "id": "finish-9",
-      "material": "Brass · Round Bank Vault Door",
+      "material": "Combination dial · Round Bank Vault Door",
       "properties": [
         "base-color",
         "roughness"
@@ -320,7 +321,7 @@
         1.35,
         0.4725
       ],
-      "parent_part": null
+      "parent_part": "door"
     }
   ]
 }

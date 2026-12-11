@@ -6,7 +6,7 @@
   "id": "937d23a7-a8e6-52c1-9a46-99e4f4e591cd",
   "name": "Low-Poly Kiddie Ferris Wheel",
   "slug": "low-poly-carnival-kiddie-ferris-wheel",
-  "description": "Kiddie Ferris wheel about 4.6 m tall on a blue platform with steps: white A-frame towers lined with bulbs, a red double-rim wheel with spokes and six red, blue and green gondolas. The wheel turns on its axle.",
+  "description": "Kiddie Ferris wheel about 4.6 m tall on a blue platform with steps: white A-frame towers lined with bulbs, a red double-rim wheel with spokes and six red, blue and green gondolas. The wheel turns on its axle, and each gondola hangs from its own pivot on the wheel so it can stay level.",
   "category": "sports-and-recreation",
   "subcategories": [
     "carnival-fair"
@@ -120,13 +120,13 @@
     ]
   },
   "geometry": {
-    "triangle_count": 5792,
-    "vertex_count": 7122,
-    "mesh_count": 3,
-    "primitive_count": 18,
+    "triangle_count": 6080,
+    "vertex_count": 7578,
+    "mesh_count": 9,
+    "primitive_count": 35,
     "material_count": 18,
     "texture_count": 0,
-    "file_size_bytes": 266120,
+    "file_size_bytes": 267748,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -153,6 +153,66 @@
         0.0,
         2.7,
         -0.0056
+      ]
+    },
+    {
+      "id": "car-1",
+      "node": "Car 1",
+      "parent_part": "wheel",
+      "pivot": [
+        0.0,
+        0.9,
+        -0.0056
+      ]
+    },
+    {
+      "id": "car-2",
+      "node": "Car 2",
+      "parent_part": "wheel",
+      "pivot": [
+        0.0,
+        1.8,
+        -1.5644
+      ]
+    },
+    {
+      "id": "car-3",
+      "node": "Car 3",
+      "parent_part": "wheel",
+      "pivot": [
+        0.0,
+        3.6,
+        -1.5644
+      ]
+    },
+    {
+      "id": "car-4",
+      "node": "Car 4",
+      "parent_part": "wheel",
+      "pivot": [
+        0.0,
+        4.5,
+        -0.0056
+      ]
+    },
+    {
+      "id": "car-5",
+      "node": "Car 5",
+      "parent_part": "wheel",
+      "pivot": [
+        0.0,
+        3.6,
+        1.5533
+      ]
+    },
+    {
+      "id": "car-6",
+      "node": "Car 6",
+      "parent_part": "wheel",
+      "pivot": [
+        0.0,
+        1.8,
+        1.5533
       ]
     }
   ],
@@ -215,30 +275,6 @@
     },
     {
       "id": "finish-8",
-      "material": "Hub · Kiddie Ferris Wheel",
-      "properties": [
-        "base-color",
-        "roughness"
-      ]
-    },
-    {
-      "id": "finish-9",
-      "material": "Rims · Kiddie Ferris Wheel",
-      "properties": [
-        "base-color",
-        "roughness"
-      ]
-    },
-    {
-      "id": "finish-10",
-      "material": "Inner rims · Kiddie Ferris Wheel",
-      "properties": [
-        "base-color",
-        "roughness"
-      ]
-    },
-    {
-      "id": "finish-11",
       "material": "Spokes · Kiddie Ferris Wheel",
       "properties": [
         "base-color",
@@ -246,7 +282,7 @@
       ]
     },
     {
-      "id": "finish-12",
+      "id": "finish-9",
       "material": "Red gondola trim · Kiddie Ferris Wheel",
       "properties": [
         "base-color",
@@ -254,7 +290,7 @@
       ]
     },
     {
-      "id": "finish-13",
+      "id": "finish-10",
       "material": "Red gondolas · Kiddie Ferris Wheel",
       "properties": [
         "base-color",
@@ -262,7 +298,7 @@
       ]
     },
     {
-      "id": "finish-14",
+      "id": "finish-11",
       "material": "Seats · Kiddie Ferris Wheel",
       "properties": [
         "base-color",
@@ -270,7 +306,7 @@
       ]
     },
     {
-      "id": "finish-15",
+      "id": "finish-12",
       "material": "Blue gondola trim · Kiddie Ferris Wheel",
       "properties": [
         "base-color",
@@ -278,7 +314,7 @@
       ]
     },
     {
-      "id": "finish-16",
+      "id": "finish-13",
       "material": "Blue gondolas · Kiddie Ferris Wheel",
       "properties": [
         "base-color",
@@ -286,7 +322,7 @@
       ]
     },
     {
-      "id": "finish-17",
+      "id": "finish-14",
       "material": "Green gondola trim · Kiddie Ferris Wheel",
       "properties": [
         "base-color",
@@ -294,8 +330,32 @@
       ]
     },
     {
-      "id": "finish-18",
+      "id": "finish-15",
       "material": "Green gondolas · Kiddie Ferris Wheel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-16",
+      "material": "Hub · Kiddie Ferris Wheel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-17",
+      "material": "Rims · Kiddie Ferris Wheel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-18",
+      "material": "Inner rims · Kiddie Ferris Wheel",
       "properties": [
         "base-color",
         "roughness"
@@ -338,13 +398,13 @@
     {
       "level": 1,
       "file": "low-poly-carnival-kiddie-ferris-wheel-lod1.glb",
-      "triangle_count": 4244,
+      "triangle_count": 4436,
       "screen_coverage_threshold": 0.25
     },
     {
       "level": 2,
       "file": "low-poly-carnival-kiddie-ferris-wheel-lod2.glb",
-      "triangle_count": 3948,
+      "triangle_count": 4140,
       "screen_coverage_threshold": 0.08
     }
   ],
@@ -377,6 +437,126 @@
         -0.0056
       ],
       "parent_part": null
+    },
+    {
+      "id": "car-1-level",
+      "node": "Car 1",
+      "type": "continuous",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        0.9,
+        -0.0056
+      ],
+      "parent_part": "wheel"
+    },
+    {
+      "id": "car-2-level",
+      "node": "Car 2",
+      "type": "continuous",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        1.8,
+        -1.5644
+      ],
+      "parent_part": "wheel"
+    },
+    {
+      "id": "car-3-level",
+      "node": "Car 3",
+      "type": "continuous",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        3.6,
+        -1.5644
+      ],
+      "parent_part": "wheel"
+    },
+    {
+      "id": "car-4-level",
+      "node": "Car 4",
+      "type": "continuous",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        4.5,
+        -0.0056
+      ],
+      "parent_part": "wheel"
+    },
+    {
+      "id": "car-5-level",
+      "node": "Car 5",
+      "type": "continuous",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        3.6,
+        1.5533
+      ],
+      "parent_part": "wheel"
+    },
+    {
+      "id": "car-6-level",
+      "node": "Car 6",
+      "type": "continuous",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        1.8,
+        1.5533
+      ],
+      "parent_part": "wheel"
     }
   ]
 }
