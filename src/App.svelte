@@ -12,7 +12,7 @@
   const formats=[{label:'Name',value:'name'},{label:'Height',value:'height'},{label:'Triangle count',value:'triangles'},{label:'Date added',value:'dateAdded'}];
   const favorite='favorites', pageSizes=[5,20,50,100,250];
   let perPage=$state(50);
-  let assets=$state([]), q=$state(''), selected=$state(null), order=$state(1), dateOrder=$state(-1), sort=$state('name'), active=$state('all'), page=$state(1), search=$state();
+  let assets=$state([]), q=$state(''), selected=$state(null), order=$state(1), dateOrder=$state(-1), sort=$state('dateAdded'), active=$state('all'), page=$state(1), search=$state();
   let lists=$state([]), saved=$state({}), editing=$state(false), warmed=$state(false), listDialog=$state(null), draft=$state(''), draftDesc=$state(''), formError=$state(''), viewer=$state(), previewError=$state(''), previewLoaded=$state(false), failure=$state(''), loading=$state(true), ready=$state(false);
   const editStore=STORE+'.metadata.'+endpoint;
   let overrides=$state({});
@@ -28,10 +28,17 @@
   const categories=$derived([...new Set(listed.map(a=>fields(a).category).filter(Boolean))].sort());
   const inCategory=$derived(listed.filter(a=>!category||fields(a).category===category));
   const tags=$derived([...new Set(inCategory.flatMap(a=>fields(a).tags??[]))].sort());
-  const orderedTags=$derived([...selectedTags,...tags.filter(value=>!selectedTags.includes(value))]);
+  const sources=[
+    {id:'claude',tag:'claude',label:'Claude'},
+    {id:'gpt',tag:'chatgpt',label:'GPT'},
+    {id:'muse',tag:'muse',label:'Muse'},
+  ];
+  let sourceOff=$state([]);
+  const sourceOf=a=>{const t=(fields(a).tags??[]).map(x=>String(x).toLowerCase());return sources.find(s=>t.includes(s.tag))?.id;};
+  const toggleSource=id=>{sourceOff=sourceOff.includes(id)?sourceOff.filter(x=>x!==id):[...sourceOff,id];page=1;};
   function selectCategory(value){category=value;selectedTags=[];page=1;}
   function selectTag(value){
-    selectedTags=selectedTags.includes(value) ? selectedTags.filter(tag=>tag!==value) : [value,...selectedTags];
+    selectedTags=selectedTags.includes(value) ? selectedTags.filter(tag=>tag!==value) : [...selectedTags,value];
     page=1;
   }
   const direction=$derived(sort==='dateAdded'?dateOrder:order);
@@ -48,7 +55,7 @@
   }
   const filtered=$derived.by(()=>{
     const tokens=normalizeSearch(q).split(' ').filter(Boolean);
-    const results=inCategory.filter(a=>selectedTags.every(tag=>fields(a).tags?.includes(tag)) && tokens.every(t=>(overrides[a.id]?.searchText ?? a.searchText).includes(t)));
+    const results=inCategory.filter(a=>!sourceOff.includes(sourceOf(a)) && selectedTags.every(tag=>fields(a).tags?.includes(tag)) && tokens.every(t=>(overrides[a.id]?.searchText ?? a.searchText).includes(t)));
     if(sort==='dateAdded')return sortByDateAdded(results,dateOrder);
     return results.toSorted((a,b)=>{
       const delta=sort==='height'?(a.dimensions.height-b.dimensions.height):sort==='triangles'?((a.triangles||0)-(b.triangles||0)):a.name.localeCompare(b.name,undefined,{numeric:true});
@@ -213,11 +220,22 @@
             {#each selectedTags as tag (tag)}<button class="clear-tag" aria-label={'Remove tag '+tag} onclick={()=>selectTag(tag)}>{tag} ×</button>{/each}
           {/if}
           {#if tagsOpen}<div class="term-list tag-cloud" role="group" aria-label="Filter by tag">
-            {#each orderedTags as value (value)}<button aria-pressed={selectedTags.includes(value)} onclick={()=>selectTag(value)}>{value}</button>{/each}
+            {#each tags as value (value)}<button aria-pressed={selectedTags.includes(value)} onclick={()=>selectTag(value)}>{value}</button>{/each}
           </div>{/if}
         {/if}
       </div>
     {/if}
+    <div class="sources" role="group" aria-label="Filter by generator">
+      {#each sources as src (src.id)}
+        <button type="button" class="source source-{src.id}" aria-pressed={!sourceOff.includes(src.id)} onclick={()=>toggleSource(src.id)}>
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor">
+            {#if src.id==='claude'}<path d="M12 2l1.6 6.2L19 4.6l-3.4 5.4 6.4 1.2-6.4 1.2 3.4 5.4-5.4-3.6L12 22l-1.6-6.2L5 19.4l3.4-5.4L2 12.8l6.4-1.2L5 6.2l5.4 3.6z"/>
+            {:else if src.id==='gpt'}<path d="M12 2.5a4.6 4.6 0 0 1 4 2.3 4.6 4.6 0 0 1 3.8 6.9 4.6 4.6 0 0 1-2.3 8 4.6 4.6 0 0 1-8 1.5 4.6 4.6 0 0 1-5.3-6.7 4.6 4.6 0 0 1 3-7.3A4.6 4.6 0 0 1 12 2.5zm0 3.2l-4.6 2.7v5.2l4.6 2.7 4.6-2.7V8.4z" fill-rule="evenodd"/>
+            {:else}<path d="M3 19V5h3.2L12 13l5.8-8H21v14h-3V10.4l-6 8.2-6-8.2V19z"/>{/if}
+          </svg>{src.label}
+        </button>
+      {/each}
+    </div>
     <div class="subbar">
       <p role="status">{loading?'Loading models…':filtered.length===assets.length?assets.length+' models':filtered.length+' of '+assets.length+' models'}</p>
       <div class="sort">

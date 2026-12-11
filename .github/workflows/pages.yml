@@ -1,0 +1,43 @@
+name: Deploy to GitHub Pages
+on:
+  push:
+    branches: [main]
+    paths: ['src/**', 'index.html', 'vite.config.js', 'package*.json', 'catalog.json', '.github/workflows/pages.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # The repo is ~1.8 GB of models; the site only needs the app source and the catalog.
+      # Models and thumbnails are loaded from raw.githubusercontent.com at runtime.
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            src
+            index.html
+            vite.config.js
+            package.json
+            package-lock.json
+            catalog.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

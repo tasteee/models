@@ -89,3 +89,12 @@ z-dialog.preview::part(header), z-dialog.preview::part(footer) {
 .facets button[aria-pressed=true] {background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .tags-toggle,.clear-tag {font-size:.8rem;background:none;border:0;color:var(--accent);cursor:pointer;padding:6px 0;margin:4px 10px 0 0}
 .tag-cloud {max-height:155px;overflow:auto;padding:5px 3px}
+
+.sources{display:flex;gap:.5rem;margin:.75rem 0}
+.source{display:inline-flex;align-items:center;gap:.4rem;padding:.35rem .8rem;border-radius:999px;border:1px solid transparent;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;color:#fff;transition:filter .15s}
+.source[aria-pressed=true].source-claude{background:#d97757}
+.source[aria-pressed=true].source-gpt{background:#10131a}
+.source[aria-pressed=true].source-muse{background:#7c5cff}
+.source[aria-pressed=false]{background:transparent;color:#7a7a75;border-color:#c9c9c3}
+.source:hover{filter:brightness(1.1)}
+.source:focus-visible{outline:2px solid #7c5cff;outline-offset:2px}
