@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "9f518259-ef22-5992-b9db-754ab768b561",
+  "name": "Low-Poly One-Piece Toilet",
+  "slug": "low-poly-toilet-one-piece",
+  "description": "Modern one-piece toilet with a skirted base, a low rounded tank and dual-flush buttons; hinged seat and lid.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "toilet",
+    "skirted toilet",
+    "modern toilet",
+    "One-Piece Toilet"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.44,
+    "height": 0.616,
+    "depth": 0.74,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.22,
+      0.0,
+      -0.35
+    ],
+    "max": [
+      0.22,
+      0.616,
+      0.39
+    ],
+    "center": [
+      0.0,
+      0.308,
+      0.02
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.44,
+      0.616,
+      0.74
+    ],
+    "offset": [
+      0.0,
+      0.308,
+      0.02
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 704,
+    "vertex_count": 946,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 37844,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-toilet-one-piece.glb",
+    "thumbnail": "low-poly-toilet-one-piece.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Body"
+    },
+    {
+      "id": "part-2",
+      "node": "Flush buttons"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat hinges"
+    },
+    {
+      "id": "part-4",
+      "node": "Lid",
+      "pivot": [
+        0,
+        0.448,
+        -0.17
+      ]
+    },
+    {
+      "id": "part-5",
+      "node": "Seat",
+      "pivot": [
+        0,
+        0.43,
+        -0.17
+      ]
+    },
+    {
+      "id": "part-6",
+      "node": "Shutoff valve"
+    },
+    {
+      "id": "part-7",
+      "node": "Tank"
+    },
+    {
+      "id": "part-8",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Body · One-Piece Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Flush buttons · One-Piece Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Seat hinges · One-Piece Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Lid · One-Piece Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Seat · One-Piece Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Shutoff valve · One-Piece Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Tank · One-Piece Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Water · One-Piece Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-toilet-one-piece.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "toilets",
+      "design_id": "TO-03",
+      "shape": "one-piece-skirted",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.616,
+          0
+        ]
+      },
+      "water_surfaces": [
+        {
+          "node": "Water",
+          "material": "Water · One-Piece Toilet",
+          "note": "flat surface at fill height; hide it for an empty basin or swap in a water shader"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-toilet-one-piece-lod1.glb",
+      "triangle_count": 608,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-toilet-one-piece-lod2.glb",
+      "triangle_count": 532,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-toilets",
+    "collection_ids": [
+      "low-poly-toilets"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-5-seat",
+      "node": "Seat",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.9,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0,
+        0.43,
+        -0.17
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "part-4-lid",
+      "node": "Lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.9,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0,
+        0.448,
+        -0.17
+      ],
+      "parent_part": null
+    }
+  ]
+}

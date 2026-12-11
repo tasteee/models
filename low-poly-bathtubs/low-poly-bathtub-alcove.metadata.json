@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "940734c6-17b8-572b-9351-56fab2fd2fa4",
+  "name": "Low-Poly Alcove Bathtub",
+  "slug": "low-poly-bathtub-alcove",
+  "description": "Standard 60 by 30 inch alcove tub with a front apron, a two-handle deck faucet at the drain end and water as its own node. Fits between three walls.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "bathtub",
+    "tub",
+    "bath",
+    "Alcove Bathtub"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.597,
+    "height": 0.668177,
+    "depth": 0.762,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.835,
+      0.0,
+      -0.381
+    ],
+    "max": [
+      0.762,
+      0.668177,
+      0.381
+    ],
+    "center": [
+      -0.0365,
+      0.334089,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "acrylic",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.597,
+      0.668177,
+      0.762
+    ],
+    "offset": [
+      -0.0365,
+      0.334089,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 596,
+    "vertex_count": 875,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 31944,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-bathtub-alcove.glb",
+    "thumbnail": "low-poly-bathtub-alcove.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Drain"
+    },
+    {
+      "id": "part-2",
+      "node": "Faucet"
+    },
+    {
+      "id": "part-3",
+      "node": "Tub"
+    },
+    {
+      "id": "part-4",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Drain · Alcove Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Faucet · Alcove Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Tub · Alcove Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Water · Alcove Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-bathtub-alcove.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "bathtubs",
+      "design_id": "TB-01",
+      "shape": "alcove",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.6682,
+          0
+        ]
+      },
+      "water_surfaces": [
+        {
+          "node": "Water",
+          "material": "Water · Alcove Tub",
+          "note": "flat surface at fill height; hide it for an empty basin or swap in a water shader"
+        }
+      ],
+      "water_spouts": [
+        {
+          "node": "Faucet",
+          "position": [
+            -0.7,
+            0.575,
+            0.12
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-bathtub-alcove-lod1.glb",
+      "triangle_count": 516,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-bathtub-alcove-lod2.glb",
+      "triangle_count": 468,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bathtubs",
+    "collection_ids": [
+      "low-poly-bathtubs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

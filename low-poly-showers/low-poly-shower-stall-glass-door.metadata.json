@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "a63491b3-ac4d-50d7-adbe-679897a8373f",
+  "name": "Low-Poly Shower Stall with Glass Door",
+  "slug": "low-poly-shower-stall-glass-door",
+  "description": "36-inch square shower stall with fiberglass walls, a chrome head and valve, a fixed glass panel and a glass door hinged on the left.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "shower",
+    "shower stall",
+    "shower cabin",
+    "Shower Stall with Glass Door"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.914,
+    "height": 2.0,
+    "depth": 0.937,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.457,
+      0.0,
+      -0.457
+    ],
+    "max": [
+      0.457,
+      2.0,
+      0.48
+    ],
+    "center": [
+      0.0,
+      1.0,
+      0.0115
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fiberglass",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.914,
+      2.0,
+      0.937
+    ],
+    "offset": [
+      0.0,
+      1.0,
+      0.0115
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 438,
+    "vertex_count": 678,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 28760,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-shower-stall-glass-door.glb",
+    "thumbnail": "low-poly-shower-stall-glass-door.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Shower base"
+    },
+    {
+      "id": "part-2",
+      "node": "Door glass",
+      "pivot": [
+        -0.427,
+        0.12,
+        0.445
+      ]
+    },
+    {
+      "id": "part-3",
+      "node": "Drain"
+    },
+    {
+      "id": "part-4",
+      "node": "Fixed glass"
+    },
+    {
+      "id": "part-5",
+      "node": "Glass frame"
+    },
+    {
+      "id": "part-6",
+      "node": "Door handle",
+      "parent_part": "part-2"
+    },
+    {
+      "id": "part-7",
+      "node": "Shower head and valve"
+    },
+    {
+      "id": "part-8",
+      "node": "Walls"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Shower base · Glass Door Shower Stall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Door glass · Glass Door Shower Stall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Drain · Glass Door Shower Stall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Fixed glass · Glass Door Shower Stall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Glass frame · Glass Door Shower Stall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Door handle · Glass Door Shower Stall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Shower head and valve · Glass Door Shower Stall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Walls · Glass Door Shower Stall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-shower-stall-glass-door.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "showers",
+      "design_id": "SH-01",
+      "shape": "square-stall",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          2.0,
+          0
+        ]
+      },
+      "water_spouts": [
+        {
+          "node": "Shower head and valve",
+          "position": [
+            0.0,
+            1.83,
+            -0.267
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "glass_nodes": [
+        "Door glass",
+        "Fixed glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-shower-stall-glass-door-lod1.glb",
+      "triangle_count": 396,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-shower-stall-glass-door-lod2.glb",
+      "triangle_count": 344,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-showers",
+    "collection_ids": [
+      "low-poly-showers"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-2-door",
+      "node": "Door glass",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.427,
+        0.12,
+        0.445
+      ],
+      "parent_part": null
+    }
+  ]
+}

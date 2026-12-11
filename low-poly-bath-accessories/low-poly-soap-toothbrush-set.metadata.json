@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "72079195-5840-5259-bbdd-34b744290fd3",
+  "name": "Low-Poly Soap and Toothbrush Set",
+  "slug": "low-poly-soap-toothbrush-set",
+  "description": "Marble tray with an amber soap pump, a toothbrush cup with two brushes and a soap dish with a pink bar. Sits on a sink or counter.",
+  "category": "personal-items",
+  "subcategories": [
+    "bath-accessories"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "soap dispenser",
+    "toothbrush holder",
+    "sink accessories",
+    "Soap and Toothbrush Set"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.3,
+    "height": 0.221767,
+    "depth": 0.13,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.15,
+      0.0,
+      -0.065
+    ],
+    "max": [
+      0.15,
+      0.221767,
+      0.065
+    ],
+    "center": [
+      0.0,
+      0.110883,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "glass",
+    "ceramic",
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "brown",
+    "blue",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.3,
+      0.221767,
+      0.13
+    ],
+    "offset": [
+      0.0,
+      0.110883,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 500,
+    "vertex_count": 702,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 30364,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-soap-toothbrush-set.glb",
+    "thumbnail": "low-poly-soap-toothbrush-set.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Soap bottle"
+    },
+    {
+      "id": "part-2",
+      "node": "Toothbrush blue"
+    },
+    {
+      "id": "part-3",
+      "node": "Toothbrush green"
+    },
+    {
+      "id": "part-4",
+      "node": "Toothbrush cup"
+    },
+    {
+      "id": "part-5",
+      "node": "Soap dish"
+    },
+    {
+      "id": "part-6",
+      "node": "Pump"
+    },
+    {
+      "id": "part-7",
+      "node": "Soap bar"
+    },
+    {
+      "id": "part-8",
+      "node": "Tray"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Soap bottle · Soap and Toothbrush Set",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Toothbrush blue · Soap and Toothbrush Set",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Toothbrush green · Soap and Toothbrush Set",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Toothbrush cup · Soap and Toothbrush Set",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Soap dish · Soap and Toothbrush Set",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Pump · Soap and Toothbrush Set",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Soap bar · Soap and Toothbrush Set",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Tray · Soap and Toothbrush Set",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-soap-toothbrush-set.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "countertop-sets",
+      "design_id": "BA-10",
+      "shape": "tray-set",
+      "static": true,
+      "placement_anchors_m": {}
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-soap-toothbrush-set-lod1.glb",
+      "triangle_count": 424,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-soap-toothbrush-set-lod2.glb",
+      "triangle_count": 380,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bath-accessories",
+    "collection_ids": [
+      "low-poly-bath-accessories"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

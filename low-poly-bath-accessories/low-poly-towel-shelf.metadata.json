@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "489d2916-1dcf-590b-8f96-a685b9f9deae",
+  "name": "Low-Poly Towel Shelf",
+  "slug": "low-poly-towel-shelf",
+  "description": "Walnut wall shelf with two stacks of folded gray towels and a black bar below holding a coral hand towel.",
+  "category": "furniture",
+  "subcategories": [
+    "shelves",
+    "bath-accessories"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "wall-mounted",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "towel shelf",
+    "bathroom shelf",
+    "towel rack",
+    "Towel Shelf"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.62,
+    "height": 0.377,
+    "depth": 0.244844,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.31,
+      0.0,
+      -0.004844
+    ],
+    "max": [
+      0.31,
+      0.377,
+      0.24
+    ],
+    "center": [
+      0.0,
+      0.1885,
+      0.117578
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-plane-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "fabric"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.62,
+      0.377,
+      0.244844
+    ],
+    "offset": [
+      0.0,
+      0.1885,
+      0.117578
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 474,
+    "vertex_count": 805,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 29392,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-towel-shelf.glb",
+    "thumbnail": "low-poly-towel-shelf.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Towel bar"
+    },
+    {
+      "id": "part-2",
+      "node": "Hand towel"
+    },
+    {
+      "id": "part-3",
+      "node": "Shelf and brackets"
+    },
+    {
+      "id": "part-4",
+      "node": "Folded towels"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Towel bar · Towel Shelf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Hand towel · Towel Shelf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Shelf and brackets · Towel Shelf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Folded towels · Towel Shelf",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-towel-shelf.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "towel-holders",
+      "design_id": "BA-05",
+      "shape": "shelf",
+      "static": true,
+      "placement_anchors_m": {},
+      "suggested_mount_height_m": 1.4
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-towel-shelf-lod1.glb",
+      "triangle_count": 280,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-towel-shelf-lod2.glb",
+      "triangle_count": 262,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bath-accessories",
+    "collection_ids": [
+      "low-poly-bath-accessories"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "4e901dd8-31d2-5ac2-9dff-8c2b180f5896",
+  "name": "Low-Poly Corner Bathtub",
+  "slug": "low-poly-bathtub-corner",
+  "description": "Five-sided corner tub with a round basin, four jets and a faucet on the corner deck. The two square sides go against the walls.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "corner tub",
+    "jetted tub",
+    "bathtub",
+    "Corner Bathtub"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.52,
+    "height": 0.662114,
+    "depth": 1.52,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.76,
+      0.0,
+      -0.76
+    ],
+    "max": [
+      0.76,
+      0.662114,
+      0.76
+    ],
+    "center": [
+      0.0,
+      0.331057,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "acrylic",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.52,
+      0.662114,
+      1.52
+    ],
+    "offset": [
+      0.0,
+      0.331057,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 954,
+    "vertex_count": 1259,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 44868,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-bathtub-corner.glb",
+    "thumbnail": "low-poly-bathtub-corner.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Faucet"
+    },
+    {
+      "id": "part-2",
+      "node": "Jets"
+    },
+    {
+      "id": "part-3",
+      "node": "Tub"
+    },
+    {
+      "id": "part-4",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Faucet · Corner Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Jets · Corner Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Tub · Corner Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Water · Corner Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-bathtub-corner.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "bathtubs",
+      "design_id": "TB-04",
+      "shape": "corner",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.6621,
+          0
+        ]
+      },
+      "water_surfaces": [
+        {
+          "node": "Water",
+          "material": "Water · Corner Tub",
+          "note": "flat surface at fill height; hide it for an empty basin or swap in a water shader"
+        }
+      ],
+      "water_spouts": [
+        {
+          "node": "Faucet",
+          "position": [
+            0.57,
+            0.6,
+            -0.57
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-bathtub-corner-lod1.glb",
+      "triangle_count": 806,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-bathtub-corner-lod2.glb",
+      "triangle_count": 750,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bathtubs",
+    "collection_ids": [
+      "low-poly-bathtubs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

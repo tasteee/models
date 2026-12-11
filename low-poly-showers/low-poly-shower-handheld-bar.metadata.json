@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "573dc4cc-8d05-5d4a-b40f-f12ce1ca5e17",
+  "name": "Low-Poly Handheld Shower and Slide Bar",
+  "slug": "low-poly-shower-handheld-bar",
+  "description": "Chrome slide bar with a handheld shower clipped in, a hose to a wall outlet and a valve trim below. The origin is the bottom of the valve on the wall.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "wall-mounted",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "handheld shower",
+    "slide bar",
+    "shower wand",
+    "Handheld Shower and Slide Bar"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.170455,
+    "height": 1.101896,
+    "depth": 0.127283,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.075,
+      0.00188,
+      -0.0
+    ],
+    "max": [
+      0.095455,
+      1.103776,
+      0.127283
+    ],
+    "center": [
+      0.010228,
+      0.552828,
+      0.063642
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-plane-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.170455,
+      1.101896,
+      0.127283
+    ],
+    "offset": [
+      0.010228,
+      0.552828,
+      0.063642
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 572,
+    "vertex_count": 823,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 31380,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-shower-handheld-bar.glb",
+    "thumbnail": "low-poly-shower-handheld-bar.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Slide bar"
+    },
+    {
+      "id": "part-2",
+      "node": "Handheld shower"
+    },
+    {
+      "id": "part-3",
+      "node": "Hose"
+    },
+    {
+      "id": "part-4",
+      "node": "Hose outlet"
+    },
+    {
+      "id": "part-5",
+      "node": "Valve trim"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Slide bar · Handheld Shower and Slide Bar",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Handheld shower · Handheld Shower and Slide Bar",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Hose · Handheld Shower and Slide Bar",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Hose outlet · Handheld Shower and Slide Bar",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Valve trim · Handheld Shower and Slide Bar",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-shower-handheld-bar.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "shower-fixtures",
+      "design_id": "SH-06",
+      "shape": "handheld",
+      "static": true,
+      "placement_anchors_m": {},
+      "water_spouts": [
+        {
+          "node": "Handheld shower",
+          "position": [
+            0,
+            1.02,
+            0.125
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "suggested_mount_height_m": 0.95
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-shower-handheld-bar-lod1.glb",
+      "triangle_count": 472,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-shower-handheld-bar-lod2.glb",
+      "triangle_count": 392,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-showers",
+    "collection_ids": [
+      "low-poly-showers"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

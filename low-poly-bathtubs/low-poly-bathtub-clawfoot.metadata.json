@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c9f33a48-3ae0-5cf8-af69-897b322c0dca",
+  "name": "Low-Poly Clawfoot Bathtub",
+  "slug": "low-poly-bathtub-clawfoot",
+  "description": "Rolled-rim clawfoot tub on four brass feet with a brass gooseneck faucet on the back rim; water is its own node.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "vintage",
+    "victorian",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "clawfoot tub",
+    "vintage tub",
+    "bathtub",
+    "Clawfoot Bathtub"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.68,
+    "height": 0.948144,
+    "depth": 0.814727,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.84,
+      0.0,
+      -0.424727
+    ],
+    "max": [
+      0.84,
+      0.948144,
+      0.39
+    ],
+    "center": [
+      0.0,
+      0.474072,
+      -0.017364
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.68,
+      0.948144,
+      0.814727
+    ],
+    "offset": [
+      0.0,
+      0.474072,
+      -0.017364
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1356,
+    "vertex_count": 1727,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 62340,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-bathtub-clawfoot.glb",
+    "thumbnail": "low-poly-bathtub-clawfoot.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Drain"
+    },
+    {
+      "id": "part-2",
+      "node": "Faucet"
+    },
+    {
+      "id": "part-3",
+      "node": "Faucet mount"
+    },
+    {
+      "id": "part-4",
+      "node": "Claw feet"
+    },
+    {
+      "id": "part-5",
+      "node": "Tub"
+    },
+    {
+      "id": "part-6",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Drain · Clawfoot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Faucet · Clawfoot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Faucet mount · Clawfoot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Claw feet · Clawfoot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Tub · Clawfoot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Water · Clawfoot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-bathtub-clawfoot.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "bathtubs",
+      "design_id": "TB-02",
+      "shape": "clawfoot",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.9481,
+          0
+        ]
+      },
+      "water_surfaces": [
+        {
+          "node": "Water",
+          "material": "Water · Clawfoot Tub",
+          "note": "flat surface at fill height; hide it for an empty basin or swap in a water shader"
+        }
+      ],
+      "water_spouts": [
+        {
+          "node": "Faucet",
+          "position": [
+            0.0,
+            0.795,
+            -0.24
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-bathtub-clawfoot-lod1.glb",
+      "triangle_count": 1088,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-bathtub-clawfoot-lod2.glb",
+      "triangle_count": 900,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bathtubs",
+    "collection_ids": [
+      "low-poly-bathtubs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

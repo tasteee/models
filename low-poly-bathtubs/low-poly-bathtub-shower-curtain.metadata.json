@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b7ce1a36-178c-59ab-8a5f-01d00f8cabdc",
+  "name": "Low-Poly Tub with Shower Curtain",
+  "slug": "low-poly-bathtub-shower-curtain",
+  "description": "Alcove tub with a chrome curtain rod and a teal pleated curtain half drawn; the curtain slides along the rod on its own joint.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "tub shower",
+    "shower curtain",
+    "bathtub",
+    "Tub with Shower Curtain"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.597,
+    "height": 1.985,
+    "depth": 0.762,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.835,
+      0.0,
+      -0.381
+    ],
+    "max": [
+      0.762,
+      1.985,
+      0.381
+    ],
+    "center": [
+      -0.0365,
+      0.9925,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "acrylic",
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "teal",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.597,
+      1.985,
+      0.762
+    ],
+    "offset": [
+      -0.0365,
+      0.9925,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2564,
+    "vertex_count": 4258,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 141360,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-bathtub-shower-curtain.glb",
+    "thumbnail": "low-poly-bathtub-shower-curtain.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Shower curtain",
+      "pivot": [
+        -0.74,
+        1.95,
+        0.32
+      ]
+    },
+    {
+      "id": "part-2",
+      "node": "Drain"
+    },
+    {
+      "id": "part-3",
+      "node": "Faucet"
+    },
+    {
+      "id": "part-4",
+      "node": "Curtain rings",
+      "parent_part": "part-1"
+    },
+    {
+      "id": "part-5",
+      "node": "Curtain rod"
+    },
+    {
+      "id": "part-6",
+      "node": "Tub"
+    },
+    {
+      "id": "part-7",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Shower curtain · Tub with Shower Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Drain · Tub with Shower Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Faucet · Tub with Shower Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Curtain rings · Tub with Shower Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Curtain rod · Tub with Shower Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Tub · Tub with Shower Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Water · Tub with Shower Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-bathtub-shower-curtain.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "bathtubs",
+      "design_id": "TB-06",
+      "shape": "tub-shower",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.985,
+          0
+        ]
+      },
+      "water_surfaces": [
+        {
+          "node": "Water",
+          "material": "Water · Tub with Shower Curtain",
+          "note": "flat surface at fill height; hide it for an empty basin or swap in a water shader"
+        }
+      ],
+      "water_spouts": [
+        {
+          "node": "Faucet",
+          "position": [
+            -0.7,
+            0.575,
+            0.12
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-bathtub-shower-curtain-lod1.glb",
+      "triangle_count": 2028,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-bathtub-shower-curtain-lod2.glb",
+      "triangle_count": 1952,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bathtubs",
+    "collection_ids": [
+      "low-poly-bathtubs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-1-slide",
+      "node": "Shower curtain",
+      "type": "prismatic",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "meters",
+      "minimum": 0.0,
+      "maximum": 0.68,
+      "default": 0.0,
+      "pivot": [
+        -0.74,
+        1.95,
+        0.32
+      ],
+      "parent_part": null
+    }
+  ]
+}

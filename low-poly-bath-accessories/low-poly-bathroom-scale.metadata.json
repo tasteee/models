@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "185bb8f9-f62e-569f-9fbf-4db215669e5a",
+  "name": "Low-Poly Bathroom Scale",
+  "slug": "low-poly-bathroom-scale",
+  "description": "Glass-top digital bathroom scale with foot pads; the display is its own node with 0-to-1 UVs.",
+  "category": "personal-items",
+  "subcategories": [
+    "bath-accessories"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "scale",
+    "weighing scale",
+    "bathroom scale",
+    "Bathroom Scale"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.3,
+    "height": 0.03,
+    "depth": 0.3,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.15,
+      0.0,
+      -0.15
+    ],
+    "max": [
+      0.15,
+      0.03,
+      0.15
+    ],
+    "center": [
+      0.0,
+      0.015,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.3,
+      0.03,
+      0.3
+    ],
+    "offset": [
+      0.0,
+      0.015,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 188,
+    "vertex_count": 260,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 11496,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-bathroom-scale.glb",
+    "thumbnail": "low-poly-bathroom-scale.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Base"
+    },
+    {
+      "id": "part-2",
+      "node": "Glass top"
+    },
+    {
+      "id": "part-3",
+      "node": "Display"
+    },
+    {
+      "id": "part-4",
+      "node": "Foot pads"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Base · Bathroom Scale",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Glass top · Bathroom Scale",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Display · Bathroom Scale",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Foot pads · Bathroom Scale",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-bathroom-scale.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "scales",
+      "design_id": "BA-08",
+      "shape": "digital",
+      "static": true,
+      "placement_anchors_m": {},
+      "screens": [
+        {
+          "node": "Display",
+          "material": "Display · Bathroom Scale",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-bathroom-scale-lod1.glb",
+      "triangle_count": 156,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-bathroom-scale-lod2.glb",
+      "triangle_count": 156,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bath-accessories",
+    "collection_ids": [
+      "low-poly-bath-accessories"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

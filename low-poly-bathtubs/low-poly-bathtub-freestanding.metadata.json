@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c22513e9-9e9d-5059-beb5-c4437357bed5",
+  "name": "Low-Poly Freestanding Bathtub",
+  "slug": "low-poly-bathtub-freestanding",
+  "description": "Modern freestanding oval soaking tub with a matte black floor-mounted tub filler at one end.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "contemporary",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "soaking tub",
+    "freestanding tub",
+    "bathtub",
+    "Freestanding Bathtub"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.940373,
+    "height": 1.008827,
+    "depth": 0.8,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.86,
+      0.0,
+      -0.4
+    ],
+    "max": [
+      1.080373,
+      1.008827,
+      0.4
+    ],
+    "center": [
+      0.110187,
+      0.504413,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "acrylic",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.940373,
+      1.008827,
+      0.8
+    ],
+    "offset": [
+      0.110187,
+      0.504413,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 564,
+    "vertex_count": 694,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 26812,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-bathtub-freestanding.glb",
+    "thumbnail": "low-poly-bathtub-freestanding.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Drain"
+    },
+    {
+      "id": "part-2",
+      "node": "Tub filler"
+    },
+    {
+      "id": "part-3",
+      "node": "Tub"
+    },
+    {
+      "id": "part-4",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Drain · Freestanding Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Tub filler · Freestanding Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Tub · Freestanding Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Water · Freestanding Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-bathtub-freestanding.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "bathtubs",
+      "design_id": "TB-03",
+      "shape": "freestanding-oval",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.0088,
+          0
+        ]
+      },
+      "water_surfaces": [
+        {
+          "node": "Water",
+          "material": "Water · Freestanding Tub",
+          "note": "flat surface at fill height; hide it for an empty basin or swap in a water shader"
+        }
+      ],
+      "water_spouts": [
+        {
+          "node": "Tub filler",
+          "position": [
+            0.86,
+            0.91,
+            0
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-bathtub-freestanding-lod1.glb",
+      "triangle_count": 468,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-bathtub-freestanding-lod2.glb",
+      "triangle_count": 376,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bathtubs",
+    "collection_ids": [
+      "low-poly-bathtubs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

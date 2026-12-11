@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "1c3631f0-c52e-5506-9ae9-5b7aca14be7e",
+  "name": "Low-Poly Walk-In Glass Shower",
+  "slug": "low-poly-shower-walk-in",
+  "description": "Curbless walk-in shower: gray tile floor, a white tile wall with a niche, a rain head, a linear drain and one fixed glass panel braced to the wall.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "contemporary",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "walk-in shower",
+    "glass shower",
+    "wet room",
+    "Walk-In Glass Shower"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.52,
+    "height": 2.1,
+    "depth": 0.94,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.76,
+      0.0,
+      -0.51
+    ],
+    "max": [
+      0.76,
+      2.1,
+      0.43
+    ],
+    "center": [
+      0.0,
+      1.05,
+      -0.04
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "tile",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "gray",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.52,
+      2.1,
+      0.94
+    ],
+    "offset": [
+      0.0,
+      1.05,
+      -0.04
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 474,
+    "vertex_count": 686,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 26892,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-shower-walk-in.glb",
+    "thumbnail": "low-poly-shower-walk-in.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Shower floor"
+    },
+    {
+      "id": "part-2",
+      "node": "Linear drain"
+    },
+    {
+      "id": "part-3",
+      "node": "Glass panel"
+    },
+    {
+      "id": "part-4",
+      "node": "Glass hardware"
+    },
+    {
+      "id": "part-5",
+      "node": "Shower head and valve"
+    },
+    {
+      "id": "part-6",
+      "node": "Tile wall"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Shower floor · Walk-In Glass Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Linear drain · Walk-In Glass Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Glass panel · Walk-In Glass Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Glass hardware · Walk-In Glass Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Shower head and valve · Walk-In Glass Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Tile wall · Walk-In Glass Shower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-shower-walk-in.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "showers",
+      "design_id": "SH-02",
+      "shape": "walk-in",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          2.1,
+          0
+        ]
+      },
+      "water_spouts": [
+        {
+          "node": "Shower head and valve",
+          "position": [
+            -0.3,
+            1.993,
+            -0.07
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "glass_nodes": [
+        "Glass panel"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-shower-walk-in-lod1.glb",
+      "triangle_count": 412,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-shower-walk-in-lod2.glb",
+      "triangle_count": 356,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-showers",
+    "collection_ids": [
+      "low-poly-showers"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

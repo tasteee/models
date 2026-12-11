@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b88f7dcb-4c65-5821-931b-3ef384ded6a6",
+  "name": "Low-Poly Shower Stall with Curtain",
+  "slug": "low-poly-shower-stall-curtain",
+  "description": "36-inch acrylic shower stall with molded corner shelves and a white curtain on a rod; the curtain slides on its own joint.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "traditional",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "shower",
+    "shower stall",
+    "curtain shower",
+    "Shower Stall with Curtain"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.914,
+    "height": 2.0,
+    "depth": 0.914,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.457,
+      0.0,
+      -0.457
+    ],
+    "max": [
+      0.457,
+      2.0,
+      0.457
+    ],
+    "center": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "acrylic",
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.914,
+      2.0,
+      0.914
+    ],
+    "offset": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1786,
+    "vertex_count": 2912,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 99068,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-shower-stall-curtain.glb",
+    "thumbnail": "low-poly-shower-stall-curtain.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Shower base"
+    },
+    {
+      "id": "part-2",
+      "node": "Shower curtain",
+      "pivot": [
+        -0.417,
+        1.96,
+        0.427
+      ]
+    },
+    {
+      "id": "part-3",
+      "node": "Drain"
+    },
+    {
+      "id": "part-4",
+      "node": "Shower head and valve"
+    },
+    {
+      "id": "part-5",
+      "node": "Curtain rings",
+      "parent_part": "part-2"
+    },
+    {
+      "id": "part-6",
+      "node": "Curtain rod"
+    },
+    {
+      "id": "part-7",
+      "node": "Walls"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Shower base · Shower Stall with Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Shower curtain · Shower Stall with Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Drain · Shower Stall with Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Shower head and valve · Shower Stall with Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Curtain rings · Shower Stall with Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Curtain rod · Shower Stall with Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Walls · Shower Stall with Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-shower-stall-curtain.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "showers",
+      "design_id": "SH-04",
+      "shape": "curtain-stall",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          2.0,
+          0
+        ]
+      },
+      "water_spouts": [
+        {
+          "node": "Shower head and valve",
+          "position": [
+            0.0,
+            1.83,
+            -0.267
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-shower-stall-curtain-lod1.glb",
+      "triangle_count": 1420,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-shower-stall-curtain-lod2.glb",
+      "triangle_count": 1336,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-showers",
+    "collection_ids": [
+      "low-poly-showers"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-2-slide",
+      "node": "Shower curtain",
+      "type": "prismatic",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "meters",
+      "minimum": 0.0,
+      "maximum": 0.3,
+      "default": 0.0,
+      "pivot": [
+        -0.417,
+        1.96,
+        0.427
+      ],
+      "parent_part": null
+    }
+  ]
+}

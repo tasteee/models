@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "374e18a0-c882-5511-b078-38d137245548",
+  "name": "Low-Poly Laundry Hamper",
+  "slug": "low-poly-laundry-hamper",
+  "description": "Wicker laundry hamper with dark bands and a lid hinged at the back.",
+  "category": "containers",
+  "subcategories": [
+    "bath-accessories"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "laundry",
+    "bedroom",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "hamper",
+    "laundry basket",
+    "clothes hamper",
+    "Laundry Hamper"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.47,
+    "height": 0.67,
+    "depth": 0.36,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.235,
+      0.0,
+      -0.18
+    ],
+    "max": [
+      0.235,
+      0.67,
+      0.18
+    ],
+    "center": [
+      0.0,
+      0.335,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wicker"
+  ],
+  "colors": [
+    "tan",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.47,
+      0.67,
+      0.36
+    ],
+    "offset": [
+      0.0,
+      0.335,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 584,
+    "vertex_count": 740,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 28228,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-laundry-hamper.glb",
+    "thumbnail": "low-poly-laundry-hamper.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Bands"
+    },
+    {
+      "id": "part-2",
+      "node": "Basket"
+    },
+    {
+      "id": "part-3",
+      "node": "Lid handle",
+      "parent_part": "part-4"
+    },
+    {
+      "id": "part-4",
+      "node": "Lid",
+      "pivot": [
+        0,
+        0.65,
+        -0.18
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bands · Laundry Hamper",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Basket · Laundry Hamper",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Lid handle · Laundry Hamper",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Lid · Laundry Hamper",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-laundry-hamper.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "hampers",
+      "design_id": "BA-07",
+      "shape": "hamper",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.67,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-laundry-hamper-lod1.glb",
+      "triangle_count": 564,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-laundry-hamper-lod2.glb",
+      "triangle_count": 544,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bath-accessories",
+    "collection_ids": [
+      "low-poly-bath-accessories"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-4-lid",
+      "node": "Lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.9,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0,
+        0.65,
+        -0.18
+      ],
+      "parent_part": null
+    }
+  ]
+}

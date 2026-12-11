@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "94b1e1e2-504a-5f57-ab34-a007d785eda5",
+  "name": "Low-Poly Towel Ladder",
+  "slug": "low-poly-towel-ladder",
+  "description": "Oak towel ladder leaning about 10 degrees, with a white bath towel and a coral hand towel over the rungs. Lean the top against a wall (+Z is the front).",
+  "category": "furniture",
+  "subcategories": [
+    "bath-accessories"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "scandinavian",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "towel ladder",
+    "blanket ladder",
+    "towel rack",
+    "Towel Ladder"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.535,
+    "height": 1.580034,
+    "depth": 0.302458,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2675,
+      -0.002217,
+      -0.151229
+    ],
+    "max": [
+      0.2675,
+      1.577817,
+      0.151229
+    ],
+    "center": [
+      0.0,
+      0.7878,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric"
+  ],
+  "colors": [
+    "tan",
+    "white",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.535,
+      1.580034,
+      0.302458
+    ],
+    "offset": [
+      0.0,
+      0.7878,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 308,
+    "vertex_count": 421,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 16716,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-towel-ladder.glb",
+    "thumbnail": "low-poly-towel-ladder.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Ladder"
+    },
+    {
+      "id": "part-2",
+      "node": "Bath towel"
+    },
+    {
+      "id": "part-3",
+      "node": "Hand towel"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Ladder · Towel Ladder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bath towel · Towel Ladder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Hand towel · Towel Ladder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-towel-ladder.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "towel-holders",
+      "design_id": "BA-13",
+      "shape": "ladder",
+      "static": true,
+      "placement_anchors_m": {}
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-towel-ladder-lod1.glb",
+      "triangle_count": 288,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-towel-ladder-lod2.glb",
+      "triangle_count": 244,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bath-accessories",
+    "collection_ids": [
+      "low-poly-bath-accessories"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

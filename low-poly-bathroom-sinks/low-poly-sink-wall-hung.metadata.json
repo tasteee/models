@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "64bf7d2b-75a5-55aa-b9db-38e0380c578a",
+  "name": "Low-Poly Wall-Hung Sink",
+  "slug": "low-poly-sink-wall-hung",
+  "description": "Wall-hung sink with a chrome bottle trap. Its origin is on the wall at floor level, so the rim lands at 85 cm with no offset.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "wall sink",
+    "floating sink",
+    "basin",
+    "Wall-Hung Sink"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.52,
+    "height": 0.492305,
+    "depth": 0.42,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.26,
+      0.516713,
+      -0.0
+    ],
+    "max": [
+      0.26,
+      1.009018,
+      0.42
+    ],
+    "center": [
+      0.0,
+      0.762865,
+      0.21
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-plane-floor-level",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.52,
+      0.492305,
+      0.42
+    ],
+    "offset": [
+      0.0,
+      0.762865,
+      0.21
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 670,
+    "vertex_count": 932,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 34920,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-sink-wall-hung.glb",
+    "thumbnail": "low-poly-sink-wall-hung.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Basin"
+    },
+    {
+      "id": "part-2",
+      "node": "Drain"
+    },
+    {
+      "id": "part-3",
+      "node": "Faucet"
+    },
+    {
+      "id": "part-4",
+      "node": "Bottle trap"
+    },
+    {
+      "id": "part-5",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Basin · Wall-Hung Sink",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Drain · Wall-Hung Sink",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Faucet · Wall-Hung Sink",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Bottle trap · Wall-Hung Sink",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Water · Wall-Hung Sink",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-sink-wall-hung.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "bathroom-sinks",
+      "design_id": "SK-02",
+      "shape": "wall-hung",
+      "static": true,
+      "placement_anchors_m": {},
+      "water_surfaces": [
+        {
+          "node": "Water",
+          "material": "Water · Wall-Hung Sink",
+          "note": "flat surface at fill height; hide it for an empty basin or swap in a water shader"
+        }
+      ],
+      "water_spouts": [
+        {
+          "node": "Faucet",
+          "position": [
+            0,
+            0.915,
+            0.16
+          ],
+          "direction": [
+            0,
+            -1,
+            0
+          ]
+        }
+      ],
+      "mount": "wall; origin on the wall plane at floor level, so place it at floor height"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-sink-wall-hung-lod1.glb",
+      "triangle_count": 576,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-sink-wall-hung-lod2.glb",
+      "triangle_count": 500,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bathroom-sinks",
+    "collection_ids": [
+      "low-poly-bathroom-sinks"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "62f56c25-c3c3-5236-9144-e37dabea2a9d",
+  "name": "Low-Poly Wall-Hung Toilet",
+  "slug": "low-poly-toilet-wall-hung",
+  "description": "Floating wall-hung toilet in front of a tiled half-height ledge that hides the tank, with a black flush plate; hinged seat and lid. Back the ledge against a wall.",
+  "category": "architecture",
+  "subcategories": [
+    "plumbing-fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "bathroom",
+    "modern",
+    "contemporary",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "wall toilet",
+    "floating toilet",
+    "wc",
+    "Wall-Hung Toilet"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.62,
+    "height": 1.05,
+    "depth": 0.76,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.31,
+      0.0,
+      -0.36
+    ],
+    "max": [
+      0.31,
+      1.05,
+      0.4
+    ],
+    "center": [
+      0.0,
+      0.525,
+      0.02
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic",
+    "tile",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.62,
+      1.05,
+      0.76
+    ],
+    "offset": [
+      0.0,
+      0.525,
+      0.02
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 574,
+    "vertex_count": 766,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 31216,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-toilet-wall-hung.glb",
+    "thumbnail": "low-poly-toilet-wall-hung.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Bowl"
+    },
+    {
+      "id": "part-2",
+      "node": "Flush buttons"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat hinges"
+    },
+    {
+      "id": "part-4",
+      "node": "Wall ledge"
+    },
+    {
+      "id": "part-5",
+      "node": "Lid",
+      "pivot": [
+        0,
+        0.438,
+        -0.14
+      ]
+    },
+    {
+      "id": "part-6",
+      "node": "Flush plate"
+    },
+    {
+      "id": "part-7",
+      "node": "Seat",
+      "pivot": [
+        0,
+        0.42,
+        -0.14
+      ]
+    },
+    {
+      "id": "part-8",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bowl · Wall-Hung Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Flush buttons · Wall-Hung Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Seat hinges · Wall-Hung Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Wall ledge · Wall-Hung Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Lid · Wall-Hung Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Flush plate · Wall-Hung Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Seat · Wall-Hung Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Water · Wall-Hung Toilet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta (sculta-3d, Sculta-Pipe scripts); hinge and slide pivots set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly bathroom fixtures round",
+      "low-poly-bathroom/src/low-poly-toilet-wall-hung.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "toilets",
+      "design_id": "TO-04",
+      "shape": "wall-hung",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.05,
+          0
+        ]
+      },
+      "water_surfaces": [
+        {
+          "node": "Water",
+          "material": "Water · Wall-Hung Toilet",
+          "note": "flat surface at fill height; hide it for an empty basin or swap in a water shader"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-toilet-wall-hung-lod1.glb",
+      "triangle_count": 494,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-toilet-wall-hung-lod2.glb",
+      "triangle_count": 452,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-toilets",
+    "collection_ids": [
+      "low-poly-toilets"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-7-seat",
+      "node": "Seat",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.9,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0,
+        0.42,
+        -0.14
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "part-5-lid",
+      "node": "Lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.9,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0,
+        0.438,
+        -0.14
+      ],
+      "parent_part": null
+    }
+  ]
+}
