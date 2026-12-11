@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ae1d577d-7357-5174-b5f2-39dbab99deec",
+  "name": "Low-Poly Parking Pay Station",
+  "slug": "low-poly-parking-pay-station",
+  "description": "Modern parking pay station: a tall cabinet with a blue P PAY HERE header, a screen, keypad, card and coin slots and a solar panel on top. The screen is its own glowing node.",
+  "category": "infrastructure",
+  "subcategories": [
+    "street-furniture",
+    "vending"
+  ],
+  "tags": [
+    "outdoor",
+    "street",
+    "parking",
+    "urban",
+    "kiosk",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "newspaper box",
+    "mailbox",
+    "parking meter",
+    "pay station",
+    "phone booth",
+    "Parking Pay Station"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.5,
+    "height": 1.731489,
+    "depth": 0.409616,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.25,
+      0.0,
+      -0.204808
+    ],
+    "max": [
+      0.25,
+      1.731489,
+      0.204808
+    ],
+    "center": [
+      0.0,
+      0.865745,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "navy",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.5,
+      1.731489,
+      0.409616
+    ],
+    "offset": [
+      0.0,
+      0.865745,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 981,
+    "vertex_count": 1355,
+    "mesh_count": 2,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 56504,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-parking-pay-station.glb",
+    "thumbnail": "low-poly-parking-pay-station.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Base · Parking Pay Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cabinet · Parking Pay Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Header · Parking Pay Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Header letters · Parking Pay Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Slots and bezel · Parking Pay Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Keys · Parking Pay Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Solar panel · Parking Pay Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Screen · Parking Pay Station",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly street furniture (SX-PK)",
+      "tools/yard.py and tools/specs_street.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "street_furniture": {
+      "family": "low-poly-street-boxes",
+      "design_id": "SX-PK",
+      "shape": "pay-station",
+      "static": true,
+      "role": "pay-station"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-parking-pay-station-lod1.glb",
+      "triangle_count": 889,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-parking-pay-station-lod2.glb",
+      "triangle_count": 413,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-street-boxes",
+    "collection_ids": [
+      "low-poly-street-boxes"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "fd7f1d00-c6e9-5cd5-9f59-38527e16815e",
+  "name": "Low-Poly Divided City Bench",
+  "slug": "low-poly-street-bench-divided",
+  "description": "Long 2.4 m city bench with three cast frames, green steel slats and two curved armrests that split the seat into three places.",
+  "category": "furniture",
+  "subcategories": [
+    "outdoor-seating",
+    "street-furniture"
+  ],
+  "tags": [
+    "outdoor",
+    "street",
+    "urban",
+    "bench",
+    "seating",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "bench",
+    "park bench",
+    "city bench",
+    "bus bench",
+    "Divided City Bench"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.44,
+    "height": 0.848061,
+    "depth": 0.664446,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.22,
+      0.0,
+      -0.332223
+    ],
+    "max": [
+      1.22,
+      0.848061,
+      0.332223
+    ],
+    "center": [
+      0.0,
+      0.42403,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.44,
+      0.848061,
+      0.664446
+    ],
+    "offset": [
+      0.0,
+      0.42403,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 392,
+    "vertex_count": 708,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 27308,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-street-bench-divided.glb",
+    "thumbnail": "low-poly-street-bench-divided.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "slats",
+      "node": "Slats"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Divided City Bench",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Steel slats · Divided City Bench",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly street furniture (SB-DV)",
+      "tools/yard.py and tools/specs_street.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "street_furniture": {
+      "family": "low-poly-street-benches",
+      "design_id": "SB-DV",
+      "shape": "divided-bench",
+      "static": true,
+      "role": "divided-bench"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-street-bench-divided-lod1.glb",
+      "triangle_count": 344,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-street-bench-divided-lod2.glb",
+      "triangle_count": 328,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-street-benches",
+    "collection_ids": [
+      "low-poly-street-benches"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

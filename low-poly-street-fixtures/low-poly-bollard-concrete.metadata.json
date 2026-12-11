@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "62a7ab55-8699-5e84-a0ea-eaf5f957785c",
+  "name": "Low-Poly Concrete Bollard",
+  "slug": "low-poly-bollard-concrete",
+  "description": "Round precast concrete bollard with a rounded top and a dark band. About 0.8 m tall.",
+  "category": "infrastructure",
+  "subcategories": [
+    "street-furniture",
+    "safety"
+  ],
+  "tags": [
+    "outdoor",
+    "street",
+    "bollard",
+    "plaza",
+    "safety",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "fire hydrant",
+    "bollard",
+    "bike rack",
+    "Concrete Bollard"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.4,
+    "height": 0.78,
+    "depth": 0.4,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2,
+      0.0,
+      -0.2
+    ],
+    "max": [
+      0.2,
+      0.78,
+      0.2
+    ],
+    "center": [
+      0.0,
+      0.39,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.4,
+      0.78,
+      0.4
+    ],
+    "offset": [
+      0.0,
+      0.39,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 240,
+    "vertex_count": 228,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 10836,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-bollard-concrete.glb",
+    "thumbnail": "low-poly-bollard-concrete.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Concrete · Concrete Bollard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Dark band · Concrete Bollard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly street furniture (HB-CB)",
+      "tools/yard.py and tools/specs_street.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "street_furniture": {
+      "family": "low-poly-street-fixtures",
+      "design_id": "HB-CB",
+      "shape": "bollard",
+      "static": true,
+      "role": "bollard"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-bollard-concrete-lod1.glb",
+      "triangle_count": 160,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-bollard-concrete-lod2.glb",
+      "triangle_count": 108,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-street-fixtures",
+    "collection_ids": [
+      "low-poly-street-fixtures"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

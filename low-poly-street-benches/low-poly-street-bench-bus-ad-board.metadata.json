@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6a7f5ebe-96a7-59c8-b8e9-eec163aff99f",
+  "name": "Low-Poly Bus Bench with Ad Board",
+  "slug": "low-poly-street-bench-bus-ad-board",
+  "description": "Curbside bus bench on square steel legs with a solid seat and a tall backboard. The blank ad panel is its own node so the game can put any poster on it.",
+  "category": "furniture",
+  "subcategories": [
+    "outdoor-seating",
+    "street-furniture"
+  ],
+  "tags": [
+    "outdoor",
+    "street",
+    "bus-stop",
+    "bench",
+    "seating",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "bench",
+    "park bench",
+    "city bench",
+    "bus bench",
+    "Bus Bench with Ad Board"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.9,
+    "height": 1.12,
+    "depth": 0.45,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.95,
+      0.0,
+      -0.225
+    ],
+    "max": [
+      0.95,
+      1.12,
+      0.225
+    ],
+    "center": [
+      0.0,
+      0.56,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.9,
+      1.12,
+      0.45
+    ],
+    "offset": [
+      0.0,
+      0.56,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 368,
+    "vertex_count": 568,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 23572,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-street-bench-bus-ad-board.glb",
+    "thumbnail": "low-poly-street-bench-bus-ad-board.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "slats",
+      "node": "Slats"
+    },
+    {
+      "id": "ad-panel",
+      "node": "Ad panel"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Ad panel · Bus Bench with Ad Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Steel frame · Bus Bench with Ad Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Seat · Bus Bench with Ad Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly street furniture (SB-BB)",
+      "tools/yard.py and tools/specs_street.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "street_furniture": {
+      "family": "low-poly-street-benches",
+      "design_id": "SB-BB",
+      "shape": "bus-bench",
+      "static": true,
+      "role": "bus-bench"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-street-bench-bus-ad-board-lod1.glb",
+      "triangle_count": 368,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-street-bench-bus-ad-board-lod2.glb",
+      "triangle_count": 144,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-street-benches",
+    "collection_ids": [
+      "low-poly-street-benches"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

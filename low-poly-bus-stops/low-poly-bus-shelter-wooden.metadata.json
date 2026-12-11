@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d9dfb972-cd89-504a-b407-6e57650cf453",
+  "name": "Low-Poly Wooden Bus Shelter",
+  "slug": "low-poly-bus-shelter-wooden",
+  "description": "Small country bus shelter: board walls on three sides, an open front, a sloped metal roof and a plank bench inside.",
+  "category": "architecture",
+  "subcategories": [
+    "transit",
+    "street-furniture"
+  ],
+  "tags": [
+    "outdoor",
+    "street",
+    "rural",
+    "bus-stop",
+    "shelter",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "bus stop",
+    "bus shelter",
+    "transit stop",
+    "Wooden Bus Shelter"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.75,
+    "height": 2.399596,
+    "depth": 1.75981,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.375,
+      0.0,
+      -0.879905
+    ],
+    "max": [
+      1.375,
+      2.399596,
+      0.879905
+    ],
+    "center": [
+      0.0,
+      1.199798,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.75,
+      2.399596,
+      1.75981
+    ],
+    "offset": [
+      0.0,
+      1.199798,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 556,
+    "vertex_count": 992,
+    "mesh_count": 3,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 39048,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-bus-shelter-wooden.glb",
+    "thumbnail": "low-poly-bus-shelter-wooden.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "roof",
+      "node": "Roof"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Boards · Wooden Bus Shelter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Posts · Wooden Bus Shelter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bench · Wooden Bus Shelter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Metal roof · Wooden Bus Shelter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly street furniture (BS-WS)",
+      "tools/yard.py and tools/specs_street.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "street_furniture": {
+      "family": "low-poly-bus-stops",
+      "design_id": "BS-WS",
+      "shape": "wood-shelter",
+      "static": true,
+      "role": "wood-shelter"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-bus-shelter-wooden-lod1.glb",
+      "triangle_count": 460,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-bus-shelter-wooden-lod2.glb",
+      "triangle_count": 264,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bus-stops",
+    "collection_ids": [
+      "low-poly-bus-stops"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

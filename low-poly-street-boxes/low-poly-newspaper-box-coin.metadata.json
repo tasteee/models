@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "185bc963-09a6-5e49-bd36-a1a7840acc49",
+  "name": "Low-Poly Coin Newspaper Box",
+  "slug": "low-poly-newspaper-box-coin",
+  "description": "Blue coin-operated newspaper box on a pedestal with a coin unit on top and a front window door that tips down to open.",
+  "category": "containers",
+  "subcategories": [
+    "street-furniture",
+    "vending"
+  ],
+  "tags": [
+    "outdoor",
+    "street",
+    "newspaper",
+    "urban",
+    "vending",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "newspaper box",
+    "mailbox",
+    "parking meter",
+    "pay station",
+    "phone booth",
+    "Coin Newspaper Box"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.46,
+    "height": 1.15,
+    "depth": 0.46,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.23,
+      0.0,
+      -0.23
+    ],
+    "max": [
+      0.23,
+      1.15,
+      0.23
+    ],
+    "center": [
+      0.0,
+      0.575,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "blue",
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.46,
+      1.15,
+      0.46
+    ],
+    "offset": [
+      0.0,
+      0.575,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 403,
+    "vertex_count": 565,
+    "mesh_count": 2,
+    "primitive_count": 8,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 26468,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-newspaper-box-coin.glb",
+    "thumbnail": "low-poly-newspaper-box-coin.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "door",
+      "node": "Door",
+      "pivot": [
+        0.0,
+        0.6,
+        0.201
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Base · Coin Newspaper Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Box · Coin Newspaper Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Coin unit · Coin Newspaper Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Slots · Coin Newspaper Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Lettering · Coin Newspaper Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Window · Coin Newspaper Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Handle · Coin Newspaper Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly street furniture (SX-NC)",
+      "tools/yard.py and tools/specs_street.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "street_furniture": {
+      "family": "low-poly-street-boxes",
+      "design_id": "SX-NC",
+      "shape": "newspaper-box",
+      "static": false,
+      "role": "newspaper-box"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-newspaper-box-coin-lod1.glb",
+      "triangle_count": 379,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-newspaper-box-coin-lod2.glb",
+      "triangle_count": 163,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-street-boxes",
+    "collection_ids": [
+      "low-poly-street-boxes"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "door-open",
+      "node": "Door",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.2,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        0.6,
+        0.201
+      ],
+      "parent_part": null
+    }
+  ]
+}

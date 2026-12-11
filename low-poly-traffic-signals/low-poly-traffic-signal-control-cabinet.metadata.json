@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "fe9c9c94-c526-58c2-b90e-5db66a170d3a",
+  "name": "Low-Poly Signal Control Cabinet",
+  "slug": "low-poly-traffic-signal-control-cabinet",
+  "description": "Gray aluminum traffic signal controller cabinet on a concrete pad, with side vents, a rain cap and a front door that swings open on the left.",
+  "category": "infrastructure",
+  "subcategories": [
+    "traffic-signals",
+    "street-furniture"
+  ],
+  "tags": [
+    "outdoor",
+    "street",
+    "traffic",
+    "utility",
+    "cabinet",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "traffic light",
+    "stop light",
+    "signal",
+    "crosswalk signal",
+    "Signal Control Cabinet"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.1,
+    "height": 1.5,
+    "depth": 0.84,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.55,
+      0.0,
+      -0.42
+    ],
+    "max": [
+      0.55,
+      1.5,
+      0.42
+    ],
+    "center": [
+      0.0,
+      0.75,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.1,
+      1.5,
+      0.84
+    ],
+    "offset": [
+      0.0,
+      0.75,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 320,
+    "vertex_count": 552,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 25312,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-traffic-signal-control-cabinet.glb",
+    "thumbnail": "low-poly-traffic-signal-control-cabinet.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "door-leaf",
+      "node": "Door leaf",
+      "pivot": [
+        -0.385,
+        0.16,
+        0.26
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Concrete pad · Signal Control Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cabinet · Signal Control Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Vents · Signal Control Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Cabinet door · Signal Control Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Handle and hinges · Signal Control Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Label · Signal Control Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly street furniture (TS-CB)",
+      "tools/yard.py and tools/specs_street.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "street_furniture": {
+      "family": "low-poly-traffic-signals",
+      "design_id": "TS-CB",
+      "shape": "utility-cabinet",
+      "static": false,
+      "role": "utility-cabinet"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-traffic-signal-control-cabinet-lod1.glb",
+      "triangle_count": 296,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-traffic-signal-control-cabinet-lod2.glb",
+      "triangle_count": 144,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-traffic-signals",
+    "collection_ids": [
+      "low-poly-traffic-signals"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "door-leaf-swing",
+      "node": "Door leaf",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 1.75,
+      "default": 0.0,
+      "pivot": [
+        -0.385,
+        0.16,
+        0.26
+      ],
+      "parent_part": null
+    }
+  ]
+}

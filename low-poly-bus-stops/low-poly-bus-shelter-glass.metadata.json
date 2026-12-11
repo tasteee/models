@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "7abb6b48-37a4-5f4a-a0df-966ed2d6002f",
+  "name": "Low-Poly Glass Bus Shelter",
+  "slug": "low-poly-bus-shelter-glass",
+  "description": "City bus shelter: a steel frame with glass back and side panels, a flat roof with a blue BUS STOP band, a lit two-sided ad panel at one end and a bench inside. 3.6 m wide.",
+  "category": "architecture",
+  "subcategories": [
+    "transit",
+    "street-furniture"
+  ],
+  "tags": [
+    "outdoor",
+    "street",
+    "urban",
+    "bus-stop",
+    "shelter",
+    "transit",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "bus stop",
+    "bus shelter",
+    "transit stop",
+    "Glass Bus Shelter"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.9,
+    "height": 2.52,
+    "depth": 1.825,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.95,
+      0.0,
+      -0.9125
+    ],
+    "max": [
+      1.95,
+      2.52,
+      0.9125
+    ],
+    "center": [
+      0.0,
+      1.26,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.9,
+      2.52,
+      1.825
+    ],
+    "offset": [
+      0.0,
+      1.26,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 929,
+    "vertex_count": 1307,
+    "mesh_count": 4,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 52888,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-bus-shelter-glass.glb",
+    "thumbnail": "low-poly-bus-shelter-glass.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    },
+    {
+      "id": "roof",
+      "node": "Roof"
+    },
+    {
+      "id": "ad-panel",
+      "node": "Ad panel"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Ad panel · Glass Bus Shelter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Steel frame · Glass Bus Shelter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bench · Glass Bus Shelter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Glass · Glass Bus Shelter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Roof · Glass Bus Shelter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Route band · Glass Bus Shelter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Letters · Glass Bus Shelter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly street furniture (BS-GS)",
+      "tools/yard.py and tools/specs_street.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "street_furniture": {
+      "family": "low-poly-bus-stops",
+      "design_id": "BS-GS",
+      "shape": "bus-shelter",
+      "static": true,
+      "role": "bus-shelter"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-bus-shelter-glass-lod1.glb",
+      "triangle_count": 833,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-bus-shelter-glass-lod2.glb",
+      "triangle_count": 417,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bus-stops",
+    "collection_ids": [
+      "low-poly-bus-stops"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

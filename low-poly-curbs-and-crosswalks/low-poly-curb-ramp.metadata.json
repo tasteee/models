@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "be634a67-55e1-5ae4-9bb8-f2774533db79",
+  "name": "Low-Poly Curb Ramp",
+  "slug": "low-poly-curb-ramp",
+  "description": "Sidewalk curb ramp with flared sides, short curb returns, a gutter and a yellow raised-dot warning pad at the bottom. 3.2 m wide.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads",
+    "sidewalks"
+  ],
+  "tags": [
+    "outdoor",
+    "street",
+    "curb",
+    "sidewalk",
+    "accessibility",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "curb",
+    "gutter",
+    "curb ramp",
+    "crosswalk",
+    "manhole",
+    "storm drain",
+    "Curb Ramp"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.2,
+    "height": 0.15,
+    "depth": 2.05,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.6,
+      0.0,
+      -1.025
+    ],
+    "max": [
+      1.6,
+      0.15,
+      1.025
+    ],
+    "center": [
+      0.0,
+      0.075,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "yellow"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.2,
+      0.15,
+      2.05
+    ],
+    "offset": [
+      0.0,
+      0.075,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2036,
+    "vertex_count": 3512,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 127644,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-curb-ramp.glb",
+    "thumbnail": "low-poly-curb-ramp.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "curb",
+      "node": "Curb"
+    },
+    {
+      "id": "warning-pad",
+      "node": "Warning pad"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Curb concrete · Curb Ramp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Gutter concrete · Curb Ramp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Warning pad · Curb Ramp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly street furniture (CC-CR)",
+      "tools/yard.py and tools/specs_street.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "street_furniture": {
+      "family": "low-poly-curbs-and-crosswalks",
+      "design_id": "CC-CR",
+      "shape": "curb-ramp",
+      "static": true,
+      "role": "curb-ramp"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-curb-ramp-lod1.glb",
+      "triangle_count": 812,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-curb-ramp-lod2.glb",
+      "triangle_count": 452,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-curbs-and-crosswalks",
+    "collection_ids": [
+      "low-poly-curbs-and-crosswalks"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
