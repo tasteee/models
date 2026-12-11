@@ -1,0 +1,450 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f44aa800-4127-539b-9bb9-ae65a2b83252",
+  "name": "Wooden Nutcracker Enemy",
+  "slug": "npc-enemy-wooden-nutcracker",
+  "description": "Original animated carved wooden holiday nutcracker enemy with painted lacquer coat, mouth and wooden hinge silhouette, gold face trim, carved ivory curls, articulated toy limbs and opaque boots. Uses a weighted single humanoid skin with original in-place locomotion loops.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "rigged",
+    "mid-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "NPC",
+    "antagonist",
+    "rigged animation",
+    "humanoid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.828258,
+    "height": 1.966,
+    "depth": 0.376622,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.41433,
+      0.0,
+      -0.174622
+    ],
+    "max": [
+      0.413928,
+      1.966,
+      0.202
+    ],
+    "center": [
+      -0.000201,
+      0.983,
+      0.013689
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "red",
+    "black",
+    "gold",
+    "tan",
+    "green",
+    "cream"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 11252,
+    "vertex_count": 7282,
+    "mesh_count": 1,
+    "primitive_count": 16,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 475212,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "npc-enemy-wooden-nutcracker.glb",
+    "thumbnail": "npc-enemy-wooden-nutcracker.webp"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "clip_name": "Idle",
+      "duration_seconds": 2.0,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "walk",
+      "clip_name": "Walk",
+      "duration_seconds": 1.066667,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "run",
+      "clip_name": "Run",
+      "duration_seconds": 0.8,
+      "loop": true,
+      "playback_speed": 1.0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "face-paint",
+      "material": "Warm maple symbolic face",
+      "label": "Maple face paint",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.7083757519721985,
+          0.3915724754333496,
+          0.2015562504529953,
+          1
+        ]
+      }
+    },
+    {
+      "id": "iris",
+      "material": "Blue-black painted iris",
+      "label": "Painted blue eyes",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.0423114113509655,
+          0.08865558356046677,
+          0.09305896610021591,
+          1
+        ]
+      }
+    },
+    {
+      "id": "hair-paint",
+      "material": "Ivory mustache and powdered curls",
+      "label": "Curls and mustache paint",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.8549926280975342,
+          0.7529422044754028,
+          0.5840784311294556,
+          1
+        ]
+      }
+    },
+    {
+      "id": "coat-paint",
+      "material": "Lacquered cranberry red coat",
+      "label": "Lacquer jacket color",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.30946892499923706,
+          0.03560131415724754,
+          0.028426039963960648,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-face-paint",
+      "material": "Warm maple symbolic face",
+      "label": "Face-Paint",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.7083757519721985,
+          0.3915724754333496,
+          0.2015562504529953,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-iris",
+      "material": "Blue-black painted iris",
+      "label": "Iris",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.0423114113509655,
+          0.08865558356046677,
+          0.09305896610021591,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-hair-paint",
+      "material": "Ivory mustache and powdered curls",
+      "label": "Hair-Paint",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.8549926280975342,
+          0.7529422044754028,
+          0.5840784311294556,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-coat-paint",
+      "material": "Lacquered cranberry red coat",
+      "label": "Coat-Paint",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.30946892499923706,
+          0.03560131415724754,
+          0.028426039963960648,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "extensions": {
+    "rig": {
+      "name": "Humanoid_Rig",
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "forearm.L",
+        "hand.L",
+        "clavicle.R",
+        "upper_arm.R",
+        "forearm.R",
+        "hand.R",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R"
+      ],
+      "profile": "comanche-humanoid.v1",
+      "in-place": true,
+      "weightCoverageJoints": 19
+    },
+    "intendedRole": "enemy NPC",
+    "authoredColorSlots": [
+      {
+        "id": "face-paint",
+        "material": "Warm maple symbolic face",
+        "label": "Maple face paint",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.7083757519721985,
+            0.3915724754333496,
+            0.2015562504529953,
+            1
+          ]
+        }
+      },
+      {
+        "id": "iris",
+        "material": "Blue-black painted iris",
+        "label": "Painted blue eyes",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.0423114113509655,
+            0.08865558356046677,
+            0.09305896610021591,
+            1
+          ]
+        }
+      },
+      {
+        "id": "hair-paint",
+        "material": "Ivory mustache and powdered curls",
+        "label": "Curls and mustache paint",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.8549926280975342,
+            0.7529422044754028,
+            0.5840784311294556,
+            1
+          ]
+        }
+      },
+      {
+        "id": "coat-paint",
+        "material": "Lacquered cranberry red coat",
+        "label": "Lacquer jacket color",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.30946892499923706,
+            0.03560131415724754,
+            0.028426039963960648,
+            1
+          ]
+        }
+      }
+    ],
+    "animationTiming": {
+      "Idle": {
+        "startSeconds": 0,
+        "durationSeconds": 2.0,
+        "animatedBoneCount": 10,
+        "maxLoopEndpointDifference": 0.0
+      },
+      "Walk": {
+        "startSeconds": 0,
+        "durationSeconds": 1.067,
+        "animatedBoneCount": 14,
+        "maxLoopEndpointDifference": 0.0
+      },
+      "Run": {
+        "startSeconds": 0,
+        "durationSeconds": 0.8,
+        "animatedBoneCount": 14,
+        "maxLoopEndpointDifference": 0.0
+      }
+    },
+    "appearanceProfile": {
+      "version": 1,
+      "channels": {
+        "face-paint": [
+          {
+            "material": "Warm maple symbolic face",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "iris": [
+          {
+            "material": "Blue-black painted iris",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "hair-paint": [
+          {
+            "material": "Ivory mustache and powdered curls",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      },
+      "outfitColors": {
+        "coat-paint": [
+          {
+            "material": "Lacquered cranberry red coat",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      },
+      "storage": "Per instance appearance state; no duplicate color GLBs."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original Blender mid-poly humanoid mesh and authored locomotion clips."
+  }
+}

@@ -1,0 +1,502 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "96abe53e-a772-5606-9ba6-b9fb5a3bc75f",
+  "slug": "npc-glamorous-town-woman",
+  "name": "Glamorous Town Civilian",
+  "description": "Adult town civilian in a tailored aubergine blazer, petrol crepe dress, low-heeled burgundy pumps and warm gold jewelry. Original detailed stylized model, not a likeness. Auburn wave hair is independently tintable and removable.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "ChatGPT",
+    "mid-poly",
+    "rigged",
+    "modular",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "npc",
+    "town character",
+    "Comanche",
+    "civilian",
+    "adult",
+    "humanoid",
+    "glamorous woman"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.677783,
+    "height": 1.70875,
+    "depth": 0.318,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.338891,
+      0.0,
+      -0.148
+    ],
+    "max": [
+      0.338891,
+      1.70875,
+      0.17
+    ],
+    "center": [
+      0.0,
+      0.854375,
+      0.011
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-at-sole-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "leather",
+    "metal"
+  ],
+  "colors": [
+    "purple",
+    "blue",
+    "brown",
+    "gold"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 11576,
+    "vertex_count": 6719,
+    "mesh_count": 2,
+    "primitive_count": 19,
+    "material_count": 19,
+    "texture_count": 0,
+    "file_size_bytes": 458048,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "npc-glamorous-town-woman.glb",
+    "thumbnail": "npc-glamorous-town-woman.webp"
+  },
+  "extensions": {
+    "rig": {
+      "profile": "comanche-humanoid.v1",
+      "joints": 19,
+      "clips": [
+        "Idle",
+        "Walk",
+        "Run"
+      ],
+      "root_motion": "in-place",
+      "hair_node": "npc-glamorous-town-woman_Hair_Default",
+      "hair_material_slots": [
+        "hair-color",
+        "hair-highlight"
+      ],
+      "alt_hair_in_blender_source_only": true
+    },
+    "appearancePalette": {
+      "skin": {
+        "material": "skin-color",
+        "linkedAccentMaterials": [
+          "skin-detail-accent"
+        ]
+      },
+      "eyes": {
+        "material": "iris-color",
+        "excludes": [
+          "Pupil",
+          "White",
+          "Bright"
+        ]
+      },
+      "hair": {
+        "node": "npc-glamorous-town-woman_Hair_Default",
+        "material": "hair-color",
+        "linkedAccentMaterials": [
+          "hair-highlight"
+        ],
+        "excludes": [
+          "brow-color"
+        ]
+      },
+      "wardrobe": {
+        "jacket": [
+          "Plum wool blazer",
+          "Plum_Trim",
+          "Suitdark"
+        ],
+        "dress": [
+          "Petrol crepe dress"
+        ],
+        "shoes": [
+          "Shoeg",
+          "Sole"
+        ]
+      }
+    },
+    "animationTiming": {
+      "Idle": {
+        "startSeconds": 0,
+        "durationSeconds": 2.0,
+        "animatedBoneCount": 10,
+        "maxLoopEndpointDifference": 0.0
+      },
+      "Walk": {
+        "startSeconds": 0,
+        "durationSeconds": 1.067,
+        "animatedBoneCount": 14,
+        "maxLoopEndpointDifference": 0.0
+      },
+      "Run": {
+        "startSeconds": 0,
+        "durationSeconds": 0.8,
+        "animatedBoneCount": 14,
+        "maxLoopEndpointDifference": 0.0
+      }
+    },
+    "appearanceProfile": {
+      "version": 1,
+      "channels": {
+        "skin": [
+          {
+            "material": "skin-color",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "material": "skin-detail-accent",
+            "multiplyLinear": [
+              0.72549,
+              0.61871,
+              0.72393
+            ]
+          }
+        ],
+        "iris": [
+          {
+            "material": "iris-color",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "hair": [
+          {
+            "material": "hair-color",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "material": "hair-highlight",
+            "multiplyLinear": [
+              1.87755,
+              2.19444,
+              1.57692
+            ]
+          }
+        ]
+      },
+      "outfitColors": {
+        "jacket": [
+          {
+            "material": "Plum wool blazer",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "material": "Plum_Trim",
+            "multiplyLinear": [
+              1.30702,
+              1.71111,
+              1.43434
+            ]
+          },
+          {
+            "material": "Suitdark",
+            "multiplyLinear": [
+              0.58333,
+              0.64444,
+              0.65657
+            ]
+          }
+        ],
+        "dress": [
+          {
+            "material": "Petrol crepe dress",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "shoes": [
+          {
+            "material": "Shoeg",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "material": "Sole",
+            "multiplyLinear": [
+              0.30769,
+              0.76923,
+              0.44444
+            ]
+          }
+        ]
+      },
+      "storage": "Per instance appearance state; no duplicate color GLBs."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original modeled and rigged Blender asset, wholly synthetic adult stylized civilian."
+  },
+  "material_slots": [
+    {
+      "id": "appearance-skin",
+      "material": "skin-color",
+      "label": "Skin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.5099999904632568,
+          0.27799999713897705,
+          0.16300000250339508,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-skin-linked-1",
+      "material": "skin-detail-accent",
+      "label": "Skin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.3700000047683716,
+          0.1720000058412552,
+          0.11800000071525574,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-iris",
+      "material": "iris-color",
+      "label": "Iris",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.09099999815225601,
+          0.1850000023841858,
+          0.14000000059604645,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-hair",
+      "material": "hair-color",
+      "label": "Hair",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.09799999743700027,
+          0.035999998450279236,
+          0.026000000536441803,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-hair-linked-1",
+      "material": "hair-highlight",
+      "label": "Hair",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.18400000035762787,
+          0.07900000363588333,
+          0.04100000113248825,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-jacket",
+      "material": "Plum wool blazer",
+      "label": "Jacket",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.2280000001192093,
+          0.04500000178813934,
+          0.0989999994635582,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-jacket-linked-1",
+      "material": "Plum_Trim",
+      "label": "Jacket",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.2980000078678131,
+          0.07699999958276749,
+          0.1420000046491623,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-jacket-linked-2",
+      "material": "Suitdark",
+      "label": "Jacket",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.13300000131130219,
+          0.028999999165534973,
+          0.06499999761581421,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-dress",
+      "material": "Petrol crepe dress",
+      "label": "Dress",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.04500000178813934,
+          0.12700000405311584,
+          0.13600000739097595,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-shoes",
+      "material": "Shoeg",
+      "label": "Shoes",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.10400000214576721,
+          0.039000000804662704,
+          0.07199999690055847,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-shoes-linked-1",
+      "material": "Sole",
+      "label": "Shoes",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.03200000151991844,
+          0.029999999329447746,
+          0.03200000151991844,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true
+  }
+}

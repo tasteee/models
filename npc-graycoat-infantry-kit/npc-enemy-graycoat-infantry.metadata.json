@@ -1,0 +1,507 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "6fb5383e-97cb-549d-9c26-c14d752788f6",
+  "name": "Graycoat Infantry Enemy",
+  "slug": "npc-enemy-graycoat-infantry",
+  "description": "Stylized, unarmed infantry antagonist inspired by Civil War-era Confederate gray wool shell jackets and plain leather-billed caps. Original generic art with closed expressive hands, boots, buttoned coat, satchel and a weighted humanoid rig. No insignia, flag, weapon or historical event portrayed.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "rigged",
+    "mid-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "NPC",
+    "antagonist",
+    "rigged animation",
+    "humanoid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.786039,
+    "height": 1.848799,
+    "depth": 0.355438,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.39307,
+      0.0,
+      -0.154145
+    ],
+    "max": [
+      0.392969,
+      1.848799,
+      0.201293
+    ],
+    "center": [
+      -5e-05,
+      0.924399,
+      0.023574
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "base-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "leather",
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "black",
+    "tan",
+    "dark-brown"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 11590,
+    "vertex_count": 6193,
+    "mesh_count": 1,
+    "primitive_count": 25,
+    "material_count": 25,
+    "texture_count": 0,
+    "file_size_bytes": 440932,
+    "has_animations": true,
+    "has_skinning": true,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "npc-enemy-graycoat-infantry.glb",
+    "thumbnail": "npc-enemy-graycoat-infantry.webp"
+  },
+  "animations": [
+    {
+      "id": "idle",
+      "clip_name": "Idle",
+      "duration_seconds": 2.0,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "walk",
+      "clip_name": "Walk",
+      "duration_seconds": 1.066667,
+      "loop": true,
+      "playback_speed": 1.0
+    },
+    {
+      "id": "run",
+      "clip_name": "Run",
+      "duration_seconds": 0.8,
+      "loop": true,
+      "playback_speed": 1.0
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "skin",
+      "material": "Infantry Face Skin",
+      "label": "Face skin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.5028864741325378,
+          0.2541520893573761,
+          0.14702726900577545,
+          1
+        ]
+      }
+    },
+    {
+      "id": "skin-hands",
+      "material": "Infantry Hand Skin",
+      "label": "Hands",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.5028864741325378,
+          0.2541520893573761,
+          0.14702726900577545,
+          1
+        ]
+      }
+    },
+    {
+      "id": "hair",
+      "material": "Infantry Hair",
+      "label": "Hair",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.05951123684644699,
+          0.039546236395835876,
+          0.027320891618728638,
+          1
+        ]
+      }
+    },
+    {
+      "id": "iris",
+      "material": "Infantry Iris",
+      "label": "Iris",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.19120168685913086,
+          0.20507873594760895,
+          0.1119324266910553,
+          1
+        ]
+      }
+    },
+    {
+      "id": "coat",
+      "material": "Frayed ash-gray wool",
+      "label": "Coat wool",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.19120168685913086,
+          0.21223075687885284,
+          0.18116424977779388,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-skin",
+      "material": "Infantry Face Skin",
+      "label": "Skin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.5028864741325378,
+          0.2541520893573761,
+          0.14702726900577545,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-skin-linked-1",
+      "material": "Infantry Hand Skin",
+      "label": "Skin",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.5028864741325378,
+          0.2541520893573761,
+          0.14702726900577545,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-hair",
+      "material": "Infantry Hair",
+      "label": "Hair",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.05951123684644699,
+          0.039546236395835876,
+          0.027320891618728638,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-iris",
+      "material": "Infantry Iris",
+      "label": "Iris",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.19120168685913086,
+          0.20507873594760895,
+          0.1119324266910553,
+          1
+        ]
+      }
+    },
+    {
+      "id": "appearance-coat",
+      "material": "Frayed ash-gray wool",
+      "label": "Coat",
+      "properties": [
+        "base-color"
+      ],
+      "defaults": {
+        "base-color": [
+          0.19120168685913086,
+          0.21223075687885284,
+          0.18116424977779388,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "extensions": {
+    "rig": {
+      "name": "Humanoid_Rig",
+      "joints": [
+        "hips",
+        "spine",
+        "chest",
+        "neck",
+        "head",
+        "clavicle.L",
+        "upper_arm.L",
+        "forearm.L",
+        "hand.L",
+        "clavicle.R",
+        "upper_arm.R",
+        "forearm.R",
+        "hand.R",
+        "thigh.L",
+        "shin.L",
+        "foot.L",
+        "thigh.R",
+        "shin.R",
+        "foot.R"
+      ],
+      "profile": "comanche-humanoid.v1",
+      "in-place": true,
+      "weightCoverageJoints": 19
+    },
+    "intendedRole": "enemy NPC",
+    "authoredColorSlots": [
+      {
+        "id": "skin",
+        "material": "Infantry Face Skin",
+        "label": "Face skin",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.5028864741325378,
+            0.2541520893573761,
+            0.14702726900577545,
+            1
+          ]
+        }
+      },
+      {
+        "id": "skin-hands",
+        "material": "Infantry Hand Skin",
+        "label": "Hands",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.5028864741325378,
+            0.2541520893573761,
+            0.14702726900577545,
+            1
+          ]
+        }
+      },
+      {
+        "id": "hair",
+        "material": "Infantry Hair",
+        "label": "Hair",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.05951123684644699,
+            0.039546236395835876,
+            0.027320891618728638,
+            1
+          ]
+        }
+      },
+      {
+        "id": "iris",
+        "material": "Infantry Iris",
+        "label": "Iris",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.19120168685913086,
+            0.20507873594760895,
+            0.1119324266910553,
+            1
+          ]
+        }
+      },
+      {
+        "id": "coat",
+        "material": "Frayed ash-gray wool",
+        "label": "Coat wool",
+        "properties": [
+          "base-color"
+        ],
+        "defaults": {
+          "base-color": [
+            0.19120168685913086,
+            0.21223075687885284,
+            0.18116424977779388,
+            1
+          ]
+        }
+      }
+    ],
+    "animationTiming": {
+      "Idle": {
+        "startSeconds": 0,
+        "durationSeconds": 2.0,
+        "animatedBoneCount": 10,
+        "maxLoopEndpointDifference": 0.0
+      },
+      "Walk": {
+        "startSeconds": 0,
+        "durationSeconds": 1.067,
+        "animatedBoneCount": 14,
+        "maxLoopEndpointDifference": 0.0
+      },
+      "Run": {
+        "startSeconds": 0,
+        "durationSeconds": 0.8,
+        "animatedBoneCount": 14,
+        "maxLoopEndpointDifference": 0.0
+      }
+    },
+    "appearanceProfile": {
+      "version": 1,
+      "channels": {
+        "skin": [
+          {
+            "material": "Infantry Face Skin",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "material": "Infantry Hand Skin",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "hair": [
+          {
+            "material": "Infantry Hair",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ],
+        "iris": [
+          {
+            "material": "Infantry Iris",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      },
+      "outfitColors": {
+        "coat": [
+          {
+            "material": "Frayed ash-gray wool",
+            "multiplyLinear": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      },
+      "storage": "Per instance appearance state; no duplicate color GLBs."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original Blender mid-poly humanoid mesh and authored locomotion clips."
+  }
+}
