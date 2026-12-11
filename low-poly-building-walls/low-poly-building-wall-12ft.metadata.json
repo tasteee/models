@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "93278184-f345-52d8-a738-5d814ce9eea5",
+  "name": "Low-Poly 12 ft Wall",
+  "slug": "low-poly-building-wall-12ft",
+  "description": "Full-height 12 ft wall, three grid cells long, for long plain runs with fewer pieces.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "building-kit",
+    "modular",
+    "house",
+    "walls",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "long wall",
+    "wall",
+    "12 ft Wall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.6576,
+    "height": 2.7412,
+    "depth": 0.1844,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -0.0882
+    ],
+    "max": [
+      3.6576,
+      2.7412,
+      0.0962
+    ],
+    "center": [
+      1.8288,
+      1.3706,
+      0.004
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grid-point",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "paint",
+    "plaster"
+  ],
+  "colors": [
+    "green",
+    "white"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 1.2192
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.6576,
+      2.7412,
+      0.1844
+    ],
+    "offset": [
+      1.8288,
+      1.3706,
+      0.004
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 192,
+    "vertex_count": 384,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 14824,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-building-wall-12ft.glb",
+    "thumbnail": "low-poly-building-wall-12ft.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Baseboard"
+    },
+    {
+      "id": "part-2",
+      "node": "Interior wall"
+    },
+    {
+      "id": "part-3",
+      "node": "Siding laps"
+    },
+    {
+      "id": "part-4",
+      "node": "Siding"
+    },
+    {
+      "id": "part-5",
+      "node": "Skirt board"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Baseboard · 12 ft Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Interior wall · 12 ft Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Siding laps · 12 ft Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Siding · 12 ft Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Skirt board · 12 ft Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); node names set with glTF-Transform; LOD 2 drops siding laps and floor seams; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly building kit",
+      "low-poly-building-walls/src/low-poly-building-wall-12ft.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "building_kit": {
+      "grid_m": 1.2192,
+      "storey_m": 2.7432,
+      "wall_thickness_m": 0.1524,
+      "floor_top_m": 0,
+      "grade_m": -0.4572,
+      "piece_kind": "wall",
+      "footprint_cells": [
+        3,
+        0
+      ],
+      "runs_along": "+X",
+      "exterior_face": "+Z",
+      "family": "walls",
+      "design_id": "BW-03",
+      "shape": "solid-12ft"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-building-wall-12ft-lod1.glb",
+      "triangle_count": 192,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-building-wall-12ft-lod2.glb",
+      "triangle_count": 48,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-building-walls",
+    "collection_ids": [
+      "low-poly-building-walls"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "grid-1",
+      "type": "building-grid-point",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    },
+    {
+      "id": "grid-2",
+      "type": "building-grid-point",
+      "position": [
+        3.6576,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    }
+  ]
+}

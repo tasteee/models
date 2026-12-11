@@ -1,0 +1,4 @@
+# Low-Poly 4 ft Parapet
+parapet = box(1.2192, 0.1524, 0.6096, at=(0.6096, 0, 0.3048)) | mat("Parapet siding · 4 ft Parapet", color=(0.8, 0.84, 0.78), roughness=0.8, metallic=0)
+laps = box(1.2192, 0.012, 0.028, at=(0.6096, -0.0822, 0.134)) | add(box(1.2192, 0.012, 0.028, at=(0.6096, -0.0822, 0.334))) | mat("Siding laps · 4 ft Parapet", color=(0.8, 0.84, 0.78), roughness=0.8, metallic=0)
+coping = box(1.2192, 0.2324, 0.05, at=(0.6096, 0, 0.6346)) | mat("Coping · 4 ft Parapet", color=(0.56, 0.55, 0.52), roughness=0.9, metallic=0)

@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "a00dfa44-6c4c-55c4-a138-f576872933bb",
+  "name": "Low-Poly Corner Post",
+  "slug": "low-poly-building-corner-post",
+  "description": "Full-height square corner trim post that sits on a grid point and closes the corner where two walls meet.",
+  "category": "architecture",
+  "subcategories": [
+    "walls",
+    "trim"
+  ],
+  "tags": [
+    "building-kit",
+    "modular",
+    "house",
+    "walls",
+    "trim",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "corner trim",
+    "corner board",
+    "wall corner",
+    "Corner Post"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.2024,
+    "height": 2.7412,
+    "depth": 0.2024,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1012,
+      0.0,
+      -0.1012
+    ],
+    "max": [
+      0.1012,
+      2.7412,
+      0.1012
+    ],
+    "center": [
+      0.0,
+      1.3706,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grid-point",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "paint"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 1.2192
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.2024,
+      2.7412,
+      0.2024
+    ],
+    "offset": [
+      0.0,
+      1.3706,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 12,
+    "vertex_count": 24,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 1992,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-building-corner-post.glb",
+    "thumbnail": "low-poly-building-corner-post.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Corner trim"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Corner trim · Corner Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); node names set with glTF-Transform; LOD 2 drops siding laps and floor seams; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly building kit",
+      "low-poly-building-walls/src/low-poly-building-corner-post.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "building_kit": {
+      "grid_m": 1.2192,
+      "storey_m": 2.7432,
+      "wall_thickness_m": 0.1524,
+      "floor_top_m": 0,
+      "grade_m": -0.4572,
+      "piece_kind": "point",
+      "footprint_cells": [
+        0,
+        0
+      ],
+      "runs_along": "+X",
+      "exterior_face": "+Z",
+      "family": "walls",
+      "design_id": "BW-12",
+      "shape": "corner-post"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-building-corner-post-lod1.glb",
+      "triangle_count": 12,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-building-corner-post-lod2.glb",
+      "triangle_count": 12,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-building-walls",
+    "collection_ids": [
+      "low-poly-building-walls"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "grid-1",
+      "type": "building-grid-point",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    }
+  ]
+}

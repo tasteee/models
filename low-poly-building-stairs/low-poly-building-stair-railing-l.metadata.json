@@ -1,0 +1,311 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "a4e2fbc7-ce8c-5cc9-a304-5512fc774da2",
+  "name": "Low-Poly L Stair Railing",
+  "slug": "low-poly-building-stair-railing-l",
+  "description": "Railing for the open sides of the L stair, with a tall corner newel at the turn; shares the stair origin.",
+  "category": "architecture",
+  "subcategories": [
+    "railings",
+    "stairs"
+  ],
+  "tags": [
+    "building-kit",
+    "modular",
+    "house",
+    "railings",
+    "stairs",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "stair railing",
+    "banister",
+    "handrail",
+    "L Stair Railing"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.4092,
+    "height": 3.81765,
+    "depth": 2.6284,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      1.0942,
+      -5e-05,
+      -2.5634
+    ],
+    "max": [
+      2.5034,
+      3.8176,
+      0.065
+    ],
+    "center": [
+      1.7988,
+      1.908775,
+      -1.2492
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grid-point",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "paint"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 1.2192
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.4092,
+      3.81765,
+      2.6284
+    ],
+    "offset": [
+      1.7988,
+      1.908775,
+      -1.2492
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": true,
+    "climbable": true
+  },
+  "geometry": {
+    "triangle_count": 392,
+    "vertex_count": 768,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 26952,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-building-stair-railing-l.glb",
+    "thumbnail": "low-poly-building-stair-railing-l.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Balusters"
+    },
+    {
+      "id": "part-2",
+      "node": "Newel posts"
+    },
+    {
+      "id": "part-3",
+      "node": "Rails"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Balusters · L Stair Railing",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Newel posts · L Stair Railing",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Rails · L Stair Railing",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); node names set with glTF-Transform; LOD 2 drops siding laps and floor seams; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly building kit",
+      "low-poly-building-stairs/src/low-poly-building-stair-railing-l.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "building_kit": {
+      "grid_m": 1.2192,
+      "storey_m": 2.7432,
+      "wall_thickness_m": 0.1524,
+      "floor_top_m": 0,
+      "grade_m": -0.4572,
+      "piece_kind": "stair",
+      "footprint_cells": [
+        2,
+        3
+      ],
+      "runs_along": "+X",
+      "exterior_face": "+Z",
+      "family": "railings",
+      "design_id": "BS-04",
+      "shape": "stair-rail-l"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-building-stair-railing-l-lod1.glb",
+      "triangle_count": 392,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-building-stair-railing-l-lod2.glb",
+      "triangle_count": 392,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-building-stairs",
+    "collection_ids": [
+      "low-poly-building-stairs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "grid-1",
+      "type": "building-grid-point",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    },
+    {
+      "id": "grid-2",
+      "type": "building-grid-point",
+      "position": [
+        2.4384,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    },
+    {
+      "id": "grid-3",
+      "type": "building-grid-point",
+      "position": [
+        0.0,
+        0.0,
+        -3.6576
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    },
+    {
+      "id": "grid-4",
+      "type": "building-grid-point",
+      "position": [
+        2.4384,
+        0.0,
+        -3.6576
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    }
+  ]
+}

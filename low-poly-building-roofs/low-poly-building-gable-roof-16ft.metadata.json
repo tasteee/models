@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "fee16cdc-2ea4-5e34-9608-428116bd5483",
+  "name": "Low-Poly 16 ft Gable Roof Section",
+  "slug": "low-poly-building-gable-roof-16ft",
+  "description": "8 ft long gable roof section for a 16 ft deep house: 6:12 shingle roof, 12 in eaves, fascia, soffit and ridge cap. Origin on the ridge line at wall-top height.",
+  "category": "architecture",
+  "subcategories": [
+    "roofs"
+  ],
+  "tags": [
+    "building-kit",
+    "modular",
+    "house",
+    "roofs",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "gable roof",
+    "pitched roof",
+    "roof section",
+    "16 ft Gable Roof Section"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 1.7089,
+    "depth": 5.6988,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.0,
+      -0.016,
+      -2.8494
+    ],
+    "max": [
+      2.4384,
+      1.6929,
+      2.8494
+    ],
+    "center": [
+      1.2192,
+      0.83845,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grid-point",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "asphalt",
+    "wood",
+    "paint"
+  ],
+  "colors": [
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 1.2192
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.4384,
+      1.7089,
+      5.6988
+    ],
+    "offset": [
+      1.2192,
+      0.83845,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 92,
+    "vertex_count": 174,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 8452,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-building-gable-roof-16ft.glb",
+    "thumbnail": "low-poly-building-gable-roof-16ft.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Fascia"
+    },
+    {
+      "id": "part-2",
+      "node": "Ridge cap"
+    },
+    {
+      "id": "part-3",
+      "node": "Roofing"
+    },
+    {
+      "id": "part-4",
+      "node": "Soffit"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Fascia · 16 ft Gable Roof Section",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Ridge cap · 16 ft Gable Roof Section",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Roofing · 16 ft Gable Roof Section",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Soffit · 16 ft Gable Roof Section",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); node names set with glTF-Transform; LOD 2 drops siding laps and floor seams; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly building kit",
+      "low-poly-building-roofs/src/low-poly-building-gable-roof-16ft.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "building_kit": {
+      "grid_m": 1.2192,
+      "storey_m": 2.7432,
+      "wall_thickness_m": 0.1524,
+      "floor_top_m": 0,
+      "grade_m": -0.4572,
+      "piece_kind": "roof",
+      "footprint_cells": [
+        2,
+        4
+      ],
+      "runs_along": "+X",
+      "exterior_face": "+Z",
+      "family": "gable-roofs",
+      "design_id": "BR-01",
+      "shape": "gable-16-8ft",
+      "roof": {
+        "pitch": "6:12",
+        "eave_overhang_m": 0.3048,
+        "origin": "ridge line at the wall tops, halfway across the house"
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-building-gable-roof-16ft-lod1.glb",
+      "triangle_count": 92,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-building-gable-roof-16ft-lod2.glb",
+      "triangle_count": 92,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-building-roofs",
+    "collection_ids": [
+      "low-poly-building-roofs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "grid-1",
+      "type": "building-grid-point",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    },
+    {
+      "id": "grid-2",
+      "type": "building-grid-point",
+      "position": [
+        2.4384,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    }
+  ]
+}

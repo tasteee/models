@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c0d653f4-6fc1-5670-a84e-24bdfa5f1084",
+  "name": "Low-Poly Exterior Chimney",
+  "slug": "low-poly-building-chimney-exterior",
+  "description": "Exterior brick chimney for a gable end: a wide firebox base from grade, a sloped shoulder and a tall stack past the ridge of a one-storey house.",
+  "category": "architecture",
+  "subcategories": [
+    "roofs",
+    "walls"
+  ],
+  "tags": [
+    "building-kit",
+    "modular",
+    "house",
+    "roofs",
+    "walls",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "chimney",
+    "fireplace chimney",
+    "brick chimney",
+    "Exterior Chimney"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2,
+    "height": 6.4672,
+    "depth": 0.72,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6,
+      -0.5072,
+      0.0162
+    ],
+    "max": [
+      0.6,
+      5.96,
+      0.7362
+    ],
+    "center": [
+      0.0,
+      2.7264,
+      0.3762
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grid-point",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "brick",
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "red",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 1.2192
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.2,
+      6.4672,
+      0.72
+    ],
+    "offset": [
+      0.0,
+      2.7264,
+      0.3762
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 100,
+    "vertex_count": 142,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 7140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-building-chimney-exterior.glb",
+    "thumbnail": "low-poly-building-chimney-exterior.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Chimney cap"
+    },
+    {
+      "id": "part-2",
+      "node": "Flue"
+    },
+    {
+      "id": "part-3",
+      "node": "Chimney bricks"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Chimney cap · Exterior Chimney",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Flue · Exterior Chimney",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Chimney bricks · Exterior Chimney",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); node names set with glTF-Transform; LOD 2 drops siding laps and floor seams; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly building kit",
+      "low-poly-building-roofs/src/low-poly-building-chimney-exterior.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "building_kit": {
+      "grid_m": 1.2192,
+      "storey_m": 2.7432,
+      "wall_thickness_m": 0.1524,
+      "floor_top_m": 0,
+      "grade_m": -0.4572,
+      "piece_kind": "wall",
+      "footprint_cells": [
+        0,
+        0
+      ],
+      "runs_along": "+X",
+      "exterior_face": "+Z",
+      "family": "chimneys",
+      "design_id": "BR-17",
+      "shape": "exterior-chimney"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-building-chimney-exterior-lod1.glb",
+      "triangle_count": 100,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-building-chimney-exterior-lod2.glb",
+      "triangle_count": 100,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-building-roofs",
+    "collection_ids": [
+      "low-poly-building-roofs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "grid-1",
+      "type": "building-grid-point",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    }
+  ]
+}

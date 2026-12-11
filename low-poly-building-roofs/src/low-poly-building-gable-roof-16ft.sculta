@@ -1,0 +1,5 @@
+# Low-Poly 16 ft Gable Roof Section
+roofing = extrude2d([(-2.8194, 0), (-2.8194, 0.1632), (-2.8494, 0.1632), (-2.8494, 0.2332), (0, 1.6579), (2.8494, 0.2332), (2.8494, 0.1632), (2.8194, 0.1632), (2.8194, 0)], 0, 2.4384) | rot(90, 0, 90) | mat("Roofing · 16 ft Gable Roof Section", color=(0.24, 0.25, 0.27), roughness=0.85, metallic=0)
+fascia = box(2.4384, 0.02, 0.1632, at=(1.2192, -2.8294, 0.0816)) | add(box(2.4384, 0.02, 0.1632, at=(1.2192, 2.8294, 0.0816))) | mat("Fascia · 16 ft Gable Roof Section", color=(0.95, 0.95, 0.93), roughness=0.6, metallic=0)
+soffit = box(2.4384, 0.3048, 0.016, at=(1.2192, -2.667, -0.008)) | add(box(2.4384, 0.3048, 0.016, at=(1.2192, 2.667, -0.008))) | mat("Soffit · 16 ft Gable Roof Section", color=(0.95, 0.95, 0.93), roughness=0.6, metallic=0)
+ridge = box(2.4384, 0.22, 0.065, at=(1.2192, 0, 1.6604)) | mat("Ridge cap · 16 ft Gable Roof Section", color=(0.18, 0.19, 0.2), roughness=0.85, metallic=0)

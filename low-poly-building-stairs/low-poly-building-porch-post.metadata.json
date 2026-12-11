@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "af1eecac-ef9d-5b3e-ba92-d26be0c3afbb",
+  "name": "Low-Poly Porch Post",
+  "slug": "low-poly-building-porch-post",
+  "description": "Square porch column with a base and cap, exactly as tall as the underside of the porch roof beam.",
+  "category": "architecture",
+  "subcategories": [
+    "porches"
+  ],
+  "tags": [
+    "building-kit",
+    "modular",
+    "house",
+    "porches",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "porch post",
+    "porch column",
+    "column",
+    "Porch Post"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.22,
+    "height": 2.1379,
+    "depth": 0.22,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.11,
+      0.0,
+      -0.11
+    ],
+    "max": [
+      0.11,
+      2.1379,
+      0.11
+    ],
+    "center": [
+      0.0,
+      1.06895,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grid-point",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "paint"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 1.2192
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.22,
+      2.1379,
+      0.22
+    ],
+    "offset": [
+      0.0,
+      1.06895,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 36,
+    "vertex_count": 72,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 4220,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-building-porch-post.glb",
+    "thumbnail": "low-poly-building-porch-post.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Post base"
+    },
+    {
+      "id": "part-2",
+      "node": "Post cap"
+    },
+    {
+      "id": "part-3",
+      "node": "Post"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Post base · Porch Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Post cap · Porch Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Post · Porch Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); node names set with glTF-Transform; LOD 2 drops siding laps and floor seams; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly building kit",
+      "low-poly-building-stairs/src/low-poly-building-porch-post.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "building_kit": {
+      "grid_m": 1.2192,
+      "storey_m": 2.7432,
+      "wall_thickness_m": 0.1524,
+      "floor_top_m": 0,
+      "grade_m": -0.4572,
+      "piece_kind": "point",
+      "footprint_cells": [
+        0,
+        0
+      ],
+      "runs_along": "+X",
+      "exterior_face": "+Z",
+      "family": "porch-posts",
+      "design_id": "BS-10",
+      "shape": "porch-post",
+      "porch": {
+        "post_height_m": 2.1379
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-building-porch-post-lod1.glb",
+      "triangle_count": 36,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-building-porch-post-lod2.glb",
+      "triangle_count": 36,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-building-stairs",
+    "collection_ids": [
+      "low-poly-building-stairs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "grid-1",
+      "type": "building-grid-point",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    }
+  ]
+}

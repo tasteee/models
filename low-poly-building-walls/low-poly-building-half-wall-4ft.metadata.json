@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6a26eff4-8726-5324-8b63-01f717a51a75",
+  "name": "Low-Poly 4 ft Half Wall",
+  "slug": "low-poly-building-half-wall-4ft",
+  "description": "42 in tall 4 ft half wall with a flat cap board.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "building-kit",
+    "modular",
+    "house",
+    "walls",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "half wall",
+    "pony wall",
+    "knee wall",
+    "4 ft Half Wall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2192,
+    "height": 1.0988,
+    "depth": 0.2124,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -0.1062
+    ],
+    "max": [
+      1.2192,
+      1.0988,
+      0.1062
+    ],
+    "center": [
+      0.6096,
+      0.5494,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grid-point",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "paint",
+    "plaster"
+  ],
+  "colors": [
+    "green",
+    "white"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 1.2192
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.2192,
+      1.0988,
+      0.2124
+    ],
+    "offset": [
+      0.6096,
+      0.5494,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 108,
+    "vertex_count": 216,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 10000,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-building-half-wall-4ft.glb",
+    "thumbnail": "low-poly-building-half-wall-4ft.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Baseboard"
+    },
+    {
+      "id": "part-2",
+      "node": "Wall cap"
+    },
+    {
+      "id": "part-3",
+      "node": "Interior wall"
+    },
+    {
+      "id": "part-4",
+      "node": "Siding laps"
+    },
+    {
+      "id": "part-5",
+      "node": "Siding"
+    },
+    {
+      "id": "part-6",
+      "node": "Skirt board"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Baseboard · 4 ft Half Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Wall cap · 4 ft Half Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Interior wall · 4 ft Half Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Siding laps · 4 ft Half Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Siding · 4 ft Half Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Skirt board · 4 ft Half Wall",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); node names set with glTF-Transform; LOD 2 drops siding laps and floor seams; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly building kit",
+      "low-poly-building-walls/src/low-poly-building-half-wall-4ft.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "building_kit": {
+      "grid_m": 1.2192,
+      "storey_m": 2.7432,
+      "wall_thickness_m": 0.1524,
+      "floor_top_m": 0,
+      "grade_m": -0.4572,
+      "piece_kind": "wall",
+      "footprint_cells": [
+        1,
+        0
+      ],
+      "runs_along": "+X",
+      "exterior_face": "+Z",
+      "family": "walls",
+      "design_id": "BW-11",
+      "shape": "half-4ft"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-building-half-wall-4ft-lod1.glb",
+      "triangle_count": 108,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-building-half-wall-4ft-lod2.glb",
+      "triangle_count": 60,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-building-walls",
+    "collection_ids": [
+      "low-poly-building-walls"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "grid-1",
+      "type": "building-grid-point",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    },
+    {
+      "id": "grid-2",
+      "type": "building-grid-point",
+      "position": [
+        1.2192,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Low-Poly 8 ft Half Wall
+siding = box(2.4384, 0.0762, 1.0668, at=(1.2192, -0.0381, 0.5334)) | mat("Siding · 8 ft Half Wall", color=(0.8, 0.84, 0.78), roughness=0.8, metallic=0)
+laps = box(2.4384, 0.012, 0.028, at=(1.2192, -0.0822, 0.334)) | add(box(2.4384, 0.012, 0.028, at=(1.2192, -0.0822, 0.534))) | add(box(2.4384, 0.012, 0.028, at=(1.2192, -0.0822, 0.734))) | add(box(2.4384, 0.012, 0.028, at=(1.2192, -0.0822, 0.934))) | mat("Siding laps · 8 ft Half Wall", color=(0.8, 0.84, 0.78), roughness=0.8, metallic=0)
+interior = box(2.4384, 0.0762, 1.0668, at=(1.2192, 0.0381, 0.5334)) | mat("Interior wall · 8 ft Half Wall", color=(0.93, 0.91, 0.87), roughness=0.85, metallic=0)
+skirt = box(2.4384, 0.02, 0.16, at=(1.2192, -0.0862, 0.08)) | mat("Skirt board · 8 ft Half Wall", color=(0.95, 0.95, 0.93), roughness=0.6, metallic=0)
+baseboard = box(2.4384, 0.012, 0.1, at=(1.2192, 0.0822, 0.05)) | mat("Baseboard · 8 ft Half Wall", color=(0.95, 0.95, 0.93), roughness=0.6, metallic=0)
+cap = box(2.4384, 0.2124, 0.032, at=(1.2192, 0, 1.0828)) | mat("Wall cap · 8 ft Half Wall", color=(0.95, 0.95, 0.93), roughness=0.6, metallic=0)

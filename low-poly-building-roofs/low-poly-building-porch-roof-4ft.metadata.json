@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "a7d2ebe0-8545-560e-96a6-deee78777f6a",
+  "name": "Low-Poly 4 ft Porch Roof",
+  "slug": "low-poly-building-porch-roof-4ft",
+  "description": "4 ft wide shed porch roof for odd porch widths.",
+  "category": "architecture",
+  "subcategories": [
+    "roofs",
+    "porches"
+  ],
+  "tags": [
+    "building-kit",
+    "modular",
+    "house",
+    "roofs",
+    "porches",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "porch roof",
+    "shed roof",
+    "4 ft Porch Roof"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2192,
+    "height": 0.5653,
+    "depth": 2.7632,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.0,
+      2.1379,
+      0.0762
+    ],
+    "max": [
+      1.2192,
+      2.7032,
+      2.8394
+    ],
+    "center": [
+      0.6096,
+      2.42055,
+      1.4578
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grid-point",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "asphalt",
+    "wood",
+    "paint"
+  ],
+  "colors": [
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 1.2192
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.2192,
+      0.5653,
+      2.7632
+    ],
+    "offset": [
+      0.6096,
+      2.42055,
+      1.4578
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 60,
+    "vertex_count": 120,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 6836,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-building-porch-roof-4ft.glb",
+    "thumbnail": "low-poly-building-porch-roof-4ft.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Porch beam"
+    },
+    {
+      "id": "part-2",
+      "node": "Porch ceiling"
+    },
+    {
+      "id": "part-3",
+      "node": "Fascia"
+    },
+    {
+      "id": "part-4",
+      "node": "Ledger board"
+    },
+    {
+      "id": "part-5",
+      "node": "Roofing"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Porch beam · 4 ft Porch Roof",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Porch ceiling · 4 ft Porch Roof",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Fascia · 4 ft Porch Roof",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Ledger board · 4 ft Porch Roof",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Roofing · 4 ft Porch Roof",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); node names set with glTF-Transform; LOD 2 drops siding laps and floor seams; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly building kit",
+      "low-poly-building-roofs/src/low-poly-building-porch-roof-4ft.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "building_kit": {
+      "grid_m": 1.2192,
+      "storey_m": 2.7432,
+      "wall_thickness_m": 0.1524,
+      "floor_top_m": 0,
+      "grade_m": -0.4572,
+      "piece_kind": "porch-roof",
+      "footprint_cells": [
+        1,
+        2
+      ],
+      "runs_along": "+X",
+      "exterior_face": "+Z",
+      "family": "porch-roofs",
+      "design_id": "BR-10",
+      "shape": "porch-roof-4ft",
+      "porch": {
+        "post_line_from_wall_m": 2.4384,
+        "post_height_m": 2.1379,
+        "origin": "house wall line at floor height"
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-building-porch-roof-4ft-lod1.glb",
+      "triangle_count": 60,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-building-porch-roof-4ft-lod2.glb",
+      "triangle_count": 60,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-building-roofs",
+    "collection_ids": [
+      "low-poly-building-roofs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "grid-1",
+      "type": "building-grid-point",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    },
+    {
+      "id": "grid-2",
+      "type": "building-grid-point",
+      "position": [
+        1.2192,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    }
+  ]
+}

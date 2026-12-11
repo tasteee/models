@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "1f8b7141-cbb3-5897-8f80-f75f98468b21",
+  "name": "Low-Poly Railing Post",
+  "slug": "low-poly-building-railing-post",
+  "description": "Capped railing post for the ends and corners of railing runs, on a grid point.",
+  "category": "architecture",
+  "subcategories": [
+    "railings"
+  ],
+  "tags": [
+    "building-kit",
+    "modular",
+    "house",
+    "railings",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "railing post",
+    "newel post",
+    "Railing Post"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.14,
+    "height": 1.0744,
+    "depth": 0.14,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.07,
+      0.0,
+      -0.07
+    ],
+    "max": [
+      0.07,
+      1.0744,
+      0.07
+    ],
+    "center": [
+      0.0,
+      0.5372,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grid-point",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "paint"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 1.2192
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.14,
+      1.0744,
+      0.14
+    ],
+    "offset": [
+      0.0,
+      0.5372,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 24,
+    "vertex_count": 48,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 3104,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-building-railing-post.glb",
+    "thumbnail": "low-poly-building-railing-post.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Post cap"
+    },
+    {
+      "id": "part-2",
+      "node": "Post"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Post cap · Railing Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Post · Railing Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); node names set with glTF-Transform; LOD 2 drops siding laps and floor seams; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly building kit",
+      "low-poly-building-stairs/src/low-poly-building-railing-post.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "building_kit": {
+      "grid_m": 1.2192,
+      "storey_m": 2.7432,
+      "wall_thickness_m": 0.1524,
+      "floor_top_m": 0,
+      "grade_m": -0.4572,
+      "piece_kind": "point",
+      "footprint_cells": [
+        0,
+        0
+      ],
+      "runs_along": "+X",
+      "exterior_face": "+Z",
+      "family": "railings",
+      "design_id": "BS-07",
+      "shape": "railing-post"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-building-railing-post-lod1.glb",
+      "triangle_count": 24,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-building-railing-post-lod2.glb",
+      "triangle_count": 24,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-building-stairs",
+    "collection_ids": [
+      "low-poly-building-stairs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "grid-1",
+      "type": "building-grid-point",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    }
+  ]
+}

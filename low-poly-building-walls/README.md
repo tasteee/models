@@ -1,0 +1,33 @@
+# Low-Poly Building Walls
+
+Low-poly walls for building houses on a 4 ft grid: plain walls at 4, 8 and 12 ft, door walls, window walls, a double-window wall, a cased walk-through opening, 42 in half walls, and corner and half-wall posts. Lap siding outside, painted plaster inside, a skirt board and a baseboard. Real-world sizes; the main models are about 12 to 522 triangles.
+
+Pieces: 8 ft Wall (BW-01), 4 ft Wall (BW-02), 12 ft Wall (BW-03), 8 ft Door Wall (BW-04), 4 ft Door Wall (BW-05), 8 ft Window Wall (BW-06), 4 ft Window Wall (BW-07), 8 ft Double Window Wall (BW-08), 8 ft Cased Opening Wall (BW-09), 8 ft Half Wall (BW-10), 4 ft Half Wall (BW-11), Corner Post (BW-12), Half Wall Post (BW-13).
+
+Part of the low-poly building kit with [Low-Poly Building Floors](../low-poly-building-floors/README.md), [Low-Poly Building Roofs](../low-poly-building-roofs/README.md), [Low-Poly Building Stairs](../low-poly-building-stairs/README.md). The [demo house](Building-Kit-Demo-House.jpg) is built only from kit pieces plus the existing door and window sets.
+
+## Grid and snap rules
+
+All four building folders share one grid, so any piece snaps to any other:
+
+- **Grid:** 4 ft cells (1.2192 m). Every piece's origin sits on a grid point. Rotate pieces only in 90 degree steps about Y, around the origin.
+- **Storeys:** 9 ft (2.7432 m) floor to floor. A storey's floor top is at its origin height; walls stand on it and the next floor tile sits on the wall tops.
+- **Walls:** 6 in (0.1524 m) thick and centered on grid lines. A wall runs along +X from its origin, with the outside face toward +Z. Close every outside corner with a Corner Post and every half-wall end with a Half Wall Post.
+- **Floor tiles:** extend +X and -Z from their origin (the origin is their front-left corner). The wood top is at 0 and the white underside is the ceiling of the room below. Leave tiles out to open a stairwell.
+- **Foundations:** run under the outer half of an exterior wall line, from the floor down 2 ft; grade is 18 in (0.4572 m) below the floor. Close outside corners with a Foundation Corner.
+- **Doors and windows:** door walls fit the `door-frames` and `door-leaves` sets (38 x 84 in opening); window walls fit the `windows` set (36 x 48 in opening, 36 in sill). Each wall's sidecar lists where to put those origins in `extensions.building_kit.fit`.
+- **Gable and hip roofs:** 6:12 pitch with 12 in eaves, for 16 ft or 24 ft deep houses. The origin is on the ridge line at the top of the walls (a full storey above the floor), on a grid point halfway across the house. Sections run +X; Gable Ends and Hip Roof Ends cap the start of a run, so turn the far one 180 degrees.
+- **Porch roofs:** hang off a house wall at its wall line, cover an 8 ft deep porch and rest on Porch Posts set 8 ft out from the wall line, which are exactly tall enough to meet the beam.
+- **Stairs:** one storey tall. The straight stair fills 1 x 3 cells and the L stair 2 x 3 cells; leave those floor tiles out above them. Their railings share the stair's origin.
+
+Every sidecar lists its grid points in `snap_points` (type `building-grid-point`) and repeats these numbers in `extensions.building_kit`.
+
+## Files
+
+Built with [Sculta](https://github.com/wrong-nebula/sculta) (npm `sculta-3d`) from short Sculta-Pipe scripts in [src](src/). Each main GLB uses meter units, Y up and +Z forward (the outside face). Parts are separate nodes under one root, and each finish is its own flat material named `<Part> · <Piece>`, so it can be recoloured by name in code (siding, trim and roofing share part names across the kit).
+
+Every model has two LODs: `-lod1` and `-lod2`. LOD 2 drops the siding laps and floor seams, the busiest small parts. Each model has a `<slug>.metadata.json` sidecar (schema v1) next to its GLB and `<slug>.webp` preview, tagged `low-poly` and `claude`.
+
+This kit is separate from the [modular house shell](../modular-house-shell-kit/README.md) and the floor-plan kits; it uses its own 4 ft grid.
+
+See the [rendered lineup](Low-Poly-Building-Walls-all-13.jpg) or [catalog](catalog.json).

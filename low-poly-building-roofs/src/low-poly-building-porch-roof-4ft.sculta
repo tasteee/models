@@ -1,0 +1,6 @@
+# Low-Poly 4 ft Porch Roof
+roofing = extrude2d([(-2.8194, 2.3603), (-0.0762, 2.7032), (-0.0762, 2.6582), (-2.8194, 2.3153)], 0, 1.2192) | rot(90, 0, 90) | mat("Roofing · 4 ft Porch Roof", color=(0.24, 0.25, 0.27), roughness=0.85, metallic=0)
+ceiling = extrude2d([(-2.8194, 2.3153), (-0.0762, 2.6582), (-0.0762, 2.5832), (-2.8194, 2.2403)], 0, 1.2192) | rot(90, 0, 90) | mat("Porch ceiling · 4 ft Porch Roof", color=(0.94, 0.93, 0.9), roughness=0.85, metallic=0)
+beam = box(1.2192, 0.18, 0.17, at=(0.6096, -2.4384, 2.2229)) | mat("Porch beam · 4 ft Porch Roof", color=(0.95, 0.95, 0.93), roughness=0.6, metallic=0)
+fascia = box(1.2192, 0.02, 0.18, at=(0.6096, -2.8294, 2.2503)) | mat("Fascia · 4 ft Porch Roof", color=(0.95, 0.95, 0.93), roughness=0.6, metallic=0)
+ledger = box(1.2192, 0.04, 0.26, at=(0.6096, -0.0962, 2.5332)) | mat("Ledger board · 4 ft Porch Roof", color=(0.95, 0.95, 0.93), roughness=0.6, metallic=0)

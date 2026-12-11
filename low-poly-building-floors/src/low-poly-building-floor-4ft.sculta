@@ -1,0 +1,4 @@
+# Low-Poly 4 ft Floor Tile
+floor = box(1.2192, 1.2192, 0.02, at=(0.6096, 0.6096, -0.01)) | mat("Floor · 4 ft Floor Tile", color=(0.62, 0.45, 0.3), roughness=0.6, metallic=0)
+seams = box(0.008, 1.2192, 0.021, at=(0.2032, 0.6096, -0.011)) | add(box(0.008, 1.2192, 0.021, at=(0.4064, 0.6096, -0.011))) | add(box(0.008, 1.2192, 0.021, at=(0.6096, 0.6096, -0.011))) | add(box(0.008, 1.2192, 0.021, at=(0.8128, 0.6096, -0.011))) | add(box(0.008, 1.2192, 0.021, at=(1.016, 0.6096, -0.011))) | mat("Floor seams · 4 ft Floor Tile", color=(0.42, 0.29, 0.18), roughness=0.7, metallic=0)
+ceiling = box(1.2192, 1.2192, 0.1324, at=(0.6096, 0.6096, -0.0862)) | mat("Ceiling · 4 ft Floor Tile", color=(0.94, 0.93, 0.9), roughness=0.85, metallic=0)

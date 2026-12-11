@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "663b6a88-71e6-5226-a425-0032e6663839",
+  "name": "Low-Poly 8 ft Floor Tile",
+  "slug": "low-poly-building-floor-8ft",
+  "description": "8 x 8 ft floor tile: wood plank top, 6 in slab, white underside that serves as the ceiling of the room below.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "building-kit",
+    "modular",
+    "house",
+    "floors",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "floor",
+    "floor tile",
+    "ceiling tile",
+    "8 ft Floor Tile"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.1524,
+    "depth": 2.4384,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.1524,
+      -2.4384
+    ],
+    "max": [
+      2.4384,
+      0.0,
+      0.0
+    ],
+    "center": [
+      1.2192,
+      -0.0762,
+      -1.2192
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "grid-point",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "plaster"
+  ],
+  "colors": [
+    "brown",
+    "white"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "grid_snap": true,
+    "grid_increment_m": 1.2192
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.4384,
+      0.1524,
+      2.4384
+    ],
+    "offset": [
+      1.2192,
+      -0.0762,
+      -1.2192
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": true,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 156,
+    "vertex_count": 312,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 12128,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-building-floor-8ft.glb",
+    "thumbnail": "low-poly-building-floor-8ft.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Ceiling"
+    },
+    {
+      "id": "part-2",
+      "node": "Floor"
+    },
+    {
+      "id": "part-3",
+      "node": "Floor seams"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Ceiling · 8 ft Floor Tile",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Floor · 8 ft Floor Tile",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Floor seams · 8 ft Floor Tile",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); node names set with glTF-Transform; LOD 2 drops siding laps and floor seams; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly building kit",
+      "low-poly-building-floors/src/low-poly-building-floor-8ft.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "building_kit": {
+      "grid_m": 1.2192,
+      "storey_m": 2.7432,
+      "wall_thickness_m": 0.1524,
+      "floor_top_m": 0,
+      "grade_m": -0.4572,
+      "piece_kind": "tile",
+      "footprint_cells": [
+        2,
+        2
+      ],
+      "runs_along": "+X",
+      "exterior_face": "+Z",
+      "family": "floors",
+      "design_id": "BF-01",
+      "shape": "floor-8ft"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-building-floor-8ft-lod1.glb",
+      "triangle_count": 156,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-building-floor-8ft-lod2.glb",
+      "triangle_count": 24,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-building-floors",
+    "collection_ids": [
+      "low-poly-building-floors"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "snap_points": [
+    {
+      "id": "grid-1",
+      "type": "building-grid-point",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    },
+    {
+      "id": "grid-2",
+      "type": "building-grid-point",
+      "position": [
+        2.4384,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    },
+    {
+      "id": "grid-3",
+      "type": "building-grid-point",
+      "position": [
+        0.0,
+        0.0,
+        -2.4384
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    },
+    {
+      "id": "grid-4",
+      "type": "building-grid-point",
+      "position": [
+        2.4384,
+        0.0,
+        -2.4384
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "compatible_types": [
+        "building-grid-point"
+      ],
+      "tolerance_m": 0.01
+    }
+  ]
+}
