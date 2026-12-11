@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a58dfd67-205e-5d07-847b-e2e448dba716",
+  "slug": "ranch-wall-feed-bin",
+  "name": "Empty wall feed bin",
+  "description": "Empty wall feed bin. True open basin. Local origin Y0 wall plane, Z0.",
+  "category": "containers",
+  "subcategories": [
+    "boxes"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Old West",
+    "frontier stable",
+    "ranch and backcountry",
+    "horse feeder",
+    "tapered mount feed tray"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.672,
+    "height": 0.407,
+    "depth": 0.4175,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.336,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.336,
+      0.407,
+      0.4175
+    ],
+    "center": [
+      0.0,
+      0.2035,
+      0.20875
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "tan",
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "ranch-wall-feed-bin::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "basin",
+      "type": "attachment",
+      "node": "ranch-wall-feed-bin::basin",
+      "position": [
+        0.0,
+        0.101,
+        0.185
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 292,
+    "vertex_count": 632,
+    "mesh_count": 7,
+    "primitive_count": 9,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 28456,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "ranch-wall-feed-bin.glb",
+    "thumbnail": "ranch-wall-feed-bin.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "True open basin. Local origin Y0 wall plane, Z0."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

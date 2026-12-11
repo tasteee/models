@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a3770fff-3bb7-5771-a39d-3e79583bd6b3",
+  "slug": "ranch-stall-sliding-partition",
+  "name": "Stable stall sliding divider on track",
+  "description": "Stable stall sliding divider on track. Leaf slides along local +X independently of the fixed track. Travel datum 1.135 m; no runtime behavior.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Old West",
+    "frontier stable",
+    "ranch and backcountry",
+    "stall track and sliding door",
+    "western sliding barn partition"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.48,
+    "height": 1.616,
+    "depth": 0.392816,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.24,
+      0.0,
+      -0.136
+    ],
+    "max": [
+      1.24,
+      1.616,
+      0.256816
+    ],
+    "center": [
+      0.0,
+      0.808,
+      0.060408
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "tan",
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "slider-leaf",
+      "type": "attachment",
+      "node": "ranch-stall-sliding-partition::slider-leaf",
+      "position": [
+        0.0,
+        0.0,
+        0.108
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "floor",
+      "type": "attachment",
+      "node": "ranch-stall-sliding-partition::floor",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "travel-closed",
+      "type": "attachment",
+      "node": "ranch-stall-sliding-partition::travel-closed",
+      "position": [
+        0.0,
+        0.0,
+        0.108
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "travel-open",
+      "type": "attachment",
+      "node": "ranch-stall-sliding-partition::travel-open",
+      "position": [
+        1.135,
+        0.0,
+        0.108
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1144,
+    "vertex_count": 2436,
+    "mesh_count": 26,
+    "primitive_count": 26,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 99264,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "ranch-stall-sliding-partition.glb",
+    "thumbnail": "ranch-stall-sliding-partition.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Leaf slides along local +X independently of the fixed track. Travel datum 1.135 m; no runtime behavior.",
+      "visual_slide_range_m": [
+        0,
+        1.135
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

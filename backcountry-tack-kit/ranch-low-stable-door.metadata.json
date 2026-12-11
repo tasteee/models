@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ecb2373c-25fd-507a-b859-e1acfd47fa74",
+  "slug": "ranch-low-stable-door",
+  "name": "Low plank stable door",
+  "description": "Low plank stable door. Local origin is the hinge axis at grade. Gate leaf detached from fixed hinges, no game behavior.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Old West",
+    "frontier stable",
+    "ranch and backcountry",
+    "half height stable gate",
+    "hinged stall door"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2205,
+    "height": 1.025,
+    "depth": 0.156441,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.068,
+      0.0895,
+      -0.037
+    ],
+    "max": [
+      1.1525,
+      1.1145,
+      0.119441
+    ],
+    "center": [
+      0.54225,
+      0.602,
+      0.041221
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "tan",
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "gate-hinge",
+      "type": "attachment",
+      "node": "ranch-low-stable-door::gate-hinge",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "hinge-bottom",
+      "type": "attachment",
+      "node": "ranch-low-stable-door::hinge-bottom",
+      "position": [
+        0.0,
+        0.253,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "hinge-top",
+      "type": "attachment",
+      "node": "ranch-low-stable-door::hinge-top",
+      "position": [
+        0.0,
+        0.912,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "strike",
+      "type": "attachment",
+      "node": "ranch-low-stable-door::strike",
+      "position": [
+        1.149,
+        0.59,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 816,
+    "vertex_count": 1728,
+    "mesh_count": 20,
+    "primitive_count": 20,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 71448,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "ranch-low-stable-door.glb",
+    "thumbnail": "ranch-low-stable-door.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Local origin is the hinge axis at grade. Gate leaf detached from fixed hinges, no game behavior.",
+      "pivot_axis_glb": "+Y"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

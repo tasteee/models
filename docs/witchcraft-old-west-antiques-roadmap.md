@@ -12,6 +12,8 @@ For the game: witchcraft goes from ordinary cottage tools to understated superna
 
 **Kits 11–15 shipped:** [Frontier Main Street](frontier-main-street.md) (50 models).
 
+**Kits 16–20 shipped:** [Ranch and Backcountry](ranch-and-backcountry.md) (50 models).
+
 | Kits | Wave | First assembly to test |
 | --- | --- | --- |
 | 01–05 | Witch’s workroom | Altar → herb table → potion bench → card reading → writing desk. |
@@ -276,76 +278,76 @@ Small storytelling props for storefronts and public interiors.
 
 Build props at working height, using separated straps and accessory slots.
 
-- [ ] `K16-01` **Western saddle on a saddle stand.** saddle shape fitted to an independent cross-stand.
-- [ ] `K16-02` **Wall saddle rack.** broad under-seat support and sturdy wall plate.
-- [ ] `K16-03` **Coiled lariat on a peg.** weighted rope shape with a clear hanging loop.
-- [ ] `K16-04` **Bridle on a tack hook.** loose leather shapes and readable rings, no animal rig.
-- [ ] `K16-05` **Empty wall feed bin.** open tapered shape with reinforced corners.
-- [ ] `K16-06` **Low stable door.** centered plank braces and a pivot at the pin.
-- [ ] `K16-07` **Sliding partition in stall.** separately moving divider and visibly supported track.
-- [ ] `K16-08` **Farrier's hoof stand.** wide metal base and short upright cradle.
-- [ ] `K16-09` **Boot-jack board.** V-shaped entry slot and correctly supported incline.
-- [ ] `K16-10` **Tack cleaning caddy.** open divided tray with a curved carry handle.
+- [x] `K16-01` **Western saddle on a saddle stand.** saddle shape fitted to an independent cross-stand.
+- [x] `K16-02` **Wall saddle rack.** broad under-seat support and sturdy wall plate.
+- [x] `K16-03` **Coiled lariat on a peg.** weighted rope shape with a clear hanging loop.
+- [x] `K16-04` **Bridle on a tack hook.** loose leather shapes and readable rings, no animal rig.
+- [x] `K16-05` **Empty wall feed bin.** open tapered shape with reinforced corners.
+- [x] `K16-06` **Low stable door.** centered plank braces and a pivot at the pin.
+- [x] `K16-07` **Sliding partition in stall.** separately moving divider and visibly supported track.
+- [x] `K16-08` **Farrier's hoof stand.** wide metal base and short upright cradle.
+- [x] `K16-09` **Boot-jack board.** V-shaped entry slot and correctly supported incline.
+- [x] `K16-10` **Tack cleaning caddy.** open divided tray with a curved carry handle.
 
 #### Kit 17: Wagons and freight
 
 Keep wheels, axles, tongues, and removable loads independently adjustable.
 
-- [ ] `K17-01` **Open farm buckboard.** exposed plank chassis, sprung bench, and wheels.
-- [ ] `K17-02` **Canvas-covered wagon.** removable hoops and detachable cloth cover.
-- [ ] `K17-03` **Box freight wagon.** tall timber box with a separately hinged tail board.
-- [ ] `K17-04` **Wood-spoked wagon wheel.** aligned hub, iron tire, and editable axle point.
-- [ ] `K17-05` **Single-tree wagon hitch bar.** classic beam shape and centered pivot, art only.
-- [ ] `K17-06` **Wagon wheel chock.** low wooden wedge with an open handhold.
-- [ ] `K17-07` **Freight bundle lashed to a skid.** removable tie-down loops and tiered crates.
-- [ ] `K17-08` **Horse-drawn delivery canopy.** independent posts and narrow detachable canopy.
-- [ ] `K17-09` **Water cask skid.** horizontal staves resting on two curved cradles.
-- [ ] `K17-10` **Road-weary wagon tarp roll.** soft folds, tie strap loops, and wagon side mount.
+- [x] `K17-01` **Open farm buckboard.** exposed plank chassis, sprung bench, and wheels.
+- [x] `K17-02` **Canvas-covered wagon.** removable hoops and detachable cloth cover.
+- [x] `K17-03` **Box freight wagon.** tall timber box with a separately hinged tail board.
+- [x] `K17-04` **Wood-spoked wagon wheel.** aligned hub, iron tire, and editable axle point.
+- [x] `K17-05` **Single-tree wagon hitch bar.** classic beam shape and centered pivot, art only.
+- [x] `K17-06` **Wagon wheel chock.** low wooden wedge with an open handhold.
+- [x] `K17-07` **Freight bundle lashed to a skid.** removable tie-down loops and tiered crates.
+- [x] `K17-08` **Horse-drawn delivery canopy.** independent posts and narrow detachable canopy.
+- [x] `K17-09` **Water cask skid.** horizontal staves resting on two curved cradles.
+- [x] `K17-10` **Road-weary wagon tarp roll.** soft folds, tie strap loops, and wagon side mount.
 
 #### Kit 18: Blacksmith and repair shed
 
 Build recognizable tools and joined ironwork, without functional blueprints.
 
-- [ ] `K18-01` **Blacksmith anvil on a stump.** horn, step, and fitted metal foot.
-- [ ] `K18-02` **Hanging blacksmith tongs.** opposed long arms and central joint.
-- [ ] `K18-03` **Peen hammer set block.** tapered hammer head and separated wood handle.
-- [ ] `K18-04` **Bench rivet tray.** shallow open pockets containing broad rivet heads.
-- [ ] `K18-05` **Charcoal forge shell.** brick hearth and art-only removable ember cover.
-- [ ] `K18-06` **Leather bellows.** accordion folds between two plates with a separate handle.
-- [ ] `K18-07` **Forge coal scuttle.** angled mouth, hinged handle, and a dented body.
-- [ ] `K18-08` **Fixed grinding wheel on a stand.** static wheel with movement-ready axle.
-- [ ] `K18-09` **Wall iron stock rack.** grounded brackets and independently placeable bars.
-- [ ] `K18-10` **Open repair bench vise.** visible gap between jaws and a sliding handle mount.
+- [x] `K18-01` **Blacksmith anvil on a stump.** horn, step, and fitted metal foot.
+- [x] `K18-02` **Hanging blacksmith tongs.** opposed long arms and central joint.
+- [x] `K18-03` **Peen hammer set block.** tapered hammer head and separated wood handle.
+- [x] `K18-04` **Bench rivet tray.** shallow open pockets containing broad rivet heads.
+- [x] `K18-05` **Charcoal forge shell.** brick hearth and art-only removable ember cover.
+- [x] `K18-06` **Leather bellows.** accordion folds between two plates with a separate handle.
+- [x] `K18-07` **Forge coal scuttle.** angled mouth, hinged handle, and a dented body.
+- [x] `K18-08` **Fixed grinding wheel on a stand.** static wheel with movement-ready axle.
+- [x] `K18-09` **Wall iron stock rack.** grounded brackets and independently placeable bars.
+- [x] `K18-10` **Open repair bench vise.** visible gap between jaws and a sliding handle mount.
 
 #### Kit 19: Mining camp and survey trail
 
 Keep mining equipment scenic. Show work and travel without hazardous operating details.
 
-- [ ] `K19-01` **Ore cart tub on a short chassis.** empty basin with wheel anchors.
-- [ ] `K19-02` **Camp mine rail segment.** small matching rail ends and correctly seated ties.
-- [ ] `K19-03` **Sorting sluice display.** empty ribbed trough with independent support blocks.
-- [ ] `K19-04` **Dented gold pan.** shallow beveled basin with radial wear texture.
-- [ ] `K19-05` **Sifting screen tray.** visible mesh inside a braced hand-held timber frame.
-- [ ] `K19-06` **Footed ore sorting table.** low plank lip and two supported bins.
-- [ ] `K19-07` **Collapsible survey tripod.** sliding legs and a small viewpoint mount.
-- [ ] `K19-08` **Rolled survey chain.** a readable staged coil and label tag.
-- [ ] `K19-09` **Tent canvas miner's cot.** light wooden X-frame with hanging fabric.
-- [ ] `K19-10` **Ore sample box.** numbered partitions and lift-off lid for exhibit use.
+- [x] `K19-01` **Ore cart tub on a short chassis.** empty basin with wheel anchors.
+- [x] `K19-02` **Camp mine rail segment.** small matching rail ends and correctly seated ties.
+- [x] `K19-03` **Sorting sluice display.** empty ribbed trough with independent support blocks.
+- [x] `K19-04` **Dented gold pan.** shallow beveled basin with radial wear texture.
+- [x] `K19-05` **Sifting screen tray.** visible mesh inside a braced hand-held timber frame.
+- [x] `K19-06` **Footed ore sorting table.** low plank lip and two supported bins.
+- [x] `K19-07` **Collapsible survey tripod.** sliding legs and a small viewpoint mount.
+- [x] `K19-08` **Rolled survey chain.** a readable staged coil and label tag.
+- [x] `K19-09` **Tent canvas miner's cot.** light wooden X-frame with hanging fabric.
+- [x] `K19-10` **Ore sample box.** numbered partitions and lift-off lid for exhibit use.
 
 #### Kit 20: Homestead and trail camp
 
 Stage an evening camp beside the mercantile and ranch kits.
 
-- [ ] `K20-01` **Wall hand pump over a basin.** separate pump handle and recessed catch bowl.
-- [ ] `K20-02` **Square draw-well housing.** open center, supported roof, and independent reel.
-- [ ] `K20-03` **Camp chuck box.** fold-down prep door, interior shelves, and removable supplies.
-- [ ] `K20-04` **Enamel coffee pot.** worn coating, small lid, and pointed side spout.
-- [ ] `K20-05` **Tripod cook hanger.** hooked center chain and three braced ground points.
-- [ ] `K20-06` **Canvas bedroll.** rolled layers around straps, with an unrolled material option later.
-- [ ] `K20-07` **Lean-to canvas shelter.** sloped tarp on supported poles and separate lines.
-- [ ] `K20-08` **Tin trail lantern with rounded globe.** carrying loop and removable emitter insert.
-- [ ] `K20-09` **Crated homestead stove.** cast decorative front with removable ash drawer.
-- [ ] `K20-10` **Split-stave wooden bucket.** recessed body, curved handle, and grounded base.
+- [x] `K20-01` **Wall hand pump over a basin.** separate pump handle and recessed catch bowl.
+- [x] `K20-02` **Square draw-well housing.** open center, supported roof, and independent reel.
+- [x] `K20-03` **Camp chuck box.** fold-down prep door, interior shelves, and removable supplies.
+- [x] `K20-04` **Enamel coffee pot.** worn coating, small lid, and pointed side spout.
+- [x] `K20-05` **Tripod cook hanger.** hooked center chain and three braced ground points.
+- [x] `K20-06` **Canvas bedroll.** rolled layers around straps, with an unrolled material option later.
+- [x] `K20-07` **Lean-to canvas shelter.** sloped tarp on supported poles and separate lines.
+- [x] `K20-08` **Tin trail lantern with rounded globe.** carrying loop and removable emitter insert.
+- [x] `K20-09` **Crated homestead stove.** cast decorative front with removable ash drawer.
+- [x] `K20-10` **Split-stave wooden bucket.** recessed body, curved handle, and grounded base.
 
 ## Antiques (100 models)
 
