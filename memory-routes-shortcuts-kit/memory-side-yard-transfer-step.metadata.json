@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7bc67cf7-477b-5564-90ea-6381086adda4",
+  "slug": "memory-side-yard-transfer-step",
+  "name": "Compact side-yard transfer step",
+  "description": "Compact side-yard transfer step; original low-poly service area transition prop. Ground support Z0; front lower tread .149, upper tread .288; rear abutment +Y .260.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "Back Door Shortcuts",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.632,
+    "height": 0.288,
+    "depth": 0.611,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.316,
+      0.0,
+      -0.26
+    ],
+    "max": [
+      0.316,
+      0.288,
+      0.351
+    ],
+    "center": [
+      0.0,
+      0.144,
+      0.0455
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete",
+    "wood"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "memory-side-yard-transfer-step::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lower-tread",
+      "type": "attachment",
+      "node": "memory-side-yard-transfer-step::lower-tread",
+      "position": [
+        0.0,
+        0.149,
+        0.199
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "upper-tread",
+      "type": "attachment",
+      "node": "memory-side-yard-transfer-step::upper-tread",
+      "position": [
+        0.0,
+        0.288,
+        -0.106
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "rear-abutment",
+      "type": "attachment",
+      "node": "memory-side-yard-transfer-step::rear-abutment",
+      "position": [
+        0.0,
+        0.0,
+        -0.26
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1340,
+    "vertex_count": 2916,
+    "mesh_count": 31,
+    "primitive_count": 31,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 119532,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-side-yard-transfer-step.glb",
+    "thumbnail": "memory-side-yard-transfer-step.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ground support Z0; front lower tread .149, upper tread .288; rear abutment +Y .260."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

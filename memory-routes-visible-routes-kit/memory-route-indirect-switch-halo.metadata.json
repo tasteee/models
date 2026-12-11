@@ -1,0 +1,177 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "999046f8-84c5-5d81-b87c-b3985f5bb50d",
+  "slug": "memory-route-indirect-switch-halo",
+  "name": "Indirect switch halo strip",
+  "description": "Indirect switch halo strip. Flush blue switch plate and hidden upward diffuser; scene lights are not included.",
+  "category": "lighting",
+  "subcategories": [
+    "wall-lights"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Readability Without UI",
+    "Comanche",
+    "residential home",
+    "wall mount"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.164,
+    "height": 0.1075,
+    "depth": 0.055217,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.082,
+      -0.0515,
+      0.0
+    ],
+    "max": [
+      0.082,
+      0.056,
+      0.055217
+    ],
+    "center": [
+      0.0,
+      0.00225,
+      0.027608
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "halo-diffuser-hidden-top",
+      "type": "attachment",
+      "node": "memory-route-indirect-switch-halo::halo-diffuser-hidden-top",
+      "position": [
+        0.0,
+        0.049,
+        0.016
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-plane",
+      "type": "wall-mount",
+      "node": "memory-route-indirect-switch-halo::wall-plane",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 292,
+    "vertex_count": 592,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 24808,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-route-indirect-switch-halo.glb",
+    "thumbnail": "memory-route-indirect-switch-halo.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Flush blue switch plate and hidden upward diffuser; scene lights are not included."
+    },
+    "roadmap_key": "T18-01",
+    "visual_only": true,
+    "addressable_visible_parts": [
+      {
+        "node": "memory-route-indirect-switch-halo::halo-diffuser-hidden-top",
+        "materials": [
+          "Addressable deep ivory switch spill strip"
+        ],
+        "position_gltf_m": [
+          0.0,
+          0.04899999871850014,
+          0.01600000075995922
+        ]
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f88f590b-254b-57e1-bcbc-918f398926f6",
+  "slug": "memory-mask-overlay-flat",
+  "name": "Masking flat for memory overlay",
+  "description": "Masking flat for memory overlay. Genuine layered open non-symmetric aperture and separately addressable planar UV background / accent.",
+  "category": "decoration",
+  "subcategories": [
+    "art"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Town in Use",
+    "Memory Routes",
+    "clue display",
+    "shape mask carrier",
+    "removable overlay plane"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.602,
+    "height": 0.361,
+    "depth": 0.023,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.301,
+      -0.1805,
+      0.0
+    ],
+    "max": [
+      0.301,
+      0.1805,
+      0.023
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.0115
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "black",
+    "purple"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "overlay-uv-slot",
+      "type": "attachment",
+      "node": "memory-mask-overlay-flat::overlay-uv-slot",
+      "position": [
+        0.0,
+        0.0,
+        0.006
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "memory-mask-overlay-flat::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "overlay-center",
+      "type": "attachment",
+      "node": "memory-mask-overlay-flat::overlay-center",
+      "position": [
+        0.0,
+        0.0,
+        0.006
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 278,
+    "vertex_count": 574,
+    "mesh_count": 11,
+    "primitive_count": 11,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 28568,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-mask-overlay-flat.glb",
+    "thumbnail": "memory-mask-overlay-flat.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Genuine layered open non-symmetric aperture and separately addressable planar UV background / accent.",
+      "emissive_material_slot": "Independent memory accent tint"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

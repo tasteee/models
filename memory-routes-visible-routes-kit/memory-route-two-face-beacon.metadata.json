@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "2c53752b-eab8-5254-9e9e-f242596ec137",
+  "slug": "memory-route-two-face-beacon",
+  "name": "Route beacon with two emitter faces",
+  "description": "Route beacon with two emitter faces. Two independently addressable faces at 90 degrees, on a weighted industrial base.",
+  "category": "lighting",
+  "subcategories": [
+    "floor-lamps"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Readability Without UI",
+    "Comanche",
+    "residential home",
+    "floor prop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.245,
+    "height": 0.8215,
+    "depth": 0.205,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1225,
+      0.0,
+      -0.098
+    ],
+    "max": [
+      0.1225,
+      0.8215,
+      0.107
+    ],
+    "center": [
+      0.0,
+      0.41075,
+      0.0045
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "orange",
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "beacon-red-face",
+      "type": "attachment",
+      "node": "memory-route-two-face-beacon::beacon-red-face",
+      "position": [
+        0.0,
+        0.698,
+        0.091
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "beacon-green-face",
+      "type": "attachment",
+      "node": "memory-route-two-face-beacon::beacon-green-face",
+      "position": [
+        0.112,
+        0.698,
+        -0.002
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "beacon-base",
+      "type": "attachment",
+      "node": "memory-route-two-face-beacon::beacon-base",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 464,
+    "vertex_count": 970,
+    "mesh_count": 11,
+    "primitive_count": 11,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 40988,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-route-two-face-beacon.glb",
+    "thumbnail": "memory-route-two-face-beacon.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Two independently addressable faces at 90 degrees, on a weighted industrial base."
+    },
+    "roadmap_key": "T18-06",
+    "visual_only": true,
+    "addressable_visible_parts": [
+      {
+        "node": "memory-route-two-face-beacon::beacon-red-face",
+        "materials": [
+          "Addressable route beacon burgundy lens"
+        ],
+        "position_gltf_m": [
+          0.0,
+          0.6980000138282776,
+          0.09099999815225601
+        ]
+      },
+      {
+        "node": "memory-route-two-face-beacon::beacon-green-face",
+        "materials": [
+          "Addressable route beacon sage lens"
+        ],
+        "position_gltf_m": [
+          0.1120000034570694,
+          0.6980000138282776,
+          -0.0020000000949949026
+        ]
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

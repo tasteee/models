@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "9c615cee-dea4-5ee6-baf2-d20f3e1d8948",
+  "slug": "memory-alley-threshold-wedge",
+  "name": "Indoor-to-alley low threshold wedge",
+  "description": "Indoor-to-alley low threshold wedge; original low-poly service area transition prop. Usable support footprint .812 × .400 m with rear flush level .088 m. No collision authored.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "Back Door Shortcuts",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.812,
+    "height": 0.0891,
+    "depth": 0.4,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.406,
+      0.0,
+      -0.205
+    ],
+    "max": [
+      0.406,
+      0.0891,
+      0.195
+    ],
+    "center": [
+      0.0,
+      0.04455,
+      -0.005
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "memory-alley-threshold-wedge::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "outdoor-low-enter",
+      "type": "attachment",
+      "node": "memory-alley-threshold-wedge::outdoor-low-enter",
+      "position": [
+        0.0,
+        0.008,
+        0.19
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "indoor-high-rear",
+      "type": "attachment",
+      "node": "memory-alley-threshold-wedge::indoor-high-rear",
+      "position": [
+        0.0,
+        0.088,
+        -0.205
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 632,
+    "vertex_count": 1374,
+    "mesh_count": 15,
+    "primitive_count": 15,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 57708,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-alley-threshold-wedge.glb",
+    "thumbnail": "memory-alley-threshold-wedge.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Usable support footprint .812 × .400 m with rear flush level .088 m. No collision authored."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

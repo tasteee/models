@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c53e8945-9932-5dd9-980c-67672d031305",
+  "slug": "memory-low-gate-corner-stop",
+  "name": "Low corner gate bumper stop",
+  "description": "Low corner gate bumper stop; original low-poly service area transition prop. Supported separate foot and small nonfunctional visual corner pad.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "Back Door Shortcuts",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.187,
+    "height": 0.115,
+    "depth": 0.165,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.0935,
+      0.0,
+      -0.0825
+    ],
+    "max": [
+      0.0935,
+      0.115,
+      0.0825
+    ],
+    "center": [
+      0.0,
+      0.0575,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "memory-low-gate-corner-stop::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "gate-contact-face",
+      "type": "attachment",
+      "node": "memory-low-gate-corner-stop::gate-contact-face",
+      "position": [
+        0.0,
+        0.076,
+        0.069
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 164,
+    "vertex_count": 300,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 15000,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-low-gate-corner-stop.glb",
+    "thumbnail": "memory-low-gate-corner-stop.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Supported separate foot and small nonfunctional visual corner pad."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

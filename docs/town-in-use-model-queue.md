@@ -219,69 +219,71 @@ Props for delivery, restocking, closing up, and everyday errands.
 
 ## Memory Routes
 
+**Kits T16–T20 shipped:** [Memory Routes](memory-routes.md) (50 models).
+
 Reusable art anchors for clues and town routes. Static mounts, visual swaps, and separately addressable emissive slots.
 
 ### T16 · Memory displays and clue anchors
 
-- [ ] `T16-01` Family photo flip-cover display
-- [ ] `T16-02` Dual-sided memory slip holder
-- [ ] `T16-03` Clue folded into book spine pocket
-- [ ] `T16-04` Masking flat for memory overlay
-- [ ] `T16-05` Under-seat keepsake mount strip
-- [ ] `T16-06` Low clue shelf with curved bracket
-- [ ] `T16-07` Inverted picture hanger and frame
-- [ ] `T16-08` Open courier pouch reveal mat
-- [ ] `T16-09` Glass-front shadow stage frame
-- [ ] `T16-10` Faded place label on pedestal
+- [x] `T16-01` Family photo flip-cover display
+- [x] `T16-02` Dual-sided memory slip holder
+- [x] `T16-03` Clue folded into book spine pocket
+- [x] `T16-04` Masking flat for memory overlay
+- [x] `T16-05` Under-seat keepsake mount strip
+- [x] `T16-06` Low clue shelf with curved bracket
+- [x] `T16-07` Inverted picture hanger and frame
+- [x] `T16-08` Open courier pouch reveal mat
+- [x] `T16-09` Glass-front shadow stage frame
+- [x] `T16-10` Faded place label on pedestal
 
 ### T17 · Back door shortcuts
 
-- [ ] `T17-01` Fold-down utility work platform
-- [ ] `T17-02` Side-yard transfer step
-- [ ] `T17-03` Cold-weather narrow door sweep
-- [ ] `T17-04` Hinged fence pass-through return
-- [ ] `T17-05` Low gate corner stop
-- [ ] `T17-06` Indoor-to-alley threshold wedge
-- [ ] `T17-07` Overhang guard for service ladder
-- [ ] `T17-08` Short roof-hatch landing mat
-- [ ] `T17-09` Ground-drain bridge patch
-- [ ] `T17-10` Quarter-turn handrail inserts
+- [x] `T17-01` Fold-down utility work platform
+- [x] `T17-02` Side-yard transfer step
+- [x] `T17-03` Cold-weather narrow door sweep
+- [x] `T17-04` Hinged fence pass-through return
+- [x] `T17-05` Low gate corner stop
+- [x] `T17-06` Indoor-to-alley threshold wedge
+- [x] `T17-07` Overhang guard for service ladder
+- [x] `T17-08` Short roof-hatch landing mat
+- [x] `T17-09` Ground-drain bridge patch
+- [x] `T17-10` Quarter-turn handrail inserts
 
 ### T18 · Readability without UI
 
-- [ ] `T18-01` Indirect switch halo strip
-- [ ] `T18-02` Break-room searchlight shell
-- [ ] `T18-03` Amber doorway strip and housing
-- [ ] `T18-04` Lens cover with star aperture
-- [ ] `T18-05` Spotlight foot bracket
-- [ ] `T18-06` Route beacon with two emitter faces
-- [ ] `T18-07` Handheld arrow reflector shell
-- [ ] `T18-08` Marker rung for old ladder
-- [ ] `T18-09` Side-view ledger pointer frame
-- [ ] `T18-10` Rear-alley number silhouette
+- [x] `T18-01` Indirect switch halo strip
+- [x] `T18-02` Break-room searchlight shell
+- [x] `T18-03` Amber doorway strip and housing
+- [x] `T18-04` Lens cover with star aperture
+- [x] `T18-05` Spotlight foot bracket
+- [x] `T18-06` Route beacon with two emitter faces
+- [x] `T18-07` Handheld arrow reflector shell
+- [x] `T18-08` Marker rung for old ladder
+- [x] `T18-09` Side-view ledger pointer frame
+- [x] `T18-10` Rear-alley number silhouette
 
 ### T19 · Memory scene swap states
 
-- [ ] `T19-01` Books toppled to one side
-- [ ] `T19-02` Restored shelf endcap
-- [ ] `T19-03` Peeled flyer backing rectangle
-- [ ] `T19-04` Loose standing mirror
-- [ ] `T19-05` Repaired awning splice connector
-- [ ] `T19-06` Patch for broken shelf back edge
-- [ ] `T19-07` Clean-wiped sign window
-- [ ] `T19-08` Imprint for removed garden plaque
-- [ ] `T19-09` Blanking plate for old mail hook
-- [ ] `T19-10` Vacated memorial shelf still life
+- [x] `T19-01` Books toppled to one side
+- [x] `T19-02` Restored shelf endcap
+- [x] `T19-03` Peeled flyer backing rectangle
+- [x] `T19-04` Loose standing mirror
+- [x] `T19-05` Repaired awning splice connector
+- [x] `T19-06` Patch for broken shelf back edge
+- [x] `T19-07` Clean-wiped sign window
+- [x] `T19-08` Imprint for removed garden plaque
+- [x] `T19-09` Blanking plate for old mail hook
+- [x] `T19-10` Vacated memorial shelf still life
 
 ### T20 · Quiet places between levels
 
-- [ ] `T20-01` Bench arm drape with thermos loop
-- [ ] `T20-02` Rest nook window liner
-- [ ] `T20-03` Repaired picnic bench top
-- [ ] `T20-04` Folded waiting-room magazine stand
-- [ ] `T20-05` Scalloped pavilion divider
-- [ ] `T20-06` Outdoor waiting stool
-- [ ] `T20-07` Concrete stoop seat insert
-- [ ] `T20-08` Bag hook under pavilion sill
-- [ ] `T20-09` Little free library latch cover
-- [ ] `T20-10` Weighted community notice station
+- [x] `T20-01` Bench arm drape with thermos loop
+- [x] `T20-02` Rest nook window liner
+- [x] `T20-03` Repaired picnic bench top
+- [x] `T20-04` Folded waiting-room magazine stand
+- [x] `T20-05` Scalloped pavilion divider
+- [x] `T20-06` Outdoor waiting stool
+- [x] `T20-07` Concrete stoop seat insert
+- [x] `T20-08` Bag hook under pavilion sill
+- [x] `T20-09` Little free library latch cover
+- [x] `T20-10` Weighted community notice station

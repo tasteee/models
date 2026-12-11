@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b4071769-d234-5121-a5e1-b5d92567a269",
+  "slug": "memory-route-old-ladder-marker-rung",
+  "name": "Marker rung for old ladder",
+  "description": "Marker rung for old ladder. Old ledge rung with contrasting inlaid tips and two flush rail mounts at local x ±.219 m.",
+  "category": "architecture",
+  "subcategories": [
+    "stairs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Readability Without UI",
+    "Comanche",
+    "residential home",
+    "wall mount"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.525,
+    "height": 0.104,
+    "depth": 0.125,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2625,
+      -0.052,
+      0.0
+    ],
+    "max": [
+      0.2625,
+      0.052,
+      0.125
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.0625
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "rung-painted-stripes",
+      "type": "attachment",
+      "node": "memory-route-old-ladder-marker-rung::rung-painted-stripes",
+      "position": [
+        0.0,
+        0.0,
+        0.124
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ladder-left-datum",
+      "type": "attachment",
+      "node": "memory-route-old-ladder-marker-rung::ladder-left-datum",
+      "position": [
+        -0.219,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ladder-right-datum",
+      "type": "attachment",
+      "node": "memory-route-old-ladder-marker-rung::ladder-right-datum",
+      "position": [
+        0.219,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 480,
+    "vertex_count": 968,
+    "mesh_count": 16,
+    "primitive_count": 16,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 39984,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-route-old-ladder-marker-rung.glb",
+    "thumbnail": "memory-route-old-ladder-marker-rung.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Old ledge rung with contrasting inlaid tips and two flush rail mounts at local x ±.219 m."
+    },
+    "roadmap_key": "T18-08",
+    "visual_only": true,
+    "addressable_visible_parts": [
+      {
+        "node": "memory-route-old-ladder-marker-rung::rung-painted-stripes",
+        "materials": [
+          "Earthy embroidery ochre"
+        ],
+        "position_gltf_m": [
+          0.0,
+          0.0,
+          0.12399999797344208
+        ]
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

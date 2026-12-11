@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "9cd486f5-1124-56a7-82f7-36433218ef5a",
+  "slug": "memory-inverted-hanger-frame",
+  "name": "Inverted picture hanger and frame",
+  "description": "Inverted picture hanger and frame. Separate top cleat, hanger wire, artwork and movable frame mount; intentionally not a standard upright frame.",
+  "category": "decoration",
+  "subcategories": [
+    "picture-frames"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Town in Use",
+    "Memory Routes",
+    "clue display",
+    "upside-down photograph",
+    "removable frame on cleat"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.276,
+    "height": 0.3295,
+    "depth": 0.037,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.138,
+      -0.135,
+      0.0
+    ],
+    "max": [
+      0.138,
+      0.1945,
+      0.037
+    ],
+    "center": [
+      0.0,
+      0.02975,
+      0.0185
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "paper",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "flip-frame-mount",
+      "type": "attachment",
+      "node": "memory-inverted-hanger-frame::flip-frame-mount",
+      "position": [
+        0.0,
+        0.113,
+        0.024
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "memory-inverted-hanger-frame::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 680,
+    "vertex_count": 1390,
+    "mesh_count": 19,
+    "primitive_count": 19,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 59792,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-inverted-hanger-frame.glb",
+    "thumbnail": "memory-inverted-hanger-frame.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Separate top cleat, hanger wire, artwork and movable frame mount; intentionally not a standard upright frame."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

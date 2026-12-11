@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "09b6c610-3b6c-5e03-8f6d-d45fd9af5b5c",
+  "slug": "memory-ground-drain-bridge-patch",
+  "name": "Ground drain bridge patch",
+  "description": "Ground drain bridge patch; original low-poly service area transition prop. Actual .360 m nominal open drainage span between supports with traversing top planks; art only.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "Back Door Shortcuts",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.635,
+    "height": 0.157,
+    "depth": 0.394,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3175,
+      0.0,
+      -0.197
+    ],
+    "max": [
+      0.3175,
+      0.157,
+      0.197
+    ],
+    "center": [
+      0.0,
+      0.0785,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "memory-ground-drain-bridge-patch::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "usable-deck-height",
+      "type": "attachment",
+      "node": "memory-ground-drain-bridge-patch::usable-deck-height",
+      "position": [
+        0.0,
+        0.1545,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "left-support-center",
+      "type": "attachment",
+      "node": "memory-ground-drain-bridge-patch::left-support-center",
+      "position": [
+        -0.249,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "right-support-center",
+      "type": "attachment",
+      "node": "memory-ground-drain-bridge-patch::right-support-center",
+      "position": [
+        0.249,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1016,
+    "vertex_count": 1992,
+    "mesh_count": 30,
+    "primitive_count": 30,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 88676,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-ground-drain-bridge-patch.glb",
+    "thumbnail": "memory-ground-drain-bridge-patch.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Actual .360 m nominal open drainage span between supports with traversing top planks; art only."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

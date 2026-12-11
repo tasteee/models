@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a818d7ab-389d-52d5-bb12-9091511a135f",
+  "slug": "memory-faded-pedestal-label",
+  "name": "Faded place label on pedestal",
+  "description": "Faded place label on pedestal. Stone pedestal with supported tilt label and independent original artwork card.",
+  "category": "signage",
+  "subcategories": [
+    "labels"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Town in Use",
+    "Memory Routes",
+    "clue display",
+    "locality caption pedestal",
+    "sloping wayfinding label"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.338,
+    "height": 0.801157,
+    "depth": 0.282,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.169,
+      0.0,
+      -0.141
+    ],
+    "max": [
+      0.169,
+      0.801157,
+      0.141
+    ],
+    "center": [
+      0.0,
+      0.400578,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "wood",
+    "paper"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "replaceable-label-art",
+      "type": "attachment",
+      "node": "memory-faded-pedestal-label::replaceable-label-art",
+      "position": [
+        0.0,
+        0.776,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "floor",
+      "type": "attachment",
+      "node": "memory-faded-pedestal-label::floor",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "cap-label",
+      "type": "attachment",
+      "node": "memory-faded-pedestal-label::cap-label",
+      "position": [
+        0.0,
+        0.776,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 570,
+    "vertex_count": 1204,
+    "mesh_count": 15,
+    "primitive_count": 15,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 51692,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-faded-pedestal-label.glb",
+    "thumbnail": "memory-faded-pedestal-label.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Stone pedestal with supported tilt label and independent original artwork card.",
+      "emissive_material_slot": "Independent memory accent tint"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

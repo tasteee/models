@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "1e1408dd-c2bc-52f3-8b0b-127c3dca24bf",
+  "slug": "memory-route-star-aperture-cover",
+  "name": "Lens cover with star aperture",
+  "description": "Lens cover with star aperture. Actual through-open star cut and two pads, mounts to worklight at aperture-cover-seat.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Readability Without UI",
+    "Comanche",
+    "residential home",
+    "wall mount"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.273,
+    "height": 0.26,
+    "depth": 0.022,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1365,
+      -0.13,
+      0.0
+    ],
+    "max": [
+      0.1365,
+      0.13,
+      0.022
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.011
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "lamp-seat",
+      "type": "attachment",
+      "node": "memory-route-star-aperture-cover::lamp-seat",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "true-aperture-axis",
+      "type": "attachment",
+      "node": "memory-route-star-aperture-cover::true-aperture-axis",
+      "position": [
+        0.0,
+        0.0,
+        0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 440,
+    "vertex_count": 720,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 25376,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-route-star-aperture-cover.glb",
+    "thumbnail": "memory-route-star-aperture-cover.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Actual through-open star cut and two pads, mounts to worklight at aperture-cover-seat.",
+      "compatible_asset": "memory-route-break-room-searchlight:aperture-cover-seat"
+    },
+    "roadmap_key": "T18-04",
+    "visual_only": true
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

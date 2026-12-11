@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "10b54ccd-ef7b-5424-9acb-f123b53085e1",
+  "slug": "memory-hinged-fence-pass-through",
+  "name": "Hinged open-pose fence return",
+  "description": "Hinged open-pose fence return; original low-poly service area transition prop. Art-only hinged corner panel, settled 27° open visual pose without gameplay or operating hardware.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "Back Door Shortcuts",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.873552,
+    "height": 1.614,
+    "depth": 0.493369,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.097,
+      0.0,
+      -0.107
+    ],
+    "max": [
+      0.776552,
+      1.614,
+      0.386369
+    ],
+    "center": [
+      0.339776,
+      0.807,
+      0.139684
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete",
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "gray"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "memory-hinged-fence-pass-through::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "panel-visual-hinge",
+      "type": "attachment",
+      "node": "memory-hinged-fence-pass-through::panel-visual-hinge",
+      "position": [
+        0.111,
+        0.0,
+        0.05
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "far-join-at-closed-pose",
+      "type": "attachment",
+      "node": "memory-hinged-fence-pass-through::far-join-at-closed-pose",
+      "position": [
+        0.818,
+        0.0,
+        0.048
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 992,
+    "vertex_count": 2088,
+    "mesh_count": 28,
+    "primitive_count": 28,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 92164,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-hinged-fence-pass-through.glb",
+    "thumbnail": "memory-hinged-fence-pass-through.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Art-only hinged corner panel, settled 27° open visual pose without gameplay or operating hardware."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

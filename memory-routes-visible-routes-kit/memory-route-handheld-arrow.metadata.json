@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "66e8a15a-3e88-52e4-9f72-9c820cd3faae",
+  "slug": "memory-route-handheld-arrow",
+  "name": "Handheld arrow reflector shell",
+  "description": "Handheld arrow reflector shell. Retroreflective arrow insert on a soft ridged handheld grip.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Readability Without UI",
+    "Comanche",
+    "residential home",
+    "tabletop prop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.266,
+    "height": 0.29,
+    "depth": 0.0705,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.128,
+      0.0,
+      -0.0155
+    ],
+    "max": [
+      0.138,
+      0.29,
+      0.055
+    ],
+    "center": [
+      0.005,
+      0.145,
+      0.01975
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "hand-arrow-insert",
+      "type": "attachment",
+      "node": "memory-route-handheld-arrow::hand-arrow-insert",
+      "position": [
+        0.0,
+        0.216,
+        0.055
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "hand-grip-center",
+      "type": "attachment",
+      "node": "memory-route-handheld-arrow::hand-grip-center",
+      "position": [
+        0.0,
+        0.09,
+        0.015
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 380,
+    "vertex_count": 798,
+    "mesh_count": 10,
+    "primitive_count": 10,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 33612,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-route-handheld-arrow.glb",
+    "thumbnail": "memory-route-handheld-arrow.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Retroreflective arrow insert on a soft ridged handheld grip."
+    },
+    "roadmap_key": "T18-07",
+    "visual_only": true,
+    "addressable_visible_parts": [
+      {
+        "node": "memory-route-handheld-arrow::hand-arrow-insert",
+        "materials": [
+          "Handheld segmented retroreflective honey insert"
+        ],
+        "position_gltf_m": [
+          0.0,
+          0.2160000056028366,
+          0.054999999701976776
+        ]
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

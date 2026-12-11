@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "32070a22-10b6-5de0-a100-79e0baae55df",
+  "slug": "memory-under-seat-keepsake-strip",
+  "name": "Under-seat keepsake mount strip",
+  "description": "Under-seat keepsake mount strip. Author beneath bench surface: Z0 is contact plane, object hangs below it. Removable keepsake tint.",
+  "category": "decoration",
+  "subcategories": [
+    "ornaments"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Town in Use",
+    "Memory Routes",
+    "clue display",
+    "under-chair keepsake",
+    "under-seat memory strip"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.329,
+    "height": 0.06,
+    "depth": 0.116,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1645,
+      -0.06,
+      -0.058
+    ],
+    "max": [
+      0.1645,
+      0.0,
+      0.058
+    ],
+    "center": [
+      0.0,
+      -0.03,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "paper",
+    "fabric"
+  ],
+  "colors": [
+    "brown",
+    "green",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "hidden-keepsake-slot",
+      "type": "attachment",
+      "node": "memory-under-seat-keepsake-strip::hidden-keepsake-slot",
+      "position": [
+        0.0,
+        -0.036,
+        0.006
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "underside-contact",
+      "type": "attachment",
+      "node": "memory-under-seat-keepsake-strip::underside-contact",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 244,
+    "vertex_count": 480,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 21172,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-under-seat-keepsake-strip.glb",
+    "thumbnail": "memory-under-seat-keepsake-strip.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Author beneath bench surface: Z0 is contact plane, object hangs below it. Removable keepsake tint.",
+      "emissive_material_slot": "Independent memory accent tint"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

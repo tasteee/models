@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b463eb77-2811-5dc9-ac36-7b18985243d4",
+  "slug": "memory-service-ladder-overhang-guard",
+  "name": "Short service ladder overhang guard",
+  "description": "Short service ladder overhang guard; original low-poly service area transition prop. Wall mount rear, guard underside max nominal .082 m above mounting datum; not actual protective hardware.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor",
+    "outdoor"
+  ],
+  "aliases": [
+    "Back Door Shortcuts",
+    "Comanche",
+    "residential home",
+    "wall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.664,
+    "height": 0.2275,
+    "depth": 0.4095,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.332,
+      -0.0585,
+      -0.01
+    ],
+    "max": [
+      0.332,
+      0.169,
+      0.3995
+    ],
+    "center": [
+      0.0,
+      0.05525,
+      0.19475
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "orange"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "memory-service-ladder-overhang-guard::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "guard-underside",
+      "type": "attachment",
+      "node": "memory-service-ladder-overhang-guard::guard-underside",
+      "position": [
+        0.0,
+        0.082,
+        0.336
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "front-visual-edge",
+      "type": "attachment",
+      "node": "memory-service-ladder-overhang-guard::front-visual-edge",
+      "position": [
+        0.0,
+        0.116,
+        0.398
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 696,
+    "vertex_count": 1392,
+    "mesh_count": 18,
+    "primitive_count": 18,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 62348,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-service-ladder-overhang-guard.glb",
+    "thumbnail": "memory-service-ladder-overhang-guard.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Wall mount rear, guard underside max nominal .082 m above mounting datum; not actual protective hardware."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

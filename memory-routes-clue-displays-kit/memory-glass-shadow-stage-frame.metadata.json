@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0563bd6b-d573-54c4-81fa-4f53f3cf803b",
+  "slug": "memory-glass-shadow-stage-frame",
+  "name": "Glass-front shadow stage frame",
+  "description": "Glass-front shadow stage frame. Glazing lifts independently of a shallow horizon silhouette and optional emissive-position display card.",
+  "category": "decoration",
+  "subcategories": [
+    "picture-frames"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Town in Use",
+    "Memory Routes",
+    "clue display",
+    "miniature scene glass chamber",
+    "lit glass shadowbox"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.401,
+    "height": 0.354,
+    "depth": 0.156,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2005,
+      0.0,
+      -0.084
+    ],
+    "max": [
+      0.2005,
+      0.354,
+      0.072
+    ],
+    "center": [
+      0.0,
+      0.177,
+      -0.006
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "wood",
+    "paper",
+    "fabric"
+  ],
+  "colors": [
+    "green",
+    "gray",
+    "brown",
+    "purple"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "shadow-stage-insert",
+      "type": "attachment",
+      "node": "memory-glass-shadow-stage-frame::shadow-stage-insert",
+      "position": [
+        0.0,
+        0.181,
+        -0.06
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "glass-cover",
+      "type": "attachment",
+      "node": "memory-glass-shadow-stage-frame::glass-cover",
+      "position": [
+        0.0,
+        0.189,
+        0.057
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tabletop",
+      "type": "attachment",
+      "node": "memory-glass-shadow-stage-frame::tabletop",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 524,
+    "vertex_count": 1124,
+    "mesh_count": 14,
+    "primitive_count": 14,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 49448,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "memory-glass-shadow-stage-frame.glb",
+    "thumbnail": "memory-glass-shadow-stage-frame.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Glazing lifts independently of a shallow horizon silhouette and optional emissive-position display card.",
+      "emissive_material_slot": "Independent memory accent tint"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
