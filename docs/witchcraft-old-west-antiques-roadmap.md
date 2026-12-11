@@ -8,6 +8,8 @@ For the game: witchcraft goes from ordinary cottage tools to understated superna
 
 **Kits 01–05 shipped:** [The Witch’s Workroom](witch-workroom.md) (50 models).
 
+**Kits 06–10 shipped:** [Curiosity Shop and Woodland Clearing](curiosity-shop-and-woodland-clearing.md) (50 models).
+
 | Kits | Wave | First assembly to test |
 | --- | --- | --- |
 | 01–05 | Witch’s workroom | Altar → herb table → potion bench → card reading → writing desk. |
@@ -114,76 +116,76 @@ Lay out real working surfaces; author invented symbols on replaceable art.
 
 Use jewelry without bodies or rigs; size meshes for believable hands and tables.
 
-- [ ] `K06-01` **Thread-spool charm.** wrapped spool with a short exposed loop.
-- [ ] `K06-02` **Braided protection cord.** twin knots and an adjustable-end silhouette.
-- [ ] `K06-03` **Thread-wrapped wish bone.** crossed twig shape with loose tied ends.
-- [ ] `K06-04` **Double-sided moon locket.** shell halves and opening hinge.
-- [ ] `K06-05` **Pocket charm tin.** sliding lid over three small compartments.
-- [ ] `K06-06` **Hanging herb sachet.** pinched textile corners and a tied top.
-- [ ] `K06-07` **Wire-wrapped river stone.** asymmetric smooth stone and an open hanger loop.
-- [ ] `K06-08` **Button-eye cloth familiar.** stitched ornamental doll with a distinct tail.
-- [ ] `K06-09` **Cabinet charm bell.** small pierced bell with a visible clapper.
-- [ ] `K06-10` **Glass wish jar.** faceted body, lid, and curled paper slips as removable fill.
+- [x] `K06-01` **Thread-spool charm.** wrapped spool with a short exposed loop.
+- [x] `K06-02` **Braided protection cord.** twin knots and an adjustable-end silhouette.
+- [x] `K06-03` **Thread-wrapped wish bone.** crossed twig shape with loose tied ends.
+- [x] `K06-04` **Double-sided moon locket.** shell halves and opening hinge.
+- [x] `K06-05` **Pocket charm tin.** sliding lid over three small compartments.
+- [x] `K06-06` **Hanging herb sachet.** pinched textile corners and a tied top.
+- [x] `K06-07` **Wire-wrapped river stone.** asymmetric smooth stone and an open hanger loop.
+- [x] `K06-08` **Button-eye cloth familiar.** stitched ornamental doll with a distinct tail.
+- [x] `K06-09` **Cabinet charm bell.** small pierced bell with a visible clapper.
+- [x] `K06-10` **Glass wish jar.** faceted body, lid, and curled paper slips as removable fill.
 
 #### Kit 07: Occult shop displays
 
 Design for a country antique store that also stocks curious objects.
 
-- [ ] `K07-01` **Single-tier sample pedestal.** removable round riser and a placeable card slot.
-- [ ] `K07-02` **Velvet ring tray.** inset rolls with visibly empty grooves.
-- [ ] `K07-03` **Stacked curiosity drawers.** asymmetric shallow drawers and tiny pull labels.
-- [ ] `K07-04` **Countertop bottle riser.** stepped wood shelf with stop strips.
-- [ ] `K07-05` **Thumb-index herb cabinet.** characterful standalone catalog chest.
-- [ ] `K07-06` **Lidded bell jar on a base.** removable glass dome and felt deck.
-- [ ] `K07-07` **Crank specimen carousel.** detented turntable, upright frame, and crank pivot.
-- [ ] `K07-08` **Hanging prism display.** separate droppers suspended from an open cross frame.
-- [ ] `K07-09` **Curiosity shadowbox.** divided backboard with a separately removable cover.
-- [ ] `K07-10` **Tiny drawer price-marker fixture.** weighted clip base and replaceable card.
+- [x] `K07-01` **Single-tier sample pedestal.** removable round riser and a placeable card slot.
+- [x] `K07-02` **Velvet ring tray.** inset rolls with visibly empty grooves.
+- [x] `K07-03` **Stacked curiosity drawers.** asymmetric shallow drawers and tiny pull labels.
+- [x] `K07-04` **Countertop bottle riser.** stepped wood shelf with stop strips.
+- [x] `K07-05` **Thumb-index herb cabinet.** characterful standalone catalog chest.
+- [x] `K07-06` **Lidded bell jar on a base.** removable glass dome and felt deck.
+- [x] `K07-07` **Crank specimen carousel.** detented turntable, upright frame, and crank pivot.
+- [x] `K07-08` **Hanging prism display.** separate droppers suspended from an open cross frame.
+- [x] `K07-09` **Curiosity shadowbox.** divided backboard with a separately removable cover.
+- [x] `K07-10` **Tiny drawer price-marker fixture.** weighted clip base and replaceable card.
 
 #### Kit 08: Garden and threshold charms
 
 Start with entry details that can dress ordinary porches as well as magical scenes.
 
-- [ ] `K08-01` **Twisted twig wreath.** braided vine circles with visible front/back depth.
-- [ ] `K08-02` **Branch chime.** spaced knot points and supported wooden chime pieces.
-- [ ] `K08-03` **Bottled-light stake.** iron stand with a separately tintable cap lamp.
-- [ ] `K08-04` **Porch moon plaque.** embossed crescent on a scalloped backboard.
-- [ ] `K08-05` **Knotwork threshold plaque.** open interlace and two wall mounts.
-- [ ] `K08-06` **Clustered wind bells.** three bowl sizes suspended from separate cords.
-- [ ] `K08-07` **Crooked staff leaning rest.** branch hook and grounded tripod.
-- [ ] `K08-08` **Star-window lantern.** punched panels and a removable light insert.
-- [ ] `K08-09` **Garden stone labyrinth.** seven shallow curves cut into a single paver.
-- [ ] `K08-10` **Clover stepping stone.** sculpted leaf shape with beveled walking top.
+- [x] `K08-01` **Twisted twig wreath.** braided vine circles with visible front/back depth.
+- [x] `K08-02` **Branch chime.** spaced knot points and supported wooden chime pieces.
+- [x] `K08-03` **Bottled-light stake.** iron stand with a separately tintable cap lamp.
+- [x] `K08-04` **Porch moon plaque.** embossed crescent on a scalloped backboard.
+- [x] `K08-05` **Knotwork threshold plaque.** open interlace and two wall mounts.
+- [x] `K08-06` **Clustered wind bells.** three bowl sizes suspended from separate cords.
+- [x] `K08-07` **Crooked staff leaning rest.** branch hook and grounded tripod.
+- [x] `K08-08` **Star-window lantern.** punched panels and a removable light insert.
+- [x] `K08-09` **Garden stone labyrinth.** seven shallow curves cut into a single paver.
+- [x] `K08-10` **Clover stepping stone.** sculpted leaf shape with beveled walking top.
 
 #### Kit 09: Fictional ritual scene
 
 Visual storytelling only. Use original symbols; no real rites to recreate.
 
-- [ ] `K09-01` **Inlaid assembly tile.** matching corners for a removable fictional pattern floor.
-- [ ] `K09-02` **Raised central marker.** chiseled ring and replaceable inset motif.
-- [ ] `K09-03` **Ceremony candle frame.** arched holder on a grounded base.
-- [ ] `K09-04` **Tripod bowl stand.** crossed braces and a measured circular bowl socket.
-- [ ] `K09-05` **Draped reading plinth.** angular cloth folds without hidden unsupported corners.
-- [ ] `K09-06` **Stone bench for a clearing.** split slab supported by two feet.
-- [ ] `K09-07` **Rope-suspended charm rack.** pin-connected posts and four clear tie locations.
-- [ ] `K09-08` **Footed ash bowl.** shallow interior and a readable stamped edge.
-- [ ] `K09-09` **Glazed water ewer.** long pouring spout and a tall hooked grip.
-- [ ] `K09-10` **Threaded stone tokens.** five different geometric tokens on one removable strand.
+- [x] `K09-01` **Inlaid assembly tile.** matching corners for a removable fictional pattern floor.
+- [x] `K09-02` **Raised central marker.** chiseled ring and replaceable inset motif.
+- [x] `K09-03` **Ceremony candle frame.** arched holder on a grounded base.
+- [x] `K09-04` **Tripod bowl stand.** crossed braces and a measured circular bowl socket.
+- [x] `K09-05` **Draped reading plinth.** angular cloth folds without hidden unsupported corners.
+- [x] `K09-06` **Stone bench for a clearing.** split slab supported by two feet.
+- [x] `K09-07` **Rope-suspended charm rack.** pin-connected posts and four clear tie locations.
+- [x] `K09-08` **Footed ash bowl.** shallow interior and a readable stamped edge.
+- [x] `K09-09` **Glazed water ewer.** long pouring spout and a tall hooked grip.
+- [x] `K09-10` **Threaded stone tokens.** five different geometric tokens on one removable strand.
 
 #### Kit 10: Subtle supernatural props
 
 Author static visual pieces and named material slots; animations and effects later.
 
-- [ ] `K10-01` **Lantern with floating inner mote.** solid cage around a separate glow object.
-- [ ] `K10-02` **Ink levitation ring.** curled liquid-shaped sculpture with a separate pedestal mount.
-- [ ] `K10-03` **Unbroken hand mirror with impossible reflection slot.** replaceable flat display surface.
-- [ ] `K10-04` **Hairline-crack wall mirror.** separate glass fragments aligned behind one frame.
-- [ ] `K10-05` **Suspended page spiral.** loose leaves with an intentional attachment datum.
-- [ ] `K10-06` **Closed cabinet with a sliver of light.** practical seam and independent emissive insert.
-- [ ] `K10-07` **Uncorked flask with vapor plume.** static transparent spiral as its own toggleable node.
-- [ ] `K10-08` **Crystal growth through a saucer.** mixed-size points breaking the normal silhouette.
-- [ ] `K10-09` **Ritual circle dust decal plane.** thin masked ground plane with contact-safe offset.
-- [ ] `K10-10` **Snuffed candle smoke curl.** suspended translucent ribbon with a wick-relative anchor.
+- [x] `K10-01` **Lantern with floating inner mote.** solid cage around a separate glow object.
+- [x] `K10-02` **Ink levitation ring.** curled liquid-shaped sculpture with a separate pedestal mount.
+- [x] `K10-03` **Unbroken hand mirror with impossible reflection slot.** replaceable flat display surface.
+- [x] `K10-04` **Hairline-crack wall mirror.** separate glass fragments aligned behind one frame.
+- [x] `K10-05` **Suspended page spiral.** loose leaves with an intentional attachment datum.
+- [x] `K10-06` **Closed cabinet with a sliver of light.** practical seam and independent emissive insert.
+- [x] `K10-07` **Uncorked flask with vapor plume.** static transparent spiral as its own toggleable node.
+- [x] `K10-08` **Crystal growth through a saucer.** mixed-size points breaking the normal silhouette.
+- [x] `K10-09` **Ritual circle dust decal plane.** thin masked ground plane with contact-safe offset.
+- [x] `K10-10` **Snuffed candle smoke curl.** suspended translucent ribbon with a wick-relative anchor.
 
 ## Old West (100 models)
 
