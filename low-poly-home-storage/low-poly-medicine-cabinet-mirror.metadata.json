@@ -1,0 +1,209 @@
+{
+  "date_added": "2026-12-11T00:47:09Z",
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "882494dd-fa1f-5313-8783-dfe3b29fa333",
+  "name": "Low-Poly Medicine Cabinet",
+  "slug": "low-poly-medicine-cabinet-mirror",
+  "description": "Wall-hung medicine cabinet with a full mirror door; hang it over a vanity.",
+  "category": "furniture",
+  "subcategories": [
+    "cabinets"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "bathroom",
+    "wall-mounted",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "medicine cabinet",
+    "mirror cabinet",
+    "bathroom cabinet",
+    "Medicine Cabinet"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6,
+    "height": 0.75,
+    "depth": 0.152,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3,
+      0.0,
+      -0.07
+    ],
+    "max": [
+      0.3,
+      0.75,
+      0.082
+    ],
+    "center": [
+      0.0,
+      0.375,
+      0.006
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "glass"
+  ],
+  "colors": [
+    "white",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.6,
+      0.75,
+      0.152
+    ],
+    "offset": [
+      0.0,
+      0.375,
+      0.006
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 40,
+    "vertex_count": 72,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 4392,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-medicine-cabinet-mirror.glb",
+    "thumbnail": "low-poly-medicine-cabinet-mirror.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Case"
+    },
+    {
+      "id": "part-2",
+      "node": "Mirror"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Case · Medicine Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Mirror · Medicine Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Sculta boxy home pieces round",
+      "low-poly-home-storage/src/low-poly-medicine-cabinet-mirror.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bathroom",
+      "family": "wall-cabinets",
+      "design_id": "HS-09",
+      "shape": "mirror-door",
+      "static": true,
+      "placement_anchors_m": {},
+      "suggested_mount_height_m": 1.2
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-medicine-cabinet-mirror-lod1.glb",
+      "triangle_count": 24,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-medicine-cabinet-mirror-lod2.glb",
+      "triangle_count": 24,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-home-storage",
+    "collection_ids": [
+      "low-poly-home-storage"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

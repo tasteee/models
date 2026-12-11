@@ -109,7 +109,7 @@
     "primitive_count": 18,
     "material_count": 18,
     "texture_count": 0,
-    "file_size_bytes": 291400,
+    "file_size_bytes": 389620,
     "has_animations": true,
     "has_skinning": true,
     "uses_transparency": false,
@@ -347,6 +347,86 @@
       },
       "outfitColors": {},
       "storage": "Per instance appearance state; no duplicate color GLBs."
+    },
+    "battleAnimation": {
+      "formatVersion": 1,
+      "source": "battle-cues.json",
+      "rootMotion": "in-place",
+      "clips": [
+        {
+          "name": "Battle_Idle",
+          "durationSeconds": 2.0,
+          "loop": true,
+          "eventsSeconds": {
+            "windup": 0.0,
+            "recovery": 1.6,
+            "end": 2.0
+          },
+          "detail": ""
+        },
+        {
+          "name": "Battle_Flinch",
+          "durationSeconds": 0.6,
+          "loop": false,
+          "eventsSeconds": {
+            "windup": 0.0,
+            "strike": 0.1333,
+            "recovery": 0.3667,
+            "end": 0.6
+          },
+          "detail": ""
+        },
+        {
+          "name": "Battle_Down",
+          "durationSeconds": 1.43333,
+          "loop": false,
+          "eventsSeconds": {
+            "windup": 0.0,
+            "strike": 0.6,
+            "recovery": 1.0667,
+            "end": 1.4333
+          },
+          "detail": ""
+        },
+        {
+          "name": "Elf_FeintPounce",
+          "durationSeconds": 1.5,
+          "loop": false,
+          "eventsSeconds": {
+            "windup": 0.0667,
+            "fake": 0.2667,
+            "withdrawal": 0.4,
+            "commit": 0.5667,
+            "launch": 0.7,
+            "strike": 0.8333,
+            "recovery": 1.1333,
+            "end": 1.5
+          },
+          "detail": "",
+          "authoredActiveWindowSeconds": [
+            0.8,
+            0.8667
+          ],
+          "fakeIsDamaging": false
+        },
+        {
+          "name": "Elf_SideHopSwipe",
+          "durationSeconds": 1.0,
+          "loop": false,
+          "eventsSeconds": {
+            "windup": 0.0667,
+            "launch": 0.2667,
+            "strike": 0.4,
+            "recovery": 0.6333,
+            "end": 1.0
+          },
+          "detail": "",
+          "authoredActiveWindowSeconds": [
+            0.3667,
+            0.4333
+          ]
+        }
+      ]
     }
   },
   "license": {

@@ -1,0 +1,237 @@
+{
+  "date_added": "2026-12-11T00:47:09Z",
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6af4865e-d7f7-5b87-b5b4-506bcc0c8457",
+  "name": "Low-Poly French-Door Refrigerator",
+  "slug": "low-poly-refrigerator-french-door",
+  "description": "Stainless 36-inch French-door refrigerator with a freezer drawer, long bar handles and a water dispenser.",
+  "category": "appliances",
+  "subcategories": [
+    "refrigerators"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "kitchen",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "fridge",
+    "refrigerator",
+    "french door fridge",
+    "French-Door Refrigerator"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.914,
+    "height": 1.78,
+    "depth": 0.785,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.457,
+      0.0,
+      -0.38
+    ],
+    "max": [
+      0.457,
+      1.78,
+      0.405
+    ],
+    "center": [
+      0.0,
+      0.89,
+      0.0125
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "silver",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.914,
+      1.78,
+      0.785
+    ],
+    "offset": [
+      0.0,
+      0.89,
+      0.0125
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 108,
+    "vertex_count": 216,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 9496,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-refrigerator-french-door.glb",
+    "thumbnail": "low-poly-refrigerator-french-door.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Cabinet"
+    },
+    {
+      "id": "part-2",
+      "node": "Doors"
+    },
+    {
+      "id": "part-3",
+      "node": "Handles"
+    },
+    {
+      "id": "part-4",
+      "node": "Dispenser and grille"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cabinet · French-Door Refrigerator",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Doors · French-Door Refrigerator",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Handles · French-Door Refrigerator",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Dispenser and grille · French-Door Refrigerator",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Sculta boxy home pieces round",
+      "low-poly-home-storage/src/low-poly-refrigerator-french-door.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "refrigerators",
+      "design_id": "KC-12",
+      "shape": "french-door",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.78,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-refrigerator-french-door-lod1.glb",
+      "triangle_count": 108,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-refrigerator-french-door-lod2.glb",
+      "triangle_count": 108,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-kitchen",
+    "collection_ids": [
+      "low-poly-kitchen"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
