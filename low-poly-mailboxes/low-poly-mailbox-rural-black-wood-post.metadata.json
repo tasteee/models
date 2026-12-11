@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "822e73f0-7160-5914-ab31-e58d688cd5f5",
+  "name": "Low-Poly Rural Black Mailbox on Wood Post",
+  "slug": "low-poly-mailbox-rural-black-wood-post",
+  "description": "Classic black rural mailbox with a red side flag on a treated 4x4 wood post with braces. The door drops open and the flag raises.",
+  "category": "furniture",
+  "subcategories": [
+    "street-furniture",
+    "mailboxes"
+  ],
+  "tags": [
+    "outdoor",
+    "rural",
+    "suburban",
+    "mailbox",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "mailbox",
+    "letterbox",
+    "post box",
+    "mail post",
+    "Rural Black Mailbox on Wood Post"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.185,
+    "height": 1.2535,
+    "depth": 0.53,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.0925,
+      0.0,
+      -0.265
+    ],
+    "max": [
+      0.0925,
+      1.2535,
+      0.265
+    ],
+    "center": [
+      0.0,
+      0.62675,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "black",
+    "brown",
+    "red"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.185,
+      1.2535,
+      0.53
+    ],
+    "offset": [
+      0.0,
+      0.62675,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 320,
+    "vertex_count": 469,
+    "mesh_count": 4,
+    "primitive_count": 6,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 22504,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-mailbox-rural-black-wood-post.glb",
+    "thumbnail": "low-poly-mailbox-rural-black-wood-post.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "address",
+      "type": "address",
+      "position": [
+        -0.004,
+        0.9,
+        -0.009
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "post",
+      "node": "Post"
+    },
+    {
+      "id": "mailbox",
+      "node": "Mailbox"
+    },
+    {
+      "id": "door",
+      "node": "Door",
+      "pivot": [
+        -0.004,
+        1.039,
+        0.241
+      ]
+    },
+    {
+      "id": "flag",
+      "node": "Flag",
+      "pivot": [
+        0.0845,
+        1.111,
+        -0.145
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Mailbox · Rural Black Mailbox on Wood Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Hardware · Rural Black Mailbox on Wood Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Flag · Rural Black Mailbox on Wood Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Wood post · Rural Black Mailbox on Wood Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly yard and street props (MB-RB)",
+      "tools/yard.py and tools/specs_mailboxes.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "yard_props": {
+      "family": "low-poly-mailboxes",
+      "design_id": "MB-RB",
+      "shape": "rural-mailbox",
+      "static": false,
+      "role": "mailbox"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-mailbox-rural-black-wood-post-lod1.glb",
+      "triangle_count": 276,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-mailbox-rural-black-wood-post-lod2.glb",
+      "triangle_count": 168,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-mailboxes",
+    "collection_ids": [
+      "low-poly-mailboxes"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "door-open",
+      "node": "Door",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.6,
+      "default": 0.0,
+      "pivot": [
+        -0.004,
+        1.039,
+        0.241
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "flag-raise",
+      "node": "Flag",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.57,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.0845,
+        1.111,
+        -0.145
+      ],
+      "parent_part": null
+    }
+  ]
+}

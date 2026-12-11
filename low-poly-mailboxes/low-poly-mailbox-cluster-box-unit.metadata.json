@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "cc46e8c5-19e7-5e18-a31c-e4a8286ed56e",
+  "name": "Low-Poly Cluster Mailbox Unit",
+  "slug": "low-poly-mailbox-cluster-box-unit",
+  "description": "Community cluster mailbox on a pedestal: sixteen locking unit doors, two parcel lockers and an outgoing mail slot under a sloped rain cap.",
+  "category": "furniture",
+  "subcategories": [
+    "street-furniture",
+    "mailboxes"
+  ],
+  "tags": [
+    "outdoor",
+    "suburban",
+    "apartment",
+    "mailbox",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "mailbox",
+    "letterbox",
+    "post box",
+    "mail post",
+    "Cluster Mailbox Unit"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.82,
+    "height": 1.68,
+    "depth": 0.503,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.41,
+      0.0,
+      -0.2515
+    ],
+    "max": [
+      0.41,
+      1.68,
+      0.2515
+    ],
+    "center": [
+      0.0,
+      0.84,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "bronze",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.82,
+      1.68,
+      0.503
+    ],
+    "offset": [
+      0.0,
+      0.84,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 600,
+    "vertex_count": 1128,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 37968,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-mailbox-cluster-box-unit.glb",
+    "thumbnail": "low-poly-mailbox-cluster-box-unit.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "post",
+      "node": "Post"
+    },
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cabinet · Cluster Mailbox Unit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Doors · Cluster Mailbox Unit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Hardware · Cluster Mailbox Unit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Opening · Cluster Mailbox Unit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Label strip · Cluster Mailbox Unit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly yard and street props (MB-CB)",
+      "tools/yard.py and tools/specs_mailboxes.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "yard_props": {
+      "family": "low-poly-mailboxes",
+      "design_id": "MB-CB",
+      "shape": "cluster-mailbox",
+      "static": true,
+      "role": "mailbox"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-mailbox-cluster-box-unit-lod1.glb",
+      "triangle_count": 600,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-mailbox-cluster-box-unit-lod2.glb",
+      "triangle_count": 504,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-mailboxes",
+    "collection_ids": [
+      "low-poly-mailboxes"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

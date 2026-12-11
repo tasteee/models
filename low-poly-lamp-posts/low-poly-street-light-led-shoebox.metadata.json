@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "80228909-766b-5f20-a366-7b9cab1b1417",
+  "name": "Low-Poly LED Shoebox Street Light",
+  "slug": "low-poly-street-light-led-shoebox",
+  "description": "Square dark bronze pole about 7 m tall with a short arm and a flat LED shoebox head, the kind used in parking lots and new streets.",
+  "category": "lighting",
+  "subcategories": [
+    "outdoor-lighting",
+    "street-lights"
+  ],
+  "tags": [
+    "outdoor",
+    "modern",
+    "parking-lot",
+    "street-light",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "lamp post",
+    "street light",
+    "street lamp",
+    "yard light",
+    "path light",
+    "LED Shoebox Street Light"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.52,
+    "height": 6.99,
+    "depth": 1.46,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.26,
+      0.0,
+      -0.73
+    ],
+    "max": [
+      0.26,
+      6.99,
+      0.73
+    ],
+    "center": [
+      0.0,
+      3.495,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "bronze"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.52,
+      6.99,
+      1.46
+    ],
+    "offset": [
+      0.0,
+      3.495,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 256,
+    "vertex_count": 388,
+    "mesh_count": 3,
+    "primitive_count": 4,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 17836,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-street-light-led-shoebox.glb",
+    "thumbnail": "low-poly-street-light-led-shoebox.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "pole",
+      "node": "Pole"
+    },
+    {
+      "id": "fixture",
+      "node": "Fixture"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bronze steel · LED Shoebox Street Light",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Glass · LED Shoebox Street Light",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Base plate · LED Shoebox Street Light",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly yard and street props (LP-SB)",
+      "tools/yard.py and tools/specs_lights.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "yard_props": {
+      "family": "low-poly-lamp-posts",
+      "design_id": "LP-SB",
+      "shape": "shoebox",
+      "static": true,
+      "role": "light"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-street-light-led-shoebox-lod1.glb",
+      "triangle_count": 256,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-street-light-led-shoebox-lod2.glb",
+      "triangle_count": 96,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-lamp-posts",
+    "collection_ids": [
+      "low-poly-lamp-posts"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "lights": [
+    {
+      "id": "light",
+      "type": "spot",
+      "position": [
+        0.0,
+        6.82,
+        0.44
+      ],
+      "rotation": [
+        -0.707107,
+        0.0,
+        0.0,
+        0.707107
+      ],
+      "intensity": 15000,
+      "intensity_unit": "lumen",
+      "color": [
+        0.95,
+        0.97,
+        1.0
+      ],
+      "temperature_k": 4000,
+      "range_m": 30,
+      "casts_shadow": true,
+      "enabled": true,
+      "node": "Glass",
+      "emissive_material": "Glass · LED Shoebox Street Light",
+      "inner_cone_rad": 0.7,
+      "outer_cone_rad": 1.15
+    }
+  ]
+}

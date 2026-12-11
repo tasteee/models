@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "417469df-24cb-5d45-988e-b601281aef9e",
+  "name": "Low-Poly Colonial Lantern Post",
+  "slug": "low-poly-lamp-post-colonial-lantern",
+  "description": "Black colonial yard lamp: a slim post on a flared base topped by a four-sided glass lantern with a pyramid roof and finial. About 2.4 m tall.",
+  "category": "lighting",
+  "subcategories": [
+    "outdoor-lighting",
+    "street-lights"
+  ],
+  "tags": [
+    "outdoor",
+    "traditional",
+    "suburban",
+    "lamp-post",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "lamp post",
+    "street light",
+    "street lamp",
+    "yard light",
+    "path light",
+    "Colonial Lantern Post"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.3,
+    "height": 2.44,
+    "depth": 0.3,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.15,
+      0.0,
+      -0.15
+    ],
+    "max": [
+      0.15,
+      2.44,
+      0.15
+    ],
+    "center": [
+      0.0,
+      1.22,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.3,
+      2.44,
+      0.3
+    ],
+    "offset": [
+      0.0,
+      1.22,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 372,
+    "vertex_count": 514,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 21512,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-lamp-post-colonial-lantern.glb",
+    "thumbnail": "low-poly-lamp-post-colonial-lantern.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "pole",
+      "node": "Pole"
+    },
+    {
+      "id": "fixture",
+      "node": "Fixture"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Black metal · Colonial Lantern Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Glass · Colonial Lantern Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly yard and street props (LP-CL)",
+      "tools/yard.py and tools/specs_lights.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "yard_props": {
+      "family": "low-poly-lamp-posts",
+      "design_id": "LP-CL",
+      "shape": "lantern-post",
+      "static": true,
+      "role": "light"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-lamp-post-colonial-lantern-lod1.glb",
+      "triangle_count": 304,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-lamp-post-colonial-lantern-lod2.glb",
+      "triangle_count": 248,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-lamp-posts",
+    "collection_ids": [
+      "low-poly-lamp-posts"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "lights": [
+    {
+      "id": "light",
+      "type": "point",
+      "position": [
+        0.0,
+        2.05,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "intensity": 450,
+      "intensity_unit": "lumen",
+      "color": [
+        1.0,
+        0.84,
+        0.62
+      ],
+      "temperature_k": 2700,
+      "range_m": 7,
+      "casts_shadow": true,
+      "enabled": true,
+      "node": "Glass",
+      "emissive_material": "Glass · Colonial Lantern Post"
+    }
+  ]
+}
