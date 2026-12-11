@@ -1,0 +1,117 @@
+{
+  "units": "meters",
+  "coordinate_system": "glTF +Y up, +X down the straight run, -Z away from roadway",
+  "method": "Compared baked GLB profile vertices and node transforms to authoring profiles at both ends. Checked shared side rails and three culvert bore centerlines with solid-ring controls.",
+  "endpoint_checks": [
+    {
+      "slug": "world-streets-sidewalk-straight",
+      "profile": "Sidewalk",
+      "vertices_tested": 12,
+      "maximum_export_deviation_m": 4.805480096225209e-08
+    },
+    {
+      "slug": "world-streets-sidewalk-joint-run",
+      "profile": "Sidewalk",
+      "vertices_tested": 12,
+      "maximum_export_deviation_m": 4.805480096225209e-08
+    },
+    {
+      "slug": "world-streets-sidewalk-quarter-corner",
+      "profile": "Sidewalk",
+      "vertices_tested": 12,
+      "maximum_export_deviation_m": 5.753006230950352e-08
+    },
+    {
+      "slug": "world-streets-sidewalk-driveway-cut",
+      "profile": "Sidewalk",
+      "vertices_tested": 12,
+      "maximum_export_deviation_m": 4.805480096225209e-08
+    },
+    {
+      "slug": "world-streets-sidewalk-ramp-cut",
+      "profile": "Sidewalk",
+      "vertices_tested": 12,
+      "maximum_export_deviation_m": 4.805480096225209e-08
+    },
+    {
+      "slug": "world-streets-sidewalk-utility-inset",
+      "profile": "Sidewalk",
+      "vertices_tested": 12,
+      "maximum_export_deviation_m": 4.805480096225209e-08
+    },
+    {
+      "slug": "world-streets-edge-short-turf",
+      "profile": "Terrain edge",
+      "vertices_tested": 12,
+      "maximum_export_deviation_m": 1.144484304975958e-07
+    },
+    {
+      "slug": "world-streets-edge-gravel",
+      "profile": "Terrain edge",
+      "vertices_tested": 12,
+      "maximum_export_deviation_m": 1.144484304975958e-07
+    },
+    {
+      "slug": "world-streets-edge-rut",
+      "profile": "Terrain edge",
+      "vertices_tested": 12,
+      "maximum_export_deviation_m": 1.144484304975958e-07
+    },
+    {
+      "slug": "world-streets-edge-roots",
+      "profile": "Terrain edge",
+      "vertices_tested": 12,
+      "maximum_export_deviation_m": 1.144484304975958e-07
+    },
+    {
+      "slug": "world-streets-edge-scour",
+      "profile": "Terrain edge",
+      "vertices_tested": 12,
+      "maximum_export_deviation_m": 1.144484304975958e-07
+    },
+    {
+      "slug": "world-streets-edge-cobble",
+      "profile": "Terrain edge",
+      "vertices_tested": 12,
+      "maximum_export_deviation_m": 1.144484304975958e-07
+    },
+    {
+      "slug": "world-streets-drain-open-run",
+      "profile": "Drainage",
+      "vertices_tested": 16,
+      "maximum_export_deviation_m": 3.9320999426437395e-08
+    },
+    {
+      "slug": "world-streets-drain-quarter-bend",
+      "profile": "Drainage",
+      "vertices_tested": 16,
+      "maximum_export_deviation_m": 3.9320999426437395e-08
+    },
+    {
+      "slug": "world-streets-drain-retained-water",
+      "profile": "Drainage",
+      "vertices_tested": 16,
+      "maximum_export_deviation_m": 3.9320999426437395e-08
+    },
+    {
+      "slug": "world-streets-drain-concrete-bore",
+      "profile": "Drainage",
+      "vertices_tested": 16,
+      "maximum_export_deviation_m": 3.9320999426437395e-08
+    },
+    {
+      "slug": "world-streets-drain-twin-outlet",
+      "profile": "Drainage",
+      "vertices_tested": 16,
+      "maximum_export_deviation_m": 3.9320999426437395e-08
+    },
+    {
+      "slug": "world-streets-drain-service-grate",
+      "profile": "Drainage",
+      "vertices_tested": 16,
+      "maximum_export_deviation_m": 3.9320999426437395e-08
+    }
+  ],
+  "bore_centerlines_clear": 3,
+  "game_collision_tested": false
+}

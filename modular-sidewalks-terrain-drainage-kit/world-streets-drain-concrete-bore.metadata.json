@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "cfb7f3ec-0fac-5fc2-8f1b-b55ca33f474e",
+  "slug": "world-streets-drain-concrete-bore",
+  "name": "Single open concrete culvert",
+  "description": "Low-poly concrete barrel with an actual open center.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "shared-joins"
+  ],
+  "aliases": [
+    "Modular street kit",
+    "Drainage",
+    "roads",
+    "terrain",
+    "seamless"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0,
+    "height": 0.8,
+    "depth": 2.0,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.65,
+      -5.0
+    ],
+    "max": [
+      2.0,
+      0.15,
+      -3.0
+    ],
+    "center": [
+      1.0,
+      -0.25,
+      -4.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "stone",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-in",
+      "type": "attachment",
+      "node": "world-streets-drain-concrete-bore::join-in",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-out",
+      "type": "attachment",
+      "node": "world-streets-drain-concrete-bore::join-out",
+      "position": [
+        2,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 232,
+    "vertex_count": 344,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 13148,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-streets-drain-concrete-bore.glb",
+    "thumbnail": "world-streets-drain-concrete-bore.webp"
+  },
+  "extensions": {
+    "module_profile": "Drainage",
+    "incoming_profile_yz_blender_m": [
+      [
+        3,
+        -0.65
+      ],
+      [
+        3,
+        0.1
+      ],
+      [
+        3.29,
+        0.075
+      ],
+      [
+        3.79,
+        -0.385
+      ],
+      [
+        4.21,
+        -0.385
+      ],
+      [
+        4.71,
+        0.075
+      ],
+      [
+        5,
+        0.1
+      ],
+      [
+        5,
+        -0.65
+      ]
+    ],
+    "placement_detail": "Use the unit-scale join nodes and shared road datum. End markers point in travel direction, not opposing normals."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

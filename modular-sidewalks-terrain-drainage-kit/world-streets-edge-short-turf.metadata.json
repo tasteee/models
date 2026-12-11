@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f6df51f5-de87-5524-986c-096c5206df03",
+  "slug": "world-streets-edge-short-turf",
+  "name": "Short turf and soil sidewalk edge",
+  "description": "Short solid blade clumps sit on the compacted curbside verge.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "shared-joins"
+  ],
+  "aliases": [
+    "Modular street kit",
+    "Terrain edge",
+    "roads",
+    "terrain",
+    "seamless"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0,
+    "height": 0.302537,
+    "depth": 1.2,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.13,
+      -3.0
+    ],
+    "max": [
+      2.0,
+      0.172537,
+      -1.8
+    ],
+    "center": [
+      1.0,
+      0.021269,
+      -2.4
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "green",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-in",
+      "type": "attachment",
+      "node": "world-streets-edge-short-turf::join-in",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-out",
+      "type": "attachment",
+      "node": "world-streets-edge-short-turf::join-out",
+      "position": [
+        2,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 88,
+    "vertex_count": 168,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 7364,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-streets-edge-short-turf.glb",
+    "thumbnail": "world-streets-edge-short-turf.webp"
+  },
+  "extensions": {
+    "module_profile": "Terrain edge",
+    "incoming_profile_yz_blender_m": [
+      [
+        1.8,
+        -0.13
+      ],
+      [
+        1.8,
+        0.15
+      ],
+      [
+        2.08,
+        0.142
+      ],
+      [
+        2.63,
+        0.117
+      ],
+      [
+        3,
+        0.1
+      ],
+      [
+        3,
+        -0.13
+      ]
+    ],
+    "placement_detail": "Use the unit-scale join nodes and shared road datum. End markers point in travel direction, not opposing normals."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

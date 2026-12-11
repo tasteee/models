@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "94b60dbd-53d7-5f0a-8292-520c260c19f3",
+  "slug": "world-streets-sidewalk-joint-run",
+  "name": "Four-meter sidewalk with control joints",
+  "description": "Long run with three control joints and the same end rails.",
+  "category": "infrastructure",
+  "subcategories": [
+    "utilities"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "modular",
+    "outdoor",
+    "shared-joins"
+  ],
+  "aliases": [
+    "Modular street kit",
+    "Sidewalk",
+    "roads",
+    "terrain",
+    "seamless"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.0,
+    "height": 0.2705,
+    "depth": 1.8,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.12,
+      -1.8
+    ],
+    "max": [
+      4.0,
+      0.1505,
+      0.0
+    ],
+    "center": [
+      2.0,
+      0.01525,
+      -0.9
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "join-in",
+      "type": "attachment",
+      "node": "world-streets-sidewalk-joint-run::join-in",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-out",
+      "type": "attachment",
+      "node": "world-streets-sidewalk-joint-run::join-out",
+      "position": [
+        4,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0.0,
+        0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 92,
+    "vertex_count": 144,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 6808,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "world-streets-sidewalk-joint-run.glb",
+    "thumbnail": "world-streets-sidewalk-joint-run.webp"
+  },
+  "extensions": {
+    "module_profile": "Sidewalk",
+    "incoming_profile_yz_blender_m": [
+      [
+        0,
+        -0.12
+      ],
+      [
+        0,
+        0.123
+      ],
+      [
+        0.027,
+        0.15
+      ],
+      [
+        0.19,
+        0.15
+      ],
+      [
+        1.8,
+        0.15
+      ],
+      [
+        1.8,
+        -0.12
+      ]
+    ],
+    "placement_detail": "Use the unit-scale join nodes and shared road datum. End markers point in travel direction, not opposing normals."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
