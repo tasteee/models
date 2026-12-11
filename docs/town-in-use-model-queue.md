@@ -77,72 +77,74 @@ Puddles and runoff first, then sheltered thresholds and cleanup. Stage a route f
 
 ## Lives Between Rooms
 
+**Kits T06–T10 shipped:** [Lives Between Rooms](lives-between-rooms.md) (50 models).
+
 Build small period-flexible things that show who lives here. Stage a porch, family car, and two interior corners.
 
 ### T06 · Porch conversations
 
-- [ ] `T06-01` Two-tumbler condensation ring set
-- [ ] `T06-02` Occupied-chair cushion imprint
-- [ ] `T06-03` Off-center armrest drink caddy
-- [ ] `T06-04` Porch domino board in progress
-- [ ] `T06-05` Cardboard rocker seat shim
-- [ ] `T06-06` Railed porch plant drip pan
-- [ ] `T06-07` Loose screen-door catch
-- [ ] `T06-08` Wrapped porch telephone cord
-- [ ] `T06-09` Screen replacement patch
-- [ ] `T06-10` Sweater slumped over railing
+- [x] `T06-01` Two-tumbler condensation ring set
+- [x] `T06-02` Occupied-chair cushion imprint
+- [x] `T06-03` Off-center armrest drink caddy
+- [x] `T06-04` Porch domino board in progress
+- [x] `T06-05` Cardboard rocker seat shim
+- [x] `T06-06` Railed porch plant drip pan
+- [x] `T06-07` Loose screen-door catch
+- [x] `T06-08` Wrapped porch telephone cord
+- [x] `T06-09` Screen replacement patch
+- [x] `T06-10` Sweater slumped over railing
 
 ### T07 · Family car day
 
-- [ ] `T07-01` Back-seat lap desk with map insert
-- [ ] `T07-02` Hood-up catchcloth
-- [ ] `T07-03` Glovebox map with repair slips
-- [ ] `T07-04` Visor parking-pass tab
-- [ ] `T07-05` Suction-cup back-window plate
-- [ ] `T07-06` Loose dashboard sunglasses case
-- [ ] `T07-07` Trunk groceries in organizer
-- [ ] `T07-08` Trunk travel blanket roll
-- [ ] `T07-09` Rear shelf box of travel tapes
-- [ ] `T07-10` Carport appointment-paper clip
+- [x] `T07-01` Back-seat lap desk with map insert
+- [x] `T07-02` Hood-up catchcloth
+- [x] `T07-03` Glovebox map with repair slips
+- [x] `T07-04` Visor parking-pass tab
+- [x] `T07-05` Suction-cup back-window plate
+- [x] `T07-06` Loose dashboard sunglasses case
+- [x] `T07-07` Trunk groceries in organizer
+- [x] `T07-08` Trunk travel blanket roll
+- [x] `T07-09` Rear shelf box of travel tapes
+- [x] `T07-10` Carport appointment-paper clip
 
 ### T08 · Secondhand storage
 
-- [ ] `T08-01` Sagging stacked record crates
-- [ ] `T08-02` Playing-card tin divider
-- [ ] `T08-03` Garage-sale tag tray
-- [ ] `T08-04` Part-open house-key drawer
-- [ ] `T08-05` Spare-hinge keeper box
-- [ ] `T08-06` Brittle shelf paper roll
-- [ ] `T08-07` Inventory cards clipped to garment rail
-- [ ] `T08-08` Stack of photo-frame backs
-- [ ] `T08-09` Nested recipe boxes
-- [ ] `T08-10` House floor-plan tube
+- [x] `T08-01` Sagging stacked record crates
+- [x] `T08-02` Playing-card tin divider
+- [x] `T08-03` Garage-sale tag tray
+- [x] `T08-04` Part-open house-key drawer
+- [x] `T08-05` Spare-hinge keeper box
+- [x] `T08-06` Brittle shelf paper roll
+- [x] `T08-07` Inventory cards clipped to garment rail
+- [x] `T08-08` Stack of photo-frame backs
+- [x] `T08-09` Nested recipe boxes
+- [x] `T08-10` House floor-plan tube
 
 ### T09 · Dormant bedrooms
 
-- [ ] `T09-01` Mismatched drawer liner panel
-- [ ] `T09-02` School photo pinned to dresser mirror
-- [ ] `T09-03` Photo strip tucked under lamp
-- [ ] `T09-04` Faded wall rectangle after poster removal
-- [ ] `T09-05` Peeling ceiling sticker patch
-- [ ] `T09-06` Repaired fabric shade edge
-- [ ] `T09-07` Squashed sock bundle under bed
-- [ ] `T09-08` Desk organizer with old binder clips
-- [ ] `T09-09` Face-down notebook with curling cover
-- [ ] `T09-10` Folded sock drawer divider
+- [x] `T09-01` Mismatched drawer liner panel
+- [x] `T09-02` School photo pinned to dresser mirror
+- [x] `T09-03` Photo strip tucked under lamp
+- [x] `T09-04` Faded wall rectangle after poster removal
+- [x] `T09-05` Peeling ceiling sticker patch
+- [x] `T09-06` Repaired fabric shade edge
+- [x] `T09-07` Squashed sock bundle under bed
+- [x] `T09-08` Desk organizer with old binder clips
+- [x] `T09-09` Face-down notebook with curling cover
+- [x] `T09-10` Folded sock drawer divider
 
 ### T10 · Busy household corners
 
-- [ ] `T10-01` Grocery list on magnetic clip
-- [ ] `T10-02` Lumpy stacked bath towels
-- [ ] `T10-03` TV remote tucked in sofa pocket
-- [ ] `T10-04` Work badge and lanyard tray
-- [ ] `T10-05` Wall charging cable guide
-- [ ] `T10-06` Tissue box with folded paper slot
-- [ ] `T10-07` Cloth bag crumpled on laundry hook
-- [ ] `T10-08` Freezer note with replaceable handwriting
-- [ ] `T10-09` Car keys and loose change bowl
-- [ ] `T10-10` Boot tray with dried mud
+- [x] `T10-01` Grocery list on magnetic clip
+- [x] `T10-02` Lumpy stacked bath towels
+- [x] `T10-03` TV remote tucked in sofa pocket
+- [x] `T10-04` Work badge and lanyard tray
+- [x] `T10-05` Wall charging cable guide
+- [x] `T10-06` Tissue box with folded paper slot
+- [x] `T10-07` Cloth bag crumpled on laundry hook
+- [x] `T10-08` Freezer note with replaceable handwriting
+- [x] `T10-09` Car keys and loose change bowl
+- [x] `T10-10` Boot tray with dried mud
 
 ## A Town Opens and Closes
 

@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ab2e3c9c-d574-5398-a50a-5e4839ea2b9d",
+  "slug": "lives-armrest-drink-caddy",
+  "name": "Off-center armrest drink caddy",
+  "description": "Off-center armrest drink caddy. Unobstructed mounting slot fits an armrest up to .086 m wide; rear contact at the authored Z0 plane.",
+  "category": "furniture",
+  "subcategories": [
+    "storage"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Town in Use",
+    "Porch Conversations",
+    "chair arm tray",
+    "cup holder armchair"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.283,
+    "height": 0.0895,
+    "depth": 0.2495,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.106,
+      -0.0385,
+      -0.129
+    ],
+    "max": [
+      0.177,
+      0.051,
+      0.1205
+    ],
+    "center": [
+      0.0355,
+      0.00625,
+      -0.00425
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "armrest-contact",
+      "type": "attachment",
+      "node": "lives-armrest-drink-caddy::armrest-contact",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "cup-floor",
+      "type": "attachment",
+      "node": "lives-armrest-drink-caddy::cup-floor",
+      "position": [
+        0.089,
+        0.033,
+        -0.013
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "arm-center",
+      "type": "attachment",
+      "node": "lives-armrest-drink-caddy::arm-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 552,
+    "vertex_count": 1080,
+    "mesh_count": 9,
+    "primitive_count": 9,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 41584,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "lives-armrest-drink-caddy.glb",
+    "thumbnail": "lives-armrest-drink-caddy.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Unobstructed mounting slot fits an armrest up to .086 m wide; rear contact at the authored Z0 plane.",
+      "clear_armrest_width_m": 0.086
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "5c300ec5-60e3-52ff-8e9c-6c5b589fc1ca",
+  "slug": "dormant-faded-wall-poster-rectangle",
+  "name": "Faded wall rectangle after poster removal",
+  "description": "Bare wall sun-shadow surface with standalone dried tape marks and a thin rectangular rear mount.",
+  "category": "building-materials",
+  "subcategories": [
+    "panels"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Faded wall rectangle after poster removal",
+    "Dormant Bedrooms",
+    "Lived-in room details",
+    "bedroom"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.632,
+    "height": 0.834,
+    "depth": 0.00498,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.315,
+      -0.417,
+      0.0
+    ],
+    "max": [
+      0.317,
+      0.417,
+      0.00498
+    ],
+    "center": [
+      0.001,
+      0.0,
+      0.00249
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plaster",
+    "paper"
+  ],
+  "colors": [
+    "brown",
+    "orange",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-contact",
+      "type": "wall-mount",
+      "node": "dormant-faded-wall-poster-rectangle::wall-contact",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "poster-ghost-centre",
+      "type": "attachment",
+      "node": "dormant-faded-wall-poster-rectangle::poster-ghost-centre",
+      "position": [
+        0.0,
+        0.0,
+        0.0039
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "dormant-faded-wall-poster-rectangle::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 166,
+    "vertex_count": 310,
+    "mesh_count": 14,
+    "primitive_count": 14,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 21216,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dormant-faded-wall-poster-rectangle.glb",
+    "thumbnail": "dormant-faded-wall-poster-rectangle.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Bare wall sun-shadow surface with standalone dried tape marks and a thin rectangular rear mount.",
+      "visual_art_only": true
+    },
+    "production": {
+      "roadmap_checklist": "T09-04"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
