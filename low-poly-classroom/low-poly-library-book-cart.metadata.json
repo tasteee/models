@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "0581f629-c7ed-5945-9d54-eccca55922eb",
+  "name": "Low-Poly Library Book Cart",
+  "slug": "low-poly-library-book-cart",
+  "description": "Two-sided maple library cart on casters with sloped shelves full of red, blue and green books and a chrome push handle.",
+  "category": "furniture",
+  "subcategories": [
+    "school",
+    "library"
+  ],
+  "tags": [
+    "indoor",
+    "school",
+    "classroom",
+    "library",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "book cart",
+    "library cart",
+    "book trolley",
+    "Library Book Cart"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.972,
+    "height": 1.05,
+    "depth": 0.46,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.45,
+      -0.0,
+      -0.23
+    ],
+    "max": [
+      0.522,
+      1.05,
+      0.23
+    ],
+    "center": [
+      0.036,
+      0.525,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "paper"
+  ],
+  "colors": [
+    "tan",
+    "red",
+    "blue",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.972,
+      1.05,
+      0.46
+    ],
+    "offset": [
+      0.036,
+      0.525,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1824,
+    "vertex_count": 3442,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 114160,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-library-book-cart.glb",
+    "thumbnail": "low-poly-library-book-cart.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Blue books"
+    },
+    {
+      "id": "part-2",
+      "node": "Green books"
+    },
+    {
+      "id": "part-3",
+      "node": "Red books"
+    },
+    {
+      "id": "part-4",
+      "node": "Casters and base"
+    },
+    {
+      "id": "part-5",
+      "node": "Cart frame"
+    },
+    {
+      "id": "part-6",
+      "node": "Push handle"
+    },
+    {
+      "id": "part-7",
+      "node": "Sloped shelves"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Blue books · Library Book Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Green books · Library Book Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Red books · Library Book Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Casters and base · Library Book Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Cart frame · Library Book Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Push handle · Library Book Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Sloped shelves · Library Book Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-library-book-cart.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "library",
+      "family": "library",
+      "design_id": "CL-07",
+      "shape": "two-sided",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.05,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-library-book-cart-lod1.glb",
+      "triangle_count": 1792,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-library-book-cart-lod2.glb",
+      "triangle_count": 1760,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-classroom",
+    "collection_ids": [
+      "low-poly-classroom"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

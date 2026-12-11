@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e7db5051-f461-5d17-98c4-d3db216dbd2f",
+  "name": "Low-Poly Whiteboard",
+  "slug": "low-poly-whiteboard-wall",
+  "description": "Wall whiteboard, 1.8 by 1.2 m, in an aluminium frame with a marker tray, three markers and an eraser; the board face is its own node with 0-to-1 UVs to draw on. Origin is the bottom of the frame at the wall.",
+  "category": "furniture",
+  "subcategories": [
+    "office",
+    "boards"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "school",
+    "wall-mounted",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "whiteboard",
+    "dry erase board",
+    "white board",
+    "Whiteboard"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8,
+    "height": 1.21,
+    "depth": 0.074,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9,
+      -0.01,
+      0.0
+    ],
+    "max": [
+      0.9,
+      1.2,
+      0.074
+    ],
+    "center": [
+      0.0,
+      0.595,
+      0.037
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "melamine"
+  ],
+  "colors": [
+    "white",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.8,
+      1.21,
+      0.074
+    ],
+    "offset": [
+      0.0,
+      0.595,
+      0.037
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 236,
+    "vertex_count": 400,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 17744,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-whiteboard-wall.glb",
+    "thumbnail": "low-poly-whiteboard-wall.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Backing"
+    },
+    {
+      "id": "part-2",
+      "node": "Marker caps"
+    },
+    {
+      "id": "part-3",
+      "node": "Eraser"
+    },
+    {
+      "id": "part-4",
+      "node": "Board face"
+    },
+    {
+      "id": "part-5",
+      "node": "Frame"
+    },
+    {
+      "id": "part-6",
+      "node": "Markers"
+    },
+    {
+      "id": "part-7",
+      "node": "Marker tray"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Backing · Whiteboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Marker caps · Whiteboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Eraser · Whiteboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Board face · Whiteboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Frame · Whiteboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Markers · Whiteboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Marker tray · Whiteboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-whiteboard-wall.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "meeting-room",
+      "family": "boards",
+      "design_id": "MR-03",
+      "shape": "wall",
+      "static": true,
+      "placement_anchors_m": {},
+      "screens": [
+        {
+          "node": "Board face",
+          "material": "Board face · Whiteboard",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ],
+      "suggested_mount_height_m": 0.9
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-whiteboard-wall-lod1.glb",
+      "triangle_count": 212,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-whiteboard-wall-lod2.glb",
+      "triangle_count": 212,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-meeting-room",
+    "collection_ids": [
+      "low-poly-meeting-room"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "362b1726-0cb5-57fa-a13a-93ec44392ff7",
+  "name": "Low-Poly Cubicle Panel",
+  "slug": "low-poly-office-cubicle-panel",
+  "description": "Single 1.5 m blue fabric cubicle panel with aluminium trim and two stabilizer feet, for building partitions.",
+  "category": "furniture",
+  "subcategories": [
+    "office",
+    "desks"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "open-plan",
+    "modular",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "partition",
+    "divider",
+    "office partition",
+    "Cubicle Panel"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.525,
+    "height": 1.35,
+    "depth": 0.5,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.7625,
+      0.0,
+      -0.25
+    ],
+    "max": [
+      0.7625,
+      1.35,
+      0.25
+    ],
+    "center": [
+      0.0,
+      0.675,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "blue",
+    "light-gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.525,
+      1.35,
+      0.5
+    ],
+    "offset": [
+      0.0,
+      0.675,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 172,
+    "vertex_count": 252,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 10196,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-office-cubicle-panel.glb",
+    "thumbnail": "low-poly-office-cubicle-panel.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Panel fabric"
+    },
+    {
+      "id": "part-2",
+      "node": "Panel trim"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Panel fabric · Cubicle Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Panel trim · Cubicle Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-office-cubicle-panel.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "office",
+      "family": "cubicles",
+      "design_id": "OD-07",
+      "shape": "panel",
+      "static": true,
+      "placement_anchors_m": {}
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-office-cubicle-panel-lod1.glb",
+      "triangle_count": 172,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-office-cubicle-panel-lod2.glb",
+      "triangle_count": 172,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-office-desks",
+    "collection_ids": [
+      "low-poly-office-desks"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e1f60e73-ef62-5ad0-a12b-8ae46894967a",
+  "name": "Low-Poly L-Shaped Desk",
+  "slug": "low-poly-office-desk-l-shaped",
+  "description": "Maple L-shaped corner desk with a right-hand return and a built-in three-drawer pedestal; the sitter faces the back panel.",
+  "category": "furniture",
+  "subcategories": [
+    "office",
+    "desks"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "corner desk",
+    "l desk",
+    "workstation",
+    "L-Shaped Desk"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.6,
+    "height": 0.75,
+    "depth": 1.75,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.8,
+      0.0,
+      -0.375
+    ],
+    "max": [
+      0.8,
+      0.75,
+      1.375
+    ],
+    "center": [
+      0.0,
+      0.375,
+      0.5
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "tan",
+    "light-gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.6,
+      0.75,
+      1.75
+    ],
+    "offset": [
+      0.0,
+      0.375,
+      0.5
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 176,
+    "vertex_count": 336,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 14032,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-office-desk-l-shaped.glb",
+    "thumbnail": "low-poly-office-desk-l-shaped.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Drawer fronts"
+    },
+    {
+      "id": "part-2",
+      "node": "End panels"
+    },
+    {
+      "id": "part-3",
+      "node": "Modesty panels"
+    },
+    {
+      "id": "part-4",
+      "node": "Pedestal"
+    },
+    {
+      "id": "part-5",
+      "node": "Pulls"
+    },
+    {
+      "id": "part-6",
+      "node": "Desktop"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Drawer fronts · L-Shaped Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "End panels · L-Shaped Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Modesty panels · L-Shaped Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pedestal · L-Shaped Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Pulls · L-Shaped Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Desktop · L-Shaped Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-office-desk-l-shaped.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "office",
+      "family": "desks",
+      "design_id": "OD-02",
+      "shape": "l-shaped",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.75,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-office-desk-l-shaped-lod1.glb",
+      "triangle_count": 156,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-office-desk-l-shaped-lod2.glb",
+      "triangle_count": 156,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-office-desks",
+    "collection_ids": [
+      "low-poly-office-desks"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

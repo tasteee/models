@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c63d57c7-eb63-526d-b0d3-51d79b643e9c",
+  "name": "Low-Poly Student Desk Chair",
+  "slug": "low-poly-student-desk-chair",
+  "description": "Classic school desk-chair combo: blue shell seat, maple writing top on a chrome arm and a book basket under the seat.",
+  "category": "furniture",
+  "subcategories": [
+    "school",
+    "desks"
+  ],
+  "tags": [
+    "indoor",
+    "school",
+    "classroom",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "school desk",
+    "student desk",
+    "desk chair combo",
+    "Student Desk Chair"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.58,
+    "height": 0.820388,
+    "depth": 0.832489,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.33,
+      0.0,
+      -0.332489
+    ],
+    "max": [
+      0.25,
+      0.820388,
+      0.5
+    ],
+    "center": [
+      -0.04,
+      0.410194,
+      0.083756
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "blue",
+    "tan",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.58,
+      0.820388,
+      0.832489
+    ],
+    "offset": [
+      -0.04,
+      0.410194,
+      0.083756
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 314,
+    "vertex_count": 507,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 20100,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-student-desk-chair.glb",
+    "thumbnail": "low-poly-student-desk-chair.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Back shell"
+    },
+    {
+      "id": "part-2",
+      "node": "Book basket"
+    },
+    {
+      "id": "part-3",
+      "node": "Frame"
+    },
+    {
+      "id": "part-4",
+      "node": "Seat shell"
+    },
+    {
+      "id": "part-5",
+      "node": "Writing top"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Back shell · Student Desk Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Book basket · Student Desk Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Frame · Student Desk Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Seat shell · Student Desk Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Writing top · Student Desk Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-student-desk-chair.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "classroom",
+      "family": "student-desks",
+      "design_id": "CL-01",
+      "shape": "combo",
+      "static": true,
+      "placement_anchors_m": {
+        "seat_surface": [
+          0,
+          0.44,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-student-desk-chair-lod1.glb",
+      "triangle_count": 266,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-student-desk-chair-lod2.glb",
+      "triangle_count": 266,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-classroom",
+    "collection_ids": [
+      "low-poly-classroom"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

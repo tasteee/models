@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "323b35fd-ef1b-5783-bdf3-3a2e3197666a",
+  "name": "Low-Poly Podium",
+  "slug": "low-poly-podium",
+  "description": "Walnut lectern with a sloped reading top, an inner shelf, a gooseneck microphone and a brass front plate that is its own node with 0-to-1 UVs for a logo.",
+  "category": "furniture",
+  "subcategories": [
+    "office",
+    "presentation"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "school",
+    "auditorium",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "podium",
+    "lectern",
+    "speaker stand",
+    "Podium"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.66,
+    "height": 1.478,
+    "depth": 0.6,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.33,
+      0.0,
+      -0.35
+    ],
+    "max": [
+      0.33,
+      1.478,
+      0.25
+    ],
+    "center": [
+      0.0,
+      0.739,
+      -0.05
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.66,
+      1.478,
+      0.6
+    ],
+    "offset": [
+      0.0,
+      0.739,
+      -0.05
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 290,
+    "vertex_count": 419,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 18112,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-podium.glb",
+    "thumbnail": "low-poly-podium.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Plinth"
+    },
+    {
+      "id": "part-2",
+      "node": "Body"
+    },
+    {
+      "id": "part-3",
+      "node": "Microphone"
+    },
+    {
+      "id": "part-4",
+      "node": "Front panel"
+    },
+    {
+      "id": "part-5",
+      "node": "Inner shelf"
+    },
+    {
+      "id": "part-6",
+      "node": "Reading top"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Plinth · Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Body · Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Microphone · Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Front panel · Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Inner shelf · Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Reading top · Podium",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-podium.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "meeting-room",
+      "family": "presentation",
+      "design_id": "MR-07",
+      "shape": "lectern",
+      "static": true,
+      "placement_anchors_m": {},
+      "screens": [
+        {
+          "node": "Front panel",
+          "material": "Front panel · Podium",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-podium-lod1.glb",
+      "triangle_count": 236,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-podium-lod2.glb",
+      "triangle_count": 198,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-meeting-room",
+    "collection_ids": [
+      "low-poly-meeting-room"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

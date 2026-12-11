@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e8771ca4-66ce-501d-a600-cbec7a59644a",
+  "name": "Low-Poly Stacking Chair",
+  "slug": "low-poly-stacking-chair",
+  "description": "Red plastic-shell stacking chair on a graphite steel frame, for meeting rooms, halls and cafeterias.",
+  "category": "furniture",
+  "subcategories": [
+    "office",
+    "seating"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "school",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "stacking chair",
+    "event chair",
+    "plastic chair",
+    "Stacking Chair"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.44,
+    "height": 0.860475,
+    "depth": 0.473412,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.22,
+      0.0,
+      -0.260471
+    ],
+    "max": [
+      0.22,
+      0.860475,
+      0.212941
+    ],
+    "center": [
+      0.0,
+      0.430237,
+      -0.023765
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "red",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.44,
+      0.860475,
+      0.473412
+    ],
+    "offset": [
+      0.0,
+      0.430237,
+      -0.023765
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 204,
+    "vertex_count": 368,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 15556,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-stacking-chair.glb",
+    "thumbnail": "low-poly-stacking-chair.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Back shell"
+    },
+    {
+      "id": "part-2",
+      "node": "Frame"
+    },
+    {
+      "id": "part-3",
+      "node": "Glides"
+    },
+    {
+      "id": "part-4",
+      "node": "Seat shell"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Back shell · Stacking Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Frame · Stacking Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Glides · Stacking Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Seat shell · Stacking Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-stacking-chair.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "meeting-room",
+      "family": "stacking-chairs",
+      "design_id": "OS-04",
+      "shape": "stacking",
+      "static": true,
+      "placement_anchors_m": {
+        "seat_surface": [
+          0,
+          0.465,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-stacking-chair-lod1.glb",
+      "triangle_count": 172,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-stacking-chair-lod2.glb",
+      "triangle_count": 172,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-office-seating",
+    "collection_ids": [
+      "low-poly-office-seating"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

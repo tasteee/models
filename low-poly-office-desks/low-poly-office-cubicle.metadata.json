@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b90c7987-d8fa-5549-9ed8-6f0908cc0e20",
+  "name": "Low-Poly Cubicle Workstation",
+  "slug": "low-poly-office-cubicle",
+  "description": "Gray fabric cubicle with three 1.35 m panels, an L-shaped work surface, a drawer pedestal and a panel shelf; open at the front right.",
+  "category": "furniture",
+  "subcategories": [
+    "office",
+    "desks"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "open-plan",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "cubicle",
+    "office cubicle",
+    "workstation",
+    "Cubicle Workstation"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.726,
+    "height": 1.35,
+    "depth": 1.6325,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.863,
+      0.0,
+      -0.8125
+    ],
+    "max": [
+      0.863,
+      1.35,
+      0.82
+    ],
+    "center": [
+      0.0,
+      0.675,
+      0.00375
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.726,
+      1.35,
+      1.6325
+    ],
+    "offset": [
+      0.0,
+      0.675,
+      0.00375
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 618,
+    "vertex_count": 917,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 35764,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-office-cubicle.glb",
+    "thumbnail": "low-poly-office-cubicle.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Drawer fronts"
+    },
+    {
+      "id": "part-2",
+      "node": "Panel fabric"
+    },
+    {
+      "id": "part-3",
+      "node": "Pedestal"
+    },
+    {
+      "id": "part-4",
+      "node": "Pulls"
+    },
+    {
+      "id": "part-5",
+      "node": "Panel shelf"
+    },
+    {
+      "id": "part-6",
+      "node": "Brackets"
+    },
+    {
+      "id": "part-7",
+      "node": "Work surface"
+    },
+    {
+      "id": "part-8",
+      "node": "Panel trim"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Drawer fronts · Cubicle Workstation",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Panel fabric · Cubicle Workstation",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Pedestal · Cubicle Workstation",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pulls · Cubicle Workstation",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Panel shelf · Cubicle Workstation",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Brackets · Cubicle Workstation",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Work surface · Cubicle Workstation",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Panel trim · Cubicle Workstation",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-office-cubicle.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "office",
+      "family": "cubicles",
+      "design_id": "OD-06",
+      "shape": "cubicle",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.35,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-office-cubicle-lod1.glb",
+      "triangle_count": 570,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-office-cubicle-lod2.glb",
+      "triangle_count": 570,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-office-desks",
+    "collection_ids": [
+      "low-poly-office-desks"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

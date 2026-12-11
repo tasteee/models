@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ad56e66c-e08f-5055-b564-ff2c5e46ccfb",
+  "name": "Low-Poly Guest Chair",
+  "slug": "low-poly-office-chair-guest",
+  "description": "Blue upholstered visitor chair on a chrome sled-base frame with built-in arms.",
+  "category": "furniture",
+  "subcategories": [
+    "office",
+    "seating"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "guest chair",
+    "visitor chair",
+    "side chair",
+    "Guest Chair"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.61,
+    "height": 0.882132,
+    "depth": 0.542155,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.305,
+      0.0,
+      -0.268934
+    ],
+    "max": [
+      0.305,
+      0.882132,
+      0.273221
+    ],
+    "center": [
+      0.0,
+      0.441066,
+      0.002143
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "blue",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.61,
+      0.882132,
+      0.542155
+    ],
+    "offset": [
+      0.0,
+      0.441066,
+      0.002143
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 424,
+    "vertex_count": 604,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 22408,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-office-chair-guest.glb",
+    "thumbnail": "low-poly-office-chair-guest.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Back"
+    },
+    {
+      "id": "part-2",
+      "node": "Sled frame"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Back · Guest Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Sled frame · Guest Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Seat · Guest Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-office-chair-guest.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "office",
+      "family": "guest-chairs",
+      "design_id": "OS-03",
+      "shape": "sled-base",
+      "static": true,
+      "placement_anchors_m": {
+        "seat_surface": [
+          0,
+          0.47,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-office-chair-guest-lod1.glb",
+      "triangle_count": 392,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-office-chair-guest-lod2.glb",
+      "triangle_count": 392,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-office-seating",
+    "collection_ids": [
+      "low-poly-office-seating"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

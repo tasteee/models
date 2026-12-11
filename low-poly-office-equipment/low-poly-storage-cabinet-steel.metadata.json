@@ -1,0 +1,329 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ee476975-42d1-59bc-8671-9c7a25619eee",
+  "name": "Low-Poly Steel Storage Cabinet",
+  "slug": "low-poly-storage-cabinet-steel",
+  "description": "Tall gray steel supply cabinet with two hinged doors, chrome handles and vent slots.",
+  "category": "furniture",
+  "subcategories": [
+    "office",
+    "storage"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "school",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "supply cabinet",
+    "storage cabinet",
+    "metal cabinet",
+    "Steel Storage Cabinet"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.9,
+    "height": 1.98,
+    "depth": 0.4945,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.45,
+      0.0,
+      -0.225
+    ],
+    "max": [
+      0.45,
+      1.98,
+      0.2695
+    ],
+    "center": [
+      0.0,
+      0.99,
+      0.02225
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.9,
+      1.98,
+      0.4945
+    ],
+    "offset": [
+      0.0,
+      0.99,
+      0.02225
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 204,
+    "vertex_count": 408,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 14072,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-storage-cabinet-steel.glb",
+    "thumbnail": "low-poly-storage-cabinet-steel.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Case"
+    },
+    {
+      "id": "part-2",
+      "node": "Left door",
+      "pivot": [
+        -0.444,
+        0.04,
+        0.225
+      ]
+    },
+    {
+      "id": "part-3",
+      "node": "Right door",
+      "pivot": [
+        0.444,
+        0.04,
+        0.225
+      ]
+    },
+    {
+      "id": "part-4",
+      "node": "Left handle",
+      "parent_part": "part-2"
+    },
+    {
+      "id": "part-5",
+      "node": "Right handle",
+      "parent_part": "part-3"
+    },
+    {
+      "id": "part-6",
+      "node": "Left vents",
+      "parent_part": "part-2"
+    },
+    {
+      "id": "part-7",
+      "node": "Right vents",
+      "parent_part": "part-3"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Case · Steel Storage Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Left door · Steel Storage Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Right door · Steel Storage Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Left handle · Steel Storage Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Right handle · Steel Storage Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Left vents · Steel Storage Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Right vents · Steel Storage Cabinet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-storage-cabinet-steel.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "office",
+      "family": "cabinets",
+      "design_id": "OE-03",
+      "shape": "two-door",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.98,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-storage-cabinet-steel-lod1.glb",
+      "triangle_count": 204,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-storage-cabinet-steel-lod2.glb",
+      "triangle_count": 204,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-office-equipment",
+    "collection_ids": [
+      "low-poly-office-equipment"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-2-door",
+      "node": "Left door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.444,
+        0.04,
+        0.225
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "part-3-door",
+      "node": "Right door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.75,
+      "default": 0.0,
+      "pivot": [
+        0.444,
+        0.04,
+        0.225
+      ],
+      "parent_part": null
+    }
+  ]
+}

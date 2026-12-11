@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "461b4571-4fe5-5394-b08f-1f98a2b0bd51",
+  "name": "Low-Poly Student Chair",
+  "slug": "low-poly-student-chair",
+  "description": "Orange shell classroom chair on a four-leg chrome frame, sized for the student desk.",
+  "category": "furniture",
+  "subcategories": [
+    "school",
+    "seating"
+  ],
+  "tags": [
+    "indoor",
+    "school",
+    "classroom",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "school chair",
+    "classroom chair",
+    "student chair",
+    "Student Chair"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.402,
+    "height": 0.780603,
+    "depth": 0.426443,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.201,
+      -0.00016,
+      -0.236443
+    ],
+    "max": [
+      0.201,
+      0.780443,
+      0.19
+    ],
+    "center": [
+      0.0,
+      0.390141,
+      -0.023221
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "orange",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.402,
+      0.780603,
+      0.426443
+    ],
+    "offset": [
+      0.0,
+      0.390141,
+      -0.023221
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 184,
+    "vertex_count": 304,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 12644,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-student-chair.glb",
+    "thumbnail": "low-poly-student-chair.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Back shell"
+    },
+    {
+      "id": "part-2",
+      "node": "Frame"
+    },
+    {
+      "id": "part-3",
+      "node": "Seat shell"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Back shell · Student Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Frame · Student Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Seat shell · Student Chair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-student-chair.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "classroom",
+      "family": "student-chairs",
+      "design_id": "CL-03",
+      "shape": "four-leg",
+      "static": true,
+      "placement_anchors_m": {
+        "seat_surface": [
+          0,
+          0.44,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-student-chair-lod1.glb",
+      "triangle_count": 152,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-student-chair-lod2.glb",
+      "triangle_count": 152,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-classroom",
+    "collection_ids": [
+      "low-poly-classroom"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

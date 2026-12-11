@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "835280db-386b-53ee-a9f5-023f33a887ef",
+  "name": "Low-Poly Office Desk",
+  "slug": "low-poly-office-desk",
+  "description": "Oak-top office desk on graphite T-legs with a modesty panel and a cable grommet; 1.5 m wide, 75 cm high.",
+  "category": "furniture",
+  "subcategories": [
+    "office",
+    "desks"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "desk",
+    "work desk",
+    "office table",
+    "Office Desk"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.5,
+    "height": 0.753,
+    "depth": 0.75,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.75,
+      0.0,
+      -0.375
+    ],
+    "max": [
+      0.75,
+      0.753,
+      0.375
+    ],
+    "center": [
+      0.0,
+      0.3765,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "tan",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.5,
+      0.753,
+      0.75
+    ],
+    "offset": [
+      0.0,
+      0.3765,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 236,
+    "vertex_count": 376,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 15872,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-office-desk.glb",
+    "thumbnail": "low-poly-office-desk.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Frame"
+    },
+    {
+      "id": "part-2",
+      "node": "Cable grommet"
+    },
+    {
+      "id": "part-3",
+      "node": "Modesty panel"
+    },
+    {
+      "id": "part-4",
+      "node": "Desktop"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Office Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cable grommet · Office Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Modesty panel · Office Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Desktop · Office Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-office-desk.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "office",
+      "family": "desks",
+      "design_id": "OD-01",
+      "shape": "single",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.753,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-office-desk-lod1.glb",
+      "triangle_count": 212,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-office-desk-lod2.glb",
+      "triangle_count": 200,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-office-desks",
+    "collection_ids": [
+      "low-poly-office-desks"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

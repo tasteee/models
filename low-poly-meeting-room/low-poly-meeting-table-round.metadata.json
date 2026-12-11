@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "19a0877c-6dcf-57d9-9781-dda6eeb0f788",
+  "name": "Low-Poly Round Meeting Table",
+  "slug": "low-poly-meeting-table-round",
+  "description": "White 1.1 m round meeting table on a chrome column and cross base; seats four.",
+  "category": "furniture",
+  "subcategories": [
+    "office",
+    "tables"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "meeting-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "round table",
+    "meeting table",
+    "cafe table",
+    "Round Meeting Table"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.1,
+    "height": 0.75,
+    "depth": 1.1,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.55,
+      0.0,
+      -0.55
+    ],
+    "max": [
+      0.55,
+      0.75,
+      0.55
+    ],
+    "center": [
+      0.0,
+      0.375,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "laminate",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.1,
+      0.75,
+      1.1
+    ],
+    "offset": [
+      0.0,
+      0.375,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 168,
+    "vertex_count": 249,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 11000,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-meeting-table-round.glb",
+    "thumbnail": "low-poly-meeting-table-round.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Cross base"
+    },
+    {
+      "id": "part-2",
+      "node": "Column"
+    },
+    {
+      "id": "part-3",
+      "node": "Tabletop"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cross base · Round Meeting Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Column · Round Meeting Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Tabletop · Round Meeting Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-meeting-table-round.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "meeting-room",
+      "family": "meeting-tables",
+      "design_id": "MR-02",
+      "shape": "round",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.75,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-meeting-table-round-lod1.glb",
+      "triangle_count": 140,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-meeting-table-round-lod2.glb",
+      "triangle_count": 108,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-meeting-room",
+    "collection_ids": [
+      "low-poly-meeting-room"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "36aaf237-23fb-5f25-a3d0-042eaaabdd91",
+  "name": "Low-Poly Drinking Fountain",
+  "slug": "low-poly-drinking-fountain",
+  "description": "Wall-hung stainless drinking fountain with a bubbler, a front push button and a drain; origin is the bottom of the apron at the wall.",
+  "category": "architecture",
+  "subcategories": [
+    "school",
+    "fixtures"
+  ],
+  "tags": [
+    "indoor",
+    "school",
+    "classroom",
+    "hallway",
+    "wall-mounted",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "drinking fountain",
+    "water fountain",
+    "bubbler",
+    "Drinking Fountain"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.46,
+    "height": 0.414507,
+    "depth": 0.465,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.23,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.23,
+      0.414507,
+      0.465
+    ],
+    "center": [
+      0.0,
+      0.207254,
+      0.2325
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.46,
+      0.414507,
+      0.465
+    ],
+    "offset": [
+      0.0,
+      0.207254,
+      0.2325
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 136,
+    "vertex_count": 232,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 11672,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-drinking-fountain.glb",
+    "thumbnail": "low-poly-drinking-fountain.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Apron"
+    },
+    {
+      "id": "part-2",
+      "node": "Basin"
+    },
+    {
+      "id": "part-3",
+      "node": "Bubbler"
+    },
+    {
+      "id": "part-4",
+      "node": "Push button"
+    },
+    {
+      "id": "part-5",
+      "node": "Drain"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Apron · Drinking Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Basin · Drinking Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bubbler · Drinking Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Push button · Drinking Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Drain · Drinking Fountain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-drinking-fountain.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "hallway",
+      "family": "fixtures",
+      "design_id": "SH-05",
+      "shape": "wall-hung",
+      "static": true,
+      "placement_anchors_m": {},
+      "suggested_mount_height_m": 0.7
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-drinking-fountain-lod1.glb",
+      "triangle_count": 112,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-drinking-fountain-lod2.glb",
+      "triangle_count": 100,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-school-hallway",
+    "collection_ids": [
+      "low-poly-school-hallway"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

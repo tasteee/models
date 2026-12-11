@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "56486e1f-deb9-51ee-b3c4-d7b2638f3709",
+  "name": "Low-Poly Teacher's Desk",
+  "slug": "low-poly-teacher-desk",
+  "description": "Steel teacher's desk with a walnut laminate top, a three-drawer pedestal, a center drawer and a modesty panel.",
+  "category": "furniture",
+  "subcategories": [
+    "school",
+    "desks"
+  ],
+  "tags": [
+    "indoor",
+    "school",
+    "classroom",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "teacher's desk",
+    "teacher desk",
+    "steel desk",
+    "Teacher's Desk"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.506,
+    "height": 0.73,
+    "depth": 0.781,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.753,
+      0.02,
+      -0.383
+    ],
+    "max": [
+      0.753,
+      0.75,
+      0.398
+    ],
+    "center": [
+      0.0,
+      0.385,
+      0.0075
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "laminate"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.506,
+      0.73,
+      0.781
+    ],
+    "offset": [
+      0.0,
+      0.385,
+      0.0075
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 184,
+    "vertex_count": 343,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 13948,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-teacher-desk.glb",
+    "thumbnail": "low-poly-teacher-desk.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Steel body"
+    },
+    {
+      "id": "part-2",
+      "node": "Drawer fronts"
+    },
+    {
+      "id": "part-3",
+      "node": "Pulls"
+    },
+    {
+      "id": "part-4",
+      "node": "Desktop"
+    },
+    {
+      "id": "part-5",
+      "node": "Edge trim"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Steel body · Teacher's Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Drawer fronts · Teacher's Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Pulls · Teacher's Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Desktop · Teacher's Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Edge trim · Teacher's Desk",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-teacher-desk.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "classroom",
+      "family": "teacher-desks",
+      "design_id": "CL-04",
+      "shape": "single-pedestal",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.75,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-teacher-desk-lod1.glb",
+      "triangle_count": 168,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-teacher-desk-lod2.glb",
+      "triangle_count": 168,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-classroom",
+    "collection_ids": [
+      "low-poly-classroom"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

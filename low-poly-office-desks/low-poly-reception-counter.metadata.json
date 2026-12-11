@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e6ce6d3e-a457-5fb5-9ddc-f9fdcbab4993",
+  "name": "Low-Poly Reception Counter",
+  "slug": "low-poly-reception-counter",
+  "description": "White reception counter with an oak slat front, a raised oak transaction ledge and a desk-height work surface behind; visitors stand at the front.",
+  "category": "furniture",
+  "subcategories": [
+    "office",
+    "reception"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "lobby",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "reception desk",
+    "front desk",
+    "check-in counter",
+    "Reception Counter"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.06,
+    "height": 1.115,
+    "depth": 0.85,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.03,
+      0.0,
+      -0.4
+    ],
+    "max": [
+      1.03,
+      1.115,
+      0.45
+    ],
+    "center": [
+      0.0,
+      0.5575,
+      0.025
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "laminate"
+  ],
+  "colors": [
+    "white",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.06,
+      1.115,
+      0.85
+    ],
+    "offset": [
+      0.0,
+      0.5575,
+      0.025
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 328,
+    "vertex_count": 626,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 24212,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-reception-counter.glb",
+    "thumbnail": "low-poly-reception-counter.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Work surface"
+    },
+    {
+      "id": "part-2",
+      "node": "Kick base"
+    },
+    {
+      "id": "part-3",
+      "node": "Transaction ledge"
+    },
+    {
+      "id": "part-4",
+      "node": "Light strip"
+    },
+    {
+      "id": "part-5",
+      "node": "Counter shell"
+    },
+    {
+      "id": "part-6",
+      "node": "Front slats"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Work surface · Reception Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Kick base · Reception Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Transaction ledge · Reception Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Light strip · Reception Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Counter shell · Reception Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Front slats · Reception Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly office and school round",
+      "office-school/src/low-poly-reception-counter.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "lobby",
+      "family": "reception",
+      "design_id": "OD-08",
+      "shape": "straight",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.115,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-reception-counter-lod1.glb",
+      "triangle_count": 312,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-reception-counter-lod2.glb",
+      "triangle_count": 312,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-office-desks",
+    "collection_ids": [
+      "low-poly-office-desks"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
