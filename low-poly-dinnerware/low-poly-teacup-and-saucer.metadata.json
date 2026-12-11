@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6b6f9e70-37c7-5b2e-b43a-c7e9243cbf6b",
+  "name": "Low-Poly Teacup and Saucer",
+  "slug": "low-poly-teacup-and-saucer",
+  "description": "Porcelain teacup on a saucer with gold rim bands and tea inside.",
+  "category": "kitchenware",
+  "subcategories": [
+    "drinkware",
+    "tableware"
+  ],
+  "tags": [
+    "indoor",
+    "dining",
+    "tea",
+    "traditional",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "teacup",
+    "cup and saucer",
+    "Teacup and Saucer"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.15,
+    "height": 0.06655,
+    "depth": 0.15,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.075,
+      0.0,
+      -0.075
+    ],
+    "max": [
+      0.075,
+      0.06655,
+      0.075
+    ],
+    "center": [
+      0.0,
+      0.033275,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic"
+  ],
+  "colors": [
+    "white",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.15,
+      0.06655,
+      0.15
+    ],
+    "offset": [
+      0.0,
+      0.033275,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1024,
+    "vertex_count": 1043,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 40268,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-teacup-and-saucer.glb",
+    "thumbnail": "low-poly-teacup-and-saucer.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Cup"
+    },
+    {
+      "id": "part-2",
+      "node": "Handle"
+    },
+    {
+      "id": "part-3",
+      "node": "Rim band"
+    },
+    {
+      "id": "part-4",
+      "node": "Saucer"
+    },
+    {
+      "id": "part-5",
+      "node": "Tea"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cup · Teacup and Saucer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Handle · Teacup and Saucer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Rim band · Teacup and Saucer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Saucer · Teacup and Saucer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Tea · Teacup and Saucer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-teacup-and-saucer.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "dining-room",
+      "family": "drinkware",
+      "design_id": "DW-06",
+      "shape": "teacup",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-teacup-and-saucer-lod1.glb",
+      "triangle_count": 810,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-teacup-and-saucer-lod2.glb",
+      "triangle_count": 570,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-dinnerware",
+    "collection_ids": [
+      "low-poly-dinnerware"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

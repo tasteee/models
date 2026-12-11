@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2ddf935a-dc57-5176-a123-587eca1ea3b9",
+  "name": "Low-Poly Sourdough Boule",
+  "slug": "low-poly-sourdough-boule",
+  "description": "Round sourdough boule with a floury cross score.",
+  "category": "food-and-drink",
+  "subcategories": [
+    "bread"
+  ],
+  "tags": [
+    "indoor",
+    "food",
+    "bakery",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "sourdough",
+    "round loaf",
+    "boule",
+    "Sourdough Boule"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.2,
+    "height": 0.107,
+    "depth": 0.194986,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1,
+      0.0,
+      -0.097493
+    ],
+    "max": [
+      0.1,
+      0.107,
+      0.097493
+    ],
+    "center": [
+      0.0,
+      0.0535,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "food"
+  ],
+  "colors": [
+    "brown",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.2,
+      0.107,
+      0.194986
+    ],
+    "offset": [
+      0.0,
+      0.0535,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 348,
+    "vertex_count": 372,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 14664,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-sourdough-boule.glb",
+    "thumbnail": "low-poly-sourdough-boule.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Crust"
+    },
+    {
+      "id": "part-2",
+      "node": "Scores"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Crust · Sourdough Boule",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Scores · Sourdough Boule",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-sourdough-boule.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "bread",
+      "design_id": "BK-03",
+      "shape": "boule",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-sourdough-boule-lod1.glb",
+      "triangle_count": 268,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-sourdough-boule-lod2.glb",
+      "triangle_count": 214,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bakery",
+    "collection_ids": [
+      "low-poly-bakery"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

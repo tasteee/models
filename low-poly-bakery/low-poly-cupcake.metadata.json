@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "69a5d97f-8daa-5783-94c6-cf22ae789139",
+  "name": "Low-Poly Cupcake",
+  "slug": "low-poly-cupcake",
+  "description": "Cupcake in a blue liner with swirled white frosting and a cherry.",
+  "category": "food-and-drink",
+  "subcategories": [
+    "desserts"
+  ],
+  "tags": [
+    "indoor",
+    "food",
+    "bakery",
+    "dessert",
+    "party",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "cupcake",
+    "muffin",
+    "Cupcake"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.074,
+    "height": 0.106,
+    "depth": 0.074,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.037,
+      0.0,
+      -0.037
+    ],
+    "max": [
+      0.037,
+      0.106,
+      0.037
+    ],
+    "center": [
+      0.0,
+      0.053,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "food"
+  ],
+  "colors": [
+    "blue",
+    "white",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.074,
+      0.106,
+      0.074
+    ],
+    "offset": [
+      0.0,
+      0.053,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 368,
+    "vertex_count": 430,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 17300,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-cupcake.glb",
+    "thumbnail": "low-poly-cupcake.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Cherry"
+    },
+    {
+      "id": "part-2",
+      "node": "Frosting"
+    },
+    {
+      "id": "part-3",
+      "node": "Liner"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cherry · Cupcake",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Frosting · Cupcake",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Liner · Cupcake",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-cupcake.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "desserts",
+      "design_id": "BK-07",
+      "shape": "cupcake",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-cupcake-lod1.glb",
+      "triangle_count": 276,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-cupcake-lod2.glb",
+      "triangle_count": 184,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bakery",
+    "collection_ids": [
+      "low-poly-bakery"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

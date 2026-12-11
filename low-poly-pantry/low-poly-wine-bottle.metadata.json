@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "5ea0f48b-2ae1-5a7f-b9d4-cd445a12d5df",
+  "name": "Low-Poly Wine Bottle",
+  "slug": "low-poly-wine-bottle",
+  "description": "Green wine bottle, 30 cm tall, with a cream label and a red foil top.",
+  "category": "food-and-drink",
+  "subcategories": [
+    "beverages"
+  ],
+  "tags": [
+    "indoor",
+    "food",
+    "drink",
+    "dining",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "wine",
+    "bottle",
+    "Wine Bottle"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.077,
+    "height": 0.305,
+    "depth": 0.077,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.0385,
+      0.0,
+      -0.0385
+    ],
+    "max": [
+      0.0385,
+      0.305,
+      0.0385
+    ],
+    "center": [
+      0.0,
+      0.1525,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass"
+  ],
+  "colors": [
+    "green",
+    "white",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.077,
+      0.305,
+      0.077
+    ],
+    "offset": [
+      0.0,
+      0.1525,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 332,
+    "vertex_count": 392,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 16036,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-wine-bottle.glb",
+    "thumbnail": "low-poly-wine-bottle.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Bottle"
+    },
+    {
+      "id": "part-2",
+      "node": "Foil"
+    },
+    {
+      "id": "part-3",
+      "node": "Label"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bottle · Wine Bottle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Foil · Wine Bottle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Label · Wine Bottle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-wine-bottle.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "dining-room",
+      "family": "bottles",
+      "design_id": "PN-05",
+      "shape": "bottle",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-wine-bottle-lod1.glb",
+      "triangle_count": 248,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-wine-bottle-lod2.glb",
+      "triangle_count": 164,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-pantry",
+    "collection_ids": [
+      "low-poly-pantry"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

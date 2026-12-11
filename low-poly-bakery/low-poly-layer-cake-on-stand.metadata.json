@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "a252d812-f075-5170-97cb-b5af8b9e9ac5",
+  "name": "Low-Poly Layer Cake on Stand",
+  "slug": "low-poly-layer-cake-on-stand",
+  "description": "Pink frosted layer cake with a chocolate drip and a ring of cherries, on a white cake stand.",
+  "category": "food-and-drink",
+  "subcategories": [
+    "desserts"
+  ],
+  "tags": [
+    "indoor",
+    "food",
+    "bakery",
+    "dessert",
+    "party",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "cake",
+    "birthday cake",
+    "cake stand",
+    "Layer Cake on Stand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.3,
+    "height": 0.255,
+    "depth": 0.3,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.15,
+      0.0,
+      -0.15
+    ],
+    "max": [
+      0.15,
+      0.255,
+      0.15
+    ],
+    "center": [
+      0.0,
+      0.1275,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "food",
+    "ceramic"
+  ],
+  "colors": [
+    "pink",
+    "brown",
+    "red",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.3,
+      0.255,
+      0.3
+    ],
+    "offset": [
+      0.0,
+      0.1275,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2376,
+    "vertex_count": 2812,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 97024,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-layer-cake-on-stand.glb",
+    "thumbnail": "low-poly-layer-cake-on-stand.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Frosting"
+    },
+    {
+      "id": "part-2",
+      "node": "Cherries"
+    },
+    {
+      "id": "part-3",
+      "node": "Drip"
+    },
+    {
+      "id": "part-4",
+      "node": "Cake stand"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frosting · Layer Cake on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cherries · Layer Cake on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Drip · Layer Cake on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Cake stand · Layer Cake on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-layer-cake-on-stand.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "desserts",
+      "design_id": "BK-04",
+      "shape": "cake",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-layer-cake-on-stand-lod1.glb",
+      "triangle_count": 1252,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-layer-cake-on-stand-lod2.glb",
+      "triangle_count": 832,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bakery",
+    "collection_ids": [
+      "low-poly-bakery"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

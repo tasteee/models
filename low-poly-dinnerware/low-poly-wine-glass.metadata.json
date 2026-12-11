@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b4be7fac-5ec1-50c2-8a16-0b176d95cdcd",
+  "name": "Low-Poly Wine Glass",
+  "slug": "low-poly-wine-glass",
+  "description": "Stemmed wine glass with a pour of red wine.",
+  "category": "kitchenware",
+  "subcategories": [
+    "drinkware"
+  ],
+  "tags": [
+    "indoor",
+    "dining",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "wine glass",
+    "stemware",
+    "Wine Glass"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.082,
+    "height": 0.19,
+    "depth": 0.079944,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.041,
+      0.0,
+      -0.039972
+    ],
+    "max": [
+      0.041,
+      0.19,
+      0.039972
+    ],
+    "center": [
+      0.0,
+      0.095,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass"
+  ],
+  "colors": [
+    "clear",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.082,
+      0.19,
+      0.079944
+    ],
+    "offset": [
+      0.0,
+      0.095,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 504,
+    "vertex_count": 493,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 19048,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-wine-glass.glb",
+    "thumbnail": "low-poly-wine-glass.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Glass"
+    },
+    {
+      "id": "part-2",
+      "node": "Wine"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Glass · Wine Glass",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Wine · Wine Glass",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-wine-glass.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "dining-room",
+      "family": "drinkware",
+      "design_id": "DW-08",
+      "shape": "stemmed",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-wine-glass-lod1.glb",
+      "triangle_count": 360,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-wine-glass-lod2.glb",
+      "triangle_count": 252,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-dinnerware",
+    "collection_ids": [
+      "low-poly-dinnerware"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

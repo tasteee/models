@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2d41ae84-284f-5388-90e0-233453109d42",
+  "name": "Low-Poly Coffee Mug",
+  "slug": "low-poly-coffee-mug",
+  "description": "Mustard stoneware coffee mug with a loop handle, filled with coffee (its own part, so it can be hidden).",
+  "category": "kitchenware",
+  "subcategories": [
+    "drinkware"
+  ],
+  "tags": [
+    "indoor",
+    "kitchen",
+    "coffee",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "mug",
+    "coffee cup",
+    "Coffee Mug"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.120212,
+    "height": 0.095,
+    "depth": 0.084,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.042,
+      0.0,
+      -0.042
+    ],
+    "max": [
+      0.078212,
+      0.095,
+      0.042
+    ],
+    "center": [
+      0.018106,
+      0.0475,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic"
+  ],
+  "colors": [
+    "yellow",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.120212,
+      0.095,
+      0.084
+    ],
+    "offset": [
+      0.018106,
+      0.0475,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 340,
+    "vertex_count": 458,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 17920,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-coffee-mug.glb",
+    "thumbnail": "low-poly-coffee-mug.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Body"
+    },
+    {
+      "id": "part-2",
+      "node": "Coffee"
+    },
+    {
+      "id": "part-3",
+      "node": "Handle"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Body · Coffee Mug",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Coffee · Coffee Mug",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Handle · Coffee Mug",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-coffee-mug.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "drinkware",
+      "design_id": "DW-05",
+      "shape": "mug",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-coffee-mug-lod1.glb",
+      "triangle_count": 284,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-coffee-mug-lod2.glb",
+      "triangle_count": 228,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-dinnerware",
+    "collection_ids": [
+      "low-poly-dinnerware"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

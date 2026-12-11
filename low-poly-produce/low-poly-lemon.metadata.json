@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "7de05562-993f-560f-9941-6f8cb909ff70",
+  "name": "Low-Poly Lemon",
+  "slug": "low-poly-lemon",
+  "description": "Lemon lying on its side, with pointed ends.",
+  "category": "food-and-drink",
+  "subcategories": [
+    "produce"
+  ],
+  "tags": [
+    "indoor",
+    "food",
+    "fruit",
+    "citrus",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "lemon",
+    "citrus",
+    "Lemon"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.108,
+    "height": 0.06,
+    "depth": 0.062,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.054,
+      0.0,
+      -0.031
+    ],
+    "max": [
+      0.054,
+      0.06,
+      0.031
+    ],
+    "center": [
+      0.0,
+      0.03,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "food"
+  ],
+  "colors": [
+    "yellow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.108,
+      0.06,
+      0.062
+    ],
+    "offset": [
+      0.0,
+      0.03,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 332,
+    "vertex_count": 371,
+    "mesh_count": 1,
+    "primitive_count": 1,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 13628,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-lemon.glb",
+    "thumbnail": "low-poly-lemon.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Peel"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Peel · Lemon",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-lemon.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "fruit",
+      "design_id": "PR-04",
+      "shape": "lemon",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-lemon-lod1.glb",
+      "triangle_count": 264,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-lemon-lod2.glb",
+      "triangle_count": 184,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-produce",
+    "collection_ids": [
+      "low-poly-produce"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

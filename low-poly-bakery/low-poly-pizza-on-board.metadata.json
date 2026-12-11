@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e94db9f7-de28-5ea7-8a51-ef213217a553",
+  "name": "Low-Poly Pizza on Board",
+  "slug": "low-poly-pizza-on-board",
+  "description": "Pepperoni pizza, 32 cm, with basil on a round wooden serving board.",
+  "category": "food-and-drink",
+  "subcategories": [
+    "prepared-meals"
+  ],
+  "tags": [
+    "indoor",
+    "food",
+    "dining",
+    "party",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "pizza",
+    "pepperoni pizza",
+    "Pizza on Board"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.48,
+    "height": 0.037,
+    "depth": 0.38,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.19,
+      0.0,
+      -0.19
+    ],
+    "max": [
+      0.29,
+      0.037,
+      0.19
+    ],
+    "center": [
+      0.05,
+      0.0185,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "food",
+    "wood"
+  ],
+  "colors": [
+    "red",
+    "yellow",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.48,
+      0.037,
+      0.38
+    ],
+    "offset": [
+      0.05,
+      0.0185,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1304,
+    "vertex_count": 1577,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 56876,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-pizza-on-board.glb",
+    "thumbnail": "low-poly-pizza-on-board.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Crust"
+    },
+    {
+      "id": "part-2",
+      "node": "Basil"
+    },
+    {
+      "id": "part-3",
+      "node": "Board"
+    },
+    {
+      "id": "part-4",
+      "node": "Cheese"
+    },
+    {
+      "id": "part-5",
+      "node": "Pepperoni"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Crust · Pizza on Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Basil · Pizza on Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Board · Pizza on Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Cheese · Pizza on Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Pepperoni · Pizza on Board",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-pizza-on-board.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "meals",
+      "design_id": "BK-06",
+      "shape": "pizza",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-pizza-on-board-lod1.glb",
+      "triangle_count": 1000,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-pizza-on-board-lod2.glb",
+      "triangle_count": 664,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bakery",
+    "collection_ids": [
+      "low-poly-bakery"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

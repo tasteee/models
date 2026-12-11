@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "51a0ba8f-f6f0-5951-9398-2be5c419ff3f",
+  "name": "Low-Poly Wok",
+  "slug": "low-poly-wok",
+  "description": "Carbon steel wok, 34 cm, with a long wooden handle and a helper handle.",
+  "category": "kitchenware",
+  "subcategories": [
+    "cookware"
+  ],
+  "tags": [
+    "indoor",
+    "kitchen",
+    "cooking",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "wok",
+    "stir fry pan",
+    "Wok"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.587838,
+    "height": 0.159501,
+    "depth": 0.34,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.204,
+      0.0,
+      -0.17
+    ],
+    "max": [
+      0.383838,
+      0.159501,
+      0.17
+    ],
+    "center": [
+      0.089919,
+      0.079751,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.587838,
+      0.159501,
+      0.34
+    ],
+    "offset": [
+      0.089919,
+      0.079751,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 516,
+    "vertex_count": 565,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 22908,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-wok.glb",
+    "thumbnail": "low-poly-wok.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Handle"
+    },
+    {
+      "id": "part-2",
+      "node": "Helper handle"
+    },
+    {
+      "id": "part-3",
+      "node": "Handle sleeve"
+    },
+    {
+      "id": "part-4",
+      "node": "Wok"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Handle · Wok",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Helper handle · Wok",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Handle sleeve · Wok",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Wok · Wok",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-wok.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "pans",
+      "design_id": "CK-07",
+      "shape": "wok",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-wok-lod1.glb",
+      "triangle_count": 432,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-wok-lod2.glb",
+      "triangle_count": 348,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-cookware",
+    "collection_ids": [
+      "low-poly-cookware"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

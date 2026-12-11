@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "48b9188c-422a-58ef-bf8c-1179312cd5f8",
+  "name": "Low-Poly Fruit Pie",
+  "slug": "low-poly-fruit-pie",
+  "description": "Double-crust fruit pie in a steel pie tin, with a crimped edge and four steam vents.",
+  "category": "food-and-drink",
+  "subcategories": [
+    "desserts"
+  ],
+  "tags": [
+    "indoor",
+    "food",
+    "bakery",
+    "dessert",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "pie",
+    "apple pie",
+    "cherry pie",
+    "Fruit Pie"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.264,
+    "height": 0.066,
+    "depth": 0.264,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.132,
+      0.0,
+      -0.132
+    ],
+    "max": [
+      0.132,
+      0.066,
+      0.132
+    ],
+    "center": [
+      0.0,
+      0.033,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "food",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.264,
+      0.066,
+      0.264
+    ],
+    "offset": [
+      0.0,
+      0.033,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1056,
+    "vertex_count": 1023,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 38968,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-fruit-pie.glb",
+    "thumbnail": "low-poly-fruit-pie.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Crimped edge"
+    },
+    {
+      "id": "part-2",
+      "node": "Pie tin"
+    },
+    {
+      "id": "part-3",
+      "node": "Top crust"
+    },
+    {
+      "id": "part-4",
+      "node": "Vents"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Crimped edge · Fruit Pie",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Pie tin · Fruit Pie",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Top crust · Fruit Pie",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Vents · Fruit Pie",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-fruit-pie.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "desserts",
+      "design_id": "BK-05",
+      "shape": "pie",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-fruit-pie-lod1.glb",
+      "triangle_count": 804,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-fruit-pie-lod2.glb",
+      "triangle_count": 552,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-bakery",
+    "collection_ids": [
+      "low-poly-bakery"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

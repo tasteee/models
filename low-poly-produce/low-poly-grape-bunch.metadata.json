@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c643d5e8-4d0d-57cb-8d73-f6e4cde72fb8",
+  "name": "Low-Poly Grape Bunch",
+  "slug": "low-poly-grape-bunch",
+  "description": "Bunch of purple grapes lying flat, with a stem.",
+  "category": "food-and-drink",
+  "subcategories": [
+    "produce"
+  ],
+  "tags": [
+    "indoor",
+    "food",
+    "fruit",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "grapes",
+    "grape cluster",
+    "Grape Bunch"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.164247,
+    "height": 0.04015,
+    "depth": 0.103918,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.096747,
+      -0.001075,
+      -0.051959
+    ],
+    "max": [
+      0.0675,
+      0.039075,
+      0.051959
+    ],
+    "center": [
+      -0.014623,
+      0.019,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "food"
+  ],
+  "colors": [
+    "purple"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.164247,
+      0.04015,
+      0.103918
+    ],
+    "offset": [
+      -0.014623,
+      0.019,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 5840,
+    "vertex_count": 6735,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 225804,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-grape-bunch.glb",
+    "thumbnail": "low-poly-grape-bunch.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Grapes"
+    },
+    {
+      "id": "part-2",
+      "node": "Stem"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Grapes · Grape Bunch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Stem · Grape Bunch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-grape-bunch.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "fruit",
+      "design_id": "PR-06",
+      "shape": "bunch",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-grape-bunch-lod1.glb",
+      "triangle_count": 3784,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-grape-bunch-lod2.glb",
+      "triangle_count": 3784,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-produce",
+    "collection_ids": [
+      "low-poly-produce"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

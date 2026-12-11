@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "58713104-8bca-5692-b61a-83388869ad24",
+  "name": "Low-Poly Watermelon Half",
+  "slug": "low-poly-watermelon-half",
+  "description": "Watermelon cut in half, flesh side up, with a pale pith ring and seeds.",
+  "category": "food-and-drink",
+  "subcategories": [
+    "produce"
+  ],
+  "tags": [
+    "indoor",
+    "outdoor",
+    "food",
+    "fruit",
+    "summer",
+    "picnic",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "cut watermelon",
+    "melon half",
+    "Watermelon Half"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.38,
+    "height": 0.133,
+    "depth": 0.26323,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.19,
+      0.0,
+      -0.131615
+    ],
+    "max": [
+      0.19,
+      0.133,
+      0.131615
+    ],
+    "center": [
+      0.0,
+      0.0665,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "food"
+  ],
+  "colors": [
+    "green",
+    "red"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.38,
+      0.133,
+      0.26323
+    ],
+    "offset": [
+      0.0,
+      0.0665,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1150,
+    "vertex_count": 1360,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 48896,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-watermelon-half.glb",
+    "thumbnail": "low-poly-watermelon-half.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Flesh"
+    },
+    {
+      "id": "part-2",
+      "node": "Pith"
+    },
+    {
+      "id": "part-3",
+      "node": "Rind"
+    },
+    {
+      "id": "part-4",
+      "node": "Seeds"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Flesh · Watermelon Half",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Pith · Watermelon Half",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Rind · Watermelon Half",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Seeds · Watermelon Half",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-watermelon-half.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "fruit",
+      "design_id": "PR-09",
+      "shape": "melon-half",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-watermelon-half-lod1.glb",
+      "triangle_count": 630,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-watermelon-half-lod2.glb",
+      "triangle_count": 570,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-produce",
+    "collection_ids": [
+      "low-poly-produce"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

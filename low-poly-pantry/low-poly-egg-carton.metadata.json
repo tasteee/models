@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c96fa2ce-0226-5d1f-a4aa-50e4080222f9",
+  "name": "Low-Poly Egg Carton",
+  "slug": "low-poly-egg-carton",
+  "description": "Open half-dozen egg carton with the lid standing up behind six eggs.",
+  "category": "food-and-drink",
+  "subcategories": [
+    "packaged-groceries",
+    "ingredients"
+  ],
+  "tags": [
+    "indoor",
+    "food",
+    "fridge",
+    "grocery",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "eggs",
+    "egg box",
+    "Egg Carton"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.16,
+    "height": 0.105,
+    "depth": 0.135,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.08,
+      0.0,
+      -0.0825
+    ],
+    "max": [
+      0.08,
+      0.105,
+      0.0525
+    ],
+    "center": [
+      0.0,
+      0.0525,
+      -0.015
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "cardboard",
+    "food"
+  ],
+  "colors": [
+    "gray",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.16,
+      0.105,
+      0.135
+    ],
+    "offset": [
+      0.0,
+      0.0525,
+      -0.015
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1344,
+    "vertex_count": 1971,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 65392,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-egg-carton.glb",
+    "thumbnail": "low-poly-egg-carton.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Eggs"
+    },
+    {
+      "id": "part-2",
+      "node": "Tray"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Eggs · Egg Carton",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Tray · Egg Carton",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-egg-carton.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "packaged",
+      "design_id": "PN-03",
+      "shape": "carton",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-egg-carton-lod1.glb",
+      "triangle_count": 552,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-egg-carton-lod2.glb",
+      "triangle_count": 552,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-pantry",
+    "collection_ids": [
+      "low-poly-pantry"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

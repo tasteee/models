@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6524cb36-8903-52cb-a8fc-9807acdc9514",
+  "name": "Low-Poly Saucepan with Lid",
+  "slug": "low-poly-saucepan-with-lid",
+  "description": "Copper saucepan with a long steel handle and a steel lid.",
+  "category": "kitchenware",
+  "subcategories": [
+    "cookware"
+  ],
+  "tags": [
+    "indoor",
+    "kitchen",
+    "cooking",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "saucepan",
+    "sauce pot",
+    "Saucepan with Lid"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.36048,
+    "height": 0.1352,
+    "depth": 0.178,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.089,
+      0.0,
+      -0.089
+    ],
+    "max": [
+      0.27148,
+      0.1352,
+      0.089
+    ],
+    "center": [
+      0.09124,
+      0.0676,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "copper",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.36048,
+      0.1352,
+      0.178
+    ],
+    "offset": [
+      0.09124,
+      0.0676,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 604,
+    "vertex_count": 702,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 27304,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-saucepan-with-lid.glb",
+    "thumbnail": "low-poly-saucepan-with-lid.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Handle"
+    },
+    {
+      "id": "part-2",
+      "node": "Knob"
+    },
+    {
+      "id": "part-3",
+      "node": "Lid"
+    },
+    {
+      "id": "part-4",
+      "node": "Pan"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Handle · Saucepan with Lid",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Knob · Saucepan with Lid",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Lid · Saucepan with Lid",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pan · Saucepan with Lid",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-saucepan-with-lid.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "pots",
+      "design_id": "CK-02",
+      "shape": "saucepan",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-saucepan-with-lid-lod1.glb",
+      "triangle_count": 470,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-saucepan-with-lid-lod2.glb",
+      "triangle_count": 336,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-cookware",
+    "collection_ids": [
+      "low-poly-cookware"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

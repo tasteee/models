@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "7e9a74ab-0788-5a8c-8a43-2f4aaa1ae61f",
+  "name": "Low-Poly Utensil Crock",
+  "slug": "low-poly-utensil-crock",
+  "description": "Stoneware crock holding a wooden spoon, a spatula, a ladle and a whisk.",
+  "category": "kitchenware",
+  "subcategories": [
+    "utensils"
+  ],
+  "tags": [
+    "indoor",
+    "kitchen",
+    "cooking",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "utensil holder",
+    "utensil jar",
+    "kitchen tools",
+    "Utensil Crock"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.164,
+    "height": 0.35,
+    "depth": 0.144967,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.086,
+      0.0,
+      -0.066967
+    ],
+    "max": [
+      0.078,
+      0.35,
+      0.078
+    ],
+    "center": [
+      -0.004,
+      0.175,
+      0.005517
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic",
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "brown",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.164,
+      0.35,
+      0.144967
+    ],
+    "offset": [
+      -0.004,
+      0.175,
+      0.005517
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1020,
+    "vertex_count": 1250,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 45140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-utensil-crock.glb",
+    "thumbnail": "low-poly-utensil-crock.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Crock"
+    },
+    {
+      "id": "part-2",
+      "node": "Whisk grip"
+    },
+    {
+      "id": "part-3",
+      "node": "Metal tools"
+    },
+    {
+      "id": "part-4",
+      "node": "Wooden tools"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Crock · Utensil Crock",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Whisk grip · Utensil Crock",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Metal tools · Utensil Crock",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Wooden tools · Utensil Crock",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-utensil-crock.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "tools",
+      "design_id": "CK-13",
+      "shape": "crock",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-utensil-crock-lod1.glb",
+      "triangle_count": 834,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-utensil-crock-lod2.glb",
+      "triangle_count": 638,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-cookware",
+    "collection_ids": [
+      "low-poly-cookware"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

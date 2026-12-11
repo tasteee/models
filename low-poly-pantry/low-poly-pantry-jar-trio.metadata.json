@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "8b934f2d-a1bb-5a0d-b1f5-c1f5fe4b4073",
+  "name": "Low-Poly Pantry Jar Trio",
+  "slug": "low-poly-pantry-jar-trio",
+  "description": "Three glass pantry jars with wooden lids, holding pasta, beans and rice; each filling is its own part.",
+  "category": "food-and-drink",
+  "subcategories": [
+    "ingredients"
+  ],
+  "tags": [
+    "indoor",
+    "kitchen",
+    "pantry",
+    "storage",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "canisters",
+    "storage jars",
+    "pantry jars",
+    "Pantry Jar Trio"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.288,
+    "height": 0.23,
+    "depth": 0.085794,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.144,
+      0.0,
+      -0.042897
+    ],
+    "max": [
+      0.144,
+      0.23,
+      0.042897
+    ],
+    "center": [
+      0.0,
+      0.115,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "wood",
+    "food"
+  ],
+  "colors": [
+    "clear",
+    "yellow",
+    "brown",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.288,
+      0.23,
+      0.085794
+    ],
+    "offset": [
+      0.0,
+      0.115,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 732,
+    "vertex_count": 840,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 32824,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-pantry-jar-trio.glb",
+    "thumbnail": "low-poly-pantry-jar-trio.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Beans"
+    },
+    {
+      "id": "part-2",
+      "node": "Glass"
+    },
+    {
+      "id": "part-3",
+      "node": "Lids"
+    },
+    {
+      "id": "part-4",
+      "node": "Pasta"
+    },
+    {
+      "id": "part-5",
+      "node": "Rice"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Beans · Pantry Jar Trio",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Glass · Pantry Jar Trio",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Lids · Pantry Jar Trio",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pasta · Pantry Jar Trio",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Rice · Pantry Jar Trio",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-pantry-jar-trio.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "storage",
+      "design_id": "PN-04",
+      "shape": "jars",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-pantry-jar-trio-lod1.glb",
+      "triangle_count": 516,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-pantry-jar-trio-lod2.glb",
+      "triangle_count": 354,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-pantry",
+    "collection_ids": [
+      "low-poly-pantry"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

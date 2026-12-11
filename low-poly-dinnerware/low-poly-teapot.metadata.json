@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "14314b54-4a18-575d-94e0-c734e0954484",
+  "name": "Low-Poly Teapot",
+  "slug": "low-poly-teapot",
+  "description": "Round teal enamel teapot with a lid, a curved spout and a walnut handle.",
+  "category": "kitchenware",
+  "subcategories": [
+    "drinkware"
+  ],
+  "tags": [
+    "indoor",
+    "kitchen",
+    "tea",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "teapot",
+    "tea kettle",
+    "Teapot"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.268046,
+    "height": 0.1594,
+    "depth": 0.167418,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.134551,
+      0.0,
+      -0.083709
+    ],
+    "max": [
+      0.133495,
+      0.1594,
+      0.083709
+    ],
+    "center": [
+      -0.000528,
+      0.0797,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic",
+    "wood"
+  ],
+  "colors": [
+    "teal",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.268046,
+      0.1594,
+      0.167418
+    ],
+    "offset": [
+      -0.000528,
+      0.0797,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 736,
+    "vertex_count": 904,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 34528,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-teapot.glb",
+    "thumbnail": "low-poly-teapot.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Body"
+    },
+    {
+      "id": "part-2",
+      "node": "Handle"
+    },
+    {
+      "id": "part-3",
+      "node": "Knob"
+    },
+    {
+      "id": "part-4",
+      "node": "Lid"
+    },
+    {
+      "id": "part-5",
+      "node": "Spout"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Body · Teapot",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Handle · Teapot",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Knob · Teapot",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Lid · Teapot",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Spout · Teapot",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-teapot.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "drinkware",
+      "design_id": "DW-10",
+      "shape": "teapot",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-teapot-lod1.glb",
+      "triangle_count": 604,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-teapot-lod2.glb",
+      "triangle_count": 460,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-dinnerware",
+    "collection_ids": [
+      "low-poly-dinnerware"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "260ca301-d424-5018-af9b-bfad18ff7866",
+  "name": "Low-Poly Cereal Box",
+  "slug": "low-poly-cereal-box",
+  "description": "Family-size cereal box; the front label has 0 to 1 UVs so any box art can be set in code.",
+  "category": "food-and-drink",
+  "subcategories": [
+    "packaged-groceries"
+  ],
+  "tags": [
+    "indoor",
+    "food",
+    "pantry",
+    "grocery",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "cereal",
+    "cereal box",
+    "Cereal Box"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.19,
+    "height": 0.28,
+    "depth": 0.073,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.095,
+      0.0,
+      -0.035
+    ],
+    "max": [
+      0.095,
+      0.28,
+      0.038
+    ],
+    "center": [
+      0.0,
+      0.14,
+      0.0015
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "cardboard"
+  ],
+  "colors": [
+    "yellow",
+    "white",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.19,
+      0.28,
+      0.073
+    ],
+    "offset": [
+      0.0,
+      0.14,
+      0.0015
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 36,
+    "vertex_count": 72,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 4220,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-cereal-box.glb",
+    "thumbnail": "low-poly-cereal-box.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Bowl print"
+    },
+    {
+      "id": "part-2",
+      "node": "Box"
+    },
+    {
+      "id": "part-3",
+      "node": "Front label"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bowl print · Cereal Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Box · Cereal Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Front label · Cereal Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-cereal-box.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "packaged",
+      "design_id": "PN-01",
+      "shape": "box",
+      "static": true,
+      "image_materials": [
+        "Front label · Cereal Box"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-cereal-box-lod1.glb",
+      "triangle_count": 36,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-cereal-box-lod2.glb",
+      "triangle_count": 36,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-pantry",
+    "collection_ids": [
+      "low-poly-pantry"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

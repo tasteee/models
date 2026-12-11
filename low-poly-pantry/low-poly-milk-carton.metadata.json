@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e9b9aa24-d36c-5c99-bd36-406c3117e245",
+  "name": "Low-Poly Milk Carton",
+  "slug": "low-poly-milk-carton",
+  "description": "Half-gallon gable-top milk carton with a screw cap; the front label has 0 to 1 UVs for a picture.",
+  "category": "food-and-drink",
+  "subcategories": [
+    "beverages",
+    "packaged-groceries"
+  ],
+  "tags": [
+    "indoor",
+    "food",
+    "fridge",
+    "grocery",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "milk",
+    "milk carton",
+    "Milk Carton"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.07,
+    "height": 0.24,
+    "depth": 0.071,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.035,
+      0.0,
+      -0.035
+    ],
+    "max": [
+      0.035,
+      0.24,
+      0.036
+    ],
+    "center": [
+      0.0,
+      0.12,
+      0.0005
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "cardboard",
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.07,
+      0.24,
+      0.071
+    ],
+    "offset": [
+      0.0,
+      0.12,
+      0.0005
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 80,
+    "vertex_count": 144,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 7920,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-milk-carton.glb",
+    "thumbnail": "low-poly-milk-carton.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Cap"
+    },
+    {
+      "id": "part-2",
+      "node": "Carton"
+    },
+    {
+      "id": "part-3",
+      "node": "Front label"
+    },
+    {
+      "id": "part-4",
+      "node": "Gable top"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cap · Milk Carton",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Carton · Milk Carton",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Front label · Milk Carton",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Gable top · Milk Carton",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-milk-carton.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "packaged",
+      "design_id": "PN-02",
+      "shape": "carton",
+      "static": true,
+      "image_materials": [
+        "Front label · Milk Carton"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-milk-carton-lod1.glb",
+      "triangle_count": 72,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-milk-carton-lod2.glb",
+      "triangle_count": 60,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-pantry",
+    "collection_ids": [
+      "low-poly-pantry"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

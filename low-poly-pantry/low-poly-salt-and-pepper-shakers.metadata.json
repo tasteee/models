@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "548660dc-7ef4-511b-a29a-a036d0dd411d",
+  "name": "Low-Poly Salt and Pepper Shakers",
+  "slug": "low-poly-salt-and-pepper-shakers",
+  "description": "White salt and black pepper shakers with steel caps.",
+  "category": "kitchenware",
+  "subcategories": [
+    "tableware"
+  ],
+  "tags": [
+    "indoor",
+    "dining",
+    "kitchen",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "salt shaker",
+    "pepper shaker",
+    "condiments",
+    "Salt and Pepper Shakers"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.104,
+    "height": 0.101,
+    "depth": 0.041846,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.052,
+      0.0,
+      -0.020923
+    ],
+    "max": [
+      0.052,
+      0.101,
+      0.020923
+    ],
+    "center": [
+      0.0,
+      0.0505,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "black",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.104,
+      0.101,
+      0.041846
+    ],
+    "offset": [
+      0.0,
+      0.0505,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 472,
+    "vertex_count": 566,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 20700,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-salt-and-pepper-shakers.glb",
+    "thumbnail": "low-poly-salt-and-pepper-shakers.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Caps"
+    },
+    {
+      "id": "part-2",
+      "node": "Pepper"
+    },
+    {
+      "id": "part-3",
+      "node": "Salt"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Caps · Salt and Pepper Shakers",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Pepper · Salt and Pepper Shakers",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Salt · Salt and Pepper Shakers",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels, at lower segment counts and with fewer filler items; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly kitchenware and food round",
+      "kitchenware-food/src/low-poly-salt-and-pepper-shakers.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "dining-room",
+      "family": "condiments",
+      "design_id": "PN-08",
+      "shape": "shakers",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-salt-and-pepper-shakers-lod1.glb",
+      "triangle_count": 360,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-salt-and-pepper-shakers-lod2.glb",
+      "triangle_count": 248,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-pantry",
+    "collection_ids": [
+      "low-poly-pantry"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
