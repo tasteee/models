@@ -1,0 +1,244 @@
+{
+  "date_added": "2026-12-11T01:16:01Z",
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "10a0c4a6-3801-5793-b56b-18e4c54e64aa",
+  "name": "Low-Poly Grass — Dry Tuft",
+  "slug": "low-poly-grass-dry-tuft",
+  "description": "Dry tuft: a low-poly grass tuft of flat-shaded blades with grade-level roots.",
+  "category": "vegetation",
+  "subcategories": [
+    "grasses",
+    "ground-cover"
+  ],
+  "tags": [
+    "grass",
+    "ground-cover",
+    "outdoor",
+    "dry-grass",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "grass clump",
+    "tuft",
+    "meadow grass"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.589708,
+    "height": 0.284478,
+    "depth": 0.554932
+  },
+  "bounds": {
+    "min": [
+      -0.294854,
+      -0.072391,
+      -0.277466
+    ],
+    "max": [
+      0.294854,
+      0.212087,
+      0.277466
+    ],
+    "center": [
+      0.0,
+      0.069848,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "green",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.7,
+    "max_scale": 1.4
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 78,
+    "vertex_count": 182,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 8340,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-grass-dry-tuft.glb",
+    "thumbnail": "low-poly-grass-dry-tuft.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "meadow",
+      "temperate-forest",
+      "garden",
+      "grassland"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "condition": null
+  },
+  "material_slots": [
+    {
+      "id": "dry-grass-light",
+      "material": "Dry grass light",
+      "label": "Dry grass light",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "dry-grass-dark",
+      "material": "Dry grass dark",
+      "label": "Dry grass dark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "low-poly-ground-cover-grass",
+    "collection_ids": [
+      "low-poly-grass-tufts",
+      "low-poly-ground-cover"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "shape": "i",
+    "shape_name": "Dry tuft"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": true,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "meadows",
+      "forest floor",
+      "yards",
+      "path sides"
+    ],
+    "companion_categories": [
+      "trees",
+      "rocks",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.35,
+    "preferred_spacing_m": 0.88,
+    "distribution": "scatter",
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-grass-dry-tuft-lod1.glb",
+      "triangle_count": 51,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-grass-dry-tuft-lod2.glb",
+      "triangle_count": 13,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 99",
+      "ground-cover tools gc.py and gc_recipes.py (low-poly ground cover generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

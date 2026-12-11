@@ -1,0 +1,250 @@
+{
+  "date_added": "2026-12-11T01:16:01Z",
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f5e45914-51a6-5682-aaf0-4f54d6939794",
+  "name": "Low-Poly Path — Flagstone Path Straight 2 m",
+  "slug": "low-poly-path-flagstone-straight",
+  "description": "Flagstone path, straight 2 m: a modular path piece that snaps end to end with the other straight and curved pieces. Origin is the centre of the entry edge; the piece runs 2 m along +Z (the curve exits at (2, 0, 2) heading +X).",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "path",
+    "modular",
+    "outdoor",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "trail",
+    "walkway",
+    "footpath"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.267118,
+    "height": 0.069813,
+    "depth": 2.0
+  },
+  "bounds": {
+    "min": [
+      -0.605666,
+      -0.03,
+      0.0
+    ],
+    "max": [
+      0.661452,
+      0.039813,
+      2.0
+    ],
+    "center": [
+      0.027893,
+      0.004907,
+      1.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "path-entry-edge",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "soil"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 710,
+    "vertex_count": 1360,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 50588,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-path-flagstone-straight.glb",
+    "thumbnail": "low-poly-path-flagstone-straight.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-forest",
+      "meadow",
+      "garden",
+      "park"
+    ],
+    "seasons": [
+      "all"
+    ],
+    "condition": null
+  },
+  "material_slots": [
+    {
+      "id": "dirt",
+      "material": "Dirt",
+      "label": "Dirt",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "stone",
+      "material": "Stone",
+      "label": "Stone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "stone-top",
+      "material": "Stone top",
+      "label": "Stone top",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "low-poly-ground-cover-paths",
+    "collection_ids": [
+      "low-poly-path-pieces",
+      "low-poly-ground-cover"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "shape": "flagstone-straight",
+    "shape_name": "Flagstone path, straight 2 m"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": true,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "trails",
+      "gardens",
+      "yards",
+      "parks"
+    ],
+    "companion_categories": [
+      "grasses",
+      "rocks",
+      "shrubs",
+      "trees"
+    ],
+    "minimum_spacing_m": null,
+    "preferred_spacing_m": null,
+    "distribution": "modular",
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-path-flagstone-straight-lod1.glb",
+      "triangle_count": 330,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-path-flagstone-straight-lod2.glb",
+      "triangle_count": 174,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 120",
+      "ground-cover tools gc.py and gc_recipes.py (low-poly ground cover generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

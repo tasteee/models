@@ -1,0 +1,251 @@
+{
+  "date_added": "2026-12-11T01:16:01Z",
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c87bec3f-3110-56e3-8160-8aa340459341",
+  "name": "Low-Poly Grass — Tall Clump",
+  "slug": "low-poly-grass-tall-clump",
+  "description": "Tall clump: a low-poly grass tuft of flat-shaded blades with grade-level roots.",
+  "category": "vegetation",
+  "subcategories": [
+    "grasses",
+    "ground-cover"
+  ],
+  "tags": [
+    "grass",
+    "ground-cover",
+    "outdoor",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "grass clump",
+    "tuft",
+    "meadow grass"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.81321,
+    "height": 0.562223,
+    "depth": 0.718638
+  },
+  "bounds": {
+    "min": [
+      -0.406605,
+      -0.01,
+      -0.359319
+    ],
+    "max": [
+      0.406605,
+      0.552223,
+      0.359319
+    ],
+    "center": [
+      0.0,
+      0.271112,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "foliage"
+  ],
+  "colors": [
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 0.7,
+    "max_scale": 1.4
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 108,
+    "vertex_count": 252,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 11588,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-grass-tall-clump.glb",
+    "thumbnail": "low-poly-grass-tall-clump.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "meadow",
+      "temperate-forest",
+      "garden",
+      "grassland"
+    ],
+    "seasons": [
+      "spring",
+      "summer",
+      "autumn"
+    ],
+    "condition": null
+  },
+  "material_slots": [
+    {
+      "id": "grass-mid",
+      "material": "Grass mid",
+      "label": "Grass mid",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "grass-light",
+      "material": "Grass light",
+      "label": "Grass light",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "grass-dark",
+      "material": "Grass dark",
+      "label": "Grass dark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "low-poly-ground-cover-grass",
+    "collection_ids": [
+      "low-poly-grass-tufts",
+      "low-poly-ground-cover"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "shape": "c",
+    "shape_name": "Tall clump"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": true,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "meadows",
+      "forest floor",
+      "yards",
+      "path sides"
+    ],
+    "companion_categories": [
+      "trees",
+      "rocks",
+      "flowers",
+      "shrubs"
+    ],
+    "minimum_spacing_m": 0.49,
+    "preferred_spacing_m": 1.22,
+    "distribution": "scatter",
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-grass-tall-clump-lod1.glb",
+      "triangle_count": 75,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-grass-tall-clump-lod2.glb",
+      "triangle_count": 16,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 93",
+      "ground-cover tools gc.py and gc_recipes.py (low-poly ground cover generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

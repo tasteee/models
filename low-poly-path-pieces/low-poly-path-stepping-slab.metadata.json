@@ -1,0 +1,241 @@
+{
+  "date_added": "2026-12-11T01:16:01Z",
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "348b5b43-e76a-59e9-9475-ab3962df8cc5",
+  "name": "Low-Poly Path — Stepping Slab",
+  "slug": "low-poly-path-stepping-slab",
+  "description": "Stepping slab: a modular path piece that snaps end to end with the other straight and curved pieces.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "path",
+    "modular",
+    "outdoor",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "trail",
+    "walkway",
+    "footpath"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.750171,
+    "height": 0.075,
+    "depth": 0.48304
+  },
+  "bounds": {
+    "min": [
+      -0.367675,
+      -0.03,
+      -0.244534
+    ],
+    "max": [
+      0.382496,
+      0.045,
+      0.238506
+    ],
+    "center": [
+      0.007411,
+      0.0075,
+      -0.003014
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "soil"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 43,
+    "vertex_count": 81,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 4860,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-path-stepping-slab.glb",
+    "thumbnail": "low-poly-path-stepping-slab.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-forest",
+      "meadow",
+      "garden",
+      "park"
+    ],
+    "seasons": [
+      "all"
+    ],
+    "condition": null
+  },
+  "material_slots": [
+    {
+      "id": "stone",
+      "material": "Stone",
+      "label": "Stone",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "stone-top",
+      "material": "Stone top",
+      "label": "Stone top",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "low-poly-ground-cover-paths",
+    "collection_ids": [
+      "low-poly-path-pieces",
+      "low-poly-ground-cover"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "shape": "stepping-slab",
+    "shape_name": "Stepping slab"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": true,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "trails",
+      "gardens",
+      "yards",
+      "parks"
+    ],
+    "companion_categories": [
+      "grasses",
+      "rocks",
+      "shrubs",
+      "trees"
+    ],
+    "minimum_spacing_m": null,
+    "preferred_spacing_m": null,
+    "distribution": "modular",
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-path-stepping-slab-lod1.glb",
+      "triangle_count": 28,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-path-stepping-slab-lod2.glb",
+      "triangle_count": 13,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 112",
+      "ground-cover tools gc.py and gc_recipes.py (low-poly ground cover generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}

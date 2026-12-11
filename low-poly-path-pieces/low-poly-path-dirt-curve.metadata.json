@@ -1,0 +1,250 @@
+{
+  "date_added": "2026-12-11T01:16:01Z",
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "8e6ff26c-c54c-5d11-98dc-7334f20e573b",
+  "name": "Low-Poly Path — Dirt Path 90 Degree Curve",
+  "slug": "low-poly-path-dirt-curve",
+  "description": "Dirt path, 90 degree curve: a modular path piece that snaps end to end with the other straight and curved pieces. Origin is the centre of the entry edge; the piece runs 2 m along +Z (the curve exits at (2, 0, 2) heading +X).",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "path",
+    "modular",
+    "outdoor",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "trail",
+    "walkway",
+    "footpath"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.6,
+    "height": 0.053608,
+    "depth": 2.612773
+  },
+  "bounds": {
+    "min": [
+      -0.6,
+      -0.012,
+      -0.012773
+    ],
+    "max": [
+      2.0,
+      0.041608,
+      2.6
+    ],
+    "center": [
+      0.7,
+      0.014804,
+      1.293613
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "path-entry-edge",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "soil"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 1.0,
+    "max_scale": 1.0
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 544,
+    "vertex_count": 1116,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 41780,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-path-dirt-curve.glb",
+    "thumbnail": "low-poly-path-dirt-curve.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "context": {
+    "biomes": [
+      "temperate-forest",
+      "meadow",
+      "garden",
+      "park"
+    ],
+    "seasons": [
+      "all"
+    ],
+    "condition": null
+  },
+  "material_slots": [
+    {
+      "id": "dirt",
+      "material": "Dirt",
+      "label": "Dirt",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "pebble-dark",
+      "material": "Pebble dark",
+      "label": "Pebble dark",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "pebble-warm",
+      "material": "Pebble warm",
+      "label": "Pebble warm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "relationships": {
+    "family_id": "low-poly-ground-cover-paths",
+    "collection_ids": [
+      "low-poly-path-pieces",
+      "low-poly-ground-cover"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "variant_attributes": {
+    "shape": "dirt-curve",
+    "shape_name": "Dirt path, 90 degree curve"
+  },
+  "physics": {
+    "body_type": "static",
+    "mass_kg": null,
+    "movable": false,
+    "pickup_compatible": false
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": true,
+    "climbable": null
+  },
+  "procedural": {
+    "typical_locations": [
+      "trails",
+      "gardens",
+      "yards",
+      "parks"
+    ],
+    "companion_categories": [
+      "grasses",
+      "rocks",
+      "shrubs",
+      "trees"
+    ],
+    "minimum_spacing_m": null,
+    "preferred_spacing_m": null,
+    "distribution": "modular",
+    "clustering": null,
+    "rarity": null
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-path-dirt-curve-lod1.glb",
+      "triangle_count": 290,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-path-dirt-curve-lod2.glb",
+      "triangle_count": 36,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "performance": {
+    "instancing_compatible": true,
+    "batching_compatible": true
+  },
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural modelling in Blender 4.0 via the CLI-Anything Blender harness",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": [
+      "generator seed 116",
+      "ground-cover tools gc.py and gc_recipes.py (low-poly ground cover generator)"
+    ]
+  },
+  "revision": {
+    "previous_version": null,
+    "deprecated": false,
+    "replacement_asset_id": null,
+    "change_notes": [
+      "Initial release."
+    ]
+  }
+}
