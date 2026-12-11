@@ -6,7 +6,7 @@
   "id": "553735b4-7ac7-5bde-b529-e5fe8d71753b",
   "name": "Low-Poly Street Clock on Post",
   "slug": "low-poly-clockmaker-street-clock-post",
-  "description": "Victorian street clock about 4 m tall in green cast iron with gold trim: a stone footing, an octagonal pedestal with gold panels, a fluted column with gold collars, a flared capital with scroll brackets, and a round two-faced clock head with gold bezels, cream dials and spade hands, topped by a crown with gold scrolls and a finial. The front hands turn.",
+  "description": "Victorian street clock about 4 m tall in green cast iron with gold trim: a stone footing, an octagonal pedestal with a raised gold-framed plaque and rosette on each face, a fluted column with gold collars, a flared capital with scroll brackets, and a round two-faced clock head with gold bezels, cream dials and spade hands, topped by a crown with gold scrolls and a finial. The hands on both faces turn.",
   "category": "infrastructure",
   "subcategories": [
     "clockmaker-shop",
@@ -124,13 +124,13 @@
     ]
   },
   "geometry": {
-    "triangle_count": 4200,
-    "vertex_count": 5080,
-    "mesh_count": 3,
-    "primitive_count": 9,
+    "triangle_count": 5640,
+    "vertex_count": 7024,
+    "mesh_count": 5,
+    "primitive_count": 11,
     "material_count": 6,
     "texture_count": 0,
-    "file_size_bytes": 195496,
+    "file_size_bytes": 267228,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -163,12 +163,30 @@
         3.34,
         0.135
       ]
+    },
+    {
+      "id": "back-hour-hand",
+      "node": "Back hour hand",
+      "pivot": [
+        0.0,
+        3.34,
+        -0.135
+      ]
+    },
+    {
+      "id": "back-minute-hand",
+      "node": "Back minute hand",
+      "pivot": [
+        0.0,
+        3.34,
+        -0.135
+      ]
     }
   ],
   "material_slots": [
     {
       "id": "finish-1",
-      "material": "Stone base · Street Clock on Post",
+      "material": "Hands · Street Clock on Post",
       "properties": [
         "base-color",
         "roughness"
@@ -176,14 +194,6 @@
     },
     {
       "id": "finish-2",
-      "material": "Green cast iron · Street Clock on Post",
-      "properties": [
-        "base-color",
-        "roughness"
-      ]
-    },
-    {
-      "id": "finish-3",
       "material": "Gold trim · Street Clock on Post",
       "properties": [
         "base-color",
@@ -191,8 +201,16 @@
       ]
     },
     {
+      "id": "finish-3",
+      "material": "Stone base · Street Clock on Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
       "id": "finish-4",
-      "material": "Dial · Street Clock on Post",
+      "material": "Green cast iron · Street Clock on Post",
       "properties": [
         "base-color",
         "roughness"
@@ -200,7 +218,7 @@
     },
     {
       "id": "finish-5",
-      "material": "Dial markings · Street Clock on Post",
+      "material": "Dial · Street Clock on Post",
       "properties": [
         "base-color",
         "roughness"
@@ -208,7 +226,7 @@
     },
     {
       "id": "finish-6",
-      "material": "Hands · Street Clock on Post",
+      "material": "Dial markings · Street Clock on Post",
       "properties": [
         "base-color",
         "roughness"
@@ -243,13 +261,13 @@
     {
       "level": 1,
       "file": "low-poly-clockmaker-street-clock-post-lod1.glb",
-      "triangle_count": 3028,
+      "triangle_count": 4276,
       "screen_coverage_threshold": 0.25
     },
     {
       "level": 2,
       "file": "low-poly-clockmaker-street-clock-post-lod2.glb",
-      "triangle_count": 2366,
+      "triangle_count": 2974,
       "screen_coverage_threshold": 0.08
     }
   ],
@@ -300,6 +318,46 @@
         0.0,
         3.34,
         0.135
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "back-hour-hand-spin",
+      "node": "Back hour hand",
+      "type": "continuous",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        3.34,
+        -0.135
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "back-minute-hand-spin",
+      "node": "Back minute hand",
+      "type": "continuous",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        3.34,
+        -0.135
       ],
       "parent_part": null
     }
