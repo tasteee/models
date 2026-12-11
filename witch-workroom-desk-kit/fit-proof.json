@@ -1,0 +1,233 @@
+{
+  "visual_only": true,
+  "asset_checks": {
+    "witch-book-cradle": {
+      "bounds_gltf_m": [
+        [
+          -0.183,
+          0.0,
+          -0.1255
+        ],
+        [
+          0.183,
+          0.103505,
+          0.126683
+        ]
+      ],
+      "tabletop_support_bottom_error_m": 0.0,
+      "locator_nodes": [
+        "witch-book-cradle::closed-book-seat",
+        "witch-book-cradle::tabletop"
+      ]
+    },
+    "witch-clasped-grimoire": {
+      "bounds_gltf_m": [
+        [
+          -0.1535,
+          0.0,
+          -0.115
+        ],
+        [
+          0.1575,
+          0.0636,
+          0.115
+        ]
+      ],
+      "tabletop_support_bottom_error_m": 0.0,
+      "locator_nodes": [
+        "witch-clasped-grimoire::bottom-cradle-contact",
+        "witch-clasped-grimoire::clasp-hinge",
+        "witch-clasped-grimoire::cover-hinge",
+        "witch-clasped-grimoire::tabletop"
+      ]
+    },
+    "witch-feather-quill": {
+      "bounds_gltf_m": [
+        [
+          -0.137,
+          -0.0,
+          -0.027153
+        ],
+        [
+          0.132,
+          0.0239,
+          0.027153
+        ]
+      ],
+      "tabletop_support_bottom_error_m": -6.5052130349130266e-18,
+      "locator_nodes": [
+        "witch-feather-quill::nib-tip",
+        "witch-feather-quill::rest-datum",
+        "witch-feather-quill::tabletop"
+      ]
+    },
+    "witch-open-stitched-notebook": {
+      "bounds_gltf_m": [
+        [
+          -0.187,
+          0.0,
+          -0.1245
+        ],
+        [
+          0.187,
+          0.0289,
+          0.1245
+        ]
+      ],
+      "tabletop_support_bottom_error_m": 0.0,
+      "locator_nodes": [
+        "witch-open-stitched-notebook::fold-origin",
+        "witch-open-stitched-notebook::tabletop"
+      ]
+    },
+    "witch-quill-rest": {
+      "bounds_gltf_m": [
+        [
+          -0.098,
+          0.0,
+          -0.032
+        ],
+        [
+          0.098,
+          0.03,
+          0.032
+        ]
+      ],
+      "tabletop_support_bottom_error_m": 0.0,
+      "locator_nodes": [
+        "witch-quill-rest::quill-channel-seat",
+        "witch-quill-rest::tabletop"
+      ]
+    },
+    "witch-rolled-chart-with-cord": {
+      "bounds_gltf_m": [
+        [
+          -0.109,
+          -0.0,
+          -0.031112
+        ],
+        [
+          0.109,
+          0.063927,
+          0.031112
+        ]
+      ],
+      "tabletop_support_bottom_error_m": -1.862645149230957e-09,
+      "locator_nodes": [
+        "witch-rolled-chart-with-cord::roll-axis",
+        "witch-rolled-chart-with-cord::tabletop"
+      ]
+    },
+    "witch-sealed-folded-letter": {
+      "bounds_gltf_m": [
+        [
+          -0.084,
+          0.0,
+          -0.054
+        ],
+        [
+          0.086,
+          0.0098,
+          0.054
+        ]
+      ],
+      "tabletop_support_bottom_error_m": 0.0,
+      "locator_nodes": [
+        "witch-sealed-folded-letter::seal-position",
+        "witch-sealed-folded-letter::tabletop"
+      ]
+    },
+    "witch-stoppered-inkwell": {
+      "bounds_gltf_m": [
+        [
+          -0.036,
+          0.0,
+          -0.03384
+        ],
+        [
+          0.036,
+          0.094,
+          0.0356
+        ]
+      ],
+      "tabletop_support_bottom_error_m": 0.0,
+      "locator_nodes": [
+        "witch-stoppered-inkwell::cork-lift",
+        "witch-stoppered-inkwell::neck-mouth",
+        "witch-stoppered-inkwell::tabletop"
+      ]
+    },
+    "witch-tabletop-glyph-stencil": {
+      "bounds_gltf_m": [
+        [
+          -0.0915,
+          0.0,
+          -0.064
+        ],
+        [
+          0.0915,
+          0.0064,
+          0.064
+        ]
+      ],
+      "tabletop_support_bottom_error_m": 0.0,
+      "locator_nodes": [
+        "witch-tabletop-glyph-stencil::glyph-center",
+        "witch-tabletop-glyph-stencil::tabletop"
+      ]
+    },
+    "witch-wax-seal-stamp": {
+      "bounds_gltf_m": [
+        [
+          -0.019,
+          0.0,
+          -0.018524
+        ],
+        [
+          0.019,
+          0.084,
+          0.018524
+        ]
+      ],
+      "tabletop_support_bottom_error_m": 0.0,
+      "locator_nodes": [
+        "witch-wax-seal-stamp::seal-face",
+        "witch-wax-seal-stamp::tabletop"
+      ]
+    }
+  },
+  "assembly_checks": {
+    "book_cradle": {
+      "samples": 28,
+      "max_gap_m": 2.3080735864211555e-09,
+      "local_book_pose_blender": [
+        0,
+        0,
+        0.075,
+        17,
+        0,
+        0
+      ]
+    },
+    "quill_rest": {
+      "samples": 19,
+      "max_gap_m": 9.238719997362033e-10,
+      "local_quill_pose_blender": [
+        0,
+        0,
+        0.017,
+        0,
+        0,
+        0
+      ]
+    },
+    "stencil": {
+      "clear_shape_probes": 4,
+      "solid_border_probes": 4
+    },
+    "inkwell": {
+      "removed_cork_clearance_to_ink_surface_m": 0.034,
+      "independent_cork_node": true
+    }
+  }
+}

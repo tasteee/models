@@ -6,6 +6,8 @@ For the game: witchcraft goes from ordinary cottage tools to understated superna
 
 ## Build order
 
+**Kits 01–05 shipped:** [The Witch’s Workroom](witch-workroom.md) (50 models).
+
 | Kits | Wave | First assembly to test |
 | --- | --- | --- |
 | 01–05 | Witch’s workroom | Altar → herb table → potion bench → card reading → writing desk. |
@@ -35,76 +37,76 @@ Start with one lived-in witch’s workroom; then add shop curios and the strange
 
 Build the tabletop footprint and loose pieces before composing the altar.
 
-- [ ] `K01-01` **Shallow crescent altar tray.** raised rim with an open inner curve.
-- [ ] `K01-02` **Three-tier votive stair.** staggered candle seats, not candles fused to the stand.
-- [ ] `K01-03` **Melted pillar candle.** asymmetric wax folds and a separate wick.
-- [ ] `K01-04` **Pinch-top candle snuffer.** scalloped bell with a slender handle.
-- [ ] `K01-05` **Hanging incense censer.** pierced shell and a separate chain anchor.
-- [ ] `K01-06` **Ceramic incense boat.** recessed ash channel and stick hole.
-- [ ] `K01-07` **Moon-phase hanging mobile.** suspended metal shapes on a balanced crossbar.
-- [ ] `K01-08` **Brass offering dish.** hammered rim and shallow recessed basin.
-- [ ] `K01-09` **Fold-open altar case.** compartment shell with a hinged lid.
-- [ ] `K01-10` **Portable altar easel.** slotted board rest with a folding rear leg.
+- [x] `K01-01` **Shallow crescent altar tray.** raised rim with an open inner curve.
+- [x] `K01-02` **Three-tier votive stair.** staggered candle seats, not candles fused to the stand.
+- [x] `K01-03` **Melted pillar candle.** asymmetric wax folds and a separate wick.
+- [x] `K01-04` **Pinch-top candle snuffer.** scalloped bell with a slender handle.
+- [x] `K01-05` **Hanging incense censer.** pierced shell and a separate chain anchor.
+- [x] `K01-06` **Ceramic incense boat.** recessed ash channel and stick hole.
+- [x] `K01-07` **Moon-phase hanging mobile.** suspended metal shapes on a balanced crossbar.
+- [x] `K01-08` **Brass offering dish.** hammered rim and shallow recessed basin.
+- [x] `K01-09` **Fold-open altar case.** compartment shell with a hinged lid.
+- [x] `K01-10` **Portable altar easel.** slotted board rest with a folding rear leg.
 
 #### Kit 02: Herb worktable
 
 Make harvest, drying, and labeling props around a single scene.
 
-- [ ] `K02-01` **Wall herb-drying rail.** pegs and tie points for bundles.
-- [ ] `K02-02` **Hanging lavender bundle.** individual stems gathered at the neck.
-- [ ] `K02-03` **Hanging broadleaf bundle.** large curled leaves and loosely tied stems.
-- [ ] `K02-04` **Flat wicker drying screen.** open lattice inside a rectangular frame.
-- [ ] `K02-05` **Heavy mortar and pestle.** open bowl and independently placeable pestle in one assembly.
-- [ ] `K02-06` **Herb sorting tray.** three recessed bins for loose botanicals.
-- [ ] `K02-07` **Folded seed packet.** creased paper with a swappable label area.
-- [ ] `K02-08` **Root-washing colander.** bowl with selective modeled drainage holes.
-- [ ] `K02-09` **Waxed herb wrap.** open paper folds around removable leaves.
-- [ ] `K02-10` **Hinged botanical press.** ventilated wooden boards and strap detail.
+- [x] `K02-01` **Wall herb-drying rail.** pegs and tie points for bundles.
+- [x] `K02-02` **Hanging lavender bundle.** individual stems gathered at the neck.
+- [x] `K02-03` **Hanging broadleaf bundle.** large curled leaves and loosely tied stems.
+- [x] `K02-04` **Flat wicker drying screen.** open lattice inside a rectangular frame.
+- [x] `K02-05` **Heavy mortar and pestle.** open bowl and independently placeable pestle in one assembly.
+- [x] `K02-06` **Herb sorting tray.** three recessed bins for loose botanicals.
+- [x] `K02-07` **Folded seed packet.** creased paper with a swappable label area.
+- [x] `K02-08` **Root-washing colander.** bowl with selective modeled drainage holes.
+- [x] `K02-09` **Waxed herb wrap.** open paper folds around removable leaves.
+- [x] `K02-10` **Hinged botanical press.** ventilated wooden boards and strap detail.
 
 #### Kit 03: Potions and apothecary
 
 Shared label zones and corks; make bottle shapes distinct.
 
-- [ ] `K03-01` **Stoppered round-belly potion flask.** round foot and long narrow neck.
-- [ ] `K03-02` **Squat square apothecary bottle.** broad shoulders and beveled glass corners, with a swappable paper label.
-- [ ] `K03-03` **Teardrop elixir bottle.** tapering body with a cradling wire stand.
-- [ ] `K03-04` **Glass tasting vial rack.** removable vial positions on a stepped base.
-- [ ] `K03-05` **Widemouth dried-flower jar.** thick lip and shallow botanical fill insert.
-- [ ] `K03-06` **Graduated mixing beaker.** etched scale region and real pouring lip.
-- [ ] `K03-07` **Retort and cradle.** curved glass neck and fitted bench support.
-- [ ] `K03-08` **Copper alembic display.** bulbous head, fitted tube, and decor-only cistern.
-- [ ] `K03-09` **Ceramic tincture funnel.** wide cone transitioning to a short spout.
-- [ ] `K03-10` **Three-legged cast-iron cauldron.** open cavity and pivoted bail handle.
+- [x] `K03-01` **Stoppered round-belly potion flask.** round foot and long narrow neck.
+- [x] `K03-02` **Squat square apothecary bottle.** broad shoulders and beveled glass corners, with a swappable paper label.
+- [x] `K03-03` **Teardrop elixir bottle.** tapering body with a cradling wire stand.
+- [x] `K03-04` **Glass tasting vial rack.** removable vial positions on a stepped base.
+- [x] `K03-05` **Widemouth dried-flower jar.** thick lip and shallow botanical fill insert.
+- [x] `K03-06` **Graduated mixing beaker.** etched scale region and real pouring lip.
+- [x] `K03-07` **Retort and cradle.** curved glass neck and fitted bench support.
+- [x] `K03-08` **Copper alembic display.** bulbous head, fitted tube, and decor-only cistern.
+- [x] `K03-09` **Ceramic tincture funnel.** wide cone transitioning to a short spout.
+- [x] `K03-10` **Three-legged cast-iron cauldron.** open cavity and pivoted bail handle.
 
 #### Kit 04: Divination parlor
 
 Keep table cards, inserts, and reflective surfaces editable.
 
-- [ ] `K04-01` **Tarot card blank.** rounded card with front and back texture regions.
-- [ ] `K04-02` **Fan-shaped card spread.** five overlapping hand-placed card shapes.
-- [ ] `K04-03` **Tarot deck tuck box.** hinged paper flap and empty sleeve.
-- [ ] `K04-04` **Crystal ball stand.** translucent sphere supported by a three-claw cradle.
-- [ ] `K04-05` **Scrying bowl.** dark removable surface in a shallow footed bowl.
-- [ ] `K04-06` **Weighted divination pendulum.** faceted weight and a named hanging pivot.
-- [ ] `K04-07` **Fold-out reading board.** hinged halves with swappable fictional artwork.
-- [ ] `K04-08` **Letter-board pointer.** heart-shaped body with a genuine viewing cutout.
-- [ ] `K04-09` **Reading dice cup.** leather-lined lip and recessed interior.
-- [ ] `K04-10` **Wax-drip table lamp.** scalloped shade, bent post, and independently tintable shade.
+- [x] `K04-01` **Tarot card blank.** rounded card with front and back texture regions.
+- [x] `K04-02` **Fan-shaped card spread.** five overlapping hand-placed card shapes.
+- [x] `K04-03` **Tarot deck tuck box.** hinged paper flap and empty sleeve.
+- [x] `K04-04` **Crystal ball stand.** translucent sphere supported by a three-claw cradle.
+- [x] `K04-05` **Scrying bowl.** dark removable surface in a shallow footed bowl.
+- [x] `K04-06` **Weighted divination pendulum.** faceted weight and a named hanging pivot.
+- [x] `K04-07` **Fold-out reading board.** hinged halves with swappable fictional artwork.
+- [x] `K04-08` **Letter-board pointer.** heart-shaped body with a genuine viewing cutout.
+- [x] `K04-09` **Reading dice cup.** leather-lined lip and recessed interior.
+- [x] `K04-10` **Wax-drip table lamp.** scalloped shade, bent post, and independently tintable shade.
 
 #### Kit 05: Spellbook desk
 
 Lay out real working surfaces; author invented symbols on replaceable art.
 
-- [ ] `K05-01` **Clasped grimoire.** thick page block with metal corners and a closure node.
-- [ ] `K05-02` **Open stitched notebook.** uneven page columns with clearly readable writing planes.
-- [ ] `K05-03` **Book cradle.** angled V-support for the open grimoire.
-- [ ] `K05-04` **Quill rest.** a groove that holds a feather pen without floating.
-- [ ] `K05-05` **Feather quill.** tapered nib and split feather silhouette.
-- [ ] `K05-06` **Stoppered inkwell.** faceted glass body, removable cap, and removable ink surface.
-- [ ] `K05-07` **Wax seal stamp.** turned wood handle and replaceable seal face.
-- [ ] `K05-08` **Sealed folded letter.** wax disk and folded paper edges.
-- [ ] `K05-09` **Rolled chart with cord.** open paper spiral at both ends.
-- [ ] `K05-10` **Tabletop glyph stencil.** thin panel with open cutouts or low-cost masked artwork.
+- [x] `K05-01` **Clasped grimoire.** thick page block with metal corners and a closure node.
+- [x] `K05-02` **Open stitched notebook.** uneven page columns with clearly readable writing planes.
+- [x] `K05-03` **Book cradle.** angled V-support for the open grimoire.
+- [x] `K05-04` **Quill rest.** a groove that holds a feather pen without floating.
+- [x] `K05-05` **Feather quill.** tapered nib and split feather silhouette.
+- [x] `K05-06` **Stoppered inkwell.** faceted glass body, removable cap, and removable ink surface.
+- [x] `K05-07` **Wax seal stamp.** turned wood handle and replaceable seal face.
+- [x] `K05-08` **Sealed folded letter.** wax disk and folded paper edges.
+- [x] `K05-09` **Rolled chart with cord.** open paper spiral at both ends.
+- [x] `K05-10` **Tabletop glyph stencil.** thin panel with open cutouts or low-cost masked artwork.
 
 ### Curios and enchantments
 
