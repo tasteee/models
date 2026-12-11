@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3bca836a-e2e7-5476-b014-1dd6d0c77718",
+  "slug": "mall-rest-console-demo-stand",
+  "name": "Console demo stand",
+  "description": "Demo console, security cupboard, wired controller and a replaceable screen plane.",
+  "category": "electronics",
+  "subcategories": [
+    "computers"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Console demo stand",
+    "2008–2010",
+    "mall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.723,
+    "height": 1.698,
+    "depth": 0.5875,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3615,
+      0.0,
+      -0.2925
+    ],
+    "max": [
+      0.3615,
+      1.698,
+      0.295
+    ],
+    "center": [
+      0.0,
+      0.849,
+      0.00125
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "green",
+    "orange",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "screen",
+      "type": "attachment",
+      "node": "mall-rest-console-demo-stand::screen",
+      "position": [
+        0.0,
+        1.414,
+        0.069
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "controller",
+      "type": "attachment",
+      "node": "mall-rest-console-demo-stand::controller",
+      "position": [
+        -0.161,
+        1.006,
+        0.166
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "mall-rest-console-demo-stand::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 864,
+    "vertex_count": 1891,
+    "mesh_count": 1,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 73752,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-rest-console-demo-stand.glb",
+    "thumbnail": "mall-rest-console-demo-stand.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center the asset at its support surface. GlTF +Y up, +Z front (−Y Blender).",
+      "mount_node": "mall-rest-console-demo-stand::support",
+      "static_art": true
+    },
+    "screen": {
+      "material": "Console_Demo_Display",
+      "node": "mall-rest-console-demo-stand::screen",
+      "content_replacement_supported": "Use same material or place a replacement display on the provided locator; no media is bundled."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

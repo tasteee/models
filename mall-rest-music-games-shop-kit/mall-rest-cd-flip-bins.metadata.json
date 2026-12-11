@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "d9f119e8-1129-5579-b465-c765316d343c",
+  "slug": "mall-rest-cd-flip-bins",
+  "name": "Two-bay CD flip bins",
+  "description": "Real open dividers, fanned jewel cases and a generic music-shop front panel.",
+  "category": "furniture",
+  "subcategories": [
+    "storage"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Two-bay CD flip bins",
+    "2008–2010",
+    "mall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.972,
+    "height": 1.0735,
+    "depth": 0.5786,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.486,
+      0.0,
+      -0.291
+    ],
+    "max": [
+      0.486,
+      1.0735,
+      0.2876
+    ],
+    "center": [
+      0.0,
+      0.53675,
+      -0.0017
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "blue",
+    "orange",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "left-bin-center",
+      "type": "attachment",
+      "node": "mall-rest-cd-flip-bins::left-bin-center",
+      "position": [
+        -0.2325,
+        0.866,
+        -0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "right-bin-center",
+      "type": "attachment",
+      "node": "mall-rest-cd-flip-bins::right-bin-center",
+      "position": [
+        0.2325,
+        0.866,
+        -0.02
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "mall-rest-cd-flip-bins::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1852,
+    "vertex_count": 4194,
+    "mesh_count": 1,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 155472,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-rest-cd-flip-bins.glb",
+    "thumbnail": "mall-rest-cd-flip-bins.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center the asset at its support surface. GlTF +Y up, +Z front (−Y Blender).",
+      "mount_node": "mall-rest-cd-flip-bins::support",
+      "static_art": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

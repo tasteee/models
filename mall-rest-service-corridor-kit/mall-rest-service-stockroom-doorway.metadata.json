@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "00369021-b591-505f-a194-0665b1c65fbd",
+  "slug": "mall-rest-service-stockroom-doorway",
+  "name": "Stockroom door with separate hinged leaf",
+  "description": "Centered floor datum, 36 × 84 inch rough opening and independent static 90-degree-open leaf.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Stockroom door with separate hinged leaf",
+    "Mall Service Corridor",
+    "Shopping mall",
+    "Retail service"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.1204,
+    "height": 2.2316,
+    "depth": 0.982,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5602,
+      0.0,
+      -0.872
+    ],
+    "max": [
+      0.5602,
+      2.2316,
+      0.11
+    ],
+    "center": [
+      0.0,
+      1.1158,
+      -0.381
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "paper"
+  ],
+  "colors": [
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "floor-center",
+      "type": "attachment",
+      "node": "mall-rest-service-stockroom-doorway::floor-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "clear-width-left",
+      "type": "attachment",
+      "node": "mall-rest-service-stockroom-doorway::clear-width-left",
+      "position": [
+        -0.4572,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "clear-width-right",
+      "type": "attachment",
+      "node": "mall-rest-service-stockroom-doorway::clear-width-right",
+      "position": [
+        0.4572,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "clear-height",
+      "type": "attachment",
+      "node": "mall-rest-service-stockroom-doorway::clear-height",
+      "position": [
+        0.0,
+        2.1336,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 759,
+    "vertex_count": 1443,
+    "mesh_count": 17,
+    "primitive_count": 17,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 63112,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-rest-service-stockroom-doorway.glb",
+    "thumbnail": "mall-rest-service-stockroom-doorway.webp"
+  },
+  "extensions": {
+    "logicIncluded": false,
+    "frontGltf": "+Z",
+    "doorHinge": "Service_Door_Hinge",
+    "clearWidthClosedFrame_m": 0.9144,
+    "clearHeight_m": 2.1336,
+    "hingeAxis": "+Y glTF",
+    "defaultPose": "open +90° inward about +Y glTF",
+    "animationIncluded": false
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

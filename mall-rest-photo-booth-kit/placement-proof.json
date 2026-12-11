@@ -1,0 +1,114 @@
+{
+  "units": "meters",
+  "proof": "Static mesh geometry & placement. No collision package or gameplay system included.",
+  "assets": {
+    "mall-rest-photo-booth-camera-pay-panel": {
+      "dimensions": {
+        "width": 0.396,
+        "height": 0.506,
+        "depth": 0.1315,
+        "unit": "meters"
+      },
+      "anchors": {
+        "wall-mount": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "camera-lens-center": [
+          0.0,
+          0.385,
+          0.1315
+        ],
+        "status-center": [
+          -0.05,
+          0.221,
+          0.113
+        ]
+      },
+      "replaceableMaterial": "PhotoBooth_Status_Replaceable",
+      "uv0": true
+    },
+    "mall-rest-photo-booth-shell": {
+      "dimensions": {
+        "width": 1.497,
+        "height": 2.196,
+        "depth": 1.533,
+        "unit": "meters"
+      },
+      "anchors": {
+        "floor-center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "clear-slits-left": [
+          -0.15,
+          0.0,
+          0.68
+        ],
+        "clear-slits-right": [
+          0.51,
+          0.0,
+          0.68
+        ],
+        "matching-stool-floor": [
+          0.24,
+          0.0,
+          -0.25
+        ],
+        "camera-panel-seat": [
+          -0.65,
+          1.11,
+          -0.15
+        ],
+        "photo-pickup": [
+          -0.365,
+          0.9488,
+          0.755
+        ]
+      },
+      "slitWidth_m": 0.66,
+      "minSlitClearHeight_m": 1.77,
+      "verifiedClearRays": 646,
+      "verifiedCurtainOcclusionRays": 38
+    },
+    "mall-rest-photo-booth-stool": {
+      "dimensions": {
+        "width": 0.366,
+        "height": 0.498,
+        "depth": 0.366,
+        "unit": "meters"
+      },
+      "anchors": {
+        "floor-center": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sitting-center": [
+          0.0,
+          0.498,
+          0.0
+        ]
+      }
+    },
+    "mall-rest-photo-strip-four-frame": {
+      "dimensions": {
+        "width": 0.044,
+        "height": 0.001,
+        "depth": 0.15,
+        "unit": "meters"
+      },
+      "anchors": {
+        "table-datum": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "replaceableMaterial": "PhotoStrip_ReplaceableArt",
+      "uv0": true
+    }
+  }
+}

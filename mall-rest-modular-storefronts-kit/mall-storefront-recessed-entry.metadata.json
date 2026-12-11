@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e8c5f9da-afcc-5092-b407-0f9fac669ef7",
+  "slug": "mall-storefront-recessed-entry",
+  "name": "Modular recessed store entry",
+  "description": "Modular recessed store entry. Modular mall game art.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Modular Storefronts",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.596,
+    "height": 3.198,
+    "depth": 1.2605,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.798,
+      0.0,
+      -1.257
+    ],
+    "max": [
+      1.798,
+      3.198,
+      0.0035
+    ],
+    "center": [
+      0.0,
+      1.599,
+      -0.62675
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "paper",
+    "stone"
+  ],
+  "colors": [
+    "blue",
+    "orange",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "route-from-corridor",
+      "type": "attachment",
+      "node": "mall-storefront-recessed-entry::route-from-corridor",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "recessed-door-floor-center",
+      "type": "attachment",
+      "node": "mall-storefront-recessed-entry::recessed-door-floor-center",
+      "position": [
+        0.0,
+        0.0,
+        -1.195
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "edge-left",
+      "type": "attachment",
+      "node": "mall-storefront-recessed-entry::edge-left",
+      "position": [
+        -1.8,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "edge-right",
+      "type": "attachment",
+      "node": "mall-storefront-recessed-entry::edge-right",
+      "position": [
+        1.8,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "sign-band-center",
+      "type": "attachment",
+      "node": "mall-storefront-recessed-entry::sign-band-center",
+      "position": [
+        0.0,
+        3.2,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 924,
+    "vertex_count": 1920,
+    "mesh_count": 21,
+    "primitive_count": 21,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 80204,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-storefront-recessed-entry.glb",
+    "thumbnail": "mall-storefront-recessed-entry.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Same 3.60 m repeat width and 3.20 m high. 1.195 m setback to doorway plane; 1.56 m nominal clear door aperture. No door leaves or motion.",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

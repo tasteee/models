@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "019648da-7301-5a97-8df8-48513722c8d0",
+  "slug": "mall-entrance-pickup-bench",
+  "name": "Mall pickup zone bench",
+  "description": "Mall pickup zone bench. Modular mall game art.",
+  "category": "furniture",
+  "subcategories": [
+    "seating"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Main Mall Entrance",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.613,
+    "height": 0.828,
+    "depth": 0.5295,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.8065,
+      0.0,
+      -0.26
+    ],
+    "max": [
+      0.8065,
+      0.828,
+      0.2695
+    ],
+    "center": [
+      0.0,
+      0.414,
+      0.00475
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "seat-center",
+      "type": "attachment",
+      "node": "mall-entrance-pickup-bench::seat-center",
+      "position": [
+        0.0,
+        0.464,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "floor",
+      "type": "attachment",
+      "node": "mall-entrance-pickup-bench::floor",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 864,
+    "vertex_count": 1848,
+    "mesh_count": 20,
+    "primitive_count": 20,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 76280,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-entrance-pickup-bench.glb",
+    "thumbnail": "mall-entrance-pickup-bench.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor-centered. Includes a named seat point. No collision included.",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

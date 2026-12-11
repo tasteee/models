@@ -1,0 +1,191 @@
+{
+  "kind": "Static support anchors, measured bounds and full UV0 rectangle checks; no real-time reflection, media or gameplay.",
+  "exports": [
+    {
+      "slug": "mall-rest-electronics-camera-display",
+      "support": "tabletop",
+      "dimensions_m": {
+        "width": 0.477706,
+        "height": 0.1375,
+        "depth": 0.262465,
+        "unit": "meters"
+      },
+      "display_surfaces": []
+    },
+    {
+      "slug": "mall-rest-electronics-headphone-wall",
+      "support": "wall",
+      "dimensions_m": {
+        "width": 0.902,
+        "height": 1.414,
+        "depth": 0.2405,
+        "unit": "meters"
+      },
+      "display_surfaces": []
+    },
+    {
+      "slug": "mall-rest-electronics-phone-demo-pair",
+      "support": "tabletop",
+      "dimensions_m": {
+        "width": 0.363,
+        "height": 0.17868,
+        "depth": 0.273,
+        "unit": "meters"
+      },
+      "display_surfaces": [
+        {
+          "node": "Phone_Demo_1_Screen",
+          "material": "Phone demo screen A independent",
+          "anchor": "mall-rest-electronics-phone-demo-pair::phone-screen-1",
+          "screen_uv0": [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "anchor_glTF_position_m": [
+            -0.08299999684095383,
+            0.14754126965999603,
+            0.02403346449136734
+          ]
+        },
+        {
+          "node": "Phone_Demo_2_Screen",
+          "material": "Phone demo screen B independent",
+          "anchor": "mall-rest-electronics-phone-demo-pair::phone-screen-2",
+          "screen_uv0": [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "anchor_glTF_position_m": [
+            0.08900000154972076,
+            0.14754126965999603,
+            0.02403346449136734
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mall-rest-electronics-tv-bank",
+      "support": "floor",
+      "dimensions_m": {
+        "width": 2.381,
+        "height": 1.726,
+        "depth": 0.432,
+        "unit": "meters"
+      },
+      "display_surfaces": [
+        {
+          "node": "TV_Bank_Screen_1",
+          "material": "TV wall screen A independent",
+          "anchor": "mall-rest-electronics-tv-bank::tv-screen-1",
+          "screen_uv0": [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "anchor_glTF_position_m": [
+            -0.7269999980926514,
+            0.6790000200271606,
+            0.08399999886751175
+          ]
+        },
+        {
+          "node": "TV_Bank_Screen_2",
+          "material": "TV wall screen B independent",
+          "anchor": "mall-rest-electronics-tv-bank::tv-screen-2",
+          "screen_uv0": [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "anchor_glTF_position_m": [
+            0.722000002861023,
+            0.6790000200271606,
+            0.08399999886751175
+          ]
+        },
+        {
+          "node": "TV_Bank_Screen_3",
+          "material": "TV wall screen C independent",
+          "anchor": "mall-rest-electronics-tv-bank::tv-screen-3",
+          "screen_uv0": [
+            [
+              0.0,
+              1.0
+            ],
+            [
+              1.0,
+              1.0
+            ],
+            [
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "anchor_glTF_position_m": [
+            0,
+            1.465000033378601,
+            0.08399999886751175
+          ]
+        }
+      ]
+    }
+  ]
+}

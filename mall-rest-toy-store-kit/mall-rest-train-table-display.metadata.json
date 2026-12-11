@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "acdc5ae0-bb2c-5e2a-96c3-879fb12e93e1",
+  "slug": "mall-rest-train-table-display",
+  "name": "Toy train demonstration table",
+  "description": "Birch table, straight and curved tied track runs, playable-looking display locomotive and low scenery blocks.",
+  "category": "toys",
+  "subcategories": [
+    "games"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Toy train demonstration table",
+    "2008–2010",
+    "mall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.516,
+    "height": 0.8245,
+    "depth": 0.792,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.758,
+      0.0,
+      -0.396
+    ],
+    "max": [
+      0.758,
+      0.8245,
+      0.396
+    ],
+    "center": [
+      0.0,
+      0.41225,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "green",
+    "blue",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "track-plane",
+      "type": "attachment",
+      "node": "mall-rest-train-table-display::track-plane",
+      "position": [
+        0.0,
+        0.676,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "mall-rest-train-table-display::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2352,
+    "vertex_count": 4952,
+    "mesh_count": 1,
+    "primitive_count": 12,
+    "material_count": 12,
+    "texture_count": 0,
+    "file_size_bytes": 183076,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-rest-train-table-display.glb",
+    "thumbnail": "mall-rest-train-table-display.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center the asset at its support surface. GlTF +Y up, +Z front (−Y Blender).",
+      "mount_node": "mall-rest-train-table-display::support",
+      "static_art": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "6bd17f4d-90b3-50ea-8589-0efa24170492",
+  "slug": "mall-storefront-window-display-platform",
+  "name": "Two-level shop window display platform",
+  "description": "Two-level shop window display platform. Modular mall game art.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Modular Storefronts",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.2,
+    "height": 0.561,
+    "depth": 0.722,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.1,
+      0.0,
+      -0.361
+    ],
+    "max": [
+      1.1,
+      0.561,
+      0.361
+    ],
+    "center": [
+      0.0,
+      0.2805,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "stone"
+  ],
+  "colors": [
+    "gray",
+    "green",
+    "blue",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "low-object-datum",
+      "type": "attachment",
+      "node": "mall-storefront-window-display-platform::low-object-datum",
+      "position": [
+        -0.529,
+        0.255,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "high-object-datum",
+      "type": "attachment",
+      "node": "mall-storefront-window-display-platform::high-object-datum",
+      "position": [
+        0.536,
+        0.561,
+        -0.011
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "floor",
+      "type": "attachment",
+      "node": "mall-storefront-window-display-platform::floor",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 220,
+    "vertex_count": 480,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 20872,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-storefront-window-display-platform.glb",
+    "thumbnail": "mall-storefront-window-display-platform.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Bottom center. Place behind glazing; two named datums above the carpeted platforms.",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

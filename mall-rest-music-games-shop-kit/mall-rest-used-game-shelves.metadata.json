@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f5035b03-1462-5b9e-8b94-d40da14f1d1d",
+  "slug": "mall-rest-used-game-shelves",
+  "name": "Used-game shelves",
+  "description": "Five wood-backed shelves with distinct rows of colorful used-game cases and an unbranded header.",
+  "category": "furniture",
+  "subcategories": [
+    "storage"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Used-game shelves",
+    "2008–2010",
+    "mall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.005,
+    "height": 1.606,
+    "depth": 0.324,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5025,
+      0.0,
+      -0.162
+    ],
+    "max": [
+      0.5025,
+      1.606,
+      0.162
+    ],
+    "center": [
+      0.0,
+      0.803,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "blue",
+    "orange",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "case-row-datum",
+      "type": "attachment",
+      "node": "mall-rest-used-game-shelves::case-row-datum",
+      "position": [
+        0.0,
+        0.762,
+        0.022
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "mall-rest-used-game-shelves::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2180,
+    "vertex_count": 4490,
+    "mesh_count": 1,
+    "primitive_count": 11,
+    "material_count": 11,
+    "texture_count": 0,
+    "file_size_bytes": 165356,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-rest-used-game-shelves.glb",
+    "thumbnail": "mall-rest-used-game-shelves.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center the asset at its support surface. GlTF +Y up, +Z front (−Y Blender).",
+      "mount_node": "mall-rest-used-game-shelves::support",
+      "static_art": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

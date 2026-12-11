@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a4313bc3-bb3a-541c-81ad-f8ae10ac7f52",
+  "slug": "mall-rest-capsule-toy-machine",
+  "name": "Capsule toy vending machine",
+  "description": "Classic red capsule dispenser with a clear prize tube, coin wheel and marked toy pickup.",
+  "category": "toys",
+  "subcategories": [
+    "games"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Capsule toy vending machine",
+    "2008–2010",
+    "mall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.414,
+    "height": 1.275,
+    "depth": 0.448,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.207,
+      0.0,
+      -0.202
+    ],
+    "max": [
+      0.207,
+      1.275,
+      0.246
+    ],
+    "center": [
+      0.0,
+      0.6375,
+      0.022
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "blue",
+    "orange",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "pickup",
+      "type": "attachment",
+      "node": "mall-rest-capsule-toy-machine::pickup",
+      "position": [
+        0.0,
+        0.627,
+        0.249
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "coin-dial",
+      "type": "attachment",
+      "node": "mall-rest-capsule-toy-machine::coin-dial",
+      "position": [
+        0.0,
+        0.711,
+        0.241
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "mall-rest-capsule-toy-machine::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1552,
+    "vertex_count": 3266,
+    "mesh_count": 1,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 124004,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-rest-capsule-toy-machine.glb",
+    "thumbnail": "mall-rest-capsule-toy-machine.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center the asset at its support surface. GlTF +Y up, +Z front (−Y Blender).",
+      "mount_node": "mall-rest-capsule-toy-machine::support",
+      "static_art": true
+    },
+    "glazing": {
+      "material": "Clear lightly blue prize glazing",
+      "mode": "BLEND",
+      "alpha": 0.19,
+      "no_game_behavior": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

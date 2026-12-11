@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "43c68e2a-7602-5dc5-80ad-501d9286bf87",
+  "slug": "mall-court-fountain-water-disc",
+  "name": "Center court independent water disc",
+  "description": "Independently tintable water mesh with motion hook, no runtime simulation.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Center-Court Fountain",
+    "Comanche",
+    "residential home",
+    "attachment-point"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.19,
+    "height": 0.00065,
+    "depth": 4.19,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.095,
+      0.255,
+      -2.095
+    ],
+    "max": [
+      2.095,
+      0.25565,
+      2.095
+    ],
+    "center": [
+      0.0,
+      0.255325,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "blue",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "surface",
+      "type": "attachment",
+      "node": "mall-court-fountain-water-disc::surface",
+      "position": [
+        0.0,
+        0.255,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "animated-material-hook",
+      "type": "attachment",
+      "node": "mall-court-fountain-water-disc::animated-material-hook",
+      "position": [
+        0.0,
+        0.255,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "mall-court-fountain-water-disc::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 244,
+    "vertex_count": 301,
+    "mesh_count": 29,
+    "primitive_count": 29,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 26344,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-court-fountain-water-disc.glb",
+    "thumbnail": "mall-court-fountain-water-disc.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Base center, glTF +Z is front. Independently tintable water mesh with motion hook, no runtime simulation.",
+      "static_visual_only": true
+    },
+    "water_surface": {
+      "independent": true,
+      "material": "Mall fountain water - tint and motion hook",
+      "node": "Water Surface - animation material target",
+      "meters_glTF_up": 0.255,
+      "animationIncluded": false
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

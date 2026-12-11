@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0581f671-1c15-5171-ba10-2ed5c22999e6",
+  "slug": "mall-rest-photo-booth-camera-pay-panel",
+  "name": "Photo booth camera and payment panel",
+  "description": "Interior wall unit with lens, gold coin plate and independently replaceable UV0 status screen.",
+  "category": "electronics",
+  "subcategories": [
+    "point-of-sale"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Photo booth camera and payment panel",
+    "Mall Photo Booth",
+    "Shopping mall",
+    "Photo booth"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.396,
+    "height": 0.506,
+    "depth": 0.1315,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.198,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.198,
+      0.506,
+      0.1315
+    ],
+    "center": [
+      0.0,
+      0.253,
+      0.06575
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "black",
+    "orange",
+    "green",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "mall-rest-photo-booth-camera-pay-panel::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "camera-lens-center",
+      "type": "attachment",
+      "node": "mall-rest-photo-booth-camera-pay-panel::camera-lens-center",
+      "position": [
+        0.0,
+        0.385,
+        0.1315
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "status-center",
+      "type": "attachment",
+      "node": "mall-rest-photo-booth-camera-pay-panel::status-center",
+      "position": [
+        -0.05,
+        0.221,
+        0.113
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 650,
+    "vertex_count": 1252,
+    "mesh_count": 15,
+    "primitive_count": 15,
+    "material_count": 11,
+    "texture_count": 0,
+    "file_size_bytes": 56384,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-rest-photo-booth-camera-pay-panel.glb",
+    "thumbnail": "mall-rest-photo-booth-camera-pay-panel.webp"
+  },
+  "extensions": {
+    "logicIncluded": false,
+    "frontGltf": "+Z",
+    "screenMesh": "PHOTO_BOOTH_STATUS_SURFACE",
+    "screenMaterial": "PhotoBooth_Status_Replaceable",
+    "uvChannel": 0
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

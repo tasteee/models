@@ -1,0 +1,345 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0d748c2d-e722-544f-ba15-d21c5e645c6a",
+  "slug": "mall-rest-electronics-tv-bank",
+  "name": "Three-screen early flat-TV retail bank",
+  "description": "Three-screen early flat-TV retail bank with fictional muted retail finishes. Decorative art; operation and period-identical measurements not claimed.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Three-screen early flat-TV retail bank",
+    "mall shop",
+    "video display media screen"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.381,
+    "height": 1.726,
+    "depth": 0.432,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.1905,
+      0.0,
+      -0.212
+    ],
+    "max": [
+      1.1905,
+      1.726,
+      0.22
+    ],
+    "center": [
+      0.0,
+      0.863,
+      0.004
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "brown",
+    "orange",
+    "gray",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "tv-screen-1",
+      "type": "attachment",
+      "node": "mall-rest-electronics-tv-bank::tv-screen-1",
+      "position": [
+        -0.727,
+        0.679,
+        0.084
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tv-screen-2",
+      "type": "attachment",
+      "node": "mall-rest-electronics-tv-bank::tv-screen-2",
+      "position": [
+        0.722,
+        0.679,
+        0.084
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tv-screen-3",
+      "type": "attachment",
+      "node": "mall-rest-electronics-tv-bank::tv-screen-3",
+      "position": [
+        0.0,
+        1.465,
+        0.084
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "floor",
+      "type": "attachment",
+      "node": "mall-rest-electronics-tv-bank::floor",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 842,
+    "vertex_count": 1836,
+    "mesh_count": 4,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 70972,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-rest-electronics-tv-bank.glb",
+    "thumbnail": "mall-rest-electronics-tv-bank.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor-center support datum, +Z glTF front.",
+      "visual_only": true
+    },
+    "screen_surfaces": [
+      {
+        "node": "TV_Bank_Screen_1",
+        "material": "TV wall screen A independent",
+        "anchor": "mall-rest-electronics-tv-bank::tv-screen-1",
+        "screen_uv0": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "anchor_glTF_position_m": [
+          -0.7269999980926514,
+          0.6790000200271606,
+          0.08399999886751175
+        ]
+      },
+      {
+        "node": "TV_Bank_Screen_2",
+        "material": "TV wall screen B independent",
+        "anchor": "mall-rest-electronics-tv-bank::tv-screen-2",
+        "screen_uv0": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "anchor_glTF_position_m": [
+          0.722000002861023,
+          0.6790000200271606,
+          0.08399999886751175
+        ]
+      },
+      {
+        "node": "TV_Bank_Screen_3",
+        "material": "TV wall screen C independent",
+        "anchor": "mall-rest-electronics-tv-bank::tv-screen-3",
+        "screen_uv0": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "anchor_glTF_position_m": [
+          0,
+          1.465000033378601,
+          0.08399999886751175
+        ]
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "tv-screen-1",
+      "material": "TV wall screen A independent",
+      "label": "Replaceable display 1",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "emissive-color",
+        "emissive-strength"
+      ],
+      "defaults": {
+        "base-color": [
+          0.054999999701976776,
+          0.15000000596046448,
+          0.27000001072883606,
+          1
+        ]
+      }
+    },
+    {
+      "id": "tv-screen-2",
+      "material": "TV wall screen B independent",
+      "label": "Replaceable display 2",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "emissive-color",
+        "emissive-strength"
+      ],
+      "defaults": {
+        "base-color": [
+          0.07199999690055847,
+          0.20000000298023224,
+          0.23000000417232513,
+          1
+        ]
+      }
+    },
+    {
+      "id": "tv-screen-3",
+      "material": "TV wall screen C independent",
+      "label": "Replaceable display 3",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "emissive-color",
+        "emissive-strength"
+      ],
+      "defaults": {
+        "base-color": [
+          0.125,
+          0.10499999672174454,
+          0.2199999988079071,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}

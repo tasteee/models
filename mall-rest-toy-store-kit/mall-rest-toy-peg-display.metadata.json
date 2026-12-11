@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "fb367455-7b54-51dd-b6e7-d923c76d9b6e",
+  "slug": "mall-rest-toy-peg-display",
+  "name": "Peg display for carded toys",
+  "description": "Warm wood peg display with capped metal hooks, six blister cards and branded-neutral graphics.",
+  "category": "furniture",
+  "subcategories": [
+    "storage"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Peg display for carded toys",
+    "2008–2010",
+    "mall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.943,
+    "height": 1.591,
+    "depth": 0.385,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4715,
+      0.0,
+      -0.1925
+    ],
+    "max": [
+      0.4715,
+      1.591,
+      0.1925
+    ],
+    "center": [
+      0.0,
+      0.7955,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "green",
+    "brown",
+    "blue",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "front-display-center",
+      "type": "attachment",
+      "node": "mall-rest-toy-peg-display::front-display-center",
+      "position": [
+        0.0,
+        0.867,
+        0.107
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "mall-rest-toy-peg-display::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2096,
+    "vertex_count": 4398,
+    "mesh_count": 1,
+    "primitive_count": 13,
+    "material_count": 13,
+    "texture_count": 0,
+    "file_size_bytes": 165852,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-rest-toy-peg-display.glb",
+    "thumbnail": "mall-rest-toy-peg-display.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center the asset at its support surface. GlTF +Y up, +Z front (−Y Blender).",
+      "mount_node": "mall-rest-toy-peg-display::support",
+      "static_art": true
+    },
+    "glazing": {
+      "material": "Clear lightly blue prize glazing",
+      "mode": "BLEND",
+      "alpha": 0.19,
+      "no_game_behavior": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

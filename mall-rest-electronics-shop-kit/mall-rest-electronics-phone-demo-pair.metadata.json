@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "96fb3389-9cb0-5eb7-ab9e-9301afb49e9d",
+  "slug": "mall-rest-electronics-phone-demo-pair",
+  "name": "Tethered keypad phone demo pair",
+  "description": "Tethered keypad phone demo pair with fictional muted retail finishes. Decorative art; operation and period-identical measurements not claimed.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Tethered keypad phone demo pair",
+    "mall shop",
+    "video display media screen"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.363,
+    "height": 0.17868,
+    "depth": 0.273,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1815,
+      0.0,
+      -0.1365
+    ],
+    "max": [
+      0.1815,
+      0.17868,
+      0.1365
+    ],
+    "center": [
+      0.0,
+      0.08934,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "blue",
+    "brown",
+    "gray",
+    "orange",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "phone-screen-1",
+      "type": "attachment",
+      "node": "mall-rest-electronics-phone-demo-pair::phone-screen-1",
+      "position": [
+        -0.083,
+        0.147541,
+        0.024033
+      ],
+      "rotation": [
+        -0.209438,
+        0.0,
+        0.0,
+        0.977822
+      ]
+    },
+    {
+      "id": "phone-screen-2",
+      "type": "attachment",
+      "node": "mall-rest-electronics-phone-demo-pair::phone-screen-2",
+      "position": [
+        0.089,
+        0.147541,
+        0.024033
+      ],
+      "rotation": [
+        -0.209438,
+        0.0,
+        0.0,
+        0.977822
+      ]
+    },
+    {
+      "id": "tabletop",
+      "type": "attachment",
+      "node": "mall-rest-electronics-phone-demo-pair::tabletop",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1176,
+    "vertex_count": 2474,
+    "mesh_count": 3,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 93236,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-rest-electronics-phone-demo-pair.glb",
+    "thumbnail": "mall-rest-electronics-phone-demo-pair.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Place origin at horizontal tabletop, +Z glTF front.",
+      "visual_only": true
+    },
+    "screen_surfaces": [
+      {
+        "node": "Phone_Demo_1_Screen",
+        "material": "Phone demo screen A independent",
+        "anchor": "mall-rest-electronics-phone-demo-pair::phone-screen-1",
+        "screen_uv0": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "anchor_glTF_position_m": [
+          -0.08299999684095383,
+          0.14754126965999603,
+          0.02403346449136734
+        ]
+      },
+      {
+        "node": "Phone_Demo_2_Screen",
+        "material": "Phone demo screen B independent",
+        "anchor": "mall-rest-electronics-phone-demo-pair::phone-screen-2",
+        "screen_uv0": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "anchor_glTF_position_m": [
+          0.08900000154972076,
+          0.14754126965999603,
+          0.02403346449136734
+        ]
+      }
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  },
+  "material_slots": [
+    {
+      "id": "phone-screen-1",
+      "material": "Phone demo screen A independent",
+      "label": "Replaceable display 1",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "emissive-color",
+        "emissive-strength"
+      ],
+      "defaults": {
+        "base-color": [
+          0.03999999910593033,
+          0.1599999964237213,
+          0.28999999165534973,
+          1
+        ]
+      }
+    },
+    {
+      "id": "phone-screen-2",
+      "material": "Phone demo screen B independent",
+      "label": "Replaceable display 2",
+      "properties": [
+        "base-color",
+        "base-color-texture",
+        "emissive-color",
+        "emissive-strength"
+      ],
+      "defaults": {
+        "base-color": [
+          0.05700000002980232,
+          0.23999999463558197,
+          0.21799999475479126,
+          1
+        ]
+      }
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  }
+}

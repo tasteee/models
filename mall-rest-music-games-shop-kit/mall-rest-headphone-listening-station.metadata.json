@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "2582b62a-c17d-55f4-9cf6-fd9649d3713f",
+  "slug": "mall-rest-headphone-listening-station",
+  "name": "Wired headphone listening station",
+  "description": "Standing point-of-listen fixture with molded headphones, a visibly connected cable and separate display material.",
+  "category": "electronics",
+  "subcategories": [
+    "audio-equipment"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Wired headphone listening station",
+    "2008–2010",
+    "mall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.56,
+    "height": 1.3655,
+    "depth": 0.511954,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.28,
+      0.0,
+      -0.214
+    ],
+    "max": [
+      0.28,
+      1.3655,
+      0.297954
+    ],
+    "center": [
+      0.0,
+      0.68275,
+      0.041977
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "brown",
+    "green",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "screen",
+      "type": "attachment",
+      "node": "mall-rest-headphone-listening-station::screen",
+      "position": [
+        0.0,
+        1.181,
+        -0.007
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "headphone-port",
+      "type": "attachment",
+      "node": "mall-rest-headphone-listening-station::headphone-port",
+      "position": [
+        0.0,
+        0.871,
+        0.224
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "mall-rest-headphone-listening-station::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 912,
+    "vertex_count": 1891,
+    "mesh_count": 1,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 74644,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-rest-headphone-listening-station.glb",
+    "thumbnail": "mall-rest-headphone-listening-station.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center the asset at its support surface. GlTF +Y up, +Z front (−Y Blender).",
+      "mount_node": "mall-rest-headphone-listening-station::support",
+      "static_art": true
+    },
+    "screen": {
+      "material": "Listening_Display",
+      "node": "mall-rest-headphone-listening-station::screen",
+      "content_replacement_supported": "Use same material or place a replacement display on the provided locator; no media is bundled."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "399d7d99-04c7-51f7-ab7a-c38445f97b4d",
+  "slug": "mall-rest-photo-booth-shell",
+  "name": "Parted-curtain mall photo booth",
+  "description": "Teal and brass photo booth enclosure with two real partially retracted curtains and a level clear 660 mm slit.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Parted-curtain mall photo booth",
+    "Mall Photo Booth",
+    "Shopping mall",
+    "Photo booth"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.497,
+    "height": 2.196,
+    "depth": 1.533,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.7485,
+      -0.024,
+      -0.7125
+    ],
+    "max": [
+      0.7485,
+      2.172,
+      0.8205
+    ],
+    "center": [
+      0.0,
+      1.074,
+      0.054
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "blue",
+    "orange",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "floor-center",
+      "type": "attachment",
+      "node": "mall-rest-photo-booth-shell::floor-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "clear-slits-left",
+      "type": "attachment",
+      "node": "mall-rest-photo-booth-shell::clear-slits-left",
+      "position": [
+        -0.15,
+        0.0,
+        0.68
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "clear-slits-right",
+      "type": "attachment",
+      "node": "mall-rest-photo-booth-shell::clear-slits-right",
+      "position": [
+        0.51,
+        0.0,
+        0.68
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "matching-stool-floor",
+      "type": "attachment",
+      "node": "mall-rest-photo-booth-shell::matching-stool-floor",
+      "position": [
+        0.24,
+        0.0,
+        -0.25
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "camera-panel-seat",
+      "type": "attachment",
+      "node": "mall-rest-photo-booth-shell::camera-panel-seat",
+      "position": [
+        -0.65,
+        1.11,
+        -0.15
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "photo-pickup",
+      "type": "attachment",
+      "node": "mall-rest-photo-booth-shell::photo-pickup",
+      "position": [
+        -0.365,
+        0.9488,
+        0.755
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1728,
+    "vertex_count": 3506,
+    "mesh_count": 25,
+    "primitive_count": 29,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 129432,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "mall-rest-photo-booth-shell.glb",
+    "thumbnail": "mall-rest-photo-booth-shell.webp"
+  },
+  "extensions": {
+    "logicIncluded": false,
+    "frontGltf": "+Z",
+    "clearSlitWidth_m": 0.66,
+    "minClearSlitHeight_m": 1.77,
+    "slitAtGlbX_m": [
+      -0.15,
+      0.51
+    ],
+    "floorDatum": "mall-rest-photo-booth-shell::floor-center",
+    "stool": "mall-rest-photo-booth-shell::matching-stool-floor",
+    "panel": "mall-rest-photo-booth-shell::camera-panel-seat",
+    "pickup": "mall-rest-photo-booth-shell::photo-pickup"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
