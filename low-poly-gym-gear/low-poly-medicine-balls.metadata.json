@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "7d7c9f47-3695-59a1-9bed-4a7a78f773bb",
+  "name": "Low-Poly Medicine Balls",
+  "slug": "low-poly-medicine-balls",
+  "description": "Three medicine balls of growing size, yellow, blue and charcoal, with dark seams.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "gym-equipment"
+  ],
+  "tags": [
+    "gym",
+    "fitness",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "yoga mat",
+    "punching bag",
+    "heavy bag",
+    "pull-up bar",
+    "power tower",
+    "medicine ball",
+    "plyo box",
+    "exercise ball",
+    "Medicine Balls"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.98199,
+    "height": 0.332447,
+    "depth": 0.332448,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.490995,
+      0.0,
+      -0.166224
+    ],
+    "max": [
+      0.490995,
+      0.332447,
+      0.166224
+    ],
+    "center": [
+      0.0,
+      0.166223,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "rubber"
+  ],
+  "colors": [
+    "yellow",
+    "blue",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.98199,
+      0.332447,
+      0.332448
+    ],
+    "offset": [
+      0.0,
+      0.166223,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1692,
+    "vertex_count": 1758,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 67348,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-medicine-balls.glb",
+    "thumbnail": "low-poly-medicine-balls.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "ball",
+      "node": "Ball"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Small ball · Medicine Balls",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Seams · Medicine Balls",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Medium ball · Medicine Balls",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Large ball · Medicine Balls",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly gym and sports set (GG-MB)",
+      "tools/yard.py and tools/specs_gym.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "gym_sports": {
+      "family": "low-poly-gym-gear",
+      "design_id": "GG-MB",
+      "shape": "medicine-balls",
+      "static": true,
+      "role": "medicine-balls"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-medicine-balls-lod1.glb",
+      "triangle_count": 900,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-medicine-balls-lod2.glb",
+      "triangle_count": 576,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-gym-gear",
+    "collection_ids": [
+      "low-poly-gym-gear"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

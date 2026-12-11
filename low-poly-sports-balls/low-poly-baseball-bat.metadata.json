@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "a308e7ac-c68b-573d-a5f8-0e915a7e695a",
+  "name": "Low-Poly Baseball Bat",
+  "slug": "low-poly-baseball-bat",
+  "description": "Wooden baseball bat with black grip tape, lying on the ground.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "sports-equipment",
+    "balls"
+  ],
+  "tags": [
+    "sports",
+    "baseball",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "basketball",
+    "soccer ball",
+    "tennis ball",
+    "football",
+    "baseball",
+    "volleyball",
+    "baseball bat",
+    "tennis racket",
+    "Baseball Bat"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.845,
+    "height": 0.066,
+    "depth": 0.066,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4225,
+      0.0,
+      -0.033
+    ],
+    "max": [
+      0.4225,
+      0.066,
+      0.033
+    ],
+    "center": [
+      0.0,
+      0.033,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "tan",
+    "black"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.845,
+      0.066,
+      0.066
+    ],
+    "offset": [
+      0.0,
+      0.033,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 304,
+    "vertex_count": 271,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 12636,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-baseball-bat.glb",
+    "thumbnail": "low-poly-baseball-bat.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Wood · Baseball Bat",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Grip tape · Baseball Bat",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly gym and sports set (SB-BT)",
+      "tools/yard.py and tools/specs_gym.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "gym_sports": {
+      "family": "low-poly-sports-balls",
+      "design_id": "SB-BT",
+      "shape": "bat",
+      "static": true,
+      "role": "bat"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-baseball-bat-lod1.glb",
+      "triangle_count": 204,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-baseball-bat-lod2.glb",
+      "triangle_count": 130,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-sports-balls",
+    "collection_ids": [
+      "low-poly-sports-balls"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

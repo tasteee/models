@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "08339095-527a-562b-8e9e-5c2bf17d3bce",
+  "name": "Low-Poly Bleachers",
+  "slug": "low-poly-bleachers",
+  "description": "Four-row aluminum bleachers, 4.6 meters wide, with foot planks, risers and guard rails on the back and ends.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "sports-equipment",
+    "goals-and-nets"
+  ],
+  "tags": [
+    "sports",
+    "park",
+    "field",
+    "seating",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "basketball hoop",
+    "soccer goal",
+    "tennis net",
+    "volleyball net",
+    "bleachers",
+    "hockey goal",
+    "Bleachers"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.645736,
+    "height": 2.558079,
+    "depth": 2.42525,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.322868,
+      0.0,
+      -1.212625
+    ],
+    "max": [
+      2.322868,
+      2.558079,
+      1.212625
+    ],
+    "center": [
+      0.0,
+      1.27904,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      4.645736,
+      2.558079,
+      2.42525
+    ],
+    "offset": [
+      0.0,
+      1.27904,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 808,
+    "vertex_count": 1400,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 52868,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-bleachers.glb",
+    "thumbnail": "low-poly-bleachers.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Seat planks · Bleachers",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Foot planks · Bleachers",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Risers · Bleachers",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Frame · Bleachers",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Guard rails · Bleachers",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly gym and sports set (SF-BL)",
+      "tools/yard.py and tools/specs_gym.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "gym_sports": {
+      "family": "low-poly-sports-field",
+      "design_id": "SF-BL",
+      "shape": "bleachers",
+      "static": true,
+      "role": "bleachers"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-bleachers-lod1.glb",
+      "triangle_count": 720,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-bleachers-lod2.glb",
+      "triangle_count": 592,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-sports-field",
+    "collection_ids": [
+      "low-poly-sports-field"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

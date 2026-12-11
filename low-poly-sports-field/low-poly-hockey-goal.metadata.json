@@ -1,0 +1,219 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "04350dee-b2f8-5b55-957d-d6e168725d3c",
+  "name": "Low-Poly Hockey Goal",
+  "slug": "low-poly-hockey-goal",
+  "description": "Regulation hockey goal with a red steel frame, white base and pads and a full net.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "sports-equipment",
+    "goals-and-nets"
+  ],
+  "tags": [
+    "sports",
+    "hockey",
+    "rink",
+    "street",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "basketball hoop",
+    "soccer goal",
+    "tennis net",
+    "volleyball net",
+    "bleachers",
+    "hockey goal",
+    "Hockey Goal"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.89,
+    "height": 1.25,
+    "depth": 1.05,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.945,
+      0.0,
+      -0.525
+    ],
+    "max": [
+      0.945,
+      1.25,
+      0.525
+    ],
+    "center": [
+      0.0,
+      0.625,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rope"
+  ],
+  "colors": [
+    "red",
+    "white"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.89,
+      1.25,
+      1.05
+    ],
+    "offset": [
+      0.0,
+      0.625,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1996,
+    "vertex_count": 3130,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 115176,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-hockey-goal.glb",
+    "thumbnail": "low-poly-hockey-goal.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "net",
+      "node": "Net"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Hockey Goal",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Base and pads · Hockey Goal",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Net · Hockey Goal",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly gym and sports set (SF-HG)",
+      "tools/yard.py and tools/specs_gym.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "gym_sports": {
+      "family": "low-poly-sports-field",
+      "design_id": "SF-HG",
+      "shape": "hockey-goal",
+      "static": true,
+      "role": "hockey-goal"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-hockey-goal-lod1.glb",
+      "triangle_count": 1896,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-hockey-goal-lod2.glb",
+      "triangle_count": 1100,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-sports-field",
+    "collection_ids": [
+      "low-poly-sports-field"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

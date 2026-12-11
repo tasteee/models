@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "91c7c11b-b9c8-5843-b00e-9732ab83159a",
+  "name": "Low-Poly Tennis Ball",
+  "slug": "low-poly-tennis-ball",
+  "description": "Yellow-green tennis ball with a white curved seam.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "sports-equipment",
+    "balls"
+  ],
+  "tags": [
+    "sports",
+    "tennis",
+    "ball",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "basketball",
+    "soccer ball",
+    "tennis ball",
+    "football",
+    "baseball",
+    "volleyball",
+    "baseball bat",
+    "tennis racket",
+    "Tennis Ball"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.070222,
+    "height": 0.067,
+    "depth": 0.070244,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.035111,
+      0.0,
+      -0.035122
+    ],
+    "max": [
+      0.035111,
+      0.067,
+      0.035122
+    ],
+    "center": [
+      0.0,
+      0.0335,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "felt"
+  ],
+  "colors": [
+    "yellow"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.070222,
+      0.067,
+      0.070244
+    ],
+    "offset": [
+      0.0,
+      0.0335,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 496,
+    "vertex_count": 516,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 21596,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-tennis-ball.glb",
+    "thumbnail": "low-poly-tennis-ball.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "ball",
+      "node": "Ball"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Felt · Tennis Ball",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Seam · Tennis Ball",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly gym and sports set (SB-TB)",
+      "tools/yard.py and tools/specs_gym.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "gym_sports": {
+      "family": "low-poly-sports-balls",
+      "design_id": "SB-TB",
+      "shape": "ball",
+      "static": true,
+      "role": "ball"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-tennis-ball-lod1.glb",
+      "triangle_count": 304,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-tennis-ball-lod2.glb",
+      "triangle_count": 208,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-sports-balls",
+    "collection_ids": [
+      "low-poly-sports-balls"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

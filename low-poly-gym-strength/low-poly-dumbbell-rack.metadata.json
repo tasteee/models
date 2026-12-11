@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "201e2e00-3e77-5462-9016-9b3daf2acf5b",
+  "name": "Low-Poly Dumbbell Rack",
+  "slug": "low-poly-dumbbell-rack",
+  "description": "Two-tier A-frame dumbbell rack holding ten hex dumbbells that grow heavier along the rows.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "gym-equipment",
+    "strength"
+  ],
+  "tags": [
+    "gym",
+    "fitness",
+    "strength",
+    "storage",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "weight bench",
+    "bench press",
+    "squat rack",
+    "power rack",
+    "dumbbell",
+    "kettlebell",
+    "barbell",
+    "plate tree",
+    "Dumbbell Rack"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.5,
+    "height": 0.846666,
+    "depth": 0.71,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.75,
+      0.0,
+      -0.355
+    ],
+    "max": [
+      0.75,
+      0.846666,
+      0.355
+    ],
+    "center": [
+      0.0,
+      0.423333,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber"
+  ],
+  "colors": [
+    "black",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.5,
+      0.846666,
+      0.71
+    ],
+    "offset": [
+      0.0,
+      0.423333,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1308,
+    "vertex_count": 1572,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 61240,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-dumbbell-rack.glb",
+    "thumbnail": "low-poly-dumbbell-rack.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "weights",
+      "node": "Weights"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Dumbbell Rack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Handles · Dumbbell Rack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Dumbbell heads · Dumbbell Rack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly gym and sports set (ST-DR)",
+      "tools/yard.py and tools/specs_gym.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "gym_sports": {
+      "family": "low-poly-gym-strength",
+      "design_id": "ST-DR",
+      "shape": "dumbbell-rack",
+      "static": true,
+      "role": "dumbbell-rack"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-dumbbell-rack-lod1.glb",
+      "triangle_count": 1228,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-dumbbell-rack-lod2.glb",
+      "triangle_count": 1228,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-gym-strength",
+    "collection_ids": [
+      "low-poly-gym-strength"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

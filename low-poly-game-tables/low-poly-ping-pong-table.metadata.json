@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "fdd0ecfb-3662-50aa-b122-9f08c08bc091",
+  "name": "Low-Poly Ping Pong Table",
+  "slug": "low-poly-ping-pong-table",
+  "description": "Full-size blue ping pong table on wheeled legs, with white lines, a net across the middle and two paddles and a ball on top. Paddles and ball are their own node.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "game-tables",
+    "rec-room"
+  ],
+  "tags": [
+    "games",
+    "table-tennis",
+    "rec-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "ping pong table",
+    "table tennis",
+    "pool table",
+    "billiards",
+    "foosball",
+    "air hockey",
+    "dartboard",
+    "Ping Pong Table"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.865,
+    "height": 0.92,
+    "depth": 2.74,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9325,
+      0.0,
+      -1.37
+    ],
+    "max": [
+      0.9325,
+      0.92,
+      1.37
+    ],
+    "center": [
+      0.0,
+      0.46,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "blue",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.865,
+      0.92,
+      2.74
+    ],
+    "offset": [
+      0.0,
+      0.46,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1504,
+    "vertex_count": 1574,
+    "mesh_count": 3,
+    "primitive_count": 10,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 68160,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-ping-pong-table.glb",
+    "thumbnail": "low-poly-ping-pong-table.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "top",
+      "node": "Top"
+    },
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "props",
+      "node": "Props"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Legs · Ping Pong Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Casters · Ping Pong Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Caster hubs · Ping Pong Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Paddle faces · Ping Pong Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Paddle handles · Ping Pong Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Ball · Ping Pong Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Tabletop · Ping Pong Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Lines · Ping Pong Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Net · Ping Pong Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly gym and sports set (GT-PP)",
+      "tools/yard.py and tools/specs_gym.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "gym_sports": {
+      "family": "low-poly-game-tables",
+      "design_id": "GT-PP",
+      "shape": "ping-pong-table",
+      "static": true,
+      "role": "ping-pong-table"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-ping-pong-table-lod1.glb",
+      "triangle_count": 1112,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-ping-pong-table-lod2.glb",
+      "triangle_count": 760,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-game-tables",
+    "collection_ids": [
+      "low-poly-game-tables"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

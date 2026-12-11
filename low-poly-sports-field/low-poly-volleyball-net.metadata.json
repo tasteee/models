@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "3d719698-4841-58f7-93e0-7efa5e3573f1",
+  "name": "Low-Poly Volleyball Net",
+  "slug": "low-poly-volleyball-net",
+  "description": "Volleyball net on padded posts with round bases, white top and bottom bands and red-and-white antennas.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "sports-equipment",
+    "goals-and-nets"
+  ],
+  "tags": [
+    "sports",
+    "volleyball",
+    "court",
+    "gym",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "basketball hoop",
+    "soccer goal",
+    "tennis net",
+    "volleyball net",
+    "bleachers",
+    "hockey goal",
+    "Volleyball Net"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 10.4,
+    "height": 3.2,
+    "depth": 0.570634,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -5.2,
+      0.0,
+      -0.285317
+    ],
+    "max": [
+      5.2,
+      3.2,
+      0.285317
+    ],
+    "center": [
+      0.0,
+      1.6,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rope"
+  ],
+  "colors": [
+    "blue",
+    "black",
+    "white"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      10.4,
+      3.2,
+      0.570634
+    ],
+    "offset": [
+      0.0,
+      1.6,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1784,
+    "vertex_count": 2744,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 103592,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-volleyball-net.glb",
+    "thumbnail": "low-poly-volleyball-net.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "net",
+      "node": "Net"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Posts · Volleyball Net",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Post bases · Volleyball Net",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Post pads · Volleyball Net",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Net bands · Volleyball Net",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Net · Volleyball Net",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Antennas · Volleyball Net",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly gym and sports set (SF-VN)",
+      "tools/yard.py and tools/specs_gym.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "gym_sports": {
+      "family": "low-poly-sports-field",
+      "design_id": "SF-VN",
+      "shape": "volleyball-net",
+      "static": true,
+      "role": "volleyball-net"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-volleyball-net-lod1.glb",
+      "triangle_count": 1676,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-volleyball-net-lod2.glb",
+      "triangle_count": 948,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-sports-field",
+    "collection_ids": [
+      "low-poly-sports-field"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

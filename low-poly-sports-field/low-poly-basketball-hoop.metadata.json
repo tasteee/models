@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "8c14eaf8-dc56-5858-b40f-bb0458674e9a",
+  "name": "Low-Poly Portable Basketball Hoop",
+  "slug": "low-poly-basketball-hoop",
+  "description": "Portable driveway basketball hoop: a wheeled base, an angled pole, a white backboard with red lines and an orange rim with a white net at 10 ft.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "sports-equipment",
+    "goals-and-nets"
+  ],
+  "tags": [
+    "sports",
+    "basketball",
+    "driveway",
+    "park",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "basketball hoop",
+    "soccer goal",
+    "tennis net",
+    "volleyball net",
+    "bleachers",
+    "hockey goal",
+    "Portable Basketball Hoop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.4,
+    "height": 3.62,
+    "depth": 1.559764,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.7,
+      0.0,
+      -0.779882
+    ],
+    "max": [
+      0.7,
+      3.62,
+      0.779882
+    ],
+    "center": [
+      0.0,
+      1.81,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "black",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.4,
+      3.62,
+      1.559764
+    ],
+    "offset": [
+      0.0,
+      1.81,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1892,
+    "vertex_count": 2484,
+    "mesh_count": 3,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 99176,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-basketball-hoop.glb",
+    "thumbnail": "low-poly-basketball-hoop.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "net",
+      "node": "Net"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Backboard · Portable Basketball Hoop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Backboard frame · Portable Basketball Hoop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Backboard lines · Portable Basketball Hoop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Base · Portable Basketball Hoop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Wheels · Portable Basketball Hoop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Wheel hubs · Portable Basketball Hoop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Pole · Portable Basketball Hoop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Rim · Portable Basketball Hoop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Net · Portable Basketball Hoop",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly gym and sports set (SF-BH)",
+      "tools/yard.py and tools/specs_gym.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "gym_sports": {
+      "family": "low-poly-sports-field",
+      "design_id": "SF-BH",
+      "shape": "basketball-hoop",
+      "static": true,
+      "role": "basketball-hoop"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-basketball-hoop-lod1.glb",
+      "triangle_count": 1254,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-basketball-hoop-lod2.glb",
+      "triangle_count": 1036,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-sports-field",
+    "collection_ids": [
+      "low-poly-sports-field"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
