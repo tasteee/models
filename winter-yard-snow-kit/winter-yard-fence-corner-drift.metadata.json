@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "4a711d41-c8bb-5ac5-8d5d-3de0feab782f",
+  "slug": "winter-yard-fence-corner-drift",
+  "name": "Inside Fence Corner Snow Drift",
+  "description": "Place origin at the corner of the inside fence faces; Blender quadrant +X +Y (glTF +X -Z). Main heap leaves a 19 mm margin to both fence faces. No extra collision.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "winter",
+    "snow",
+    "modular"
+  ],
+  "aliases": [
+    "Winter Town After Dark",
+    "Winter Yard Snow",
+    "Comanche"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.161,
+    "height": 0.266512,
+    "depth": 1.251,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.019,
+      0.0018,
+      -1.27
+    ],
+    "max": [
+      1.18,
+      0.268312,
+      -0.019
+    ],
+    "center": [
+      0.5995,
+      0.135056,
+      -0.6445
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "inside-fence-corner",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "snow"
+  ],
+  "colors": [
+    "white",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "inside-fence-corner",
+      "type": "attachment",
+      "node": "winter-yard-fence-corner-drift::inside-fence-corner",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "side-1",
+      "type": "attachment",
+      "node": "winter-yard-fence-corner-drift::side-1",
+      "position": [
+        1.2192,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "side-2",
+      "type": "attachment",
+      "node": "winter-yard-fence-corner-drift::side-2",
+      "position": [
+        0.0,
+        0.0,
+        -1.2192
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 196,
+    "vertex_count": 400,
+    "mesh_count": 2,
+    "primitive_count": 8,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 16956,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-yard-fence-corner-drift.glb",
+    "thumbnail": "winter-yard-fence-corner-drift.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Place origin at the corner of the inside fence faces; Blender quadrant +X +Y (glTF +X -Z). Main heap leaves a 19 mm margin to both fence faces. No extra collision."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Hand-authored original stylized Blender geometry."
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a893dc65-3ebe-5eb5-bf57-0a5cbdf18099",
+  "slug": "winter-creek-edge-ice-two-meter",
+  "name": "Creek bank shelf ice · 2 m",
+  "description": "Continuous shore ice repeats along the stepped bank, leaving the deep channel clear.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "winter"
+  ],
+  "aliases": [
+    "Winter Creek Edges",
+    "Comanche",
+    "winter after dark",
+    "river"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.0,
+    "height": 0.0251,
+    "depth": 0.57,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.0,
+      0.0,
+      0.34
+    ],
+    "max": [
+      1.0,
+      0.0251,
+      0.91
+    ],
+    "center": [
+      0.0,
+      0.01255,
+      0.625
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ice"
+  ],
+  "colors": [
+    "warm-white",
+    "blue-gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "attachment_points": [
+    {
+      "id": "bank-left-waterline",
+      "type": "attachment",
+      "node": "winter-creek-edge-ice-two-meter::bank-left-waterline",
+      "position": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "bank-right-waterline",
+      "type": "attachment",
+      "node": "winter-creek-edge-ice-two-meter::bank-right-waterline",
+      "position": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 392,
+    "vertex_count": 764,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 24296,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-creek-edge-ice-two-meter.glb",
+    "thumbnail": "winter-creek-edge-ice-two-meter.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Same transform as creek-bank-stepped-two-meter. Repeat at 2 m centers along local X; +Z GLB toward water. Ice top +0.023 m relative to the existing waterline.",
+      "status": "Generic reusable winter game art; not historically surveyed."
+    },
+    "winter_town_v1": {
+      "material_slots": [
+        "Ice - cool facets",
+        "Ice - fresh frost",
+        "Ice - hairline stress",
+        "Ice - shore edge"
+      ],
+      "water_or_light_behavior": "Runtime systems not implemented."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

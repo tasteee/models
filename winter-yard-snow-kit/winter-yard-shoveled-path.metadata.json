@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a59730d3-12b0-5c5d-bddd-ab1c5e0d87ad",
+  "slug": "winter-yard-shoveled-path",
+  "name": "Shoveled Path Edge Pair",
+  "description": "Connect path-entry to path-exit on 96-in increments along Blender +Y / glTF -Z. Each run preserves a 36-in clear center and fits a 54-in outer width. Use over an existing path. No center mesh or added collision.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "winter",
+    "snow",
+    "modular"
+  ],
+  "aliases": [
+    "Winter Town After Dark",
+    "Winter Yard Snow",
+    "Comanche"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.3716,
+    "height": 0.155169,
+    "depth": 2.4384,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6858,
+      0.002,
+      -2.4384
+    ],
+    "max": [
+      0.6858,
+      0.157169,
+      0.0
+    ],
+    "center": [
+      0.0,
+      0.079585,
+      -1.2192
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "path-entry",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "snow"
+  ],
+  "colors": [
+    "white",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "path-entry",
+      "type": "attachment",
+      "node": "winter-yard-shoveled-path::path-entry",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "path-exit",
+      "type": "attachment",
+      "node": "winter-yard-shoveled-path::path-exit",
+      "position": [
+        0.0,
+        0.0,
+        -2.4384
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "clear-left",
+      "type": "attachment",
+      "node": "winter-yard-shoveled-path::clear-left",
+      "position": [
+        -0.4572,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "clear-right",
+      "type": "attachment",
+      "node": "winter-yard-shoveled-path::clear-right",
+      "position": [
+        0.4572,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1164,
+    "vertex_count": 2388,
+    "mesh_count": 16,
+    "primitive_count": 64,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 94892,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-yard-shoveled-path.glb",
+    "thumbnail": "winter-yard-shoveled-path.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Connect path-entry to path-exit on 96-in increments along Blender +Y / glTF -Z. Each run preserves a 36-in clear center and fits a 54-in outer width. Use over an existing path. No center mesh or added collision."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Hand-authored original stylized Blender geometry."
+  }
+}

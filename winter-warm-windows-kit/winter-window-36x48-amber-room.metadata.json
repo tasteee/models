@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f61e1992-4519-50ca-ba02-6e15b3b8be60",
+  "slug": "winter-window-36x48-amber-room",
+  "name": "36 × 48 amber evening room",
+  "description": "Warm opaque interior proxy with trim and a low table silhouette; fit behind the shared narrow opening.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "winter",
+    "after-dark",
+    "residential"
+  ],
+  "aliases": [
+    "Comanche",
+    "Warm Window Inserts",
+    "winter window 36x48 amber room"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.889,
+    "height": 1.2065,
+    "depth": 0.042545,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4445,
+      0.0,
+      -0.142875
+    ],
+    "max": [
+      0.4445,
+      1.2065,
+      -0.10033
+    ],
+    "center": [
+      0.0,
+      0.60325,
+      -0.121603
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "datum",
+      "type": "attachment",
+      "node": "mount::datum",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 256,
+    "vertex_count": 360,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 16684,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-window-36x48-amber-room.glb",
+    "thumbnail": "winter-window-36x48-amber-room.webp"
+  },
+  "extensions": {
+    "fit": {
+      "datum": "opening bottom-center at wall midplane",
+      "forward_glTF": "+Z toward street",
+      "authored_units": "meters",
+      "added_collision": false,
+      "rough_opening_in": [
+        36,
+        48
+      ],
+      "rough_opening_m": [
+        0.9144,
+        1.2192
+      ],
+      "wall_depth_m": 0.1524,
+      "rear_wall_plane_m": -0.0762,
+      "exterior": "local +Z",
+      "sill_in": 36,
+      "profile_status": "Matches published commercial opening art"
+    },
+    "emission_control": {
+      "default": "on",
+      "live_light": false,
+      "scope": "Clone or override the material for each placed instance. Set emission color first, then strength. Do not mutate the library-wide shared material.",
+      "channels": {
+        "luminaire": {
+          "face_nodes": [
+            "Amber_Room_Panel"
+          ],
+          "material_name": "WinterRoom_Amber_Emission",
+          "example_on_hex": "#ffb46f",
+          "example_on_strength": 1.32,
+          "off_strength": 0
+        }
+      }
+    }
+  },
+  "provenance": {
+    "creation_method": "Original stylized low-poly Blender game art, not a historical reconstruction."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

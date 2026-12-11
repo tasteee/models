@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "961c428c-2b09-5930-be04-0a646a13ba55",
+  "slug": "winter-pavilion-eave-frost",
+  "name": "Pavilion eave frost and icicles",
+  "description": "Thin windpacked snow and hanging frost on the existing pavilion reference beam, preserving rooflines and posts.",
+  "category": "architecture",
+  "subcategories": [
+    "trim"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "winter"
+  ],
+  "aliases": [
+    "Winter Park Details",
+    "Comanche",
+    "winter after dark",
+    "pavilion"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 6.24,
+    "height": 0.152898,
+    "depth": 0.176317,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -3.12,
+      -0.101298,
+      -0.079271
+    ],
+    "max": [
+      3.12,
+      0.0516,
+      0.097046
+    ],
+    "center": [
+      0.0,
+      -0.024849,
+      0.008888
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "snow",
+    "ice"
+  ],
+  "colors": [
+    "warm-white",
+    "blue-gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "attachment_points": [
+    {
+      "id": "beam-top-center",
+      "type": "attachment",
+      "node": "winter-pavilion-eave-frost::beam-top-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "beam-left",
+      "type": "attachment",
+      "node": "winter-pavilion-eave-frost::beam-left",
+      "position": [
+        -3.185,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "beam-right",
+      "type": "attachment",
+      "node": "winter-pavilion-eave-frost::beam-right",
+      "position": [
+        3.185,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 572,
+    "vertex_count": 1213,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 36364,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-pavilion-eave-frost.glb",
+    "thumbnail": "winter-pavilion-eave-frost.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Eave beam-top center. Fits straight 6.37 m × 0.17 m beam. Prior civic fixture position Blender (-0.4,-2.28,2.304), GLB (-0.4,2.304,2.28); icicles hang on GLB +Z exterior.",
+      "status": "Generic reusable winter game art; not historically surveyed."
+    },
+    "winter_town_v1": {
+      "material_slots": [
+        "Ice - fresh frost",
+        "Snow - brushed crystals",
+        "Snow - cold underside",
+        "Snow - soft cream"
+      ],
+      "water_or_light_behavior": "Runtime systems not implemented."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

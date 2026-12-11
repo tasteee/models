@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b90075d1-3782-5edd-b94f-2db3d2d3f68d",
+  "slug": "winter-sign-rail-panel-96x18",
+  "name": "Rail-mounted market sign, 96 × 18 in",
+  "description": "Continuous glowing diffuser on a 144-inch Main Street rail.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "winter",
+    "Comanche",
+    "material swap"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.4572,
+    "depth": 0.07854,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2192,
+      -0.2286,
+      0.00034
+    ],
+    "max": [
+      1.2192,
+      0.2286,
+      0.07888
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.03961
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "winter-sign-rail-panel-96x18::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1016,
+    "vertex_count": 1552,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 52932,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-sign-rail-panel-96x18.glb",
+    "thumbnail": "winter-sign-rail-panel-96x18.webp"
+  },
+  "extensions": {
+    "emission_control": {
+      "default": "off",
+      "channels": {
+        "face": {
+          "material_name": "winter-sign-rail-panel-96x18_face_Emission",
+          "node": "Diffuser_face",
+          "default_strength": 0,
+          "suggested_on_strength": 2.8
+        }
+      },
+      "light_or_timing_controller_included": false,
+      "optional_preview_behavior": "Toggle or dim the emitting material only."
+    },
+    "fit": {
+      "source_mount": "mainstreet-sign-mount-rail-144, existing sign-face-center datum at glTF local +Z=2.5 in",
+      "offset_glb_m": [
+        0,
+        0,
+        0.0015
+      ],
+      "note": "Match centered mount and +Z toward street; the shim avoids coplanar host faces. Remove the former tenant insert if replacing it."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

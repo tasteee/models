@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0c3b1e06-3b25-53d1-9e40-9bda3f8b2eb3",
+  "slug": "winter-sign-tenant-52x10-5",
+  "name": "Warm tenant sign insert, 52 × 10½ in",
+  "description": "Warm backlit graphic insert for a shared highway tenant sign.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "winter",
+    "Comanche",
+    "material swap"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.3208,
+    "height": 0.2667,
+    "depth": 0.037815,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6604,
+      -0.13335,
+      0.000115
+    ],
+    "max": [
+      0.6604,
+      0.13335,
+      0.03793
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.019023
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "winter-sign-tenant-52x10-5::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 936,
+    "vertex_count": 1312,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 41584,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-sign-tenant-52x10-5.glb",
+    "thumbnail": "winter-sign-tenant-52x10-5.webp"
+  },
+  "extensions": {
+    "emission_control": {
+      "default": "off",
+      "channels": {
+        "face": {
+          "material_name": "winter-sign-tenant-52x10-5_face_Emission",
+          "node": "Diffuser_face",
+          "default_strength": 0,
+          "suggested_on_strength": 2.8
+        }
+      },
+      "light_or_timing_controller_included": false,
+      "optional_preview_behavior": "Toggle or dim the emitting material only."
+    },
+    "fit": {
+      "source_mount": "52 × 10½ in highway tenant aperture",
+      "offset_glb_m": [
+        0,
+        0,
+        0.0015
+      ],
+      "note": "Match centered mount and +Z toward street; the shim avoids coplanar host faces. Remove the former tenant insert if replacing it."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

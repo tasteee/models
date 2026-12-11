@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "23caef66-4406-56cb-9542-219ae0213ed9",
+  "slug": "winter-picnic-table-snow",
+  "name": "Snowpack for park picnic table",
+  "description": "Irregular cap on original tabletop and bench seats; leaves timber edges, overhang and frame readable.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "winter"
+  ],
+  "aliases": [
+    "Winter Park Details",
+    "Comanche",
+    "winter after dark",
+    "pavilion"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.285,
+    "height": 0.379872,
+    "depth": 1.826435,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.095,
+      0.492,
+      -0.912467
+    ],
+    "max": [
+      1.19,
+      0.871872,
+      0.913968
+    ],
+    "center": [
+      0.0475,
+      0.681936,
+      0.00075
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "snow"
+  ],
+  "colors": [
+    "warm-white",
+    "blue-gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "attachment_points": [
+    {
+      "id": "table-origin",
+      "type": "attachment",
+      "node": "winter-picnic-table-snow::table-origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "top-plank-center",
+      "type": "attachment",
+      "node": "winter-picnic-table-snow::top-plank-center",
+      "position": [
+        0.06,
+        0.7935,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 708,
+    "vertex_count": 1278,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 37852,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-picnic-table-snow.glb",
+    "thumbnail": "winter-picnic-table-snow.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Place at exact same origin and yaw as park-fixed-overhang-picnic-table. Tabletop and seat heights derive from the host planks.",
+      "status": "Generic reusable winter game art; not historically surveyed."
+    },
+    "winter_town_v1": {
+      "material_slots": [
+        "Snow - brushed crystals",
+        "Snow - cold underside",
+        "Snow - soft cream"
+      ],
+      "water_or_light_behavior": "Runtime systems not implemented."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

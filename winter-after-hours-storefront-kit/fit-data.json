@@ -1,0 +1,53 @@
+{
+  "bays": [
+    {
+      "asset": "winter-shop-96x60-roll-grille",
+      "host": "storefront-window-96x60.glb",
+      "opening_bottom_center_m": [
+        -2.8702,
+        0.6096,
+        0
+      ],
+      "insert_front_glTF_m": -0.083185,
+      "host_back_glTF_m": -0.055372,
+      "minimum_whole_mesh_depth_separation_m": 0.027813
+    },
+    {
+      "asset": "winter-shop-96x60-closed-blinds",
+      "host": "storefront-window-96x60.glb",
+      "opening_bottom_center_m": [
+        0.1778,
+        0.6096,
+        0
+      ],
+      "insert_front_glTF_m": -0.081737,
+      "host_back_glTF_m": -0.055372,
+      "minimum_whole_mesh_depth_separation_m": 0.026365
+    },
+    {
+      "asset": "winter-shop-76x84-door-shutter",
+      "host": "storefront-double-frame.glb",
+      "opening_bottom_center_m": [
+        3.2258,
+        0.0127,
+        0
+      ],
+      "insert_front_glTF_m": -0.078105,
+      "host_back_glTF_m": -0.076073,
+      "minimum_whole_mesh_depth_separation_m": 0.002032
+    }
+  ],
+  "real_host_geometry": true,
+  "static_art_only": true,
+  "check": "Full meshes confined behind interior wall plane and behind the rear-most host-frame point; tested X and height aperture.",
+  "open_sign_between_center_storefront_glass_and_grille": {
+    "mount_offset_from_opening_center_glTF_m": [
+      0.0508,
+      1.2954,
+      -0.0762
+    ],
+    "clearance_to_glass_m": 0.021971,
+    "clearance_to_grille_m": 0.014859,
+    "containment": "Entire sign X/Y footprint lies within middle glass lite projection."
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f8f7cc47-bf5d-5be8-b0c7-9b46163573e6",
+  "slug": "winter-pavilion-post-footing-snow",
+  "name": "Patchy snow around pavilion post",
+  "description": "Small windpacked lobes and straw tips wrap an empty opening at the upright.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "winter"
+  ],
+  "aliases": [
+    "Winter Park Details",
+    "Comanche",
+    "winter after dark",
+    "pavilion"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.805,
+    "height": 0.117152,
+    "depth": 0.571131,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.37,
+      -0.003,
+      -0.330782
+    ],
+    "max": [
+      0.435,
+      0.114152,
+      0.240349
+    ],
+    "center": [
+      0.0325,
+      0.055576,
+      -0.045216
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "snow"
+  ],
+  "colors": [
+    "warm-white",
+    "blue-gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "post-base-gap",
+      "type": "attachment",
+      "node": "winter-pavilion-post-footing-snow::post-base-gap",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1184,
+    "vertex_count": 2211,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 63848,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-pavilion-post-footing-snow.glb",
+    "thumbnail": "winter-pavilion-post-footing-snow.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ground datum at center of open base; aligns around a post up to 0.13 m square.",
+      "status": "Generic reusable winter game art; not historically surveyed."
+    },
+    "winter_town_v1": {
+      "material_slots": [
+        "Snow - brushed crystals",
+        "Snow - cold underside",
+        "Snow - soft cream",
+        "Winter grass - old straw"
+      ],
+      "water_or_light_behavior": "Runtime systems not implemented."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}

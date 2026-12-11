@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "6909a47c-c279-574c-a422-2f12ba0a158c",
+  "slug": "winter-fx-chimney-smoke",
+  "name": "Chimney smoke wisps",
+  "description": "Broad overlapping wisps for the chimney outlet.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "winter",
+    "Comanche",
+    "particle"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.457835,
+    "height": 0.936243,
+    "depth": 0.357888,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.162914,
+      0.013174,
+      -0.205646
+    ],
+    "max": [
+      0.294921,
+      0.949418,
+      0.152242
+    ],
+    "center": [
+      0.066004,
+      0.481296,
+      -0.026702
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": false,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "emitter",
+      "type": "attachment",
+      "node": "winter-fx-chimney-smoke::emitter",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 140,
+    "vertex_count": 420,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 20924,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-fx-chimney-smoke.glb",
+    "thumbnail": "winter-fx-chimney-smoke.webp"
+  },
+  "extensions": {
+    "emitter_hints": {
+      "node": "winter-fx-chimney-smoke::emitter",
+      "direction_local_gltf": [
+        0,
+        1,
+        0
+      ],
+      "mesh_preset": true,
+      "animation_exported": false,
+      "game_system_required": true,
+      "wind_factor": 0.22,
+      "suggested_lifetime_s": 3.4,
+      "non_colliding": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

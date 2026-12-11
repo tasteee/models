@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "5fc74a33-5dbc-5fa9-b6cc-001b88bab53c",
+  "slug": "winter-sign-rail-split-96x18",
+  "name": "Rail-mounted split-lamp sign, 96 × 18 in",
+  "description": "Two independently addressable lit zones; an optional flicker preset is documented.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "winter",
+    "Comanche",
+    "material swap"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.4384,
+    "height": 0.4572,
+    "depth": 0.07854,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2192,
+      -0.2286,
+      0.00034
+    ],
+    "max": [
+      1.2192,
+      0.2286,
+      0.07888
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.03961
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "winter-sign-rail-split-96x18::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1224,
+    "vertex_count": 1836,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 62492,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-sign-rail-split-96x18.glb",
+    "thumbnail": "winter-sign-rail-split-96x18.webp"
+  },
+  "extensions": {
+    "emission_control": {
+      "default": "off",
+      "channels": {
+        "left": {
+          "material_name": "winter-sign-rail-split-96x18_left_Emission",
+          "node": "Diffuser_left",
+          "default_strength": 0,
+          "suggested_on_strength": 2.8
+        },
+        "right": {
+          "material_name": "winter-sign-rail-split-96x18_right_Emission",
+          "node": "Diffuser_right",
+          "default_strength": 0,
+          "suggested_on_strength": 1.9
+        }
+      },
+      "light_or_timing_controller_included": false,
+      "optional_preview_behavior": "Independently change left and right strength; game owns flicker."
+    },
+    "fit": {
+      "source_mount": "mainstreet-sign-mount-rail-144, existing sign-face-center datum at glTF local +Z=2.5 in",
+      "offset_glb_m": [
+        0,
+        0,
+        0.0015
+      ],
+      "note": "Match centered mount and +Z toward street; the shim avoids coplanar host faces. Remove the former tenant insert if replacing it."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

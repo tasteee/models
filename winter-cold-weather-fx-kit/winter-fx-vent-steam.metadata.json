@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "9452d752-346e-52e1-82eb-e798db351072",
+  "slug": "winter-fx-vent-steam",
+  "name": "Ground vent steam wisps",
+  "description": "A thin rising exhaust wisps mesh for a vent outlet.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "winter",
+    "Comanche",
+    "particle"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.19952,
+    "height": 0.722938,
+    "depth": 0.188452,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.059405,
+      0.030074,
+      -0.089325
+    ],
+    "max": [
+      0.140115,
+      0.753011,
+      0.099127
+    ],
+    "center": [
+      0.040355,
+      0.391543,
+      0.004901
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": false,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "emitter",
+      "type": "attachment",
+      "node": "winter-fx-vent-steam::emitter",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 160,
+    "vertex_count": 480,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 23732,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-fx-vent-steam.glb",
+    "thumbnail": "winter-fx-vent-steam.webp"
+  },
+  "extensions": {
+    "emitter_hints": {
+      "node": "winter-fx-vent-steam::emitter",
+      "direction_local_gltf": [
+        0,
+        1,
+        0
+      ],
+      "mesh_preset": true,
+      "animation_exported": false,
+      "game_system_required": true,
+      "wind_factor": 0.22,
+      "suggested_lifetime_s": 3.4,
+      "non_colliding": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "83f606de-0010-5c08-9c9a-3d6602ae9c8a",
+  "slug": "winter-window-36x48-half-curtains",
+  "name": "36 × 48 half-drawn curtains",
+  "description": "Pleated oxide red fabric leaves an asymmetrical warm gap; removable inserts do not replace glazing.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "winter",
+    "after-dark",
+    "residential"
+  ],
+  "aliases": [
+    "Comanche",
+    "Warm Window Inserts",
+    "winter window 36x48 half curtains"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.87376,
+    "height": 1.17094,
+    "depth": 0.070294,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.43688,
+      0.02286,
+      -0.154305
+    ],
+    "max": [
+      0.43688,
+      1.1938,
+      -0.084011
+    ],
+    "center": [
+      0.0,
+      0.60833,
+      -0.119158
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "datum",
+      "type": "attachment",
+      "node": "mount::datum.001",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 168,
+    "vertex_count": 332,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 15200,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-window-36x48-half-curtains.glb",
+    "thumbnail": "winter-window-36x48-half-curtains.webp"
+  },
+  "extensions": {
+    "fit": {
+      "datum": "opening bottom-center at wall midplane",
+      "forward_glTF": "+Z toward street",
+      "authored_units": "meters",
+      "added_collision": false,
+      "rough_opening_in": [
+        36,
+        48
+      ],
+      "rough_opening_m": [
+        0.9144,
+        1.2192
+      ],
+      "wall_depth_m": 0.1524,
+      "rear_wall_plane_m": -0.0762,
+      "exterior": "local +Z",
+      "sill_in": 36,
+      "profile_status": "Matches published commercial opening art"
+    },
+    "emission_control": {
+      "default": "on",
+      "live_light": false,
+      "scope": "Clone or override the material for each placed instance. Set emission color first, then strength. Do not mutate the library-wide shared material.",
+      "channels": {
+        "luminaire": {
+          "face_nodes": [
+            "Curtain_Room_Panel"
+          ],
+          "material_name": "WinterRoom_CurtainRoom_Emission",
+          "example_on_hex": "#ffd299",
+          "example_on_strength": 1.5,
+          "off_strength": 0
+        }
+      }
+    }
+  },
+  "provenance": {
+    "creation_method": "Original stylized low-poly Blender game art, not a historical reconstruction."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

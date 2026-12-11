@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "62944638-c89b-5929-a43e-e60c0f753e8c",
+  "slug": "winter-window-96x60-occupied-shop",
+  "name": "96 × 60 occupied shop insert",
+  "description": "Amber three-bay shop interior with pendant and service counter silhouettes behind the shared storefront pane set.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "winter",
+    "after-dark",
+    "storefront"
+  ],
+  "aliases": [
+    "Comanche",
+    "Warm Window Inserts",
+    "winter window 96x60 occupied shop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.39268,
+    "height": 1.50114,
+    "depth": 0.079121,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.19634,
+      0.0,
+      -0.177165
+    ],
+    "max": [
+      1.19634,
+      1.50114,
+      -0.098044
+    ],
+    "center": [
+      0.0,
+      0.75057,
+      -0.137604
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "datum",
+      "type": "attachment",
+      "node": "mount::datum.002",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 332,
+    "vertex_count": 696,
+    "mesh_count": 4,
+    "primitive_count": 7,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 30932,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-window-96x60-occupied-shop.glb",
+    "thumbnail": "winter-window-96x60-occupied-shop.webp"
+  },
+  "extensions": {
+    "fit": {
+      "datum": "opening bottom-center at wall midplane",
+      "forward_glTF": "+Z toward street",
+      "authored_units": "meters",
+      "added_collision": false,
+      "rough_opening_in": [
+        96,
+        60
+      ],
+      "rough_opening_m": [
+        2.4384,
+        1.524
+      ],
+      "wall_depth_m": 0.1524,
+      "rear_wall_plane_m": -0.0762,
+      "exterior": "local +Z",
+      "sill_in": 24,
+      "profile_status": "Matches published commercial opening art"
+    },
+    "emission_control": {
+      "default": "on",
+      "live_light": false,
+      "scope": "Clone or override the material for each placed instance. Set emission color first, then strength. Do not mutate the library-wide shared material.",
+      "channels": {
+        "luminaire": {
+          "face_nodes": [
+            "Shop_Warm_Pane_1",
+            "Shop_Warm_Pane_2",
+            "Shop_Warm_Pane_3"
+          ],
+          "material_name": "WinterShop_Interior_Emission",
+          "example_on_hex": "#ffc48e",
+          "example_on_strength": 1.2,
+          "off_strength": 0
+        }
+      }
+    }
+  },
+  "provenance": {
+    "creation_method": "Original stylized low-poly Blender game art, not a historical reconstruction."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "33c7643d-0e66-5f0b-8fc1-eec76b458c5c",
+  "slug": "winter-shop-open-sign",
+  "name": "18 × 8 After Hours OPEN sign",
+  "description": "Generic indoor framed OPEN marker, visible by lettering shape while off. Digits and tubing are mesh, not a light source.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "winter",
+    "after-dark",
+    "storefront"
+  ],
+  "aliases": [
+    "Comanche",
+    "After-Hours Storefronts",
+    "winter shop open sign"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.4572,
+    "height": 0.2032,
+    "depth": 0.060833,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2286,
+      -0.1016,
+      0.007874
+    ],
+    "max": [
+      0.2286,
+      0.1016,
+      0.068707
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.038291
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "surface-mount-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "datum",
+      "type": "attachment",
+      "node": "mount::datum.003",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 592,
+    "vertex_count": 1021,
+    "mesh_count": 24,
+    "primitive_count": 25,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 55128,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-shop-open-sign.glb",
+    "thumbnail": "winter-shop-open-sign.webp"
+  },
+  "extensions": {
+    "fit": {
+      "datum": "center of mounting face",
+      "forward_glTF": "+Z toward street",
+      "authored_units": "meters",
+      "added_collision": false
+    },
+    "emission_control": {
+      "default": "off",
+      "live_light": false,
+      "scope": "Clone or override the material for each placed instance. Set emission color first, then strength. Do not mutate the library-wide shared material.",
+      "channels": {
+        "luminaire": {
+          "face_nodes": [
+            "OPEN tube",
+            "OPEN tube middle",
+            "OPEN tube.001",
+            "OPEN tube.002",
+            "OPEN tube.003",
+            "OPEN tube.004",
+            "OPEN tube.005",
+            "OPEN tube.006",
+            "OPEN tube.007",
+            "OPEN tube.008",
+            "OPEN tube.009",
+            "OPEN tube.010",
+            "OPEN tube.011",
+            "OPEN tube.012",
+            "OPEN tube.013",
+            "OPEN tube.014",
+            "OPEN tube.015",
+            "OPEN tube.016",
+            "OPEN tube.017",
+            "OPEN tube.018",
+            "OPEN tube.019",
+            "OPEN tube.020",
+            "OPEN tube.021"
+          ],
+          "material_name": "WinterAfter_Open_Emission",
+          "example_on_hex": "#ff7666",
+          "example_on_strength": 1.9,
+          "off_strength": 0
+        }
+      }
+    }
+  },
+  "provenance": {
+    "creation_method": "Original stylized low-poly Blender game art, not a historical reconstruction."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "92a1d546-c3d9-51c8-a411-2e27c8f681a6",
+  "slug": "winter-shop-entry-bulkhead",
+  "name": "8 × 12 warm entrance bulkhead",
+  "description": "Dark cast-metal caged entry fixture with controllable warm frosted lens and a downward emitter locator.",
+  "category": "lighting",
+  "subcategories": [
+    "wall-lights"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "winter",
+    "after-dark",
+    "storefront"
+  ],
+  "aliases": [
+    "Comanche",
+    "After-Hours Storefronts",
+    "winter shop entry bulkhead"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.2032,
+    "height": 0.3048,
+    "depth": 0.108133,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1016,
+      -0.1524,
+      0.000254
+    ],
+    "max": [
+      0.1016,
+      0.1524,
+      0.108388
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.054321
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "surface-mount-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "emitter",
+      "type": "attachment",
+      "node": "mount::emitter",
+      "position": [
+        0.0,
+        -0.02286,
+        0.107188
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "datum",
+      "type": "attachment",
+      "node": "mount::datum.004",
+      "position": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 280,
+    "vertex_count": 428,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 18516,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-shop-entry-bulkhead.glb",
+    "thumbnail": "winter-shop-entry-bulkhead.webp"
+  },
+  "extensions": {
+    "fit": {
+      "datum": "center of mounting face",
+      "forward_glTF": "+Z toward street",
+      "authored_units": "meters",
+      "added_collision": false
+    },
+    "emission_control": {
+      "default": "on",
+      "live_light": false,
+      "scope": "Clone or override the material for each placed instance. Set emission color first, then strength. Do not mutate the library-wide shared material.",
+      "channels": {
+        "luminaire": {
+          "face_nodes": [
+            "Bulkhead_Emission_Lens"
+          ],
+          "material_name": "WinterAfter_Bulkhead_Emission",
+          "example_on_hex": "#ffce96",
+          "example_on_strength": 1.8,
+          "off_strength": 0
+        }
+      }
+    },
+    "emitter_datum": {
+      "node": "mount::emitter",
+      "position_m": [
+        0,
+        -0.02286,
+        0.107188
+      ],
+      "direction_local_gltf": [
+        0,
+        -1,
+        0
+      ],
+      "kind": "locator_only",
+      "punctual_light_packed": false
+    }
+  },
+  "provenance": {
+    "creation_method": "Original stylized low-poly Blender game art, not a historical reconstruction."
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  }
+}

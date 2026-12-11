@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "85da66ed-0657-538a-8059-1a9959e1d975",
+  "slug": "winter-trailhead-map-and-lamp",
+  "name": "Winter trailhead map with amber lamp",
+  "description": "Standalone trail board with generic walking map graphics, snow cap and a single amber down-lamp.",
+  "category": "lighting",
+  "subcategories": [
+    "wall-lights"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "winter"
+  ],
+  "aliases": [
+    "Winter Park Details",
+    "Comanche",
+    "winter after dark",
+    "pavilion"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.61,
+    "height": 1.949891,
+    "depth": 0.502,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.805,
+      0.0,
+      -0.177
+    ],
+    "max": [
+      0.805,
+      1.949891,
+      0.325
+    ],
+    "center": [
+      0.0,
+      0.974945,
+      0.074
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "snow"
+  ],
+  "colors": [
+    "amber",
+    "brown",
+    "sage",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "trailhead-ground",
+      "type": "attachment",
+      "node": "winter-trailhead-map-and-lamp::trailhead-ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp-emitter",
+      "type": "attachment",
+      "node": "winter-trailhead-map-and-lamp::lamp-emitter",
+      "position": [
+        0.0,
+        1.697,
+        0.251
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lamp-aim",
+      "type": "attachment",
+      "node": "winter-trailhead-map-and-lamp::lamp-aim",
+      "position": [
+        0.0,
+        1.43,
+        0.105
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1027,
+    "vertex_count": 1635,
+    "mesh_count": 1,
+    "primitive_count": 13,
+    "material_count": 13,
+    "texture_count": 0,
+    "file_size_bytes": 71348,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "winter-trailhead-map-and-lamp.glb",
+    "thumbnail": "winter-trailhead-map-and-lamp.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ground datum; +Z GLB is front. Lamp emitter GLB (0,1.697,0.251) points at aim (0,1.43,0.105); switch Trail light - warm emissive material with any game light. Light/controller not embedded.",
+      "status": "Generic reusable winter game art; not historically surveyed."
+    },
+    "winter_town_v1": {
+      "material_slots": [
+        "Cedar - end grain",
+        "Cedar - weathered",
+        "Chilled iron",
+        "Map burgundy trail",
+        "Map creek blue",
+        "Map painted ivory",
+        "Map parchment",
+        "Map pine shade",
+        "Powdercoat - juniper",
+        "Snow - brushed crystals",
+        "Snow - cold underside",
+        "Snow - soft cream",
+        "Trail light - warm emissive"
+      ],
+      "water_or_light_behavior": "Runtime systems not implemented."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original authored low-poly Blender game art."
+  }
+}
