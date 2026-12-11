@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f049ab98-879b-5c8d-a2f1-f7082c33698e",
+  "slug": "roadcraft-cinder-fastback",
+  "name": "Cinder Fastback",
+  "description": "Late-1960s American fastback with a long sculpted hood, deep lamp buckets and split vertical tail lamps.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars",
+    "fastbacks"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "vehicle",
+    "separate-wheels",
+    "recolorable",
+    "unbranded",
+    "fastback"
+  ],
+  "aliases": [
+    "classic mustang inspired",
+    "late sixties pony coupe"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.090226,
+    "height": 1.297,
+    "depth": 4.9305,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.045113,
+      0.0,
+      -2.433
+    ],
+    "max": [
+      1.045113,
+      1.297,
+      2.4975
+    ],
+    "center": [
+      0.0,
+      0.6485,
+      0.03225
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-centered-car",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "painted-metal",
+    "steel",
+    "rubber",
+    "glass",
+    "leather"
+  ],
+  "colors": [
+    "green",
+    "gold"
+  ],
+  "environment": [
+    "outdoor",
+    "sheltered-outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wheel-front-left",
+      "type": "wheel-spin",
+      "node": "wheel_front_left",
+      "position": [
+        -0.766,
+        0.327,
+        1.33
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wheel-front-right",
+      "type": "wheel-spin",
+      "node": "wheel_front_right",
+      "position": [
+        0.766,
+        0.327,
+        1.33
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wheel-rear-left",
+      "type": "wheel-spin",
+      "node": "wheel_rear_left",
+      "position": [
+        -0.764,
+        0.347,
+        -1.381
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wheel-rear-right",
+      "type": "wheel-spin",
+      "node": "wheel_rear_right",
+      "position": [
+        0.764,
+        0.347,
+        -1.381
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 7914,
+    "vertex_count": 17080,
+    "mesh_count": 113,
+    "primitive_count": 115,
+    "material_count": 15,
+    "texture_count": 0,
+    "file_size_bytes": 528708,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "roadcraft-cinder-fastback.glb",
+    "thumbnail": "roadcraft-cinder-fastback.webp"
+  },
+  "extensions": {
+    "body_color_material": "paint_body",
+    "hood_color_material": "paint_hood",
+    "accent_color_material": "paint_accent",
+    "wheel_axes": [
+      {
+        "node": "wheel_front_left",
+        "position": [
+          -0.766,
+          0.327,
+          1.33
+        ],
+        "radius_m": 0.327,
+        "axle": "X",
+        "steer_node": "steer_front_left"
+      },
+      {
+        "node": "wheel_front_right",
+        "position": [
+          0.766,
+          0.327,
+          1.33
+        ],
+        "radius_m": 0.327,
+        "axle": "X",
+        "steer_node": "steer_front_right"
+      },
+      {
+        "node": "wheel_rear_left",
+        "position": [
+          -0.764,
+          0.347,
+          -1.381
+        ],
+        "radius_m": 0.347,
+        "axle": "X",
+        "steer_node": null
+      },
+      {
+        "node": "wheel_rear_right",
+        "position": [
+          0.764,
+          0.347,
+          -1.381
+        ],
+        "radius_m": 0.347,
+        "axle": "X",
+        "steer_node": null
+      }
+    ],
+    "runtime_animation_included": false,
+    "manufacturer_reference_only": true,
+    "queue_slot": 1,
+    "library_paint_channels": {
+      "body": "paint_body",
+      "hood": "paint_hood",
+      "accent": "paint_accent"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender car with unbranded exterior and individually riggable wheels."
+  }
+}

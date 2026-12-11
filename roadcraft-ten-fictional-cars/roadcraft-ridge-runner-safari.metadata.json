@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "228956f6-ca03-542a-b7fd-1170d1cef488",
+  "slug": "roadcraft-ridge-runner-safari",
+  "name": "Ridge Runner Safari",
+  "description": "Lifted vintage rear-engine sports coupe with round lamps, oversized raised rally arches, rack-mounted spare and restrained safari trim.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars",
+    "safari-coupes"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "cars",
+    "paintable",
+    "vehicle",
+    "safari-build",
+    "wheel-pivots"
+  ],
+  "aliases": [
+    "vintage safari coupe",
+    "forest rally car"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.948,
+    "height": 1.754108,
+    "depth": 4.413736,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.974,
+      0.0,
+      -2.181
+    ],
+    "max": [
+      0.974,
+      1.754108,
+      2.232736
+    ],
+    "center": [
+      0.0,
+      0.877054,
+      0.025868
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paint",
+    "rubber",
+    "steel",
+    "glass",
+    "alloy",
+    "fabric"
+  ],
+  "colors": [
+    "olive",
+    "amber",
+    "copper"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "steer-front-left",
+      "type": "steer-pivot",
+      "node": "steer_front_left",
+      "position": [
+        0.818,
+        0.357,
+        1.23
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wheel-front-left",
+      "type": "wheel-spin-pivot",
+      "node": "wheel_front_left",
+      "position": [
+        0.818,
+        0.357,
+        1.23
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "steer-front-right",
+      "type": "steer-pivot",
+      "node": "steer_front_right",
+      "position": [
+        -0.818,
+        0.357,
+        1.23
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wheel-front-right",
+      "type": "wheel-spin-pivot",
+      "node": "wheel_front_right",
+      "position": [
+        -0.818,
+        0.357,
+        1.23
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wheel-rear-left",
+      "type": "wheel-spin-pivot",
+      "node": "wheel_rear_left",
+      "position": [
+        0.818,
+        0.357,
+        -1.23
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wheel-rear-right",
+      "type": "wheel-spin-pivot",
+      "node": "wheel_rear_right",
+      "position": [
+        -0.818,
+        0.357,
+        -1.23
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 8934,
+    "vertex_count": 11064,
+    "mesh_count": 200,
+    "primitive_count": 202,
+    "material_count": 19,
+    "texture_count": 0,
+    "file_size_bytes": 411120,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "roadcraft-ridge-runner-safari.glb",
+    "thumbnail": "roadcraft-ridge-runner-safari.webp"
+  },
+  "extensions": {
+    "paint_materials": [
+      "paint_body",
+      "paint_hood",
+      "paint_accent"
+    ],
+    "wheel_spin_local_axis": [
+      1,
+      0,
+      0
+    ],
+    "steering_local_axis": [
+      0,
+      1,
+      0
+    ],
+    "static_pose": true,
+    "axle_spacing_m": 2.46,
+    "track_m": 1.636,
+    "queue_slot": 7,
+    "library_paint_channels": {
+      "body": "paint_body",
+      "hood": "paint_hood",
+      "accent": "paint_accent"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original Blender modeling; fictional unbranded vehicle inspired by period design vocabulary."
+  }
+}

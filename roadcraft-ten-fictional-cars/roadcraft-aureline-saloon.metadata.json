@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "aaf5e998-8c34-51bb-b523-c540ef239445",
+  "slug": "roadcraft-aureline-saloon",
+  "name": "Aureline Saloon",
+  "description": "Late-1960s French-inspired streamlined saloon with a glass lamp pod, a contrasting floating roof and spatted rear wheels.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars",
+    "saloons"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "vehicle",
+    "separate-wheels",
+    "recolorable",
+    "unbranded",
+    "saloon"
+  ],
+  "aliases": [
+    "citroen ds inspired",
+    "french streamlined sedan"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.046938,
+    "height": 1.398,
+    "depth": 5.14,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.023469,
+      0.0,
+      -2.541
+    ],
+    "max": [
+      1.023469,
+      1.398,
+      2.599
+    ],
+    "center": [
+      0.0,
+      0.699,
+      0.029
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-centered-car",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "painted-metal",
+    "steel",
+    "rubber",
+    "glass",
+    "leather"
+  ],
+  "colors": [
+    "green",
+    "cream"
+  ],
+  "environment": [
+    "outdoor",
+    "sheltered-outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wheel-front-left",
+      "type": "wheel-spin",
+      "node": "wheel_front_left",
+      "position": [
+        -0.744,
+        0.33,
+        1.326
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wheel-front-right",
+      "type": "wheel-spin",
+      "node": "wheel_front_right",
+      "position": [
+        0.744,
+        0.33,
+        1.326
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wheel-rear-left",
+      "type": "wheel-spin",
+      "node": "wheel_rear_left",
+      "position": [
+        -0.612,
+        0.33,
+        -1.512
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wheel-rear-right",
+      "type": "wheel-spin",
+      "node": "wheel_rear_right",
+      "position": [
+        0.612,
+        0.33,
+        -1.512
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 7548,
+    "vertex_count": 16319,
+    "mesh_count": 95,
+    "primitive_count": 97,
+    "material_count": 16,
+    "texture_count": 0,
+    "file_size_bytes": 497324,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "roadcraft-aureline-saloon.glb",
+    "thumbnail": "roadcraft-aureline-saloon.webp"
+  },
+  "extensions": {
+    "body_color_material": "paint_body",
+    "hood_color_material": "paint_hood",
+    "accent_color_material": "paint_accent",
+    "wheel_axes": [
+      {
+        "node": "wheel_front_left",
+        "position": [
+          -0.744,
+          0.33,
+          1.326
+        ],
+        "radius_m": 0.33,
+        "axle": "X",
+        "steer_node": "steer_front_left"
+      },
+      {
+        "node": "wheel_front_right",
+        "position": [
+          0.744,
+          0.33,
+          1.326
+        ],
+        "radius_m": 0.33,
+        "axle": "X",
+        "steer_node": "steer_front_right"
+      },
+      {
+        "node": "wheel_rear_left",
+        "position": [
+          -0.612,
+          0.33,
+          -1.512
+        ],
+        "radius_m": 0.33,
+        "axle": "X",
+        "steer_node": null
+      },
+      {
+        "node": "wheel_rear_right",
+        "position": [
+          0.612,
+          0.33,
+          -1.512
+        ],
+        "radius_m": 0.33,
+        "axle": "X",
+        "steer_node": null
+      }
+    ],
+    "runtime_animation_included": false,
+    "manufacturer_reference_only": true,
+    "queue_slot": 10,
+    "library_paint_channels": {
+      "body": "paint_body",
+      "hood": "paint_hood",
+      "accent": "paint_accent"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender car with unbranded exterior and individually riggable wheels."
+  }
+}

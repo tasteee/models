@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b618f585-3549-5ae5-bede-946dc6ea6bae",
+  "slug": "roadcraft-shopsparrow-kei-pickup",
+  "name": "Shopsparrow Kei Pickup",
+  "description": "Fictional early-1990s Japanese microtruck. Cab-over packaging, twin small optical lamps, actual ribbed cargo bed, separate side hinges and an open, supported rear tailgate.",
+  "category": "vehicles",
+  "subcategories": [
+    "pickup-trucks",
+    "kei-trucks"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "car",
+    "outdoor",
+    "unbranded",
+    "paint-customization",
+    "pivot-ready",
+    "kei-truck"
+  ],
+  "aliases": [
+    "Japanese microtruck",
+    "kei shop pickup",
+    "cab-over utility truck"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.665,
+    "height": 1.5815,
+    "depth": 3.6915,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.8325,
+      0.0,
+      -1.9715
+    ],
+    "max": [
+      0.8325,
+      1.5815,
+      1.72
+    ],
+    "center": [
+      0.0,
+      0.79075,
+      -0.12575
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paint",
+    "metal",
+    "glass",
+    "rubber",
+    "cloth"
+  ],
+  "colors": [
+    "green",
+    "beige",
+    "silver",
+    "black"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "dropside-right-hinge",
+      "type": "pivot",
+      "node": "dropside_right_hinge",
+      "position": [
+        -0.629,
+        0.748,
+        -0.718
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "dropside-left-hinge",
+      "type": "pivot",
+      "node": "dropside_left_hinge",
+      "position": [
+        0.629,
+        0.748,
+        -0.718
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tailgate-hinge",
+      "type": "pivot",
+      "node": "tailgate_hinge",
+      "position": [
+        0.0,
+        0.754,
+        -1.645
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wheel-front-right",
+      "type": "pivot",
+      "node": "wheel_front_right",
+      "position": [
+        -0.548,
+        0.255,
+        1.06
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "steer-front-right",
+      "type": "pivot",
+      "node": "steer_front_right",
+      "position": [
+        -0.548,
+        0.255,
+        1.06
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wheel-rear-right",
+      "type": "pivot",
+      "node": "wheel_rear_right",
+      "position": [
+        -0.548,
+        0.255,
+        -0.83
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wheel-front-left",
+      "type": "pivot",
+      "node": "wheel_front_left",
+      "position": [
+        0.548,
+        0.255,
+        1.06
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "steer-front-left",
+      "type": "pivot",
+      "node": "steer_front_left",
+      "position": [
+        0.548,
+        0.255,
+        1.06
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wheel-rear-left",
+      "type": "pivot",
+      "node": "wheel_rear_left",
+      "position": [
+        0.548,
+        0.255,
+        -0.83
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 5848,
+    "vertex_count": 9902,
+    "mesh_count": 198,
+    "primitive_count": 198,
+    "material_count": 17,
+    "texture_count": 0,
+    "file_size_bytes": 381604,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "roadcraft-shopsparrow-kei-pickup.glb",
+    "thumbnail": "roadcraft-shopsparrow-kei-pickup.webp"
+  },
+  "extensions": {
+    "material_channels": [
+      "paint_body",
+      "paint_hood",
+      "paint_accent"
+    ],
+    "wheel_spin_axis_local": [
+      1,
+      0,
+      0
+    ],
+    "front_steer_axis_local": [
+      0,
+      1,
+      0
+    ],
+    "nominal_visual_pose": "open-tailgate",
+    "design": "fictional unbranded",
+    "queue_slot": 8,
+    "library_paint_channels": {
+      "body": "paint_body",
+      "hood": "paint_hood",
+      "accent": "paint_accent"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender mesh and hand-assigned PBR materials. A fictional unbranded interpretation of a period vehicle type."
+  }
+}

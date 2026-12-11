@@ -1,0 +1,975 @@
+{
+  "units": "meters",
+  "forward": "+Z",
+  "up": "+Y",
+  "conditions": "Standalone static Blender exports. Named pivots are not runtime physics.",
+  "individual": {
+    "fastback": {
+      "model": "roadcraft-cinder-fastback",
+      "dimensions": {
+        "width": 2.090226,
+        "height": 1.297,
+        "depth": 4.9305,
+        "unit": "meters"
+      },
+      "front": "+Z",
+      "up": "+Y",
+      "wheelbase_m": 2.711,
+      "wheels": [
+        {
+          "node": "wheel_front_left",
+          "position": [
+            -0.766,
+            0.327,
+            1.33
+          ],
+          "radius_m": 0.327,
+          "axle": "X",
+          "steer_node": "steer_front_left"
+        },
+        {
+          "node": "wheel_front_right",
+          "position": [
+            0.766,
+            0.327,
+            1.33
+          ],
+          "radius_m": 0.327,
+          "axle": "X",
+          "steer_node": "steer_front_right"
+        },
+        {
+          "node": "wheel_rear_left",
+          "position": [
+            -0.764,
+            0.347,
+            -1.381
+          ],
+          "radius_m": 0.347,
+          "axle": "X",
+          "steer_node": null
+        },
+        {
+          "node": "wheel_rear_right",
+          "position": [
+            0.764,
+            0.347,
+            -1.381
+          ],
+          "radius_m": 0.347,
+          "axle": "X",
+          "steer_node": null
+        }
+      ],
+      "slots": [
+        "chrome",
+        "indicator",
+        "interior",
+        "lamp_lens",
+        "paint_accent",
+        "paint_body",
+        "paint_hood",
+        "paint_trim",
+        "plate",
+        "rim",
+        "rim_dark",
+        "rubber",
+        "taillight",
+        "upholstery",
+        "window_glass"
+      ],
+      "visual_only": true
+    },
+    "a80": {
+      "units": "meters",
+      "axes": "+Y up, +Z front",
+      "bounds": {
+        "min": [
+          -0.979839,
+          0.0,
+          -2.2865
+        ],
+        "max": [
+          0.979839,
+          1.275,
+          2.331
+        ],
+        "center": [
+          0.0,
+          0.6375,
+          0.02225
+        ]
+      },
+      "ground_error_m": 0.0,
+      "triangle_count": 6568,
+      "alpha_materials": [
+        "glass"
+      ],
+      "pivot_nodes": [
+        {
+          "id": "wheel-rear-left",
+          "type": "pivot",
+          "node": "wheel_rear_left",
+          "position": [
+            -0.812,
+            0.315,
+            -1.275
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "wheel-rear-right",
+          "type": "pivot",
+          "node": "wheel_rear_right",
+          "position": [
+            0.812,
+            0.315,
+            -1.275
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "wheel-front-left",
+          "type": "pivot",
+          "node": "wheel_front_left",
+          "position": [
+            -0.812,
+            0.315,
+            1.275
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "steer-front-left",
+          "type": "pivot",
+          "node": "steer_front_left",
+          "position": [
+            -0.812,
+            0.315,
+            1.275
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "wheel-front-right",
+          "type": "pivot",
+          "node": "wheel_front_right",
+          "position": [
+            0.812,
+            0.315,
+            1.275
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "steer-front-right",
+          "type": "pivot",
+          "node": "steer_front_right",
+          "position": [
+            0.812,
+            0.315,
+            1.275
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "wheelbase_m": 2.55,
+      "wheel_spin_local_axis": [
+        1,
+        0,
+        0
+      ],
+      "front_steer_local_axis": [
+        0,
+        1,
+        0
+      ],
+      "centers_of_cut_arches_open": true,
+      "untested": "No in-game driving or collision wiring."
+    },
+    "roadster": {
+      "asset": "roadcraft-hoshin-r2-roadster",
+      "axes": "X right, +Y up, +Z toward nose",
+      "units": "meters",
+      "dimensions": {
+        "width": 1.961,
+        "height": 1.230061,
+        "depth": 4.265,
+        "unit": "meters"
+      },
+      "ground_y": 0.0,
+      "axles": {
+        "wheel_front_left": [
+          -0.747,
+          0.309,
+          1.205
+        ],
+        "steer_front_left": [
+          -0.747,
+          0.309,
+          1.205
+        ],
+        "wheel_front_right": [
+          0.747,
+          0.309,
+          1.205
+        ],
+        "steer_front_right": [
+          0.747,
+          0.309,
+          1.205
+        ],
+        "wheel_rear_left": [
+          -0.747,
+          0.309,
+          -1.205
+        ],
+        "wheel_rear_right": [
+          0.747,
+          0.309,
+          -1.205
+        ]
+      },
+      "artifacts_checked": [
+        "three named independent paint materials",
+        "four wheel center nodes, +X axle convention",
+        "two steering parents",
+        "BLEND material on glass",
+        "actual open wheel arches",
+        "transparent windshield and visible seats"
+      ],
+      "visual_only": "No physical steering, animation, collision or vehicle controller is embedded."
+    },
+    "hatch": {
+      "asset": "roadcraft-hoshin-e5-hatch",
+      "axes": "X right, +Y up, +Z toward nose",
+      "units": "meters",
+      "dimensions": {
+        "width": 1.961,
+        "height": 1.402465,
+        "depth": 4.147,
+        "unit": "meters"
+      },
+      "ground_y": 0.0,
+      "axles": {
+        "wheel_front_left": [
+          -0.711,
+          0.291,
+          1.265
+        ],
+        "steer_front_left": [
+          -0.711,
+          0.291,
+          1.265
+        ],
+        "wheel_front_right": [
+          0.711,
+          0.291,
+          1.265
+        ],
+        "steer_front_right": [
+          0.711,
+          0.291,
+          1.265
+        ],
+        "wheel_rear_left": [
+          -0.711,
+          0.291,
+          -1.3
+        ],
+        "wheel_rear_right": [
+          0.711,
+          0.291,
+          -1.3
+        ]
+      },
+      "artifacts_checked": [
+        "three named independent paint materials",
+        "four wheel center nodes, +X axle convention",
+        "two steering parents",
+        "BLEND material on glass",
+        "actual open wheel arches",
+        "transparent windshield and visible seats"
+      ],
+      "visual_only": "No physical steering, animation, collision or vehicle controller is embedded."
+    },
+    "r32": {
+      "units": "meters",
+      "axes": "+Y up, +Z front",
+      "bounds": {
+        "min": [
+          -0.952,
+          0.0,
+          -2.287
+        ],
+        "max": [
+          0.952,
+          1.344,
+          2.2595
+        ],
+        "center": [
+          0.0,
+          0.672,
+          -0.01375
+        ]
+      },
+      "ground_error_m": 0.0,
+      "triangle_count": 7148,
+      "alpha_materials": [
+        "glass"
+      ],
+      "pivot_nodes": [
+        {
+          "id": "wheel-rear-left",
+          "type": "pivot",
+          "node": "wheel_rear_left",
+          "position": [
+            -0.793,
+            0.323,
+            -1.306
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "wheel-rear-right",
+          "type": "pivot",
+          "node": "wheel_rear_right",
+          "position": [
+            0.793,
+            0.323,
+            -1.306
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "wheel-front-left",
+          "type": "pivot",
+          "node": "wheel_front_left",
+          "position": [
+            -0.793,
+            0.323,
+            1.306
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "steer-front-left",
+          "type": "pivot",
+          "node": "steer_front_left",
+          "position": [
+            -0.793,
+            0.323,
+            1.306
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "wheel-front-right",
+          "type": "pivot",
+          "node": "wheel_front_right",
+          "position": [
+            0.793,
+            0.323,
+            1.306
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "id": "steer-front-right",
+          "type": "pivot",
+          "node": "steer_front_right",
+          "position": [
+            0.793,
+            0.323,
+            1.306
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "wheelbase_m": 2.612,
+      "wheel_spin_local_axis": [
+        1,
+        0,
+        0
+      ],
+      "front_steer_local_axis": [
+        0,
+        1,
+        0
+      ],
+      "centers_of_cut_arches_open": true,
+      "untested": "No in-game driving or collision wiring."
+    },
+    "rally": {
+      "title": "Alder RS Rally Saloon",
+      "dimensions": {
+        "width": 1.923,
+        "height": 1.38,
+        "depth": 4.709,
+        "unit": "meters"
+      },
+      "axis": "+Y up +Z forward",
+      "ground_min_y_m": 0.0,
+      "triangle_count": 6916,
+      "sha256": "c3a2f3899972179842b8e4bcf095eb52063374dc42f457ea7b9446268355157b",
+      "tires": [
+        {
+          "node": "front_left tire",
+          "min_y_m": 0.0,
+          "measured_radius_m": 0.319,
+          "pivot": "wheel_front_left",
+          "steer_parent": "steer_front_left"
+        },
+        {
+          "node": "front_right tire",
+          "min_y_m": 0.0,
+          "measured_radius_m": 0.319,
+          "pivot": "wheel_front_right",
+          "steer_parent": "steer_front_right"
+        },
+        {
+          "node": "rear_left tire",
+          "min_y_m": 0.0,
+          "measured_radius_m": 0.319,
+          "pivot": "wheel_rear_left",
+          "steer_parent": null
+        },
+        {
+          "node": "rear_right tire",
+          "min_y_m": 0.0,
+          "measured_radius_m": 0.319,
+          "pivot": "wheel_rear_right",
+          "steer_parent": null
+        }
+      ],
+      "body_arch_clearance_rays": 300,
+      "paint_materials": [
+        "paint_body",
+        "paint_hood",
+        "paint_accent"
+      ],
+      "uses_transparency": true,
+      "visual_scope": "Tests exported bounds, four centered roll nodes and four tire radius contacts. No runtime physics or steering limits tested."
+    },
+    "safari": {
+      "title": "Ridge Runner Safari",
+      "dimensions": {
+        "width": 1.948,
+        "height": 1.754108,
+        "depth": 4.413736,
+        "unit": "meters"
+      },
+      "axis": "+Y up +Z forward",
+      "ground_min_y_m": 0.0,
+      "triangle_count": 8934,
+      "sha256": "737fda4920d039e6a44fb5ca3e8413b33a2532d2b20daffe678e53b0311acb0a",
+      "tires": [
+        {
+          "node": "front_left tire",
+          "min_y_m": 0.0,
+          "measured_radius_m": 0.357,
+          "pivot": "wheel_front_left",
+          "steer_parent": "steer_front_left"
+        },
+        {
+          "node": "front_right tire",
+          "min_y_m": 0.0,
+          "measured_radius_m": 0.357,
+          "pivot": "wheel_front_right",
+          "steer_parent": "steer_front_right"
+        },
+        {
+          "node": "rear_left tire",
+          "min_y_m": 0.0,
+          "measured_radius_m": 0.357,
+          "pivot": "wheel_rear_left",
+          "steer_parent": null
+        },
+        {
+          "node": "rear_right tire",
+          "min_y_m": 0.0,
+          "measured_radius_m": 0.357,
+          "pivot": "wheel_rear_right",
+          "steer_parent": null
+        }
+      ],
+      "body_arch_clearance_rays": 300,
+      "paint_materials": [
+        "paint_body",
+        "paint_hood",
+        "paint_accent"
+      ],
+      "uses_transparency": true,
+      "visual_scope": "Tests exported bounds, four centered roll nodes and four tire radius contacts. No runtime physics or steering limits tested."
+    },
+    "kei": {
+      "slug": "roadcraft-shopsparrow-kei-pickup",
+      "dimensions_m": {
+        "width": 1.665,
+        "height": 1.5815,
+        "depth": 3.6915,
+        "unit": "meters"
+      },
+      "coordinate_system": "GLB meters +Y up +Z forward",
+      "ground_error_m": 0.0,
+      "wheel_arch_side_rays": 76,
+      "body_bearing_intersections": 0,
+      "alpha_materials": [
+        "glass"
+      ],
+      "rotation_axis_local_wheel": [
+        1,
+        0,
+        0
+      ],
+      "steer_axis_local": [
+        0,
+        1,
+        0
+      ],
+      "verified_pivot_nodes": [
+        {
+          "id": "dropside-right-hinge",
+          "type": "pivot",
+          "node": "dropside_right_hinge",
+          "position": [
+            -0.629,
+            0.748,
+            -0.718
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "dropside-left-hinge",
+          "type": "pivot",
+          "node": "dropside_left_hinge",
+          "position": [
+            0.629,
+            0.748,
+            -0.718
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "tailgate-hinge",
+          "type": "pivot",
+          "node": "tailgate_hinge",
+          "position": [
+            0.0,
+            0.754,
+            -1.645
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "wheel-front-right",
+          "type": "pivot",
+          "node": "wheel_front_right",
+          "position": [
+            -0.548,
+            0.255,
+            1.06
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "steer-front-right",
+          "type": "pivot",
+          "node": "steer_front_right",
+          "position": [
+            -0.548,
+            0.255,
+            1.06
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "wheel-rear-right",
+          "type": "pivot",
+          "node": "wheel_rear_right",
+          "position": [
+            -0.548,
+            0.255,
+            -0.83
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "wheel-front-left",
+          "type": "pivot",
+          "node": "wheel_front_left",
+          "position": [
+            0.548,
+            0.255,
+            1.06
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "steer-front-left",
+          "type": "pivot",
+          "node": "steer_front_left",
+          "position": [
+            0.548,
+            0.255,
+            1.06
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "wheel-rear-left",
+          "type": "pivot",
+          "node": "wheel_rear_left",
+          "position": [
+            0.548,
+            0.255,
+            -0.83
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "visual_only": true,
+      "scope": "Exported tire grounding, world-space aim, separate wheels, actual aperture clearance on 19 probes per tire, and swappable material names verified. No in-game suspension or collision supplied."
+    },
+    "gullwing": {
+      "slug": "roadcraft-silverline-gullwing",
+      "dimensions_m": {
+        "width": 2.112,
+        "height": 1.2145,
+        "depth": 4.498,
+        "unit": "meters"
+      },
+      "coordinate_system": "GLB meters +Y up +Z forward",
+      "ground_error_m": 0.0,
+      "wheel_arch_side_rays": 76,
+      "body_bearing_intersections": 0,
+      "alpha_materials": [
+        "glass"
+      ],
+      "rotation_axis_local_wheel": [
+        1,
+        0,
+        0
+      ],
+      "steer_axis_local": [
+        0,
+        1,
+        0
+      ],
+      "verified_pivot_nodes": [
+        {
+          "id": "gullwing-right-roof-hinge",
+          "type": "pivot",
+          "node": "gullwing_right_roof_hinge",
+          "position": [
+            -0.486,
+            1.197,
+            -0.23
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "gullwing-left-roof-hinge",
+          "type": "pivot",
+          "node": "gullwing_left_roof_hinge",
+          "position": [
+            0.486,
+            1.197,
+            -0.23
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "wheel-front-right",
+          "type": "pivot",
+          "node": "wheel_front_right",
+          "position": [
+            -0.752,
+            0.318,
+            1.175
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "steer-front-right",
+          "type": "pivot",
+          "node": "steer_front_right",
+          "position": [
+            -0.752,
+            0.318,
+            1.175
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "wheel-rear-right",
+          "type": "pivot",
+          "node": "wheel_rear_right",
+          "position": [
+            -0.752,
+            0.318,
+            -1.237
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "wheel-front-left",
+          "type": "pivot",
+          "node": "wheel_front_left",
+          "position": [
+            0.752,
+            0.318,
+            1.175
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "steer-front-left",
+          "type": "pivot",
+          "node": "steer_front_left",
+          "position": [
+            0.752,
+            0.318,
+            1.175
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        {
+          "id": "wheel-rear-left",
+          "type": "pivot",
+          "node": "wheel_rear_left",
+          "position": [
+            0.752,
+            0.318,
+            -1.237
+          ],
+          "rotation": [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      ],
+      "visual_only": true,
+      "scope": "Exported tire grounding, world-space aim, separate wheels, actual aperture clearance on 19 probes per tire, and swappable material names verified. No in-game suspension or collision supplied."
+    },
+    "streamline": {
+      "model": "roadcraft-aureline-saloon",
+      "dimensions": {
+        "width": 2.046938,
+        "height": 1.398,
+        "depth": 5.14,
+        "unit": "meters"
+      },
+      "front": "+Z",
+      "up": "+Y",
+      "wheelbase_m": 2.838,
+      "wheels": [
+        {
+          "node": "wheel_front_left",
+          "position": [
+            -0.744,
+            0.33,
+            1.326
+          ],
+          "radius_m": 0.33,
+          "axle": "X",
+          "steer_node": "steer_front_left"
+        },
+        {
+          "node": "wheel_front_right",
+          "position": [
+            0.744,
+            0.33,
+            1.326
+          ],
+          "radius_m": 0.33,
+          "axle": "X",
+          "steer_node": "steer_front_right"
+        },
+        {
+          "node": "wheel_rear_left",
+          "position": [
+            -0.612,
+            0.33,
+            -1.512
+          ],
+          "radius_m": 0.33,
+          "axle": "X",
+          "steer_node": null
+        },
+        {
+          "node": "wheel_rear_right",
+          "position": [
+            0.612,
+            0.33,
+            -1.512
+          ],
+          "radius_m": 0.33,
+          "axle": "X",
+          "steer_node": null
+        }
+      ],
+      "slots": [
+        "chrome",
+        "glass_clear",
+        "indicator",
+        "interior",
+        "lamp_lens",
+        "paint_accent",
+        "paint_body",
+        "paint_hood",
+        "paint_trim",
+        "plate",
+        "rim",
+        "rim_dark",
+        "rubber",
+        "taillight",
+        "upholstery",
+        "window_glass"
+      ],
+      "visual_only": true
+    }
+  }
+}

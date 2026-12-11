@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3f4eece1-806d-546c-98ac-14f85ec92e85",
+  "slug": "roadcraft-alder-rs-rally-saloon",
+  "name": "Alder RS Rally Saloon",
+  "description": "Squared four-door homologation-inspired saloon with flared arches, a vented hood, open wheel wells, and a tall rear wing.",
+  "category": "vehicles",
+  "subcategories": [
+    "cars",
+    "rally-saloons"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "cars",
+    "paintable",
+    "vehicle",
+    "homologation-rally",
+    "wheel-pivots"
+  ],
+  "aliases": [
+    "rally sedan",
+    "Evo VI inspired",
+    "homologation sedan"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.923,
+    "height": 1.38,
+    "depth": 4.709,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9615,
+      0.0,
+      -2.373
+    ],
+    "max": [
+      0.9615,
+      1.38,
+      2.336
+    ],
+    "center": [
+      0.0,
+      0.69,
+      -0.0185
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ground-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paint",
+    "rubber",
+    "steel",
+    "glass",
+    "alloy",
+    "fabric"
+  ],
+  "colors": [
+    "blue",
+    "silver",
+    "amber"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "steer-front-left",
+      "type": "steer-pivot",
+      "node": "steer_front_left",
+      "position": [
+        0.796,
+        0.319,
+        1.28
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wheel-front-left",
+      "type": "wheel-spin-pivot",
+      "node": "wheel_front_left",
+      "position": [
+        0.796,
+        0.319,
+        1.28
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "steer-front-right",
+      "type": "steer-pivot",
+      "node": "steer_front_right",
+      "position": [
+        -0.796,
+        0.319,
+        1.28
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wheel-front-right",
+      "type": "wheel-spin-pivot",
+      "node": "wheel_front_right",
+      "position": [
+        -0.796,
+        0.319,
+        1.28
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wheel-rear-left",
+      "type": "wheel-spin-pivot",
+      "node": "wheel_rear_left",
+      "position": [
+        0.796,
+        0.319,
+        -1.29
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "wheel-rear-right",
+      "type": "wheel-spin-pivot",
+      "node": "wheel_rear_right",
+      "position": [
+        -0.796,
+        0.319,
+        -1.29
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 6916,
+    "vertex_count": 9676,
+    "mesh_count": 166,
+    "primitive_count": 168,
+    "material_count": 17,
+    "texture_count": 0,
+    "file_size_bytes": 349080,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "roadcraft-alder-rs-rally-saloon.glb",
+    "thumbnail": "roadcraft-alder-rs-rally-saloon.webp"
+  },
+  "extensions": {
+    "paint_materials": [
+      "paint_body",
+      "paint_hood",
+      "paint_accent"
+    ],
+    "wheel_spin_local_axis": [
+      1,
+      0,
+      0
+    ],
+    "steering_local_axis": [
+      0,
+      1,
+      0
+    ],
+    "static_pose": true,
+    "axle_spacing_m": 2.57,
+    "track_m": 1.592,
+    "queue_slot": 6,
+    "library_paint_channels": {
+      "body": "paint_body",
+      "hood": "paint_hood",
+      "accent": "paint_accent"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original Blender modeling; fictional unbranded vehicle inspired by period design vocabulary."
+  }
+}
