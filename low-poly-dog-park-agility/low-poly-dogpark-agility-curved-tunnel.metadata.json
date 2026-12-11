@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d81d6f02-64f1-5ace-bd57-be59c4050293",
+  "name": "Low-Poly Agility Tunnel",
+  "slug": "low-poly-dogpark-agility-curved-tunnel",
+  "description": "Curved dog agility tunnel 61 cm across and about 4.2 m long, bent into a gentle C: ribbed blue fabric with yellow bands at the dark open ends, held down by two black saddle straps with red sandbags on each side, plus an orange number 6 course cone at the entry.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "dog-park",
+    "dog-agility"
+  ],
+  "tags": [
+    "outdoor",
+    "dog-park",
+    "dog-agility",
+    "tunnel",
+    "obstacle",
+    "fabric-tunnel",
+    "training",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "dog park",
+    "dog agility",
+    "agility course",
+    "dog training",
+    "pet park",
+    "off-leash park",
+    "a-frame",
+    "weave poles",
+    "agility tunnel",
+    "Agility Tunnel"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.491492,
+    "height": 0.661072,
+    "depth": 1.49844,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.245746,
+      0.0,
+      -0.74922
+    ],
+    "max": [
+      2.245746,
+      0.661072,
+      0.74922
+    ],
+    "center": [
+      0.0,
+      0.330536,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "nylon",
+    "steel-wire",
+    "sand"
+  ],
+  "colors": [
+    "blue",
+    "yellow",
+    "red"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      4.491492,
+      0.661072,
+      1.49844
+    ],
+    "offset": [
+      0.0,
+      0.330536,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 5568,
+    "vertex_count": 6418,
+    "mesh_count": 1,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 247804,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-dogpark-agility-curved-tunnel.glb",
+    "thumbnail": "low-poly-dogpark-agility-curved-tunnel.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Tunnel fabric · Agility Tunnel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Spiral ribs · Agility Tunnel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Tunnel inside · Agility Tunnel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "End bands · Agility Tunnel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Saddle straps · Agility Tunnel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Sandbags · Agility Tunnel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Course cone · Agility Tunnel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "White · Agility Tunnel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Steel frame · Agility Tunnel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Number · Agility Tunnel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Dog Park and Agility Course set (DP-TN)",
+      "tools/yard.py and tools/specs_dogpark.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-dog-park-agility",
+      "design_id": "DP-TN",
+      "shape": "obstacle",
+      "static": true,
+      "role": "obstacle"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-dogpark-agility-curved-tunnel-lod1.glb",
+      "triangle_count": 4872,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-dogpark-agility-curved-tunnel-lod2.glb",
+      "triangle_count": 4450,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-dog-park-agility",
+    "collection_ids": [
+      "low-poly-dog-park-agility"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

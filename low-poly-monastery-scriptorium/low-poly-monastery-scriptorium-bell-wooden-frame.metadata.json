@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e0fd5bec-7b85-5a59-8183-736026209038",
+  "name": "Low-Poly Bell in Wooden Frame",
+  "slug": "low-poly-monastery-scriptorium-bell-wooden-frame",
+  "description": "Bronze bell hung in a timber frame about 2.5 m tall: two braced A-frame trestles on sole plates with a shingled hood, and a bronze bell with raised bands and a clapper bolted to an oak headstock on iron gudgeons, with a spoked wheel and a bell rope with a red grip. The bell, headstock and wheel swing together.",
+  "category": "architecture",
+  "subcategories": [
+    "monastery-scriptorium",
+    "medieval-interior"
+  ],
+  "tags": [
+    "outdoor",
+    "monastery-scriptorium",
+    "bell-frame",
+    "bronze-bell",
+    "bell-tower",
+    "timber-frame",
+    "medieval",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "scriptorium",
+    "monastery",
+    "abbey",
+    "cloister",
+    "medieval library",
+    "scribe",
+    "illuminated manuscript",
+    "monk cell",
+    "medieval",
+    "Bell in Wooden Frame"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.56,
+    "height": 2.5,
+    "depth": 1.1,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.78,
+      0.0,
+      -0.55
+    ],
+    "max": [
+      0.78,
+      2.5,
+      0.55
+    ],
+    "center": [
+      0.0,
+      1.25,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "oak",
+    "bronze",
+    "iron"
+  ],
+  "colors": [
+    "brown",
+    "bronze",
+    "red"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.56,
+      2.5,
+      1.1
+    ],
+    "offset": [
+      0.0,
+      1.25,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2318,
+    "vertex_count": 2872,
+    "mesh_count": 2,
+    "primitive_count": 11,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 115240,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-monastery-scriptorium-bell-wooden-frame.glb",
+    "thumbnail": "low-poly-monastery-scriptorium-bell-wooden-frame.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "bell",
+      "node": "Bell",
+      "pivot": [
+        0.0,
+        2.04,
+        -0.0
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Iron fittings · Bell in Wooden Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Dark oak · Bell in Wooden Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bronze bell · Bell in Wooden Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Bell bands · Bell in Wooden Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Oak · Bell in Wooden Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Shingle hood · Bell in Wooden Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Shingle lines · Bell in Wooden Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Bell rope · Bell in Wooden Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Rope grip · Bell in Wooden Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Monastery Scriptorium set (MS-BF)",
+      "tools/yard.py and tools/specs_scriptorium.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-monastery-scriptorium",
+      "design_id": "MS-BF",
+      "shape": "bell",
+      "static": false,
+      "role": "bell"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-monastery-scriptorium-bell-wooden-frame-lod1.glb",
+      "triangle_count": 1756,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-monastery-scriptorium-bell-wooden-frame-lod2.glb",
+      "triangle_count": 976,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-monastery-scriptorium",
+    "collection_ids": [
+      "low-poly-monastery-scriptorium"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "bell-swing",
+      "node": "Bell",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.2,
+      "maximum": 1.2,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        2.04,
+        -0.0
+      ],
+      "parent_part": null
+    }
+  ]
+}

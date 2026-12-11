@@ -1,0 +1,286 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f94e1b72-0ea5-5294-8755-22c3b680f1ed",
+  "name": "Low-Poly Sheet Metal Stack",
+  "slug": "low-poly-junkyard-sheet-metal-stack",
+  "description": "Stack of salvaged sheet metal about 2.9 m long on three timber bearers: flat plates in galvanized, rust, red primer, blue and yellow, a diamond-plate sheet, four corrugated sheets on top, black steel strapping, a bundle of angle iron, three corrugated sheets leaning on one end and a few offcut strips on the ground.",
+  "category": "building-materials",
+  "subcategories": [
+    "junkyard",
+    "scrapyard",
+    "salvage-yard"
+  ],
+  "tags": [
+    "outdoor",
+    "junkyard",
+    "scrapyard",
+    "sheet-metal",
+    "corrugated-metal",
+    "stack",
+    "salvage",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "junkyard",
+    "scrapyard",
+    "scrap yard",
+    "salvage yard",
+    "scrap metal",
+    "recycling yard",
+    "junk",
+    "wrecking yard",
+    "magnet crane",
+    "Sheet Metal Stack"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.931028,
+    "height": 0.56717,
+    "depth": 1.768472,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.465514,
+      0.0,
+      -0.884236
+    ],
+    "max": [
+      1.465514,
+      0.56717,
+      0.884236
+    ],
+    "center": [
+      0.0,
+      0.283585,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "galvanized-steel",
+    "wood"
+  ],
+  "colors": [
+    "gray",
+    "rust",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.931028,
+      0.56717,
+      1.768472
+    ],
+    "offset": [
+      0.0,
+      0.283585,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 9072,
+    "vertex_count": 10132,
+    "mesh_count": 1,
+    "primitive_count": 11,
+    "material_count": 11,
+    "texture_count": 0,
+    "file_size_bytes": 388652,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-junkyard-sheet-metal-stack.glb",
+    "thumbnail": "low-poly-junkyard-sheet-metal-stack.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Timber bearers · Sheet Metal Stack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Galvanized steel · Sheet Metal Stack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Rust · Sheet Metal Stack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Red primer · Sheet Metal Stack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Blue sheet · Sheet Metal Stack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Dull galvanized · Sheet Metal Stack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Yellow sheet · Sheet Metal Stack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Diamond plate · Sheet Metal Stack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Red sheet · Sheet Metal Stack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Steel strapping · Sheet Metal Stack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Angle iron · Sheet Metal Stack",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Junkyard and Scrapyard set (JY-SS)",
+      "tools/yard.py and tools/specs_junkyard.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-junkyard-scrapyard",
+      "design_id": "JY-SS",
+      "shape": "stack",
+      "static": true,
+      "role": "stack"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-junkyard-sheet-metal-stack-lod1.glb",
+      "triangle_count": 9072,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-junkyard-sheet-metal-stack-lod2.glb",
+      "triangle_count": 6080,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-junkyard-scrapyard",
+    "collection_ids": [
+      "low-poly-junkyard-scrapyard"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

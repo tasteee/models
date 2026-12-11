@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "9af40ee1-fde1-59d0-82c9-0afdf9060536",
+  "name": "Low-Poly Championship Belt Display Case",
+  "slug": "low-poly-boxing-gym-championship-belt-display-case",
+  "description": "Trophy cabinet about 1.6 m tall: a dark wooden pedestal with a brass plaque under a gold-framed glass case with a top light, holding a black leather championship belt bent around a velvet form, with a big gold center plate set with a red enamel disc and blue and clear stones, two gold side plates and gold stitching. The front glass door swings open.",
+  "category": "furniture",
+  "subcategories": [
+    "boxing-gym",
+    "combat-sports"
+  ],
+  "tags": [
+    "indoor",
+    "boxing-gym",
+    "championship-belt",
+    "trophy-case",
+    "display-case",
+    "title-belt",
+    "award",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "boxing",
+    "boxing gym",
+    "boxing ring",
+    "punching bag",
+    "fight gym",
+    "heavy bag",
+    "speed bag",
+    "boxing gloves",
+    "prize fight",
+    "Championship Belt Display Case"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.02,
+    "height": 1.57,
+    "depth": 0.57,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.51,
+      0.0,
+      -0.285
+    ],
+    "max": [
+      0.51,
+      1.57,
+      0.285
+    ],
+    "center": [
+      0.0,
+      0.785,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "glass",
+    "brass"
+  ],
+  "colors": [
+    "gold",
+    "black",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.02,
+      1.57,
+      0.57
+    ],
+    "offset": [
+      0.0,
+      0.785,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2600,
+    "vertex_count": 3691,
+    "mesh_count": 5,
+    "primitive_count": 17,
+    "material_count": 15,
+    "texture_count": 0,
+    "file_size_bytes": 146508,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-boxing-gym-championship-belt-display-case.glb",
+    "thumbnail": "low-poly-boxing-gym-championship-belt-display-case.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "door",
+      "node": "Door",
+      "pivot": [
+        -0.47,
+        0.92,
+        0.251
+      ]
+    },
+    {
+      "id": "door-glass",
+      "node": "Door glass",
+      "parent_part": "door"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cabinet wood · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cabinet panel · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Brass plaque · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Plaque text · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Case frame · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Velvet · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Belt leather · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Belt stitching · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Gold plates · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Gold rim · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Red enamel · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Clear stones · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Blue stones · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Glass · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Case light · Championship Belt Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Boxing Gym set (BX-BC)",
+      "tools/yard.py and tools/specs_boxing.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-boxing-gym",
+      "design_id": "BX-BC",
+      "shape": "display-case",
+      "static": false,
+      "role": "display-case",
+      "glow_materials": [
+        "Case light · Championship Belt Display Case"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ],
+      "glass_nodes": [
+        "Door glass",
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-boxing-gym-championship-belt-display-case-lod1.glb",
+      "triangle_count": 2154,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-boxing-gym-championship-belt-display-case-lod2.glb",
+      "triangle_count": 1698,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-boxing-gym",
+    "collection_ids": [
+      "low-poly-boxing-gym"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "door-open",
+      "node": "Door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.7,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.47,
+        0.92,
+        0.251
+      ],
+      "parent_part": null
+    }
+  ]
+}

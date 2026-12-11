@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "75b56951-b2a9-5fdc-bc38-fabdd85efb1c",
+  "name": "Low-Poly Steam Donkey Winch",
+  "slug": "low-poly-sawmill-steam-donkey-winch",
+  "description": "Steam donkey logging winch 3.4 m long and 3.6 m tall on a log sled with upturned runner ends and a plank deck: a black vertical boiler with gray bands, a tall smokestack with a flared spark-arrester top, a steam dome, a brass whistle, a pressure gauge and a sight glass, a slatted firebox door glowing with coals, two green steam cylinders, a steam pipe, and a cable drum between dark winch frames with a big bull gear and pinion, wound with wire rope running off to a choker hook on the ground. The drum spins and the firebox door swings open.",
+  "category": "machinery",
+  "subcategories": [
+    "sawmill",
+    "logging-camp",
+    "lumber"
+  ],
+  "tags": [
+    "outdoor",
+    "sawmill",
+    "steam-donkey",
+    "logging-winch",
+    "steam-engine",
+    "logging-camp",
+    "yarder",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "sawmill",
+    "logging camp",
+    "lumber camp",
+    "lumberjack",
+    "timber",
+    "logging",
+    "lumber mill",
+    "saw mill",
+    "steam donkey",
+    "crosscut saw",
+    "Steam Donkey Winch"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.274528,
+    "height": 3.613148,
+    "depth": 1.7,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.137264,
+      0.0,
+      -0.85
+    ],
+    "max": [
+      2.137264,
+      3.613148,
+      0.85
+    ],
+    "center": [
+      0.0,
+      1.806574,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "cast-iron",
+    "steel",
+    "wood"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "brass"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      4.274528,
+      3.613148,
+      1.7
+    ],
+    "offset": [
+      0.0,
+      1.806574,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4530,
+    "vertex_count": 5989,
+    "mesh_count": 4,
+    "primitive_count": 28,
+    "material_count": 22,
+    "texture_count": 0,
+    "file_size_bytes": 241788,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-sawmill-steam-donkey-winch.glb",
+    "thumbnail": "low-poly-sawmill-steam-donkey-winch.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "drum",
+      "node": "Drum",
+      "pivot": [
+        -0.3927,
+        1.0331,
+        -0.0
+      ]
+    },
+    {
+      "id": "firebox-door",
+      "node": "Firebox door",
+      "pivot": [
+        1.0073,
+        0.7531,
+        0.52
+      ]
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Sled runners · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Timber · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Deck planks dark · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Deck planks · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Steel · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Boiler · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Boiler bands · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Smokestack · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Brass fittings · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Gauge face · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Dark · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Sight glass · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Winch frames · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Cast iron · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Steam cylinders · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-16",
+      "material": "Steam pipe · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-17",
+      "material": "Wire rope · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-18",
+      "material": "End grain · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-19",
+      "material": "Bark · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-20",
+      "material": "Bull gear · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-21",
+      "material": "Drum barrel · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-22",
+      "material": "Firebox coals · Steam Donkey Winch",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Sawmill and Logging Camp set (LG-SD)",
+      "tools/yard.py and tools/specs_sawmill.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-sawmill-logging-camp",
+      "design_id": "LG-SD",
+      "shape": "steam-engine",
+      "static": false,
+      "role": "steam-engine",
+      "glow_materials": [
+        "Firebox coals · Steam Donkey Winch"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-sawmill-steam-donkey-winch-lod1.glb",
+      "triangle_count": 3566,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-sawmill-steam-donkey-winch-lod2.glb",
+      "triangle_count": 2580,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-sawmill-logging-camp",
+    "collection_ids": [
+      "low-poly-sawmill-logging-camp"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "drum-spin",
+      "node": "Drum",
+      "type": "continuous",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        -0.3927,
+        1.0331,
+        -0.0
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "firebox-door-open",
+      "node": "Firebox door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.6,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        1.0073,
+        0.7531,
+        0.52
+      ],
+      "parent_part": null
+    }
+  ]
+}

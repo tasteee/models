@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f24b4fe5-3e8a-5008-847a-49b0cfcb0920",
+  "name": "Low-Poly Heavy Bag on Stand",
+  "slug": "low-poly-boxing-gym-heavy-bag-stand",
+  "description": "Freestanding heavy bag stand about 2.35 m tall: a black steel base frame with a back post, braces and two weight pegs loaded with plates, and a boom arm holding a 1.2 m black leather heavy bag with red stripes on a swivel and four chains. The bag swings on its swivel.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "boxing-gym",
+    "combat-sports"
+  ],
+  "tags": [
+    "indoor",
+    "boxing-gym",
+    "heavy-bag",
+    "punching-bag",
+    "bag-stand",
+    "training-equipment",
+    "fitness",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "boxing",
+    "boxing gym",
+    "boxing ring",
+    "punching bag",
+    "fight gym",
+    "heavy bag",
+    "speed bag",
+    "boxing gloves",
+    "prize fight",
+    "Heavy Bag on Stand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.7,
+    "height": 2.35,
+    "depth": 1.52,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.85,
+      0.0,
+      -0.76
+    ],
+    "max": [
+      0.85,
+      2.35,
+      0.76
+    ],
+    "center": [
+      0.0,
+      1.175,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "leather",
+    "iron"
+  ],
+  "colors": [
+    "black",
+    "red",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.7,
+      2.35,
+      1.52
+    ],
+    "offset": [
+      0.0,
+      1.175,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2604,
+    "vertex_count": 3478,
+    "mesh_count": 2,
+    "primitive_count": 10,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 135820,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-boxing-gym-heavy-bag-stand.glb",
+    "thumbnail": "low-poly-boxing-gym-heavy-bag-stand.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "bag",
+      "node": "Bag",
+      "pivot": [
+        0.0,
+        2.21,
+        0.27
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Steel · Heavy Bag on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bag leather · Heavy Bag on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bag stripes · Heavy Bag on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Bag caps · Heavy Bag on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Steel frame · Heavy Bag on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Rubber feet · Heavy Bag on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Weight plates · Heavy Bag on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Plate hubs · Heavy Bag on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Red band · Heavy Bag on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Boxing Gym set (BX-HB)",
+      "tools/yard.py and tools/specs_boxing.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-boxing-gym",
+      "design_id": "BX-HB",
+      "shape": "bag-stand",
+      "static": false,
+      "role": "bag-stand"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-boxing-gym-heavy-bag-stand-lod1.glb",
+      "triangle_count": 1992,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-boxing-gym-heavy-bag-stand-lod2.glb",
+      "triangle_count": 1406,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-boxing-gym",
+    "collection_ids": [
+      "low-poly-boxing-gym"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "bag-swing",
+      "node": "Bag",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -0.35,
+      "maximum": 0.35,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        2.21,
+        0.27
+      ],
+      "parent_part": null
+    }
+  ]
+}

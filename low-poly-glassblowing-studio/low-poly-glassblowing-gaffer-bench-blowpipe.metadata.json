@@ -1,0 +1,352 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "cb7d6351-2a6d-52fa-a5e2-d95262e271f0",
+  "name": "Low-Poly Gaffer's Bench with Blowpipe",
+  "slug": "low-poly-glassblowing-gaffer-bench-blowpipe",
+  "description": "Glassblower's gaffer bench 1.9 m wide: a wooden seat with a folded wet newspaper pad between two long steel arms, a tool tray holding jacks, shears, tweezers and a wooden paddle, a blowpipe lying across the arms with a glowing orange gather of molten glass on its end, and a blue water bucket with cherry wood blocks. The blowpipe and its gather roll about X along the arms.",
+  "category": "furniture",
+  "subcategories": [
+    "glassblowing",
+    "hot-shop",
+    "art-glass"
+  ],
+  "tags": [
+    "indoor",
+    "glassblowing",
+    "gaffer-bench",
+    "blowpipe",
+    "molten-glass",
+    "glassblowing-tools",
+    "hot-shop",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "glassblowing",
+    "glass blowing",
+    "hot shop",
+    "glass studio",
+    "glory hole",
+    "annealer",
+    "marver",
+    "blowpipe",
+    "art glass",
+    "glass furnace",
+    "Gaffer's Bench with Blowpipe"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.168744,
+    "height": 0.862,
+    "depth": 1.035,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.084372,
+      0.0,
+      -0.5175
+    ],
+    "max": [
+      1.084372,
+      0.862,
+      0.5175
+    ],
+    "center": [
+      0.0,
+      0.431,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "steel",
+    "glass"
+  ],
+  "colors": [
+    "tan",
+    "silver",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.168744,
+      0.862,
+      1.035
+    ],
+    "offset": [
+      0.0,
+      0.431,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2428,
+    "vertex_count": 3203,
+    "mesh_count": 4,
+    "primitive_count": 15,
+    "material_count": 13,
+    "texture_count": 0,
+    "file_size_bytes": 128208,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-glassblowing-gaffer-bench-blowpipe.glb",
+    "thumbnail": "low-poly-glassblowing-gaffer-bench-blowpipe.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "pipe",
+      "node": "Pipe",
+      "pivot": [
+        0.0415,
+        0.792,
+        0.2225
+      ]
+    },
+    {
+      "id": "glow",
+      "node": "Glow",
+      "parent_part": "pipe"
+    },
+    {
+      "id": "water",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bench seat · Gaffer's Bench with Blowpipe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bench frame · Gaffer's Bench with Blowpipe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Stainless steel · Gaffer's Bench with Blowpipe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Dark steel · Gaffer's Bench with Blowpipe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Grip wraps · Gaffer's Bench with Blowpipe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Red knobs · Gaffer's Bench with Blowpipe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Cherry wood · Gaffer's Bench with Blowpipe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Newspaper pad · Gaffer's Bench with Blowpipe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Newsprint · Gaffer's Bench with Blowpipe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Bucket · Gaffer's Bench with Blowpipe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Molten glow · Gaffer's Bench with Blowpipe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Pipe collar · Gaffer's Bench with Blowpipe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Water · Gaffer's Bench with Blowpipe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Glassblowing Studio set (GB-BN)",
+      "tools/yard.py and tools/specs_glass.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-glassblowing-studio",
+      "design_id": "GB-BN",
+      "shape": "bench",
+      "static": false,
+      "role": "bench",
+      "glow_materials": [
+        "Glow core · Gaffer's Bench with Blowpipe",
+        "Molten glow · Gaffer's Bench with Blowpipe"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ],
+      "glass_nodes": [
+        "Water"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-glassblowing-gaffer-bench-blowpipe-lod1.glb",
+      "triangle_count": 1946,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-glassblowing-gaffer-bench-blowpipe-lod2.glb",
+      "triangle_count": 1230,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-glassblowing-studio",
+    "collection_ids": [
+      "low-poly-glassblowing-studio"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "pipe-spin",
+      "node": "Pipe",
+      "type": "continuous",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.0415,
+        0.792,
+        0.2225
+      ],
+      "parent_part": null
+    }
+  ]
+}
