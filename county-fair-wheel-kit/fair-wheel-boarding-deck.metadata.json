@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "baaa24a8-4fc6-5321-ac82-d59cc429a134",
+  "slug": "fair-wheel-boarding-deck",
+  "name": "Ferris wheel side boarding deck",
+  "description": "Ferris wheel side boarding deck. Fictional fairground visual asset.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Ferris Wheel",
+    "Comanche",
+    "residential exterior",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.36,
+    "height": 1.202,
+    "depth": 1.495,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.18,
+      0.003,
+      -0.7475
+    ],
+    "max": [
+      1.18,
+      1.205,
+      0.7475
+    ],
+    "center": [
+      0.0,
+      0.604,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass"
+  ],
+  "colors": [
+    "blue",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "boarding-top",
+      "type": "attachment",
+      "node": "fair-wheel-boarding-deck::boarding-top",
+      "position": [
+        0.0,
+        0.39,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "entry-top",
+      "type": "attachment",
+      "node": "fair-wheel-boarding-deck::entry-top",
+      "position": [
+        0.0,
+        0.39,
+        0.7475
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "floor",
+      "type": "attachment",
+      "node": "fair-wheel-boarding-deck::floor",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 972,
+    "vertex_count": 2016,
+    "mesh_count": 25,
+    "primitive_count": 25,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 86224,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fair-wheel-boarding-deck.glb",
+    "thumbnail": "fair-wheel-boarding-deck.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Floor-centered. Station deck top .390 m; front entry marker local Y=-.7475 Blender.",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

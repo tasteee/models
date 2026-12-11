@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a18c8988-367f-58f4-b1a5-ba3f7040edbb",
+  "slug": "rodeo-arena-curved-rail",
+  "name": "30° curved rodeo rail bay",
+  "description": "Five capped modular steel rails on a true 4.80 m radius, with measured mating end transforms.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "30° curved rodeo rail bay",
+    "county fair",
+    "rodeo"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.46261,
+    "height": 1.095122,
+    "depth": 0.198654,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.231305,
+      0.256079,
+      -0.015898
+    ],
+    "max": [
+      1.231305,
+      1.3512,
+      0.182756
+    ],
+    "center": [
+      0.0,
+      0.803639,
+      0.083429
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "end-left",
+      "type": "attachment",
+      "node": "rodeo-arena-curved-rail::end-left",
+      "position": [
+        -1.242331,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        -0.130526,
+        0.0,
+        0.991445
+      ]
+    },
+    {
+      "id": "end-right",
+      "type": "attachment",
+      "node": "rodeo-arena-curved-rail::end-right",
+      "position": [
+        1.242331,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.130526,
+        0.0,
+        0.991445
+      ]
+    },
+    {
+      "id": "arc-center",
+      "type": "attachment",
+      "node": "rodeo-arena-curved-rail::arc-center",
+      "position": [
+        0.0,
+        0.0,
+        -4.636444
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "rodeo-arena-curved-rail::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1854,
+    "vertex_count": 3673,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 131356,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rodeo-arena-curved-rail.glb",
+    "thumbnail": "rodeo-arena-curved-rail.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center at the support origin. Feet belong on ground unless mounting an attachment piece. +Y up and +Z front in glTF, Blender −Y front.",
+      "anchor": "rodeo-arena-curved-rail::support",
+      "static_has_no_game_collision": true,
+      "radius_m": 4.8,
+      "sweep_deg": 30,
+      "chord_m": 2.484662832984199,
+      "matching_rail_centers_m": [
+        0.276,
+        0.533,
+        0.799,
+        1.061,
+        1.33
+      ],
+      "standalone_post": "rodeo-arena-matching-end-post"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

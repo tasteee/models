@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e829eddd-3138-5c83-a549-06361876d83f",
+  "slug": "fair-tilt-car",
+  "name": "Open-seat Tilt-A-Whirl car",
+  "description": "Open-seat Tilt-A-Whirl car. Fictional fairground visual asset.",
+  "category": "furniture",
+  "subcategories": [
+    "seating"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Tilt-A-Whirl",
+    "Comanche",
+    "residential exterior",
+    "attachment"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.25,
+    "height": 0.812,
+    "depth": 1.137,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.625,
+      0.0,
+      -0.577
+    ],
+    "max": [
+      0.625,
+      0.812,
+      0.56
+    ],
+    "center": [
+      0.0,
+      0.406,
+      -0.0085
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass"
+  ],
+  "colors": [
+    "red",
+    "gray",
+    "green",
+    "orange",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "car-spin-pivot",
+      "type": "attachment",
+      "node": "fair-tilt-car::car-spin-pivot",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "seat-center",
+      "type": "attachment",
+      "node": "fair-tilt-car::seat-center",
+      "position": [
+        0.0,
+        0.386,
+        -0.287
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 488,
+    "vertex_count": 888,
+    "mesh_count": 14,
+    "primitive_count": 14,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 42388,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fair-tilt-car.glb",
+    "thumbnail": "fair-tilt-car.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Car spin pivot at local ground origin. Seat remains open; no restraint function is implemented.",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

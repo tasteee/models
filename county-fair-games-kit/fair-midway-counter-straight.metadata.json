@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "1b7b12ee-6476-53d0-abe0-a86d5c6f30ec",
+  "slug": "fair-midway-counter-straight",
+  "name": "Modular 1500-mm straight booth counter",
+  "description": "Modular 1500-mm straight booth counter with muted late-fair colors, original fictional style. No motion, throwing or prize logic in this GLB.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Modular 1500-mm straight booth counter",
+    "county fair",
+    "midway booth"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.5,
+    "height": 0.92,
+    "depth": 0.703,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.75,
+      0.0,
+      -0.34
+    ],
+    "max": [
+      0.75,
+      0.92,
+      0.363
+    ],
+    "center": [
+      -0.0,
+      0.46,
+      0.0115
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "rubber",
+    "wood"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "green",
+    "orange",
+    "red",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "floor",
+      "type": "attachment",
+      "node": "fair-midway-counter-straight::floor",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "seam-left",
+      "type": "attachment",
+      "node": "fair-midway-counter-straight::seam-left",
+      "position": [
+        -0.75,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "seam-right",
+      "type": "attachment",
+      "node": "fair-midway-counter-straight::seam-right",
+      "position": [
+        0.75,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "top-span-left",
+      "type": "attachment",
+      "node": "fair-midway-counter-straight::top-span-left",
+      "position": [
+        -0.75,
+        0.92,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "top-span-right",
+      "type": "attachment",
+      "node": "fair-midway-counter-straight::top-span-right",
+      "position": [
+        0.75,
+        0.92,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 540,
+    "vertex_count": 1176,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 46612,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fair-midway-counter-straight.glb",
+    "thumbnail": "fair-midway-counter-straight.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ground-centered origin. 0.68 m matched apron depth, 0.92 m worktop; attach seam markers without overlap.",
+      "static_art_only": true,
+      "counter_top_depth_m": 0.68,
+      "counter_top_height_m": 0.92
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "231d1901-952b-5b74-8d30-3b773aab70d3",
+  "slug": "fair-wheel-gondola",
+  "name": "Suspended Ferris wheel gondola",
+  "description": "Suspended Ferris wheel gondola. Fictional fairground visual asset.",
+  "category": "furniture",
+  "subcategories": [
+    "seating"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Ferris Wheel",
+    "Comanche",
+    "residential exterior",
+    "attachment"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.858,
+    "height": 1.133,
+    "depth": 0.6585,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.429,
+      -1.075,
+      -0.324
+    ],
+    "max": [
+      0.429,
+      0.058,
+      0.3345
+    ],
+    "center": [
+      0.0,
+      -0.5085,
+      0.00525
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "gray",
+    "red",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "hanger-pivot",
+      "type": "attachment",
+      "node": "fair-wheel-gondola::hanger-pivot",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "gondola-floor",
+      "type": "attachment",
+      "node": "fair-wheel-gondola::gondola-floor",
+      "position": [
+        0.0,
+        -0.938,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 648,
+    "vertex_count": 1272,
+    "mesh_count": 18,
+    "primitive_count": 18,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 57148,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fair-wheel-gondola.glb",
+    "thumbnail": "fair-wheel-gondola.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Hanger sleeve local origin. Floor and basket hang down beneath it. The outer transform can counter-rotate in the game; art does not.",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

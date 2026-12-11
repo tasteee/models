@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ea97f14a-1c7f-50e1-b473-e6731b55317f",
+  "slug": "rodeo-arena-portable-bleachers",
+  "name": "Portable three-tier bleachers",
+  "description": "Three timber seat tiers with actual steel load framing, rear rail, and standalone foundation.",
+  "category": "furniture",
+  "subcategories": [
+    "seating"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Portable three-tier bleachers",
+    "county fair",
+    "rodeo"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.33,
+    "height": 1.437,
+    "depth": 1.4755,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.165,
+      0.0,
+      -0.7605
+    ],
+    "max": [
+      1.165,
+      1.437,
+      0.715
+    ],
+    "center": [
+      0.0,
+      0.7185,
+      -0.02275
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "center-seat",
+      "type": "attachment",
+      "node": "rodeo-arena-portable-bleachers::center-seat",
+      "position": [
+        0.0,
+        0.685,
+        -0.067
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "rodeo-arena-portable-bleachers::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1660,
+    "vertex_count": 3332,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 120924,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rodeo-arena-portable-bleachers.glb",
+    "thumbnail": "rodeo-arena-portable-bleachers.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center at the support origin. Feet belong on ground unless mounting an attachment piece. +Y up and +Z front in glTF, Blender −Y front.",
+      "anchor": "rodeo-arena-portable-bleachers::support",
+      "static_has_no_game_collision": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

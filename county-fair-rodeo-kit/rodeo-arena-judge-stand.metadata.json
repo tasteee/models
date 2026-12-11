@@ -1,0 +1,180 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "acbe7f94-a7bd-5959-a1c2-6256c8506af9",
+  "slug": "rodeo-arena-judge-stand",
+  "name": "Rodeo judge stand with steps",
+  "description": "Raised judge deck reached by real stepped visual treads and supported by steel brace frame.",
+  "category": "furniture",
+  "subcategories": [
+    "seating"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Rodeo judge stand with steps",
+    "county fair",
+    "rodeo"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.844,
+    "height": 1.614925,
+    "depth": 1.9045,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.422,
+      0.0,
+      -0.821
+    ],
+    "max": [
+      0.422,
+      1.614925,
+      1.0835
+    ],
+    "center": [
+      0.0,
+      0.807463,
+      0.13125
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "platform-center",
+      "type": "attachment",
+      "node": "rodeo-arena-judge-stand::platform-center",
+      "position": [
+        0.0,
+        0.968,
+        -0.355
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "stair-entry",
+      "type": "attachment",
+      "node": "rodeo-arena-judge-stand::stair-entry",
+      "position": [
+        0.0,
+        0.0,
+        1.081
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "rodeo-arena-judge-stand::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1668,
+    "vertex_count": 3448,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 127620,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rodeo-arena-judge-stand.glb",
+    "thumbnail": "rodeo-arena-judge-stand.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center at the support origin. Feet belong on ground unless mounting an attachment piece. +Y up and +Z front in glTF, Blender −Y front.",
+      "anchor": "rodeo-arena-judge-stand::support",
+      "static_has_no_game_collision": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

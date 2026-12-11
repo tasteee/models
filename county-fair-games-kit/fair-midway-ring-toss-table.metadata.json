@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c7a8aedc-9961-5648-8721-f3af28ac9a7e",
+  "slug": "fair-midway-ring-toss-table",
+  "name": "Wooden midway ring toss table",
+  "description": "Wooden midway ring toss table with muted late-fair colors, original fictional style. No motion, throwing or prize logic in this GLB.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Wooden midway ring toss table",
+    "county fair",
+    "midway booth"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.66,
+    "height": 1.102,
+    "depth": 0.786,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.83,
+      0.0,
+      -0.3815
+    ],
+    "max": [
+      0.83,
+      1.102,
+      0.4045
+    ],
+    "center": [
+      0.0,
+      0.551,
+      0.0115
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "rubber",
+    "wood"
+  ],
+  "colors": [
+    "black",
+    "gray",
+    "green",
+    "orange",
+    "red",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "floor",
+      "type": "attachment",
+      "node": "fair-midway-ring-toss-table::floor",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "toss-lane-origin",
+      "type": "attachment",
+      "node": "fair-midway-ring-toss-table::toss-lane-origin",
+      "position": [
+        0.0,
+        0.938,
+        0.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "target-layout-center",
+      "type": "attachment",
+      "node": "fair-midway-ring-toss-table::target-layout-center",
+      "position": [
+        0.0,
+        0.938,
+        -0.062
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1948,
+    "vertex_count": 3792,
+    "mesh_count": 1,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 139784,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fair-midway-ring-toss-table.glb",
+    "thumbnail": "fair-midway-ring-toss-table.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Meter-scale floor centered; anchors are visuals/placement only.",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

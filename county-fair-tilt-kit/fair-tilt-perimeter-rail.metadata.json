@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "efebf322-8a05-53f5-b889-44ed1c0d6a28",
+  "slug": "fair-tilt-perimeter-rail",
+  "name": "Rotatable Tilt perimeter rail sector",
+  "description": "Rotatable Tilt perimeter rail sector. Fictional fairground visual asset.",
+  "category": "architecture",
+  "subcategories": [
+    "railings"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Tilt-A-Whirl",
+    "Comanche",
+    "residential exterior",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.963301,
+    "height": 0.9625,
+    "depth": 0.255542,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.981651,
+      0.0,
+      2.903458
+    ],
+    "max": [
+      0.981651,
+      0.9625,
+      3.159
+    ],
+    "center": [
+      0.0,
+      0.48125,
+      3.031229
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "blue",
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "sector-start",
+      "type": "attachment",
+      "node": "fair-tilt-perimeter-rail::sector-start",
+      "position": [
+        -0.913151,
+        0.0,
+        2.962458
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "sector-end",
+      "type": "attachment",
+      "node": "fair-tilt-perimeter-rail::sector-end",
+      "position": [
+        0.913151,
+        0.0,
+        2.962458
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "sector-center-rotation",
+      "type": "attachment",
+      "node": "fair-tilt-perimeter-rail::sector-center-rotation",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 640,
+    "vertex_count": 1200,
+    "mesh_count": 20,
+    "primitive_count": 20,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 56696,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fair-tilt-perimeter-rail.glb",
+    "thumbnail": "fair-tilt-perimeter-rail.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin is platform center, not rail face. Several equal copies may be yawed around that origin. Sector angle .598 rad each.",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b03daa7f-8f4f-5ada-9e93-f92fddd97376",
+  "slug": "rodeo-arena-swing-gate",
+  "name": "Hinged swing gate for the rodeo",
+  "description": "2.40 m between post centers, a true leaf hinge, joined diagonal and open-close pose clip.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Hinged swing gate for the rodeo",
+    "county fair",
+    "rodeo"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.54,
+    "height": 1.395,
+    "depth": 0.128,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.27,
+      0.0,
+      -0.064
+    ],
+    "max": [
+      1.27,
+      1.395,
+      0.064
+    ],
+    "center": [
+      -0.0,
+      0.6975,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "gate-hinge",
+      "type": "attachment",
+      "node": "rodeo-arena-swing-gate::gate-hinge",
+      "position": [
+        -1.131,
+        0.0,
+        0.006
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "post-center-left",
+      "type": "attachment",
+      "node": "rodeo-arena-swing-gate::post-center-left",
+      "position": [
+        -1.2,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "post-center-right",
+      "type": "attachment",
+      "node": "rodeo-arena-swing-gate::post-center-right",
+      "position": [
+        1.2,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "latch-center",
+      "type": "attachment",
+      "node": "rodeo-arena-swing-gate::latch-center",
+      "position": [
+        1.126,
+        1.061,
+        0.033
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "rodeo-arena-swing-gate::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1256,
+    "vertex_count": 2200,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 85636,
+    "has_animations": true,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "rodeo-arena-swing-gate.glb",
+    "thumbnail": "rodeo-arena-swing-gate.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center at the support origin. Feet belong on ground unless mounting an attachment piece. +Y up and +Z front in glTF, Blender −Y front.",
+      "anchor": "rodeo-arena-swing-gate::support",
+      "static_has_no_game_collision": true
+    },
+    "gate": {
+      "axis_up_glTF": "+Y",
+      "hinge": "rodeo-arena-swing-gate::gate-hinge",
+      "clip": "Gate_OpenClose",
+      "span_between_host_posts_m": 2.4,
+      "animates_leaf_only": true,
+      "requires_game_collision_and_controller": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

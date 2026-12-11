@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e4265f22-3e63-57c0-bb97-017fd9191fe7",
+  "slug": "livestock-show-barn-gate",
+  "name": "Hinged low show barn gate",
+  "description": "1.20 m host post centers, true vertical hinge and gate open-close pose clip. No runtime collision behavior.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Hinged low show barn gate",
+    "county fair",
+    "show barn"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.322,
+    "height": 1.242,
+    "depth": 0.1135,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.661,
+      0.0,
+      -0.055
+    ],
+    "max": [
+      0.661,
+      1.242,
+      0.0585
+    ],
+    "center": [
+      0.0,
+      0.621,
+      0.00175
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "gate-hinge",
+      "type": "attachment",
+      "node": "livestock-show-barn-gate::gate-hinge",
+      "position": [
+        -0.5395,
+        0.0,
+        0.006
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "post-center-left",
+      "type": "attachment",
+      "node": "livestock-show-barn-gate::post-center-left",
+      "position": [
+        -0.6,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "post-center-right",
+      "type": "attachment",
+      "node": "livestock-show-barn-gate::post-center-right",
+      "position": [
+        0.6,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "latch-center",
+      "type": "attachment",
+      "node": "livestock-show-barn-gate::latch-center",
+      "position": [
+        0.5345,
+        0.977,
+        0.033
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "livestock-show-barn-gate::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1220,
+    "vertex_count": 2134,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 83328,
+    "has_animations": true,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "livestock-show-barn-gate.glb",
+    "thumbnail": "livestock-show-barn-gate.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center at the support origin. Feet belong on ground unless mounting an attachment piece. +Y up and +Z front in glTF, Blender −Y front.",
+      "anchor": "livestock-show-barn-gate::support",
+      "static_has_no_game_collision": true
+    },
+    "gate": {
+      "axis_up_glTF": "+Y",
+      "hinge": "livestock-show-barn-gate::gate-hinge",
+      "clip": "Gate_OpenClose",
+      "span_between_host_posts_m": 1.2,
+      "animates_leaf_only": true,
+      "requires_game_collision_and_controller": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

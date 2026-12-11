@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "9ba6eab2-9eb3-57b4-b51b-bd28c1bfa079",
+  "slug": "fair-wheel-support-trestle",
+  "name": "Stationary Ferris wheel support trestle",
+  "description": "Stationary Ferris wheel support trestle. Fictional fairground visual asset.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Ferris Wheel",
+    "Comanche",
+    "residential exterior",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.602,
+    "height": 4.799,
+    "depth": 1.686,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.801,
+      0.0,
+      -0.843
+    ],
+    "max": [
+      1.801,
+      4.799,
+      0.843
+    ],
+    "center": [
+      0.0,
+      2.3995,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass"
+  ],
+  "colors": [
+    "blue",
+    "orange",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wheel-axis",
+      "type": "attachment",
+      "node": "fair-wheel-support-trestle::wheel-axis",
+      "position": [
+        0.0,
+        4.6,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "axis-rear",
+      "type": "attachment",
+      "node": "fair-wheel-support-trestle::axis-rear",
+      "position": [
+        0.0,
+        4.6,
+        -0.618
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "floor",
+      "type": "attachment",
+      "node": "fair-wheel-support-trestle::floor",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 808,
+    "vertex_count": 1440,
+    "mesh_count": 22,
+    "primitive_count": 22,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 67200,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "fair-wheel-support-trestle.glb",
+    "thumbnail": "fair-wheel-support-trestle.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Ground datum and centered high frame axle at 4.60 m. No engineering or runtime behavior included.",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

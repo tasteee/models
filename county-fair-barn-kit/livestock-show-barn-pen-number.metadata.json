@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ef727f58-345f-56ad-bdda-d91462d1e64a",
+  "slug": "livestock-show-barn-pen-number",
+  "name": "Generic clip-on pen number",
+  "description": "Faded enamel numberplate with real hanging hooks to fit the matching low pen rail.",
+  "category": "infrastructure",
+  "subcategories": [
+    "fences"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Generic clip-on pen number",
+    "county fair",
+    "show barn"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.242,
+    "height": 0.206935,
+    "depth": 0.052179,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.121,
+      -0.1815,
+      -0.02909
+    ],
+    "max": [
+      0.121,
+      0.025435,
+      0.02309
+    ],
+    "center": [
+      0.0,
+      -0.078032,
+      -0.003
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "blue",
+    "orange",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "toprail-center",
+      "type": "attachment",
+      "node": "livestock-show-barn-pen-number::toprail-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "number-edit-datum",
+      "type": "attachment",
+      "node": "livestock-show-barn-pen-number::number-edit-datum",
+      "position": [
+        0.0,
+        -0.072,
+        0.022
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support",
+      "type": "attachment",
+      "node": "livestock-show-barn-pen-number::support",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 532,
+    "vertex_count": 1072,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 42856,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "livestock-show-barn-pen-number.glb",
+    "thumbnail": "livestock-show-barn-pen-number.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Center at the support origin. Feet belong on ground unless mounting an attachment piece. +Y up and +Z front in glTF, Blender −Y front.",
+      "anchor": "livestock-show-barn-pen-number::support",
+      "static_has_no_game_collision": true,
+      "mount_at_matching_rail_center": true,
+      "matchable_rail_diameter_m": 0.0336
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
