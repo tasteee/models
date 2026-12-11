@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "546efd4d-8a7e-5c81-adbb-82e99e0c3a23",
+  "name": "Low-Poly Horseshoe Pit",
+  "slug": "low-poly-park-horseshoe-pit",
+  "description": "Pair of sand horseshoe pits with timber frames, backboards and steel stakes, set four meters apart, with four horseshoes.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "park",
+    "picnic"
+  ],
+  "tags": [
+    "outdoor",
+    "park",
+    "lawn-game",
+    "horseshoes",
+    "backyard",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "park",
+    "picnic",
+    "gazebo",
+    "fountain",
+    "picnic table",
+    "trailhead",
+    "park grill",
+    "Horseshoe Pit"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.9,
+    "height": 0.5,
+    "depth": 4.3,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.45,
+      0.0,
+      -2.15
+    ],
+    "max": [
+      0.45,
+      0.5,
+      2.15
+    ],
+    "center": [
+      0.0,
+      0.25,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "sand",
+    "steel"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.9,
+      0.5,
+      4.3
+    ],
+    "offset": [
+      0.0,
+      0.25,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 376,
+    "vertex_count": 570,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 24208,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-park-horseshoe-pit.glb",
+    "thumbnail": "low-poly-park-horseshoe-pit.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Timber frame · Horseshoe Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Sand · Horseshoe Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Stakes · Horseshoe Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Horseshoes · Horseshoe Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Park and Picnic set (PK-HP)",
+      "tools/yard.py and tools/specs_park.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-park-picnic",
+      "design_id": "PK-HP",
+      "shape": "lawn-game",
+      "static": true,
+      "role": "lawn-game"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-park-horseshoe-pit-lod1.glb",
+      "triangle_count": 368,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-park-horseshoe-pit-lod2.glb",
+      "triangle_count": 368,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-park-picnic",
+    "collection_ids": [
+      "low-poly-park-picnic"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "771b5958-a6e1-5a0e-8fd0-1d53d04c2981",
+  "name": "Low-Poly Movie Poster Lightbox",
+  "slug": "low-poly-theater-poster-lightbox",
+  "description": "Freestanding backlit movie poster lightbox on a post and base, with a poster behind cover glass.",
+  "category": "signage",
+  "subcategories": [
+    "movie-theater"
+  ],
+  "tags": [
+    "indoor",
+    "movie-theater",
+    "cinema",
+    "poster",
+    "lightbox",
+    "sign",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "cinema",
+    "movie theater",
+    "movie theatre",
+    "multiplex",
+    "box office",
+    "concession stand",
+    "popcorn",
+    "Movie Poster Lightbox"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.95,
+    "height": 1.75,
+    "depth": 0.4,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.475,
+      0.0,
+      -0.2
+    ],
+    "max": [
+      0.475,
+      1.75,
+      0.2
+    ],
+    "center": [
+      0.0,
+      0.875,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "aluminum",
+    "acrylic"
+  ],
+  "colors": [
+    "black",
+    "navy",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.95,
+      1.75,
+      0.4
+    ],
+    "offset": [
+      0.0,
+      0.875,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 160,
+    "vertex_count": 272,
+    "mesh_count": 3,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 13268,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-theater-poster-lightbox.glb",
+    "thumbnail": "low-poly-theater-poster-lightbox.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Movie Poster Lightbox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Poster art · Movie Poster Lightbox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Poster figure · Movie Poster Lightbox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Poster title · Movie Poster Lightbox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Cover glass · Movie Poster Lightbox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Backlight · Movie Poster Lightbox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Movie Theater set (MT-PL)",
+      "tools/yard.py and tools/specs_theater.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-movie-theater",
+      "design_id": "MT-PL",
+      "shape": "lightbox",
+      "static": true,
+      "role": "lightbox",
+      "glow_materials": [
+        "Backlight · Movie Poster Lightbox"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ],
+      "glass_nodes": [
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-theater-poster-lightbox-lod1.glb",
+      "triangle_count": 160,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-theater-poster-lightbox-lod2.glb",
+      "triangle_count": 96,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-movie-theater",
+    "collection_ids": [
+      "low-poly-movie-theater"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

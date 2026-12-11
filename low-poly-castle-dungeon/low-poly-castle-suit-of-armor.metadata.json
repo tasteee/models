@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "680cf74b-0765-5101-828a-6d257532b8df",
+  "name": "Low-Poly Suit of Armor",
+  "slug": "low-poly-castle-suit-of-armor",
+  "description": "Standing suit of plate armor on a wooden stand, with a red tabard strip, a plumed helmet and a halberd.",
+  "category": "decoration",
+  "subcategories": [
+    "castle",
+    "dungeon"
+  ],
+  "tags": [
+    "indoor",
+    "castle",
+    "medieval",
+    "fantasy",
+    "armor",
+    "knight",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "castle",
+    "medieval",
+    "dungeon",
+    "keep",
+    "throne room",
+    "fantasy",
+    "knight",
+    "Suit of Armor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.8,
+    "height": 2.3,
+    "depth": 0.517632,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4,
+      0.0,
+      -0.258816
+    ],
+    "max": [
+      0.4,
+      2.3,
+      0.258816
+    ],
+    "center": [
+      0.0,
+      1.15,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "wood"
+  ],
+  "colors": [
+    "silver",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.8,
+      2.3,
+      0.517632
+    ],
+    "offset": [
+      0.0,
+      1.15,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1448,
+    "vertex_count": 1666,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 66952,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-castle-suit-of-armor.glb",
+    "thumbnail": "low-poly-castle-suit-of-armor.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stand · Suit of Armor",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Plate armor · Suit of Armor",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Tabard · Suit of Armor",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Visor slit · Suit of Armor",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Plume · Suit of Armor",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Halberd shaft · Suit of Armor",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Castle and Dungeon set (CD-SA)",
+      "tools/yard.py and tools/specs_castle.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-castle-dungeon",
+      "design_id": "CD-SA",
+      "shape": "statue",
+      "static": true,
+      "role": "statue"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-castle-suit-of-armor-lod1.glb",
+      "triangle_count": 940,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-castle-suit-of-armor-lod2.glb",
+      "triangle_count": 828,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-castle-dungeon",
+    "collection_ids": [
+      "low-poly-castle-dungeon"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

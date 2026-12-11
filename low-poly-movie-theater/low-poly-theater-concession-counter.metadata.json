@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "1e4ce553-3bb8-5f4e-a3f6-33af21430af8",
+  "name": "Low-Poly Concession Counter",
+  "slug": "low-poly-theater-concession-counter",
+  "description": "Red and white striped movie theater concession counter 2.6 m long with a glass candy case, a soda fountain, stacked cups and a register.",
+  "category": "furniture",
+  "subcategories": [
+    "movie-theater"
+  ],
+  "tags": [
+    "indoor",
+    "movie-theater",
+    "cinema",
+    "concession",
+    "counter",
+    "snacks",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "cinema",
+    "movie theater",
+    "movie theatre",
+    "multiplex",
+    "box office",
+    "concession stand",
+    "popcorn",
+    "Concession Counter"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.68,
+    "height": 1.6,
+    "depth": 0.75,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.34,
+      0.0,
+      -0.375
+    ],
+    "max": [
+      1.34,
+      1.6,
+      0.375
+    ],
+    "center": [
+      0.0,
+      0.8,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "laminate",
+    "glass",
+    "steel"
+  ],
+  "colors": [
+    "red",
+    "white",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.68,
+      1.6,
+      0.75
+    ],
+    "offset": [
+      0.0,
+      0.8,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 816,
+    "vertex_count": 1326,
+    "mesh_count": 3,
+    "primitive_count": 14,
+    "material_count": 14,
+    "texture_count": 0,
+    "file_size_bytes": 59212,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-theater-concession-counter.glb",
+    "thumbnail": "low-poly-theater-concession-counter.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Counter front · Concession Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Stripes · Concession Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Countertop · Concession Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Kick plate · Concession Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Case base · Concession Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Red candy · Concession Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Yellow candy · Concession Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Blue candy · Concession Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Soda fountain · Concession Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Nozzles · Concession Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Cups · Concession Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Register · Concession Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Case glass · Concession Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Register screen · Concession Counter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Movie Theater set (MT-CC)",
+      "tools/yard.py and tools/specs_theater.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-movie-theater",
+      "design_id": "MT-CC",
+      "shape": "counter",
+      "static": true,
+      "role": "counter",
+      "glow_materials": [
+        "Register screen · Concession Counter"
+      ],
+      "glow_nodes": [
+        "Screen"
+      ],
+      "glass_nodes": [
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-theater-concession-counter-lod1.glb",
+      "triangle_count": 780,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-theater-concession-counter-lod2.glb",
+      "triangle_count": 460,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-movie-theater",
+    "collection_ids": [
+      "low-poly-movie-theater"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

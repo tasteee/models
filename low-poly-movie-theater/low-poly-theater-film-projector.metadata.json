@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f28f695c-4da2-5bf4-b04b-bf68a3af96c4",
+  "name": "Low-Poly Film Projector",
+  "slug": "low-poly-theater-film-projector",
+  "description": "Vintage 35 mm film projector on a pedestal with a lamp house, a lit lens and two large film reels. Both reels spin.",
+  "category": "electronics",
+  "subcategories": [
+    "movie-theater"
+  ],
+  "tags": [
+    "indoor",
+    "movie-theater",
+    "cinema",
+    "projector",
+    "film",
+    "vintage",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "cinema",
+    "movie theater",
+    "movie theatre",
+    "multiplex",
+    "box office",
+    "concession stand",
+    "popcorn",
+    "Film Projector"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.7,
+    "height": 2.04,
+    "depth": 1.38,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.35,
+      0.0,
+      -0.69
+    ],
+    "max": [
+      0.35,
+      2.04,
+      0.69
+    ],
+    "center": [
+      0.0,
+      1.02,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "aluminum"
+  ],
+  "colors": [
+    "gray-green",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.7,
+      2.04,
+      1.38
+    ],
+    "offset": [
+      0.0,
+      1.02,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 672,
+    "vertex_count": 914,
+    "mesh_count": 4,
+    "primitive_count": 13,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 40896,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-theater-film-projector.glb",
+    "thumbnail": "low-poly-theater-film-projector.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "front-reel",
+      "node": "Front reel",
+      "pivot": [
+        0.04,
+        1.72,
+        0.37
+      ]
+    },
+    {
+      "id": "back-reel",
+      "node": "Back reel",
+      "pivot": [
+        0.04,
+        1.72,
+        -0.35
+      ]
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Reels · Film Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Film · Film Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Lens and hubs · Film Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pedestal base · Film Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Projector body · Film Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Lamp house · Film Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Vents · Film Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Lens glow · Film Projector",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Movie Theater set (MT-FP)",
+      "tools/yard.py and tools/specs_theater.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-movie-theater",
+      "design_id": "MT-FP",
+      "shape": "projector",
+      "static": false,
+      "role": "projector",
+      "glow_materials": [
+        "Lens glow · Film Projector"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-theater-film-projector-lod1.glb",
+      "triangle_count": 532,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-theater-film-projector-lod2.glb",
+      "triangle_count": 396,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-movie-theater",
+    "collection_ids": [
+      "low-poly-movie-theater"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "front-reel-spin front",
+      "node": "Front reel",
+      "type": "continuous",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.04,
+        1.72,
+        0.37
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "back-reel-spin back",
+      "node": "Back reel",
+      "type": "continuous",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.04,
+        1.72,
+        -0.35
+      ],
+      "parent_part": null
+    }
+  ]
+}

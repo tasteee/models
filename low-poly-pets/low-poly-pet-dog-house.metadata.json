@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "13ced220-4202-5d05-84e3-4456eab43b60",
+  "name": "Low-Poly Dog House",
+  "slug": "low-poly-pet-dog-house",
+  "description": "Red backyard dog house with a gabled slate roof, a white-trimmed arched doorway, a yellow name sign and a steel bowl out front.",
+  "category": "architecture",
+  "subcategories": [
+    "pets"
+  ],
+  "tags": [
+    "outdoor",
+    "pets",
+    "dog",
+    "dog-house",
+    "backyard",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "pets",
+    "pet supplies",
+    "dog bed",
+    "cat tree",
+    "fish tank",
+    "kennel",
+    "pet bowls",
+    "Dog House"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.147054,
+    "height": 1.01,
+    "depth": 1.454616,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.573527,
+      0.0,
+      -0.727308
+    ],
+    "max": [
+      0.573527,
+      1.01,
+      0.727308
+    ],
+    "center": [
+      0.0,
+      0.505,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "red",
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.147054,
+      1.01,
+      1.454616
+    ],
+    "offset": [
+      0.0,
+      0.505,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 240,
+    "vertex_count": 418,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 19716,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-pet-dog-house.glb",
+    "thumbnail": "low-poly-pet-dog-house.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Floor · Dog House",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Walls · Dog House",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Door trim · Dog House",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Roof · Dog House",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Name sign · Dog House",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Water bowl · Dog House",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Pets set (PT-DH)",
+      "tools/yard.py and tools/specs_pets.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-pets",
+      "design_id": "PT-DH",
+      "shape": "dog-house",
+      "static": true,
+      "role": "dog-house"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-pet-dog-house-lod1.glb",
+      "triangle_count": 228,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-pet-dog-house-lod2.glb",
+      "triangle_count": 220,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-pets",
+    "collection_ids": [
+      "low-poly-pets"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

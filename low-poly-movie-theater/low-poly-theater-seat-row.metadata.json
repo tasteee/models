@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "952aa2b5-a5bd-5300-93f8-0003ce3e51cd",
+  "name": "Low-Poly Theater Seat Row",
+  "slug": "low-poly-theater-seat-row",
+  "description": "Row of four red cinema seats with cup holders in the armrests and numbered backs. Each seat bottom folds up on its own hinge.",
+  "category": "furniture",
+  "subcategories": [
+    "movie-theater"
+  ],
+  "tags": [
+    "indoor",
+    "movie-theater",
+    "cinema",
+    "seating",
+    "auditorium",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "cinema",
+    "movie theater",
+    "movie theatre",
+    "multiplex",
+    "box office",
+    "concession stand",
+    "popcorn",
+    "Theater Seat Row"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.34,
+    "height": 1.049227,
+    "depth": 0.715298,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.17,
+      0.0,
+      -0.357649
+    ],
+    "max": [
+      1.17,
+      1.049227,
+      0.357649
+    ],
+    "center": [
+      0.0,
+      0.524613,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "plastic",
+    "steel"
+  ],
+  "colors": [
+    "red",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.34,
+      1.049227,
+      0.715298
+    ],
+    "offset": [
+      0.0,
+      0.524613,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2116,
+    "vertex_count": 2586,
+    "mesh_count": 5,
+    "primitive_count": 14,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 98908,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-theater-seat-row.glb",
+    "thumbnail": "low-poly-theater-seat-row.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "seat-1",
+      "node": "Seat 1",
+      "pivot": [
+        -0.84,
+        0.42,
+        -0.1124
+      ]
+    },
+    {
+      "id": "seat-2",
+      "node": "Seat 2",
+      "pivot": [
+        -0.28,
+        0.42,
+        -0.1124
+      ]
+    },
+    {
+      "id": "seat-3",
+      "node": "Seat 3",
+      "pivot": [
+        0.28,
+        0.42,
+        -0.1124
+      ]
+    },
+    {
+      "id": "seat-4",
+      "node": "Seat 4",
+      "pivot": [
+        0.84,
+        0.42,
+        -0.1124
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Seat ends · Theater Seat Row",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Armrests · Theater Seat Row",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Cup holders · Theater Seat Row",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Red upholstery · Theater Seat Row",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Seat shells · Theater Seat Row",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Seat numbers · Theater Seat Row",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Movie Theater set (MT-SR)",
+      "tools/yard.py and tools/specs_theater.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-movie-theater",
+      "design_id": "MT-SR",
+      "shape": "seat-row",
+      "static": false,
+      "role": "seat-row"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-theater-seat-row-lod1.glb",
+      "triangle_count": 1454,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-theater-seat-row-lod2.glb",
+      "triangle_count": 878,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-movie-theater",
+    "collection_ids": [
+      "low-poly-movie-theater"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "seat-1-fold 1",
+      "node": "Seat 1",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.4,
+      "default": 0.0,
+      "pivot": [
+        -0.84,
+        0.42,
+        -0.1124
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "seat-2-fold 2",
+      "node": "Seat 2",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.4,
+      "default": 0.0,
+      "pivot": [
+        -0.28,
+        0.42,
+        -0.1124
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "seat-3-fold 3",
+      "node": "Seat 3",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.4,
+      "default": 0.0,
+      "pivot": [
+        0.28,
+        0.42,
+        -0.1124
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "seat-4-fold 4",
+      "node": "Seat 4",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.4,
+      "default": 0.0,
+      "pivot": [
+        0.84,
+        0.42,
+        -0.1124
+      ],
+      "parent_part": null
+    }
+  ]
+}

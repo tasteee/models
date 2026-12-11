@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d34181ac-d040-5e32-9199-f4c42541a5ce",
+  "name": "Low-Poly Salon Trolley",
+  "slug": "low-poly-salon-trolley",
+  "description": "Four-tier rolling salon trolley with chrome posts, bottles on top, hair clips, a blow dryer and a stack of towels on the bottom shelf.",
+  "category": "furniture",
+  "subcategories": [
+    "salon",
+    "spa"
+  ],
+  "tags": [
+    "indoor",
+    "salon",
+    "hair-salon",
+    "trolley",
+    "cart",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "hair salon",
+    "beauty salon",
+    "barber",
+    "nail salon",
+    "day spa",
+    "massage",
+    "pedicure",
+    "manicure",
+    "Salon Trolley"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.42,
+    "height": 0.947151,
+    "depth": 0.42,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.21,
+      0.0,
+      -0.21
+    ],
+    "max": [
+      0.21,
+      0.947151,
+      0.21
+    ],
+    "center": [
+      0.0,
+      0.473575,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "chrome"
+  ],
+  "colors": [
+    "black",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.42,
+      0.947151,
+      0.42
+    ],
+    "offset": [
+      0.0,
+      0.473575,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 920,
+    "vertex_count": 1434,
+    "mesh_count": 1,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 58952,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-salon-trolley.glb",
+    "thumbnail": "low-poly-salon-trolley.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Trays · Salon Trolley",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Chrome frame · Salon Trolley",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Casters · Salon Trolley",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Bottles · Salon Trolley",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Bottles 2 · Salon Trolley",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Clips · Salon Trolley",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Clips 2 · Salon Trolley",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Towels · Salon Trolley",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Blow dryer · Salon Trolley",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Salon and Spa set (SS-TR)",
+      "tools/yard.py and tools/specs_salon.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-salon-spa",
+      "design_id": "SS-TR",
+      "shape": "cart",
+      "static": true,
+      "role": "cart"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-salon-trolley-lod1.glb",
+      "triangle_count": 788,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-salon-trolley-lod2.glb",
+      "triangle_count": 596,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-salon-spa",
+    "collection_ids": [
+      "low-poly-salon-spa"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

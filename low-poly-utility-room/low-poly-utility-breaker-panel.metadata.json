@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "41c06702-6c6a-51aa-be65-ec68dc69bc75",
+  "name": "Low-Poly Breaker Panel",
+  "slug": "low-poly-utility-breaker-panel",
+  "description": "Gray breaker panel with two rows of breakers and a main, conduits, a circuit list and a small side box, on a plywood backer. Origin is at the bottom center of the backer; mount it on a wall. The cover door swings open.",
+  "category": "infrastructure",
+  "subcategories": [
+    "laundry",
+    "utility-room"
+  ],
+  "tags": [
+    "indoor",
+    "utility-room",
+    "garage",
+    "electrical",
+    "breaker-box",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "laundry room",
+    "utility room",
+    "basement",
+    "water heater",
+    "furnace",
+    "drying rack",
+    "utility sink",
+    "Breaker Panel"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.7,
+    "height": 1.2,
+    "depth": 0.155,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.35,
+      -0.0,
+      -0.0775
+    ],
+    "max": [
+      0.35,
+      1.2,
+      0.0775
+    ],
+    "center": [
+      0.0,
+      0.6,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.7,
+      1.2,
+      0.155
+    ],
+    "offset": [
+      0.0,
+      0.6,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 756,
+    "vertex_count": 1400,
+    "mesh_count": 2,
+    "primitive_count": 9,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 55964,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-utility-breaker-panel.glb",
+    "thumbnail": "low-poly-utility-breaker-panel.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "door",
+      "node": "Door",
+      "pivot": [
+        -0.215,
+        0.2,
+        0.0625
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Plywood backer · Breaker Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Panel box · Breaker Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Breakers · Breaker Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Toggles · Breaker Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Conduit · Breaker Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Meter box · Breaker Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Circuit list · Breaker Panel",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Utility Room set (UT-BP)",
+      "tools/yard.py and tools/specs_utility.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-utility-room",
+      "design_id": "UT-BP",
+      "shape": "electrical-panel",
+      "static": false,
+      "role": "electrical-panel"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-utility-breaker-panel-lod1.glb",
+      "triangle_count": 724,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-utility-breaker-panel-lod2.glb",
+      "triangle_count": 628,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-utility-room",
+    "collection_ids": [
+      "low-poly-utility-room"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "door-open",
+      "node": "Door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.9,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.215,
+        0.2,
+        0.0625
+      ],
+      "parent_part": null
+    }
+  ]
+}

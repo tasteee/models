@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ac7ff454-677a-594f-a74e-006021d4911f",
+  "name": "Low-Poly Tackle Box",
+  "slug": "low-poly-tackle-box",
+  "description": "Green fishing tackle box with an open lid, a tray of colorful lures and metal latches. The lid swings on its back hinge.",
+  "category": "tools",
+  "subcategories": [
+    "harbor",
+    "fishing"
+  ],
+  "tags": [
+    "indoor",
+    "outdoor",
+    "harbor",
+    "fishing",
+    "tackle",
+    "box",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "harbor",
+    "harbour",
+    "marina",
+    "port",
+    "fishing",
+    "lighthouse",
+    "buoy",
+    "crab trap",
+    "lobster trap",
+    "Tackle Box"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.45,
+    "height": 0.42,
+    "depth": 0.324,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.225,
+      0.0,
+      -0.162
+    ],
+    "max": [
+      0.225,
+      0.42,
+      0.162
+    ],
+    "center": [
+      0.0,
+      0.21,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "red",
+    "yellow"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.45,
+      0.42,
+      0.324
+    ],
+    "offset": [
+      0.0,
+      0.21,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 360,
+    "vertex_count": 546,
+    "mesh_count": 2,
+    "primitive_count": 8,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 25244,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-tackle-box.glb",
+    "thumbnail": "low-poly-tackle-box.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "lid",
+      "node": "Lid",
+      "pivot": [
+        0.0,
+        0.18,
+        -0.09
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Box · Tackle Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Latches · Tackle Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Tray · Tackle Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Red lures · Tackle Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Yellow lures · Tackle Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Blue lures · Tackle Box",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Harbor and Fishing set (HB-TB)",
+      "tools/yard.py and tools/specs_harbor.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-harbor",
+      "design_id": "HB-TB",
+      "shape": "tackle-box",
+      "static": false,
+      "role": "tackle-box"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-tackle-box-lod1.glb",
+      "triangle_count": 360,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-tackle-box-lod2.glb",
+      "triangle_count": 136,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-harbor",
+    "collection_ids": [
+      "low-poly-harbor"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "lid-close",
+      "node": "Lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        0.18,
+        -0.09
+      ],
+      "parent_part": null
+    }
+  ]
+}

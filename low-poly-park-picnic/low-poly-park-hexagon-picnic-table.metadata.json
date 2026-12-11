@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "3176a5d2-7811-5af3-9a55-90f0b0742bb4",
+  "name": "Low-Poly Hexagon Picnic Table",
+  "slug": "low-poly-park-hexagon-picnic-table",
+  "description": "Green coated-steel hexagon picnic table with six bench seats on a black pedestal frame.",
+  "category": "furniture",
+  "subcategories": [
+    "park",
+    "picnic"
+  ],
+  "tags": [
+    "outdoor",
+    "park",
+    "picnic",
+    "table",
+    "outdoor-seating",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "park",
+    "picnic",
+    "gazebo",
+    "fountain",
+    "picnic table",
+    "trailhead",
+    "park grill",
+    "Hexagon Picnic Table"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.381692,
+    "height": 0.8,
+    "depth": 2.210546,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.190846,
+      0.0,
+      -1.105273
+    ],
+    "max": [
+      1.190846,
+      0.8,
+      1.105273
+    ],
+    "center": [
+      0.0,
+      0.4,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel"
+  ],
+  "colors": [
+    "green",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.381692,
+      0.8,
+      2.210546
+    ],
+    "offset": [
+      0.0,
+      0.4,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 540,
+    "vertex_count": 917,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 35548,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-park-hexagon-picnic-table.glb",
+    "thumbnail": "low-poly-park-hexagon-picnic-table.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Tabletop · Hexagon Picnic Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bench seats · Hexagon Picnic Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Frame · Hexagon Picnic Table",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Park and Picnic set (PK-HT)",
+      "tools/yard.py and tools/specs_park.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-park-picnic",
+      "design_id": "PK-HT",
+      "shape": "picnic-table",
+      "static": true,
+      "role": "picnic-table"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-park-hexagon-picnic-table-lod1.glb",
+      "triangle_count": 464,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-park-hexagon-picnic-table-lod2.glb",
+      "triangle_count": 344,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-park-picnic",
+    "collection_ids": [
+      "low-poly-park-picnic"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

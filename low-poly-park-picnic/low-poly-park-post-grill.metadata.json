@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c9abb6da-bf2d-559f-87cd-c563b2ddb725",
+  "name": "Low-Poly Park Pedestal Grill",
+  "slug": "low-poly-park-post-grill",
+  "description": "Public park charcoal grill on a steel post with a concrete footing, a firebox with wind guards, a swing-up grate and coals.",
+  "category": "appliances",
+  "subcategories": [
+    "park",
+    "picnic"
+  ],
+  "tags": [
+    "outdoor",
+    "park",
+    "picnic",
+    "grill",
+    "barbecue",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "park",
+    "picnic",
+    "gazebo",
+    "fountain",
+    "picnic table",
+    "trailhead",
+    "park grill",
+    "Park Pedestal Grill"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.875,
+    "height": 1.2,
+    "depth": 0.5,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4375,
+      0.0,
+      -0.25
+    ],
+    "max": [
+      0.4375,
+      1.2,
+      0.25
+    ],
+    "center": [
+      0.0,
+      0.6,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "concrete"
+  ],
+  "colors": [
+    "black",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.875,
+      1.2,
+      0.5
+    ],
+    "offset": [
+      0.0,
+      0.6,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 608,
+    "vertex_count": 832,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 34964,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-park-post-grill.glb",
+    "thumbnail": "low-poly-park-post-grill.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Footing · Park Pedestal Grill",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Post · Park Pedestal Grill",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Firebox · Park Pedestal Grill",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Grate · Park Pedestal Grill",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Coals · Park Pedestal Grill",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Park and Picnic set (PK-PG)",
+      "tools/yard.py and tools/specs_park.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-park-picnic",
+      "design_id": "PK-PG",
+      "shape": "grill",
+      "static": true,
+      "role": "grill"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-park-post-grill-lod1.glb",
+      "triangle_count": 538,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-park-post-grill-lod2.glb",
+      "triangle_count": 506,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-park-picnic",
+    "collection_ids": [
+      "low-poly-park-picnic"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

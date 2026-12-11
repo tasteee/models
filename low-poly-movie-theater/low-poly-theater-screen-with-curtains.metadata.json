@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d7894ad2-7af7-53f7-96ed-a8d7d1044aa5",
+  "name": "Low-Poly Cinema Screen with Curtains",
+  "slug": "low-poly-theater-screen-with-curtains",
+  "description": "Cinema screen 6 m wide on a low stage, with a black border, red curtains gathered at the sides, a red valance with gold trim and stage-edge lights.",
+  "category": "architecture",
+  "subcategories": [
+    "movie-theater"
+  ],
+  "tags": [
+    "indoor",
+    "movie-theater",
+    "cinema",
+    "screen",
+    "curtain",
+    "stage",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "cinema",
+    "movie theater",
+    "movie theatre",
+    "multiplex",
+    "box office",
+    "concession stand",
+    "popcorn",
+    "Cinema Screen with Curtains"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 7.6,
+    "height": 4.4,
+    "depth": 1.02,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -3.8,
+      0.0,
+      -0.51
+    ],
+    "max": [
+      3.8,
+      4.4,
+      0.51
+    ],
+    "center": [
+      0.0,
+      2.2,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "red",
+    "white",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      7.6,
+      4.4,
+      1.02
+    ],
+    "offset": [
+      0.0,
+      2.2,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1400,
+    "vertex_count": 1576,
+    "mesh_count": 3,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 64408,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-theater-screen-with-curtains.glb",
+    "thumbnail": "low-poly-theater-screen-with-curtains.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stage · Cinema Screen with Curtains",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Gold trim · Cinema Screen with Curtains",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Screen border · Cinema Screen with Curtains",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Curtains · Cinema Screen with Curtains",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Valance · Cinema Screen with Curtains",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Stage lights · Cinema Screen with Curtains",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Screen · Cinema Screen with Curtains",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Movie Theater set (MT-CS)",
+      "tools/yard.py and tools/specs_theater.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-movie-theater",
+      "design_id": "MT-CS",
+      "shape": "screen",
+      "static": true,
+      "role": "screen",
+      "glow_materials": [
+        "Screen · Cinema Screen with Curtains",
+        "Stage lights · Cinema Screen with Curtains"
+      ],
+      "glow_nodes": [
+        "Screen",
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-theater-screen-with-curtains-lod1.glb",
+      "triangle_count": 760,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-theater-screen-with-curtains-lod2.glb",
+      "triangle_count": 760,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-movie-theater",
+    "collection_ids": [
+      "low-poly-movie-theater"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

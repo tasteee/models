@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e93427f0-78fe-5df0-8dcb-8b80093a28fe",
+  "name": "Low-Poly Gas Furnace",
+  "slug": "low-poly-utility-gas-furnace",
+  "description": "Upflow gas furnace with louvered lower panel, a plenum and duct on top, a flue pipe, a side filter slot and a yellow gas line. The lower access panel swings open.",
+  "category": "appliances",
+  "subcategories": [
+    "laundry",
+    "utility-room"
+  ],
+  "tags": [
+    "indoor",
+    "utility-room",
+    "basement",
+    "furnace",
+    "hvac",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "laundry room",
+    "utility room",
+    "basement",
+    "water heater",
+    "furnace",
+    "drying rack",
+    "utility sink",
+    "Gas Furnace"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.73,
+    "height": 2.05,
+    "depth": 0.908404,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.365,
+      -0.0,
+      -0.454202
+    ],
+    "max": [
+      0.365,
+      2.05,
+      0.454202
+    ],
+    "center": [
+      0.0,
+      1.025,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "beige",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.73,
+      2.05,
+      0.908404
+    ],
+    "offset": [
+      0.0,
+      1.025,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 330,
+    "vertex_count": 556,
+    "mesh_count": 2,
+    "primitive_count": 9,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 26868,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-utility-gas-furnace.glb",
+    "thumbnail": "low-poly-utility-gas-furnace.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "panel",
+      "node": "Panel",
+      "pivot": [
+        -0.315,
+        0.05,
+        0.4442
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cabinet · Gas Furnace",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Access panels · Gas Furnace",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Label · Gas Furnace",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Ductwork · Gas Furnace",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Flue pipe · Gas Furnace",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Filter · Gas Furnace",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Gas line · Gas Furnace",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Louvers · Gas Furnace",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Utility Room set (UT-GF)",
+      "tools/yard.py and tools/specs_utility.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-utility-room",
+      "design_id": "UT-GF",
+      "shape": "furnace",
+      "static": false,
+      "role": "furnace"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-utility-gas-furnace-lod1.glb",
+      "triangle_count": 306,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-utility-gas-furnace-lod2.glb",
+      "triangle_count": 204,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-utility-room",
+    "collection_ids": [
+      "low-poly-utility-room"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "panel-open",
+      "node": "Panel",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.6,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.315,
+        0.05,
+        0.4442
+      ],
+      "parent_part": null
+    }
+  ]
+}

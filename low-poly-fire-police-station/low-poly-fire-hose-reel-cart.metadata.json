@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ec9e38fd-a6ba-55db-a881-3fe25aadfe26",
+  "name": "Low-Poly Fire Hose Reel Cart",
+  "slug": "low-poly-fire-hose-reel-cart",
+  "description": "Red fire hose reel on an A-frame stand with a crank, wound with hose and a brass nozzle. The reel spins on its axle.",
+  "category": "tools",
+  "subcategories": [
+    "fire-station",
+    "police-station"
+  ],
+  "tags": [
+    "indoor",
+    "fire-station",
+    "firefighter",
+    "hose",
+    "reel",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "fire station",
+    "firehouse",
+    "police station",
+    "precinct",
+    "fire pole",
+    "jail cell",
+    "turnout gear",
+    "Fire Hose Reel Cart"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.982,
+    "height": 1.1,
+    "depth": 1.189712,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.491,
+      0.0,
+      -0.594856
+    ],
+    "max": [
+      0.491,
+      1.1,
+      0.594856
+    ],
+    "center": [
+      0.0,
+      0.55,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "fabric",
+    "brass"
+  ],
+  "colors": [
+    "red",
+    "cream"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.982,
+      1.1,
+      1.189712
+    ],
+    "offset": [
+      0.0,
+      0.55,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 444,
+    "vertex_count": 537,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 25320,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-fire-hose-reel-cart.glb",
+    "thumbnail": "low-poly-fire-hose-reel-cart.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "reel",
+      "node": "Reel",
+      "pivot": [
+        -0.041,
+        0.7,
+        -0.1949
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stand · Fire Hose Reel Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Axle and crank · Fire Hose Reel Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Hose · Fire Hose Reel Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Nozzle · Fire Hose Reel Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Reel sides · Fire Hose Reel Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Fire and Police Station set (FP-HL)",
+      "tools/yard.py and tools/specs_station.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-fire-police-station",
+      "design_id": "FP-HL",
+      "shape": "hose-reel",
+      "static": false,
+      "role": "hose-reel"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-fire-hose-reel-cart-lod1.glb",
+      "triangle_count": 324,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-fire-hose-reel-cart-lod2.glb",
+      "triangle_count": 256,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-fire-police-station",
+    "collection_ids": [
+      "low-poly-fire-police-station"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "reel-spin",
+      "node": "Reel",
+      "type": "continuous",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        -0.041,
+        0.7,
+        -0.1949
+      ],
+      "parent_part": null
+    }
+  ]
+}

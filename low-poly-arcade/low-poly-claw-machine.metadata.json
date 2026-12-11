@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "60e3ce6f-ba1c-5ff7-b824-2ecc8874dbd8",
+  "name": "Low-Poly Claw Machine",
+  "slug": "low-poly-claw-machine",
+  "description": "Pink claw crane machine with glass sides full of plush toys, a joystick and drop button, a prize chute and a lit marquee. The claw hangs on its own node so it can be lowered.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "arcade",
+    "game-room"
+  ],
+  "tags": [
+    "indoor",
+    "arcade",
+    "game-room",
+    "claw-machine",
+    "prizes",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "arcade",
+    "game room",
+    "arcade cabinet",
+    "pinball",
+    "claw machine",
+    "skee-ball",
+    "prize counter",
+    "Claw Machine"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.81,
+    "height": 2.0,
+    "depth": 0.905,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.405,
+      0.0,
+      -0.4525
+    ],
+    "max": [
+      0.405,
+      2.0,
+      0.4525
+    ],
+    "center": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "pink",
+    "yellow",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.81,
+      2.0,
+      0.905
+    ],
+    "offset": [
+      0.0,
+      1.0,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2490,
+    "vertex_count": 3086,
+    "mesh_count": 4,
+    "primitive_count": 15,
+    "material_count": 15,
+    "texture_count": 0,
+    "file_size_bytes": 122360,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-claw-machine.glb",
+    "thumbnail": "low-poly-claw-machine.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    },
+    {
+      "id": "claw",
+      "node": "Claw",
+      "pivot": [
+        0.0,
+        1.8,
+        -0.0475
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cabinet · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Front art · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Joystick shaft · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Joystick ball · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Drop button · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Prize chute · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Chute opening · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Frame posts · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Pink plush · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Yellow plush · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Blue plush · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Green plush · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Claw · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Glass · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Marquee · Claw Machine",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Arcade set (AR-CM)",
+      "tools/yard.py and tools/specs_arcade.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-arcade",
+      "design_id": "AR-CM",
+      "shape": "claw-machine",
+      "static": false,
+      "role": "claw-machine",
+      "glow_materials": [
+        "Marquee · Claw Machine"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ],
+      "glass_nodes": [
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-claw-machine-lod1.glb",
+      "triangle_count": 1672,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-claw-machine-lod2.glb",
+      "triangle_count": 1576,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-arcade",
+    "collection_ids": [
+      "low-poly-arcade"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "claw-lower",
+      "node": "Claw",
+      "type": "prismatic",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "meters",
+      "minimum": -0.45,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        1.8,
+        -0.0475
+      ],
+      "parent_part": null
+    }
+  ]
+}
