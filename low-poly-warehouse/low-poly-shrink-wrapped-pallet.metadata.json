@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "eb76f6d7-8b07-547f-944b-5d7b953cfa39",
+  "name": "Low-Poly Shrink-Wrapped Pallet",
+  "slug": "low-poly-shrink-wrapped-pallet",
+  "description": "Wood pallet stacked three layers high with cardboard boxes wrapped in clear shrink wrap, with a shipping label.",
+  "category": "containers",
+  "subcategories": [
+    "industrial",
+    "warehouse"
+  ],
+  "tags": [
+    "indoor",
+    "pallet",
+    "boxes",
+    "shipping",
+    "warehouse",
+    "storage",
+    "logistics",
+    "industrial",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "warehouse",
+    "pallet",
+    "pallet racking",
+    "pallet jack",
+    "boxes",
+    "cardboard",
+    "hand truck",
+    "dolly",
+    "conveyor",
+    "loading dock",
+    "crate",
+    "guard rail",
+    "Shrink-Wrapped Pallet"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2,
+    "height": 1.046,
+    "depth": 1.005,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6,
+      0.0,
+      -0.5025
+    ],
+    "max": [
+      0.6,
+      1.046,
+      0.5025
+    ],
+    "center": [
+      0.0,
+      0.523,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "cardboard",
+    "plastic"
+  ],
+  "colors": [
+    "tan",
+    "clear"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.2,
+      1.046,
+      1.005
+    ],
+    "offset": [
+      0.0,
+      0.523,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1292,
+    "vertex_count": 2128,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 82172,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-shrink-wrapped-pallet.glb",
+    "thumbnail": "low-poly-shrink-wrapped-pallet.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Pallet blocks · Shrink-Wrapped Pallet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Pallet boards · Shrink-Wrapped Pallet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Boxes · Shrink-Wrapped Pallet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Tape · Shrink-Wrapped Pallet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Boxes light · Shrink-Wrapped Pallet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Shrink wrap · Shrink-Wrapped Pallet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Shipping label · Shrink-Wrapped Pallet",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Warehouse set (WH-WP)",
+      "tools/yard.py and tools/specs_warehouse.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-warehouse",
+      "design_id": "WH-WP",
+      "shape": "pallet-load",
+      "static": true,
+      "role": "pallet-load"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-shrink-wrapped-pallet-lod1.glb",
+      "triangle_count": 1292,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-shrink-wrapped-pallet-lod2.glb",
+      "triangle_count": 684,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-warehouse",
+    "collection_ids": [
+      "low-poly-warehouse"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

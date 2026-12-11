@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e8dcad48-d819-5b80-8874-dc5e6156a988",
+  "name": "Low-Poly Loading Dock Door",
+  "slug": "low-poly-loading-dock-door",
+  "description": "Raised concrete loading dock with a sectional roll-up door, black dock bumpers, a steel dock leveler with yellow safety stripes and a dock light.",
+  "category": "containers",
+  "subcategories": [
+    "industrial",
+    "warehouse"
+  ],
+  "tags": [
+    "indoor",
+    "loading-dock",
+    "roll-up-door",
+    "garage-door",
+    "shipping",
+    "warehouse",
+    "storage",
+    "logistics",
+    "industrial",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "warehouse",
+    "pallet",
+    "pallet racking",
+    "pallet jack",
+    "boxes",
+    "cardboard",
+    "hand truck",
+    "dolly",
+    "conveyor",
+    "loading dock",
+    "crate",
+    "guard rail",
+    "Loading Dock Door"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.2,
+    "height": 4.0,
+    "depth": 0.565,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.1,
+      0.0,
+      -0.2825
+    ],
+    "max": [
+      2.1,
+      4.0,
+      0.2825
+    ],
+    "center": [
+      0.0,
+      2.0,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "steel",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "yellow",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      4.2,
+      4.0,
+      0.565
+    ],
+    "offset": [
+      0.0,
+      2.0,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 628,
+    "vertex_count": 984,
+    "mesh_count": 3,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 42632,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-loading-dock-door.glb",
+    "thumbnail": "low-poly-loading-dock-door.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "door",
+      "node": "Door",
+      "pivot": [
+        0.0,
+        1.2,
+        -0.1325
+      ]
+    },
+    {
+      "id": "lights",
+      "node": "Lights"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Wall · Loading Dock Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Dock bumpers · Loading Dock Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Safety stripes · Loading Dock Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Dock · Loading Dock Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Dock leveler · Loading Dock Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Dock light · Loading Dock Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Roll-up door · Loading Dock Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Door handle · Loading Dock Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Door windows · Loading Dock Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Dock light glow · Loading Dock Door",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Warehouse set (WH-LD)",
+      "tools/yard.py and tools/specs_warehouse.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-warehouse",
+      "design_id": "WH-LD",
+      "shape": "door",
+      "static": false,
+      "role": "door",
+      "glow_materials": [
+        "Dock light glow · Loading Dock Door"
+      ],
+      "glow_nodes": [
+        "Lights"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-loading-dock-door-lod1.glb",
+      "triangle_count": 628,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-loading-dock-door-lod2.glb",
+      "triangle_count": 276,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-warehouse",
+    "collection_ids": [
+      "low-poly-warehouse"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "door-open",
+      "node": "Door",
+      "type": "prismatic",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "meters",
+      "minimum": 0.0,
+      "maximum": 2.0,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        1.2,
+        -0.1325
+      ],
+      "parent_part": null
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "997d356a-795a-5ffc-af37-4a30f5df270c",
+  "name": "Low-Poly Spooky Candelabra",
+  "slug": "low-poly-spooky-candelabra",
+  "description": "Black three-arm candelabra with dripping white candles, lit flames and a cobweb strung across the arms.",
+  "category": "decoration",
+  "subcategories": [
+    "seasonal",
+    "halloween"
+  ],
+  "tags": [
+    "indoor",
+    "candles",
+    "candelabra",
+    "table",
+    "cobweb",
+    "halloween",
+    "spooky",
+    "autumn",
+    "seasonal",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "halloween",
+    "jack-o-lantern",
+    "pumpkin",
+    "tombstone",
+    "gravestone",
+    "coffin",
+    "ghost",
+    "cauldron",
+    "skeleton",
+    "graveyard",
+    "haunted tree",
+    "Spooky Candelabra"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.5,
+    "height": 0.85,
+    "depth": 0.228254,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.25,
+      0.0,
+      -0.114127
+    ],
+    "max": [
+      0.25,
+      0.85,
+      0.114127
+    ],
+    "center": [
+      0.0,
+      0.425,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "iron",
+    "wax"
+  ],
+  "colors": [
+    "black",
+    "white",
+    "amber"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.5,
+      0.85,
+      0.228254
+    ],
+    "offset": [
+      0.0,
+      0.425,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 768,
+    "vertex_count": 958,
+    "mesh_count": 2,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 39128,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-spooky-candelabra.glb",
+    "thumbnail": "low-poly-spooky-candelabra.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "flames",
+      "node": "Flames"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Candelabra · Spooky Candelabra",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Candles · Spooky Candelabra",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Cobweb · Spooky Candelabra",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Flames · Spooky Candelabra",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Halloween set (HW-CA)",
+      "tools/yard.py and tools/specs_halloween.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-halloween",
+      "design_id": "HW-CA",
+      "shape": "candelabra",
+      "static": true,
+      "role": "candelabra",
+      "glow_materials": [
+        "Flames · Spooky Candelabra"
+      ],
+      "glow_nodes": [
+        "Flames"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-spooky-candelabra-lod1.glb",
+      "triangle_count": 612,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-spooky-candelabra-lod2.glb",
+      "triangle_count": 588,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-halloween",
+    "collection_ids": [
+      "low-poly-halloween"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

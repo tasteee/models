@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f37c31c0-1d70-5f08-af26-a4e0154d108f",
+  "name": "Low-Poly Guitar Combo Amp",
+  "slug": "low-poly-guitar-combo-amp",
+  "description": "Vintage-style guitar combo amp in black tolex with a wheat grille cloth, a chrome control panel with seven knobs and a red jewel light, a leather handle and metal corners.",
+  "category": "electronics",
+  "subcategories": [
+    "music",
+    "instruments"
+  ],
+  "tags": [
+    "indoor",
+    "music",
+    "amplifier",
+    "guitar",
+    "stage",
+    "studio",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "music gear",
+    "instruments",
+    "band gear",
+    "guitar",
+    "amp",
+    "drums",
+    "keyboard",
+    "stage",
+    "Guitar Combo Amp"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.568,
+    "height": 0.49,
+    "depth": 0.296,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.284,
+      0.0,
+      -0.148
+    ],
+    "max": [
+      0.284,
+      0.49,
+      0.148
+    ],
+    "center": [
+      0.0,
+      0.245,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "tolex",
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "black",
+    "tan",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.568,
+      0.49,
+      0.296
+    ],
+    "offset": [
+      0.0,
+      0.245,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 784,
+    "vertex_count": 1220,
+    "mesh_count": 1,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 50260,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-guitar-combo-amp.glb",
+    "thumbnail": "low-poly-guitar-combo-amp.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Tolex · Guitar Combo Amp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Grille cloth · Guitar Combo Amp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Piping · Guitar Combo Amp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Control panel · Guitar Combo Amp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Knobs · Guitar Combo Amp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Power light · Guitar Combo Amp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Logo · Guitar Combo Amp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Handle · Guitar Combo Amp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Corners · Guitar Combo Amp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Music Gear set (MG-CA)",
+      "tools/yard.py and tools/specs_music.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-music-gear",
+      "design_id": "MG-CA",
+      "shape": "amp",
+      "static": true,
+      "role": "amp",
+      "glow_materials": [
+        "Power light · Guitar Combo Amp"
+      ],
+      "glow_nodes": []
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-guitar-combo-amp-lod1.glb",
+      "triangle_count": 692,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-guitar-combo-amp-lod2.glb",
+      "triangle_count": 344,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-music-gear",
+    "collection_ids": [
+      "low-poly-music-gear"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b491a48e-1c8a-5fbf-bb16-0683642c8df6",
+  "name": "Low-Poly Gurney",
+  "slug": "low-poly-gurney",
+  "description": "Wheeled ambulance gurney with a scissor frame, a blue pad, a white sheet and pillow, end handles and yellow straps.",
+  "category": "furniture",
+  "subcategories": [
+    "medical",
+    "hospital"
+  ],
+  "tags": [
+    "indoor",
+    "gurney",
+    "stretcher",
+    "ambulance",
+    "emergency",
+    "hospital",
+    "clinic",
+    "medical",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "hospital",
+    "clinic",
+    "doctor",
+    "hospital bed",
+    "exam table",
+    "iv stand",
+    "wheelchair",
+    "waiting room",
+    "crash cart",
+    "gurney",
+    "stretcher",
+    "reception",
+    "Gurney"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.63,
+    "height": 0.976574,
+    "depth": 2.098792,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.315,
+      0.0,
+      -1.049396
+    ],
+    "max": [
+      0.315,
+      0.976574,
+      1.049396
+    ],
+    "center": [
+      0.0,
+      0.488287,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "aluminum",
+    "vinyl"
+  ],
+  "colors": [
+    "silver",
+    "blue",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.63,
+      0.976574,
+      2.098792
+    ],
+    "offset": [
+      0.0,
+      0.488287,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 824,
+    "vertex_count": 1144,
+    "mesh_count": 1,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 45064,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-gurney.glb",
+    "thumbnail": "low-poly-gurney.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Gurney",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Wheels · Gurney",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Pad · Gurney",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Sheet · Gurney",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Pillow · Gurney",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Straps · Gurney",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Hospital and Clinic set (HC-GU)",
+      "tools/yard.py and tools/specs_hospital.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-hospital-clinic",
+      "design_id": "HC-GU",
+      "shape": "gurney",
+      "static": true,
+      "role": "gurney"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-gurney-lod1.glb",
+      "triangle_count": 584,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-gurney-lod2.glb",
+      "triangle_count": 488,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-hospital-clinic",
+    "collection_ids": [
+      "low-poly-hospital-clinic"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

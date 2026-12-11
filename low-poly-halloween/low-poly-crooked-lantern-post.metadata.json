@@ -1,0 +1,258 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d986a693-7fdf-537d-afb3-1be9c794354b",
+  "name": "Low-Poly Crooked Lantern Post",
+  "slug": "low-poly-crooked-lantern-post",
+  "description": "Crooked wood post with a hooked arm hanging a black lantern that glows, strung with cobwebs and a dangling spider.",
+  "category": "decoration",
+  "subcategories": [
+    "seasonal",
+    "halloween"
+  ],
+  "tags": [
+    "outdoor",
+    "lantern",
+    "light",
+    "path",
+    "cobweb",
+    "halloween",
+    "spooky",
+    "autumn",
+    "seasonal",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "halloween",
+    "jack-o-lantern",
+    "pumpkin",
+    "tombstone",
+    "gravestone",
+    "coffin",
+    "ghost",
+    "cauldron",
+    "skeleton",
+    "graveyard",
+    "haunted tree",
+    "Crooked Lantern Post"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.687402,
+    "height": 1.986554,
+    "depth": 0.4171,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.343701,
+      0.0,
+      -0.20855
+    ],
+    "max": [
+      0.343701,
+      1.986554,
+      0.20855
+    ],
+    "center": [
+      0.0,
+      0.993277,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "colors": [
+    "brown",
+    "black",
+    "amber"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.687402,
+      1.986554,
+      0.4171
+    ],
+    "offset": [
+      0.0,
+      0.993277,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 514,
+    "vertex_count": 702,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 31296,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-crooked-lantern-post.glb",
+    "thumbnail": "low-poly-crooked-lantern-post.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Post · Crooked Lantern Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Lantern · Crooked Lantern Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Cobweb · Crooked Lantern Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Spider · Crooked Lantern Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Grass · Crooked Lantern Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Glow · Crooked Lantern Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Halloween set (HW-LP)",
+      "tools/yard.py and tools/specs_halloween.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-halloween",
+      "design_id": "HW-LP",
+      "shape": "lamp-post",
+      "static": true,
+      "role": "lamp-post",
+      "glow_materials": [
+        "Glow · Crooked Lantern Post"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-crooked-lantern-post-lod1.glb",
+      "triangle_count": 492,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-crooked-lantern-post-lod2.glb",
+      "triangle_count": 492,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-halloween",
+    "collection_ids": [
+      "low-poly-halloween"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

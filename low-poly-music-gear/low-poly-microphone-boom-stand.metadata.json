@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2ef356e1-f02e-5152-bd20-8aa886f242eb",
+  "name": "Low-Poly Microphone on Boom Stand",
+  "slug": "low-poly-microphone-boom-stand",
+  "description": "Vocal microphone with a silver ball grille on a black tripod boom stand.",
+  "category": "electronics",
+  "subcategories": [
+    "music",
+    "instruments"
+  ],
+  "tags": [
+    "indoor",
+    "music",
+    "microphone",
+    "stage",
+    "studio",
+    "karaoke",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "music gear",
+    "instruments",
+    "band gear",
+    "guitar",
+    "amp",
+    "drums",
+    "keyboard",
+    "stage",
+    "Microphone on Boom Stand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.549616,
+    "height": 1.337009,
+    "depth": 0.86663,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.274808,
+      0.0,
+      -0.433315
+    ],
+    "max": [
+      0.274808,
+      1.337009,
+      0.433315
+    ],
+    "center": [
+      0.0,
+      0.668504,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "black",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.549616,
+      1.337009,
+      0.86663
+    ],
+    "offset": [
+      0.0,
+      0.668504,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 372,
+    "vertex_count": 502,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 22224,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-microphone-boom-stand.glb",
+    "thumbnail": "low-poly-microphone-boom-stand.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Stand · Microphone on Boom Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Feet and clutch · Microphone on Boom Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Microphone · Microphone on Boom Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Mic grille · Microphone on Boom Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Music Gear set (MG-MS)",
+      "tools/yard.py and tools/specs_music.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-music-gear",
+      "design_id": "MG-MS",
+      "shape": "mic-stand",
+      "static": true,
+      "role": "mic-stand"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-microphone-boom-stand-lod1.glb",
+      "triangle_count": 248,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-microphone-boom-stand-lod2.glb",
+      "triangle_count": 244,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-music-gear",
+    "collection_ids": [
+      "low-poly-music-gear"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

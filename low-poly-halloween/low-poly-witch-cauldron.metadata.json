@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "929c39dd-0dd7-5670-9acf-c1eb8f98d8e5",
+  "name": "Low-Poly Witch Cauldron",
+  "slug": "low-poly-witch-cauldron",
+  "description": "Black iron cauldron on three legs over a log fire in a stone ring, with a stirring paddle and bubbling green brew that glows.",
+  "category": "decoration",
+  "subcategories": [
+    "seasonal",
+    "halloween"
+  ],
+  "tags": [
+    "outdoor",
+    "indoor",
+    "witch",
+    "cauldron",
+    "potion",
+    "fire",
+    "halloween",
+    "spooky",
+    "autumn",
+    "seasonal",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "halloween",
+    "jack-o-lantern",
+    "pumpkin",
+    "tombstone",
+    "gravestone",
+    "coffin",
+    "ghost",
+    "cauldron",
+    "skeleton",
+    "graveyard",
+    "haunted tree",
+    "Witch Cauldron"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.176496,
+    "height": 1.111947,
+    "depth": 1.198598,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.588248,
+      0.0,
+      -0.599299
+    ],
+    "max": [
+      0.588248,
+      1.111947,
+      0.599299
+    ],
+    "center": [
+      0.0,
+      0.555974,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "iron",
+    "wood",
+    "stone"
+  ],
+  "colors": [
+    "black",
+    "green",
+    "orange"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.176496,
+      1.111947,
+      1.198598
+    ],
+    "offset": [
+      0.0,
+      0.555974,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1250,
+    "vertex_count": 1446,
+    "mesh_count": 3,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 59692,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-witch-cauldron.glb",
+    "thumbnail": "low-poly-witch-cauldron.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    },
+    {
+      "id": "flames",
+      "node": "Flames"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cauldron · Witch Cauldron",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Paddle · Witch Cauldron",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Logs · Witch Cauldron",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Fire ring · Witch Cauldron",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Flames · Witch Cauldron",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Brew · Witch Cauldron",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Halloween set (HW-WC)",
+      "tools/yard.py and tools/specs_halloween.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-halloween",
+      "design_id": "HW-WC",
+      "shape": "cauldron",
+      "static": true,
+      "role": "cauldron",
+      "glow_materials": [
+        "Brew · Witch Cauldron",
+        "Flames · Witch Cauldron"
+      ],
+      "glow_nodes": [
+        "Glow",
+        "Flames"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-witch-cauldron-lod1.glb",
+      "triangle_count": 1066,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-witch-cauldron-lod2.glb",
+      "triangle_count": 1006,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-halloween",
+    "collection_ids": [
+      "low-poly-halloween"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

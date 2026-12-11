@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c09d7ebf-4f2f-5291-b615-da029777b59e",
+  "name": "Low-Poly Privacy Screen",
+  "slug": "low-poly-privacy-screen",
+  "description": "Three-panel folding privacy screen on casters with pale blue fabric panels in a chrome frame.",
+  "category": "furniture",
+  "subcategories": [
+    "medical",
+    "hospital"
+  ],
+  "tags": [
+    "indoor",
+    "privacy-screen",
+    "divider",
+    "ward",
+    "room-divider",
+    "hospital",
+    "clinic",
+    "medical",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "hospital",
+    "clinic",
+    "doctor",
+    "hospital bed",
+    "exam table",
+    "iv stand",
+    "wheelchair",
+    "waiting room",
+    "crash cart",
+    "gurney",
+    "stretcher",
+    "reception",
+    "Privacy Screen"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.767248,
+    "height": 1.748287,
+    "depth": 0.275738,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.883624,
+      0.0,
+      -0.137869
+    ],
+    "max": [
+      0.883624,
+      1.748287,
+      0.137869
+    ],
+    "center": [
+      0.0,
+      0.874143,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "fabric"
+  ],
+  "colors": [
+    "blue",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.767248,
+      1.748287,
+      0.275738
+    ],
+    "offset": [
+      0.0,
+      0.874143,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 684,
+    "vertex_count": 776,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 31964,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-privacy-screen.glb",
+    "thumbnail": "low-poly-privacy-screen.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Privacy Screen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Casters · Privacy Screen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Curtains · Privacy Screen",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Hospital and Clinic set (HC-PS)",
+      "tools/yard.py and tools/specs_hospital.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-hospital-clinic",
+      "design_id": "HC-PS",
+      "shape": "screen",
+      "static": true,
+      "role": "screen"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-privacy-screen-lod1.glb",
+      "triangle_count": 564,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-privacy-screen-lod2.glb",
+      "triangle_count": 516,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-hospital-clinic",
+    "collection_ids": [
+      "low-poly-hospital-clinic"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

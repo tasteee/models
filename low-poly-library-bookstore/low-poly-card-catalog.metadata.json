@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "47b42f0b-ae40-5ac2-a8b2-acdd2d822aa5",
+  "name": "Low-Poly Card Catalog",
+  "slug": "low-poly-card-catalog",
+  "description": "Oak card catalog cabinet on turned legs with twenty-four small drawers, each with a brass label holder and pull, one drawer pulls out.",
+  "category": "furniture",
+  "subcategories": [
+    "library",
+    "shelving"
+  ],
+  "tags": [
+    "indoor",
+    "card-catalog",
+    "cabinet",
+    "vintage",
+    "library",
+    "bookstore",
+    "books",
+    "reading",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "library",
+    "bookstore",
+    "bookshelf",
+    "bookcase",
+    "stacks",
+    "checkout desk",
+    "card catalog",
+    "library ladder",
+    "reading nook",
+    "magazine rack",
+    "book drop",
+    "Card Catalog"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.94,
+    "height": 1.28,
+    "depth": 0.5,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.47,
+      0.0,
+      -0.25
+    ],
+    "max": [
+      0.47,
+      1.28,
+      0.25
+    ],
+    "center": [
+      0.0,
+      0.64,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "brass"
+  ],
+  "colors": [
+    "brown",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.94,
+      1.28,
+      0.5
+    ],
+    "offset": [
+      0.0,
+      0.64,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1816,
+    "vertex_count": 2968,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 111112,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-card-catalog.glb",
+    "thumbnail": "low-poly-card-catalog.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "drawer",
+      "node": "Drawer",
+      "pivot": [
+        -0.105,
+        0.8492,
+        0.22
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Legs and top · Card Catalog",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cabinet · Card Catalog",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Drawers · Card Catalog",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Brass pulls · Card Catalog",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Library and Bookstore set (LB-CC)",
+      "tools/yard.py and tools/specs_library.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-library-bookstore",
+      "design_id": "LB-CC",
+      "shape": "cabinet",
+      "static": false,
+      "role": "cabinet"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-card-catalog-lod1.glb",
+      "triangle_count": 1800,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-card-catalog-lod2.glb",
+      "triangle_count": 968,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-library-bookstore",
+    "collection_ids": [
+      "low-poly-library-bookstore"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "drawer-open",
+      "node": "Drawer",
+      "type": "prismatic",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "meters",
+      "minimum": 0.0,
+      "maximum": 0.3,
+      "default": 0.0,
+      "pivot": [
+        -0.105,
+        0.8492,
+        0.22
+      ],
+      "parent_part": null
+    }
+  ]
+}

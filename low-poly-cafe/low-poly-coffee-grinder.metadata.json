@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "bf10c153-4f9e-5eea-9bdb-c113925f0b91",
+  "name": "Low-Poly Coffee Grinder",
+  "slug": "low-poly-coffee-grinder",
+  "description": "Black cafe coffee grinder with a clear hopper full of beans, a steel spout and a grind dial.",
+  "category": "furniture",
+  "subcategories": [
+    "cafe",
+    "restaurant"
+  ],
+  "tags": [
+    "indoor",
+    "cafe",
+    "coffee",
+    "appliance",
+    "countertop",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "cafe",
+    "coffee shop",
+    "restaurant",
+    "diner",
+    "booth",
+    "espresso",
+    "menu board",
+    "Coffee Grinder"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.21,
+    "height": 0.65,
+    "depth": 0.24986,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.105,
+      0.0,
+      -0.12493
+    ],
+    "max": [
+      0.105,
+      0.65,
+      0.12493
+    ],
+    "center": [
+      0.0,
+      0.325,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "black",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.21,
+      0.65,
+      0.24986
+    ],
+    "offset": [
+      0.0,
+      0.325,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 452,
+    "vertex_count": 562,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 25000,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-coffee-grinder.glb",
+    "thumbnail": "low-poly-coffee-grinder.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Body · Coffee Grinder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Spout and collar · Coffee Grinder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Beans · Coffee Grinder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Dial · Coffee Grinder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Hopper · Coffee Grinder",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Cafe set (CF-CG)",
+      "tools/yard.py and tools/specs_cafe.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-cafe",
+      "design_id": "CF-CG",
+      "shape": "grinder",
+      "static": true,
+      "role": "grinder",
+      "glass_nodes": [
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-coffee-grinder-lod1.glb",
+      "triangle_count": 308,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-coffee-grinder-lod2.glb",
+      "triangle_count": 168,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-cafe",
+    "collection_ids": [
+      "low-poly-cafe"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

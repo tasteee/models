@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "a506ce7c-7b60-5a3b-adf0-4ad1a7a1b97a",
+  "name": "Low-Poly Carved Jack-o-Lantern",
+  "slug": "low-poly-carved-jack-o-lantern",
+  "description": "Round orange pumpkin carved with triangle eyes, a nose and a jagged grin that glow warm orange.",
+  "category": "decoration",
+  "subcategories": [
+    "seasonal",
+    "halloween"
+  ],
+  "tags": [
+    "outdoor",
+    "indoor",
+    "pumpkin",
+    "jack-o-lantern",
+    "porch",
+    "halloween",
+    "spooky",
+    "autumn",
+    "seasonal",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "halloween",
+    "jack-o-lantern",
+    "pumpkin",
+    "tombstone",
+    "gravestone",
+    "coffin",
+    "ghost",
+    "cauldron",
+    "skeleton",
+    "graveyard",
+    "haunted tree",
+    "Carved Jack-o-Lantern"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.532592,
+    "height": 0.449421,
+    "depth": 0.56,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.266296,
+      0.0,
+      -0.28
+    ],
+    "max": [
+      0.266296,
+      0.449421,
+      0.28
+    ],
+    "center": [
+      0.0,
+      0.224711,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "pumpkin"
+  ],
+  "colors": [
+    "orange"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.532592,
+      0.449421,
+      0.56
+    ],
+    "offset": [
+      0.0,
+      0.224711,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 444,
+    "vertex_count": 536,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 22972,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-carved-jack-o-lantern.glb",
+    "thumbnail": "low-poly-carved-jack-o-lantern.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Pumpkin · Carved Jack-o-Lantern",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Stem · Carved Jack-o-Lantern",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Glow · Carved Jack-o-Lantern",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Halloween set (HW-JL)",
+      "tools/yard.py and tools/specs_halloween.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-halloween",
+      "design_id": "HW-JL",
+      "shape": "pumpkin",
+      "static": true,
+      "role": "pumpkin",
+      "glow_materials": [
+        "Glow · Carved Jack-o-Lantern"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-carved-jack-o-lantern-lod1.glb",
+      "triangle_count": 352,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-carved-jack-o-lantern-lod2.glb",
+      "triangle_count": 312,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-halloween",
+    "collection_ids": [
+      "low-poly-halloween"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

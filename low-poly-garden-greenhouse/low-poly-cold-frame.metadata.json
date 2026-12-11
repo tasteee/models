@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "16840120-9c25-5d4e-b719-d2dd69ca571f",
+  "name": "Low-Poly Cold Frame",
+  "slug": "low-poly-cold-frame",
+  "description": "Wood cold frame with a slanted glass lid that lifts on a back hinge, sheltering rows of lettuce and greens.",
+  "category": "vegetation",
+  "subcategories": [
+    "garden",
+    "greenhouse"
+  ],
+  "tags": [
+    "outdoor",
+    "garden",
+    "greenhouse",
+    "vegetables",
+    "backyard",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "garden",
+    "greenhouse",
+    "potting bench",
+    "garden tools",
+    "watering can",
+    "hose",
+    "rain barrel",
+    "cold frame",
+    "trellis",
+    "Cold Frame"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.2,
+    "height": 0.484003,
+    "depth": 0.85,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.6,
+      0.0,
+      -0.425
+    ],
+    "max": [
+      0.6,
+      0.484003,
+      0.425
+    ],
+    "center": [
+      0.0,
+      0.242002,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "glass"
+  ],
+  "colors": [
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.2,
+      0.484003,
+      0.85
+    ],
+    "offset": [
+      0.0,
+      0.242002,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 852,
+    "vertex_count": 1012,
+    "mesh_count": 3,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 43272,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-cold-frame.glb",
+    "thumbnail": "low-poly-cold-frame.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "lid",
+      "node": "Lid",
+      "pivot": [
+        0.0,
+        0.45,
+        -0.425
+      ]
+    },
+    {
+      "id": "lid-glass",
+      "node": "Lid glass",
+      "pivot": [
+        0.0,
+        0.45,
+        -0.425
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Box · Cold Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Lettuce · Cold Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Greens · Cold Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Soil · Cold Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Lid frame · Cold Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Handle · Cold Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Glass · Cold Frame",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Garden and Greenhouse set (GG-CF)",
+      "tools/yard.py and tools/specs_garden.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-garden-greenhouse",
+      "design_id": "GG-CF",
+      "shape": "cold-frame",
+      "static": false,
+      "role": "cold-frame",
+      "glass_nodes": [
+        "Lid glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-cold-frame-lod1.glb",
+      "triangle_count": 732,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-cold-frame-lod2.glb",
+      "triangle_count": 732,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-garden-greenhouse",
+    "collection_ids": [
+      "low-poly-garden-greenhouse"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "lid-open",
+      "node": "Lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.2,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        0.45,
+        -0.425
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "lid-glass-open",
+      "node": "Lid glass",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.2,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        0.45,
+        -0.425
+      ],
+      "parent_part": null
+    }
+  ]
+}

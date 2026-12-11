@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "87b6ff9d-46d9-5306-bbba-1fc580045f26",
+  "name": "Low-Poly Cafe Table for Two",
+  "slug": "low-poly-cafe-table-for-two",
+  "description": "Round wood cafe table on a black pedestal with two black bistro chairs, two coffee cups and a bud vase.",
+  "category": "furniture",
+  "subcategories": [
+    "cafe",
+    "restaurant"
+  ],
+  "tags": [
+    "indoor",
+    "cafe",
+    "restaurant",
+    "table",
+    "seating",
+    "bistro",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "cafe",
+    "coffee shop",
+    "restaurant",
+    "diner",
+    "booth",
+    "espresso",
+    "menu board",
+    "Cafe Table for Two"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.66,
+    "height": 0.937281,
+    "depth": 1.60735,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.33,
+      0.0,
+      -0.803675
+    ],
+    "max": [
+      0.33,
+      0.937281,
+      0.803675
+    ],
+    "center": [
+      0.0,
+      0.468641,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "tan",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.66,
+      0.937281,
+      1.60735
+    ],
+    "offset": [
+      0.0,
+      0.468641,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1144,
+    "vertex_count": 1537,
+    "mesh_count": 3,
+    "primitive_count": 9,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 61436,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-cafe-table-for-two.glb",
+    "thumbnail": "low-poly-cafe-table-for-two.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "chair-1",
+      "node": "Chair 1"
+    },
+    {
+      "id": "chair-2",
+      "node": "Chair 2"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Tabletop · Cafe Table for Two",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Metal frames · Cafe Table for Two",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Coffee cups · Cafe Table for Two",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Bud vase · Cafe Table for Two",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Flower · Cafe Table for Two",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Chair seats · Cafe Table for Two",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Cafe set (CF-TT)",
+      "tools/yard.py and tools/specs_cafe.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-cafe",
+      "design_id": "CF-TT",
+      "shape": "table-set",
+      "static": true,
+      "role": "table-set"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-cafe-table-for-two-lod1.glb",
+      "triangle_count": 844,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-cafe-table-for-two-lod2.glb",
+      "triangle_count": 730,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-cafe",
+    "collection_ids": [
+      "low-poly-cafe"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

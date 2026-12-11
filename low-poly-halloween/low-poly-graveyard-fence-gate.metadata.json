@@ -1,0 +1,291 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "11a26844-9020-56f3-933a-ded197be2442",
+  "name": "Low-Poly Graveyard Fence and Gate",
+  "slug": "low-poly-graveyard-fence-gate",
+  "description": "Wrought iron graveyard fence between stone pillars, with a pair of arched iron gates that swing open.",
+  "category": "decoration",
+  "subcategories": [
+    "seasonal",
+    "halloween"
+  ],
+  "tags": [
+    "outdoor",
+    "graveyard",
+    "fence",
+    "gate",
+    "cemetery",
+    "halloween",
+    "spooky",
+    "autumn",
+    "seasonal",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "halloween",
+    "jack-o-lantern",
+    "pumpkin",
+    "tombstone",
+    "gravestone",
+    "coffin",
+    "ghost",
+    "cauldron",
+    "skeleton",
+    "graveyard",
+    "haunted tree",
+    "Graveyard Fence and Gate"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.235172,
+    "height": 1.56,
+    "depth": 0.339528,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.117586,
+      0.0,
+      -0.169764
+    ],
+    "max": [
+      1.117586,
+      1.56,
+      0.169764
+    ],
+    "center": [
+      0.0,
+      0.78,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "iron",
+    "stone"
+  ],
+  "colors": [
+    "black",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.235172,
+      1.56,
+      0.339528
+    ],
+    "offset": [
+      0.0,
+      0.78,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1472,
+    "vertex_count": 1928,
+    "mesh_count": 3,
+    "primitive_count": 6,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 67960,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-graveyard-fence-gate.glb",
+    "thumbnail": "low-poly-graveyard-fence-gate.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "gate-l",
+      "node": "Gate L",
+      "pivot": [
+        -0.3876,
+        0.15,
+        -0.0461
+      ]
+    },
+    {
+      "id": "gate-r",
+      "node": "Gate R",
+      "pivot": [
+        0.4124,
+        0.15,
+        -0.0461
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Pillars · Graveyard Fence and Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Iron · Graveyard Fence and Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Grass · Graveyard Fence and Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Moss · Graveyard Fence and Gate",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Halloween set (HW-FG)",
+      "tools/yard.py and tools/specs_halloween.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-halloween",
+      "design_id": "HW-FG",
+      "shape": "fence",
+      "static": false,
+      "role": "fence"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-graveyard-fence-gate-lod1.glb",
+      "triangle_count": 1472,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-graveyard-fence-gate-lod2.glb",
+      "triangle_count": 1344,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-halloween",
+    "collection_ids": [
+      "low-poly-halloween"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "gate-l-open",
+      "node": "Gate L",
+      "type": "revolute",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": -1.6,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.3876,
+        0.15,
+        -0.0461
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "gate-r-open",
+      "node": "Gate R",
+      "type": "revolute",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.6,
+      "default": 0.0,
+      "pivot": [
+        0.4124,
+        0.15,
+        -0.0461
+      ],
+      "parent_part": null
+    }
+  ]
+}

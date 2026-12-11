@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d69366dc-2e25-57b3-8337-fdc07292fa57",
+  "name": "Low-Poly Wooden Hand Cart",
+  "slug": "low-poly-wooden-hand-cart",
+  "description": "Two-wheeled wooden pull cart with slatted sides, long shafts and iron-rimmed spoked wheels, loaded with hay and grain sacks.",
+  "category": "architecture",
+  "subcategories": [
+    "fantasy",
+    "medieval"
+  ],
+  "tags": [
+    "outdoor",
+    "cart",
+    "wagon",
+    "farm",
+    "market",
+    "fantasy",
+    "medieval",
+    "village",
+    "rpg",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "fantasy",
+    "medieval",
+    "village",
+    "rpg",
+    "blacksmith",
+    "forge",
+    "anvil",
+    "banner",
+    "cart",
+    "notice board",
+    "quest board",
+    "signpost",
+    "lantern",
+    "weapon rack",
+    "training dummy",
+    "market stall",
+    "Wooden Hand Cart"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.44,
+    "height": 1.0,
+    "depth": 3.03321,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.72,
+      0.0,
+      -1.516605
+    ],
+    "max": [
+      0.72,
+      1.0,
+      1.516605
+    ],
+    "center": [
+      0.0,
+      0.5,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "iron"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.44,
+      1.0,
+      3.03321
+    ],
+    "offset": [
+      0.0,
+      0.5,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1340,
+    "vertex_count": 1670,
+    "mesh_count": 3,
+    "primitive_count": 12,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 66240,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-wooden-hand-cart.glb",
+    "thumbnail": "low-poly-wooden-hand-cart.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "wheel-l",
+      "node": "Wheel L",
+      "pivot": [
+        -0.65,
+        0.42,
+        -0.6866
+      ]
+    },
+    {
+      "id": "wheel-r",
+      "node": "Wheel R",
+      "pivot": [
+        0.65,
+        0.42,
+        -0.6866
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Wood · Wooden Hand Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Side boards · Wooden Hand Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Iron rims and axle · Wooden Hand Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Barrel · Wooden Hand Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Grain sacks · Wooden Hand Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Hay · Wooden Hand Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Fantasy Village set (FV-WC)",
+      "tools/yard.py and tools/specs_fantasy.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-fantasy-village",
+      "design_id": "FV-WC",
+      "shape": "cart",
+      "static": false,
+      "role": "cart"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-wooden-hand-cart-lod1.glb",
+      "triangle_count": 1040,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-wooden-hand-cart-lod2.glb",
+      "triangle_count": 912,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-fantasy-village",
+    "collection_ids": [
+      "low-poly-fantasy-village"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "wheel-l-roll",
+      "node": "Wheel L",
+      "type": "continuous",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        -0.65,
+        0.42,
+        -0.6866
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "wheel-r-roll",
+      "node": "Wheel R",
+      "type": "continuous",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.65,
+        0.42,
+        -0.6866
+      ],
+      "parent_part": null
+    }
+  ]
+}

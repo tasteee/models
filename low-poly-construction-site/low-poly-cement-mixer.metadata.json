@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d559e611-8dd3-5a5f-83cc-aab18aaa9405",
+  "name": "Low-Poly Cement Mixer",
+  "slug": "low-poly-cement-mixer",
+  "description": "Yellow towable cement mixer on two wheels with a tilted drum that spins, a gear ring and a motor box.",
+  "category": "building-materials",
+  "subcategories": [
+    "construction",
+    "street"
+  ],
+  "tags": [
+    "outdoor",
+    "cement-mixer",
+    "concrete",
+    "mixer",
+    "equipment",
+    "construction",
+    "road-work",
+    "site",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "construction",
+    "road work",
+    "traffic cone",
+    "barricade",
+    "jersey barrier",
+    "scaffolding",
+    "porta potty",
+    "cement mixer",
+    "lumber",
+    "dumpster",
+    "Cement Mixer"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.516354,
+    "height": 1.526,
+    "depth": 0.806,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.758177,
+      -0.0,
+      -0.403
+    ],
+    "max": [
+      0.758177,
+      1.526,
+      0.403
+    ],
+    "center": [
+      0.0,
+      0.763,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "rubber"
+  ],
+  "colors": [
+    "yellow",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.516354,
+      1.526,
+      0.806
+    ],
+    "offset": [
+      0.0,
+      0.763,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 724,
+    "vertex_count": 780,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 34952,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-cement-mixer.glb",
+    "thumbnail": "low-poly-cement-mixer.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "drum",
+      "node": "Drum",
+      "pivot": [
+        0.5002,
+        0.95,
+        -0.0
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Cement Mixer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Tires · Cement Mixer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Hubs · Cement Mixer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Motor · Cement Mixer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Drum · Cement Mixer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Drum ring · Cement Mixer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Construction Site set (CS-CM)",
+      "tools/yard.py and tools/specs_construction.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-construction-site",
+      "design_id": "CS-CM",
+      "shape": "mixer",
+      "static": false,
+      "role": "mixer"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-cement-mixer-lod1.glb",
+      "triangle_count": 512,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-cement-mixer-lod2.glb",
+      "triangle_count": 354,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-construction-site",
+    "collection_ids": [
+      "low-poly-construction-site"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "drum-roll",
+      "node": "Drum",
+      "type": "continuous",
+      "axis": [
+        -0.6,
+        0.0,
+        0.8
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.5002,
+        0.95,
+        -0.0
+      ],
+      "parent_part": null
+    }
+  ]
+}

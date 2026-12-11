@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "864a148d-11a1-5636-8b4a-01366cfa9f65",
+  "name": "Low-Poly Pallet Floor Scale",
+  "slug": "low-poly-pallet-floor-scale",
+  "description": "Low steel pallet floor scale with a tread-plate deck, ramps on two sides and a readout on a post with a lit red display.",
+  "category": "containers",
+  "subcategories": [
+    "industrial",
+    "warehouse"
+  ],
+  "tags": [
+    "indoor",
+    "scale",
+    "weighing",
+    "shipping",
+    "warehouse",
+    "storage",
+    "logistics",
+    "industrial",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "warehouse",
+    "pallet",
+    "pallet racking",
+    "pallet jack",
+    "boxes",
+    "cardboard",
+    "hand truck",
+    "dolly",
+    "conveyor",
+    "loading dock",
+    "crate",
+    "guard rail",
+    "Pallet Floor Scale"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8,
+    "height": 1.4,
+    "depth": 2.0,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.9,
+      0.0,
+      -1.0
+    ],
+    "max": [
+      0.9,
+      1.4,
+      1.0
+    ],
+    "center": [
+      0.0,
+      0.7,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel"
+  ],
+  "colors": [
+    "blue",
+    "silver",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.8,
+      1.4,
+      2.0
+    ],
+    "offset": [
+      0.0,
+      0.7,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 196,
+    "vertex_count": 316,
+    "mesh_count": 2,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 17308,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-pallet-floor-scale.glb",
+    "thumbnail": "low-poly-pallet-floor-scale.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "screen",
+      "node": "Screen"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Scale deck · Pallet Floor Scale",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Tread plate · Pallet Floor Scale",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Ramps · Pallet Floor Scale",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Post · Pallet Floor Scale",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Readout · Pallet Floor Scale",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Button · Pallet Floor Scale",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Cable · Pallet Floor Scale",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Readout screen · Pallet Floor Scale",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Warehouse set (WH-FS)",
+      "tools/yard.py and tools/specs_warehouse.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-warehouse",
+      "design_id": "WH-FS",
+      "shape": "scale",
+      "static": true,
+      "role": "scale",
+      "glow_materials": [
+        "Readout screen · Pallet Floor Scale"
+      ],
+      "glow_nodes": [
+        "Screen"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-pallet-floor-scale-lod1.glb",
+      "triangle_count": 188,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-pallet-floor-scale-lod2.glb",
+      "triangle_count": 124,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-warehouse",
+    "collection_ids": [
+      "low-poly-warehouse"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

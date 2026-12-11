@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c0cf41ca-c564-528d-8e8c-d415671b217c",
+  "name": "Low-Poly Acoustic Guitar on Stand",
+  "slug": "low-poly-acoustic-guitar-on-stand",
+  "description": "Natural-finish dreadnought acoustic guitar with a dark rosette, bridge and pickguard, leaning on a black folding A-frame stand.",
+  "category": "electronics",
+  "subcategories": [
+    "music",
+    "instruments"
+  ],
+  "tags": [
+    "indoor",
+    "music",
+    "guitar",
+    "instrument",
+    "acoustic",
+    "studio",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "music gear",
+    "instruments",
+    "band gear",
+    "guitar",
+    "amp",
+    "drums",
+    "keyboard",
+    "stage",
+    "Acoustic Guitar on Stand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.37999,
+    "height": 1.251168,
+    "depth": 0.528058,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.189995,
+      0.0,
+      -0.264029
+    ],
+    "max": [
+      0.189995,
+      1.251168,
+      0.264029
+    ],
+    "center": [
+      0.0,
+      0.625584,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "natural",
+    "brown",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.37999,
+      1.251168,
+      0.528058
+    ],
+    "offset": [
+      0.0,
+      0.625584,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1106,
+    "vertex_count": 1704,
+    "mesh_count": 2,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 69520,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-acoustic-guitar-on-stand.glb",
+    "thumbnail": "low-poly-acoustic-guitar-on-stand.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "guitar",
+      "node": "Guitar"
+    },
+    {
+      "id": "stand",
+      "node": "Stand"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Body · Acoustic Guitar on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Soundhole · Acoustic Guitar on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Rosette and guard · Acoustic Guitar on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Bridge · Acoustic Guitar on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Neck · Acoustic Guitar on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Fretboard · Acoustic Guitar on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Tuners and strings · Acoustic Guitar on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Stand · Acoustic Guitar on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Stand pads · Acoustic Guitar on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Music Gear set (MG-AG)",
+      "tools/yard.py and tools/specs_music.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-music-gear",
+      "design_id": "MG-AG",
+      "shape": "guitar-on-stand",
+      "static": true,
+      "role": "guitar-on-stand"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-acoustic-guitar-on-stand-lod1.glb",
+      "triangle_count": 1024,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-acoustic-guitar-on-stand-lod2.glb",
+      "triangle_count": 728,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-music-gear",
+    "collection_ids": [
+      "low-poly-music-gear"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

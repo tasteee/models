@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "3d1cda94-7e7a-5b90-83ff-58066aab3663",
+  "name": "Low-Poly Safety Guard Rail",
+  "slug": "low-poly-safety-guard-rail",
+  "description": "Yellow steel safety guard rail with two posts on bolt-down plates, two rails and black warning bands.",
+  "category": "containers",
+  "subcategories": [
+    "industrial",
+    "warehouse"
+  ],
+  "tags": [
+    "indoor",
+    "guard-rail",
+    "safety",
+    "barrier",
+    "bollard",
+    "warehouse",
+    "storage",
+    "logistics",
+    "industrial",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "warehouse",
+    "pallet",
+    "pallet racking",
+    "pallet jack",
+    "boxes",
+    "cardboard",
+    "hand truck",
+    "dolly",
+    "conveyor",
+    "loading dock",
+    "crate",
+    "guard rail",
+    "Safety Guard Rail"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.2,
+    "height": 1.08,
+    "depth": 0.2,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.1,
+      0.0,
+      -0.1
+    ],
+    "max": [
+      1.1,
+      1.08,
+      0.1
+    ],
+    "center": [
+      0.0,
+      0.54,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel"
+  ],
+  "colors": [
+    "yellow",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.2,
+      1.08,
+      0.2
+    ],
+    "offset": [
+      0.0,
+      0.54,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 264,
+    "vertex_count": 396,
+    "mesh_count": 1,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 17176,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-safety-guard-rail.glb",
+    "thumbnail": "low-poly-safety-guard-rail.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Base plates · Safety Guard Rail",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Rail · Safety Guard Rail",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Black bands · Safety Guard Rail",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Warehouse set (WH-SR)",
+      "tools/yard.py and tools/specs_warehouse.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-warehouse",
+      "design_id": "WH-SR",
+      "shape": "rail",
+      "static": true,
+      "role": "rail"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-safety-guard-rail-lod1.glb",
+      "triangle_count": 192,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-safety-guard-rail-lod2.glb",
+      "triangle_count": 176,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-warehouse",
+    "collection_ids": [
+      "low-poly-warehouse"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
