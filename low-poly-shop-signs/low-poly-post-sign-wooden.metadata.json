@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "022bde23-5a2e-5f2a-99f6-8fc89766b02f",
+  "name": "Low-Poly Wooden Post Sign",
+  "slug": "low-poly-post-sign-wooden",
+  "description": "Wooden sign board between two posts with pointed caps, with sign faces on the front and back.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs",
+    "standing-signs"
+  ],
+  "tags": [
+    "outdoor",
+    "market",
+    "park",
+    "rustic",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "post sign",
+    "yard sign",
+    "entrance sign",
+    "farm stand sign",
+    "Wooden Post Sign"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.45051,
+    "height": 1.67,
+    "depth": 0.09051,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.725255,
+      0.0,
+      -0.045255
+    ],
+    "max": [
+      0.725255,
+      1.67,
+      0.045255
+    ],
+    "center": [
+      0.0,
+      0.835,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "cream"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.45051,
+      1.67,
+      0.09051
+    ],
+    "offset": [
+      0.0,
+      0.835,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 92,
+    "vertex_count": 168,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 8156,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-post-sign-wooden.glb",
+    "thumbnail": "low-poly-post-sign-wooden.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Sign board"
+    },
+    {
+      "id": "part-2",
+      "node": "Posts"
+    },
+    {
+      "id": "part-3",
+      "node": "Sign face"
+    },
+    {
+      "id": "part-4",
+      "node": "Sign face back"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Sign board · Post Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Posts · Post Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Sign face · Post Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Sign face back · Post Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-post-sign-wooden.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "market",
+      "family": "standing-signs",
+      "design_id": "SG-03",
+      "shape": "two-post",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.67,
+          0
+        ]
+      },
+      "sign_faces": [
+        {
+          "node": "Sign face",
+          "material": "Sign face · Post Sign",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        },
+        {
+          "node": "Sign face back",
+          "material": "Sign face back · Post Sign",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-post-sign-wooden-lod1.glb",
+      "triangle_count": 124,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-post-sign-wooden-lod2.glb",
+      "triangle_count": 124,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-shop-signs",
+    "collection_ids": [
+      "low-poly-shop-signs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

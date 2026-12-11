@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "4671b0f6-627a-524c-989f-96e915dd9ed0",
+  "name": "Low-Poly Gondola End Cap",
+  "slug": "low-poly-gondola-end-cap",
+  "description": "Store aisle end cap with three shelves of cartons, boxes and jars and a red header sign face on two posts.",
+  "category": "furniture",
+  "subcategories": [
+    "retail",
+    "shelving"
+  ],
+  "tags": [
+    "indoor",
+    "retail",
+    "grocery",
+    "store",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "end cap",
+    "promo display",
+    "aisle end",
+    "Gondola End Cap"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.0,
+    "height": 1.9,
+    "depth": 0.51,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5,
+      0.0,
+      -0.25
+    ],
+    "max": [
+      0.5,
+      1.9,
+      0.26
+    ],
+    "center": [
+      0.0,
+      0.95,
+      0.005
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "paper"
+  ],
+  "colors": [
+    "white",
+    "red",
+    "orange",
+    "yellow"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.0,
+      1.9,
+      0.51
+    ],
+    "offset": [
+      0.0,
+      0.95,
+      0.005
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1132,
+    "vertex_count": 2052,
+    "mesh_count": 9,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 70852,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-gondola-end-cap.glb",
+    "thumbnail": "low-poly-gondola-end-cap.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Frame"
+    },
+    {
+      "id": "part-2",
+      "node": "Boxed goods"
+    },
+    {
+      "id": "part-3",
+      "node": "Cartons"
+    },
+    {
+      "id": "part-4",
+      "node": "Jars"
+    },
+    {
+      "id": "part-5",
+      "node": "Kick plate"
+    },
+    {
+      "id": "part-6",
+      "node": "Sign posts"
+    },
+    {
+      "id": "part-7",
+      "node": "Shelves"
+    },
+    {
+      "id": "part-8",
+      "node": "Sign face"
+    },
+    {
+      "id": "part-9",
+      "node": "Price strips"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Gondola End Cap",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Boxed goods · Gondola End Cap",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Cartons · Gondola End Cap",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Jars · Gondola End Cap",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Kick plate · Gondola End Cap",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Sign posts · Gondola End Cap",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Shelves · Gondola End Cap",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Sign face · Gondola End Cap",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Price strips · Gondola End Cap",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-gondola-end-cap.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "store",
+      "family": "gondola-shelving",
+      "design_id": "SS-03",
+      "shape": "end-cap",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.9,
+          0
+        ]
+      },
+      "sign_faces": [
+        {
+          "node": "Sign face",
+          "material": "Sign face · Gondola End Cap",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-gondola-end-cap-lod1.glb",
+      "triangle_count": 988,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-gondola-end-cap-lod2.glb",
+      "triangle_count": 916,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-store-shelving",
+    "collection_ids": [
+      "low-poly-store-shelving"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "25920d9a-9709-5cf3-87ad-f2a519c9aeb3",
+  "name": "Low-Poly Open Sign",
+  "slug": "low-poly-open-sign-hanging",
+  "description": "Small red board on a string from a suction hook, for a shop door or window, with a sign face on each side (open and closed).",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs",
+    "door-signs"
+  ],
+  "tags": [
+    "indoor",
+    "retail",
+    "storefront",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "open closed sign",
+    "door sign",
+    "hanging sign",
+    "Open Sign"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.3,
+    "height": 0.328532,
+    "depth": 0.029,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.15,
+      0.0,
+      -0.0
+    ],
+    "max": [
+      0.15,
+      0.328532,
+      0.029
+    ],
+    "center": [
+      0.0,
+      0.164266,
+      0.0145
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "plastic"
+  ],
+  "colors": [
+    "red",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.3,
+      0.328532,
+      0.029
+    ],
+    "offset": [
+      0.0,
+      0.164266,
+      0.0145
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 164,
+    "vertex_count": 262,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 12204,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-open-sign-hanging.glb",
+    "thumbnail": "low-poly-open-sign-hanging.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Sign board"
+    },
+    {
+      "id": "part-2",
+      "node": "Suction hook"
+    },
+    {
+      "id": "part-3",
+      "node": "Sign face"
+    },
+    {
+      "id": "part-4",
+      "node": "Sign face back"
+    },
+    {
+      "id": "part-5",
+      "node": "String"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Sign board · Open Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Suction hook · Open Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Sign face · Open Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Sign face back · Open Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "String · Open Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-open-sign-hanging.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "storefront",
+      "family": "door-signs",
+      "design_id": "SG-05",
+      "shape": "door-sign",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.3285,
+          0
+        ]
+      },
+      "sign_faces": [
+        {
+          "node": "Sign face",
+          "material": "Sign face · Open Sign",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        },
+        {
+          "node": "Sign face back",
+          "material": "Sign face back · Open Sign",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ],
+      "suggested_mount_height_m": 1.5,
+      "mount": "wall; the back sits on the wall plane at the origin and the piece reaches out along +Z"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-open-sign-hanging-lod1.glb",
+      "triangle_count": 152,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-open-sign-hanging-lod2.glb",
+      "triangle_count": 140,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-shop-signs",
+    "collection_ids": [
+      "low-poly-shop-signs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

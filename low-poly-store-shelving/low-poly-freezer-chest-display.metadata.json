@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "21cb6d5e-2bd8-5bf4-b632-9cf46a4615b2",
+  "name": "Low-Poly Display Chest Freezer",
+  "slug": "low-poly-freezer-chest-display",
+  "description": "White display chest freezer full of ice cream tubs under two sliding glass lids, with a sign face on the front.",
+  "category": "appliances",
+  "subcategories": [
+    "retail",
+    "refrigeration"
+  ],
+  "tags": [
+    "indoor",
+    "retail",
+    "grocery",
+    "store",
+    "refrigerated",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "ice cream freezer",
+    "chest freezer",
+    "novelty freezer",
+    "Display Chest Freezer"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.62,
+    "height": 0.890014,
+    "depth": 0.74,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.81,
+      0.0,
+      -0.37
+    ],
+    "max": [
+      0.81,
+      0.890014,
+      0.37
+    ],
+    "center": [
+      0.0,
+      0.445007,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "gray",
+    "pink",
+    "brown",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.62,
+      0.890014,
+      0.74
+    ],
+    "offset": [
+      0.0,
+      0.445007,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1284,
+    "vertex_count": 2151,
+    "mesh_count": 9,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 75044,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-freezer-chest-display.glb",
+    "thumbnail": "low-poly-freezer-chest-display.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Body"
+    },
+    {
+      "id": "part-2",
+      "node": "Bumper"
+    },
+    {
+      "id": "part-3",
+      "node": "Liner"
+    },
+    {
+      "id": "part-4",
+      "node": "Lid frames"
+    },
+    {
+      "id": "part-5",
+      "node": "Lid glass"
+    },
+    {
+      "id": "part-6",
+      "node": "Sign face"
+    },
+    {
+      "id": "part-7",
+      "node": "Chocolate tubs"
+    },
+    {
+      "id": "part-8",
+      "node": "Vanilla tubs"
+    },
+    {
+      "id": "part-9",
+      "node": "Strawberry tubs"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Body · Chest Freezer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bumper · Chest Freezer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Liner · Chest Freezer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Lid frames · Chest Freezer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Lid glass · Chest Freezer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Sign face · Chest Freezer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Chocolate tubs · Chest Freezer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Vanilla tubs · Chest Freezer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Strawberry tubs · Chest Freezer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-freezer-chest-display.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "store",
+      "family": "refrigerated-cases",
+      "design_id": "SS-08",
+      "shape": "chest",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.89,
+          0
+        ]
+      },
+      "sign_faces": [
+        {
+          "node": "Sign face",
+          "material": "Sign face · Chest Freezer",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-freezer-chest-display-lod1.glb",
+      "triangle_count": 996,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-freezer-chest-display-lod2.glb",
+      "triangle_count": 852,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-store-shelving",
+    "collection_ids": [
+      "low-poly-store-shelving"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

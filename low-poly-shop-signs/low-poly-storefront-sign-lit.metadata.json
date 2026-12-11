@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "0dbc9de2-88e0-5dc0-9621-06f0d5c70504",
+  "name": "Low-Poly Storefront Sign",
+  "slug": "low-poly-storefront-sign-lit",
+  "description": "Three-meter storefront fascia sign box with a sign face and three green gooseneck lamps above it. The origin is on the wall.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs",
+    "wall-signs"
+  ],
+  "tags": [
+    "outdoor",
+    "retail",
+    "storefront",
+    "street",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "shop sign",
+    "storefront sign",
+    "store name sign",
+    "Storefront Sign"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.0,
+    "height": 0.934478,
+    "depth": 0.465595,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.5,
+      0.0,
+      0.0
+    ],
+    "max": [
+      1.5,
+      0.934478,
+      0.465595
+    ],
+    "center": [
+      0.0,
+      0.467239,
+      0.232797
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "black",
+    "cream",
+    "green"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.0,
+      0.934478,
+      0.465595
+    ],
+    "offset": [
+      0.0,
+      0.467239,
+      0.232797
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 496,
+    "vertex_count": 729,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 27292,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-storefront-sign-lit.glb",
+    "thumbnail": "low-poly-storefront-sign-lit.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Lamp arms"
+    },
+    {
+      "id": "part-2",
+      "node": "Sign box"
+    },
+    {
+      "id": "part-3",
+      "node": "Lamp shades"
+    },
+    {
+      "id": "part-4",
+      "node": "Sign face"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Lamp arms · Storefront Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Sign box · Storefront Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Lamp shades · Storefront Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Sign face · Storefront Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-storefront-sign-lit.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "storefront",
+      "family": "wall-signs",
+      "design_id": "SG-04",
+      "shape": "fascia",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.9345,
+          0
+        ]
+      },
+      "sign_faces": [
+        {
+          "node": "Sign face",
+          "material": "Sign face · Storefront Sign",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ],
+      "suggested_mount_height_m": 3.0,
+      "mount": "wall; the back sits on the wall plane at the origin and the piece reaches out along +Z"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-storefront-sign-lit-lod1.glb",
+      "triangle_count": 456,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-storefront-sign-lit-lod2.glb",
+      "triangle_count": 420,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-shop-signs",
+    "collection_ids": [
+      "low-poly-shop-signs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

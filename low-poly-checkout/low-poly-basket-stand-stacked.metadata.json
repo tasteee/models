@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6b938ef3-08d9-5361-929d-a80009a0dc9d",
+  "name": "Low-Poly Basket Stand",
+  "slug": "low-poly-basket-stand-stacked",
+  "description": "Four nested red shopping baskets on a charcoal stand with a sign face on its post.",
+  "category": "containers",
+  "subcategories": [
+    "retail",
+    "baskets"
+  ],
+  "tags": [
+    "indoor",
+    "retail",
+    "grocery",
+    "store",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "basket stack",
+    "basket stand",
+    "Basket Stand"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.5,
+    "height": 1.09,
+    "depth": 0.441292,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.25,
+      0.0,
+      -0.220646
+    ],
+    "max": [
+      0.25,
+      1.09,
+      0.220646
+    ],
+    "center": [
+      0.0,
+      0.545,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "red",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.5,
+      1.09,
+      0.441292
+    ],
+    "offset": [
+      0.0,
+      0.545,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1296,
+    "vertex_count": 1724,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 59968,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-basket-stand-stacked.glb",
+    "thumbnail": "low-poly-basket-stand-stacked.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Baskets"
+    },
+    {
+      "id": "part-2",
+      "node": "Handles"
+    },
+    {
+      "id": "part-3",
+      "node": "Sign face"
+    },
+    {
+      "id": "part-4",
+      "node": "Stand"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Baskets · Basket Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Handles · Basket Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Sign face · Basket Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Stand · Basket Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-basket-stand-stacked.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "store",
+      "family": "baskets",
+      "design_id": "CO-05",
+      "shape": "stack",
+      "static": true,
+      "placement_anchors_m": {},
+      "sign_faces": [
+        {
+          "node": "Sign face",
+          "material": "Sign face · Basket Stand",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-basket-stand-stacked-lod1.glb",
+      "triangle_count": 1296,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-basket-stand-stacked-lod2.glb",
+      "triangle_count": 1296,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-checkout",
+    "collection_ids": [
+      "low-poly-checkout"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

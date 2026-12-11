@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6f446af5-d67d-5473-af8b-e57e62df549a",
+  "name": "Low-Poly Queue Posts",
+  "slug": "low-poly-queue-posts",
+  "description": "Pair of chrome queue posts on black bases with a red belt stretched between them.",
+  "category": "furniture",
+  "subcategories": [
+    "retail",
+    "checkout"
+  ],
+  "tags": [
+    "indoor",
+    "retail",
+    "store",
+    "event",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "stanchions",
+    "queue barrier",
+    "line posts",
+    "Queue Posts"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.12,
+    "height": 0.975,
+    "depth": 0.311976,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.06,
+      0.0,
+      -0.155988
+    ],
+    "max": [
+      1.06,
+      0.975,
+      0.155988
+    ],
+    "center": [
+      0.0,
+      0.4875,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "fabric"
+  ],
+  "colors": [
+    "silver",
+    "black",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.12,
+      0.975,
+      0.311976
+    ],
+    "offset": [
+      0.0,
+      0.4875,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 268,
+    "vertex_count": 392,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 15592,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-queue-posts.glb",
+    "thumbnail": "low-poly-queue-posts.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Bases"
+    },
+    {
+      "id": "part-2",
+      "node": "Belt"
+    },
+    {
+      "id": "part-3",
+      "node": "Posts"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bases · Queue Posts",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Belt · Queue Posts",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Posts · Queue Posts",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-queue-posts.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "store",
+      "family": "queue-barriers",
+      "design_id": "CO-08",
+      "shape": "pair",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.975,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-queue-posts-lod1.glb",
+      "triangle_count": 204,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-queue-posts-lod2.glb",
+      "triangle_count": 132,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-checkout",
+    "collection_ids": [
+      "low-poly-checkout"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

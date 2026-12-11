@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f640dc8b-a1c0-5dff-a7cc-29fa05dbba83",
+  "name": "Low-Poly Price Stake",
+  "slug": "low-poly-price-stake",
+  "description": "Small chalkboard price sign on a pointed wooden stake, to push into a crate of produce.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs",
+    "price-signs"
+  ],
+  "tags": [
+    "market",
+    "retail",
+    "produce",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "price tag",
+    "chalkboard tag",
+    "produce sign",
+    "Price Stake"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.15,
+    "height": 0.3,
+    "depth": 0.02,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.075,
+      0.0,
+      -0.01
+    ],
+    "max": [
+      0.075,
+      0.3,
+      0.01
+    ],
+    "center": [
+      0.0,
+      0.15,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood"
+  ],
+  "colors": [
+    "brown",
+    "black"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.15,
+      0.3,
+      0.02
+    ],
+    "offset": [
+      0.0,
+      0.15,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 88,
+    "vertex_count": 152,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 6952,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-price-stake.glb",
+    "thumbnail": "low-poly-price-stake.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Sign face"
+    },
+    {
+      "id": "part-2",
+      "node": "Stake"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Sign face · Price Stake",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Stake · Price Stake",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-price-stake.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "market",
+      "family": "price-signs",
+      "design_id": "SG-07",
+      "shape": "stake",
+      "static": true,
+      "placement_anchors_m": {},
+      "sign_faces": [
+        {
+          "node": "Sign face",
+          "material": "Sign face · Price Stake",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-price-stake-lod1.glb",
+      "triangle_count": 92,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-price-stake-lod2.glb",
+      "triangle_count": 92,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-shop-signs",
+    "collection_ids": [
+      "low-poly-shop-signs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d42f8e7d-04ce-5912-af9a-7f38385e57be",
+  "name": "Low-Poly Cash Register",
+  "slug": "low-poly-cash-register",
+  "description": "Countertop cash register with a cash drawer, a key pad, a receipt printer and a tilted screen node.",
+  "category": "electronics",
+  "subcategories": [
+    "retail",
+    "checkout"
+  ],
+  "tags": [
+    "indoor",
+    "retail",
+    "store",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "register",
+    "till",
+    "pos",
+    "point of sale",
+    "Cash Register"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.42,
+    "height": 0.480816,
+    "depth": 0.428,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.21,
+      0.0,
+      -0.21
+    ],
+    "max": [
+      0.21,
+      0.480816,
+      0.218
+    ],
+    "center": [
+      0.0,
+      0.240408,
+      0.004
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "black",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.42,
+      0.480816,
+      0.428
+    ],
+    "offset": [
+      0.0,
+      0.240408,
+      0.004
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 392,
+    "vertex_count": 756,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 30000,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-cash-register.glb",
+    "thumbnail": "low-poly-cash-register.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Body"
+    },
+    {
+      "id": "part-2",
+      "node": "Cash drawer"
+    },
+    {
+      "id": "part-3",
+      "node": "Display housing"
+    },
+    {
+      "id": "part-4",
+      "node": "Keys"
+    },
+    {
+      "id": "part-5",
+      "node": "Key lock"
+    },
+    {
+      "id": "part-6",
+      "node": "Receipt"
+    },
+    {
+      "id": "part-7",
+      "node": "Receipt printer"
+    },
+    {
+      "id": "part-8",
+      "node": "Screen"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Body · Cash Register",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cash drawer · Cash Register",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Display housing · Cash Register",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Keys · Cash Register",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Key lock · Cash Register",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Receipt · Cash Register",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Receipt printer · Cash Register",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Screen · Cash Register",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-cash-register.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "store",
+      "family": "registers",
+      "design_id": "CO-02",
+      "shape": "countertop",
+      "static": true,
+      "placement_anchors_m": {},
+      "screens": [
+        {
+          "node": "Screen",
+          "material": "Screen · Cash Register",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-cash-register-lod1.glb",
+      "triangle_count": 368,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-cash-register-lod2.glb",
+      "triangle_count": 364,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-checkout",
+    "collection_ids": [
+      "low-poly-checkout"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "54bb524c-2833-599a-b842-d047b3670b15",
+  "name": "Low-Poly Crate of Apples",
+  "slug": "low-poly-crate-apples",
+  "description": "Slatted pine crate filled with red apples.",
+  "category": "containers",
+  "subcategories": [
+    "crates",
+    "produce"
+  ],
+  "tags": [
+    "market",
+    "food",
+    "produce",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "apple crate",
+    "apples",
+    "Crate of Apples"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6,
+    "height": 0.3,
+    "depth": 0.4,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3,
+      0.0,
+      -0.2
+    ],
+    "max": [
+      0.3,
+      0.3,
+      0.2
+    ],
+    "center": [
+      0.0,
+      0.15,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "food"
+  ],
+  "colors": [
+    "tan",
+    "red"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": true,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.6,
+      0.3,
+      0.4
+    ],
+    "offset": [
+      0.0,
+      0.15,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1616,
+    "vertex_count": 1892,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 64824,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-crate-apples.glb",
+    "thumbnail": "low-poly-crate-apples.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Crate"
+    },
+    {
+      "id": "part-2",
+      "node": "Apples"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Crate · Crate of Apples",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Apples · Crate of Apples",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-crate-apples.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "market",
+      "family": "crates",
+      "design_id": "CB-02",
+      "shape": "crate-full",
+      "static": true,
+      "placement_anchors_m": {}
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-crate-apples-lod1.glb",
+      "triangle_count": 1400,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-crate-apples-lod2.glb",
+      "triangle_count": 1400,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-crates-and-barrels",
+    "collection_ids": [
+      "low-poly-crates-and-barrels"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

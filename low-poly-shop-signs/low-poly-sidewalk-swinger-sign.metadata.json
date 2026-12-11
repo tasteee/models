@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "410c0f47-5ee5-5d8b-9704-cb8cee41e6e0",
+  "name": "Low-Poly Sidewalk Swinger Sign",
+  "slug": "low-poly-sidewalk-swinger-sign",
+  "description": "Sidewalk sign with a heavy black base, two springs and a white frame holding a panel with sign faces on both sides.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs",
+    "sidewalk-signs"
+  ],
+  "tags": [
+    "outdoor",
+    "retail",
+    "storefront",
+    "street",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "wind sign",
+    "spring sign",
+    "sidewalk sign",
+    "swinger",
+    "Sidewalk Swinger Sign"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.72,
+    "height": 1.27,
+    "depth": 0.45,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.36,
+      0.0,
+      -0.225
+    ],
+    "max": [
+      0.36,
+      1.27,
+      0.225
+    ],
+    "center": [
+      0.0,
+      0.635,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "black",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.72,
+      1.27,
+      0.45
+    ],
+    "offset": [
+      0.0,
+      0.635,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 188,
+    "vertex_count": 313,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 14688,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-sidewalk-swinger-sign.glb",
+    "thumbnail": "low-poly-sidewalk-swinger-sign.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Base"
+    },
+    {
+      "id": "part-2",
+      "node": "Frame"
+    },
+    {
+      "id": "part-3",
+      "node": "Sign panel"
+    },
+    {
+      "id": "part-4",
+      "node": "Sign face"
+    },
+    {
+      "id": "part-5",
+      "node": "Sign face back"
+    },
+    {
+      "id": "part-6",
+      "node": "Springs"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Base · Sidewalk Swinger Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Frame · Sidewalk Swinger Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Sign panel · Sidewalk Swinger Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Sign face · Sidewalk Swinger Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Sign face back · Sidewalk Swinger Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Springs · Sidewalk Swinger Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-sidewalk-swinger-sign.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "storefront",
+      "family": "sidewalk-signs",
+      "design_id": "SG-08",
+      "shape": "spring",
+      "static": true,
+      "placement_anchors_m": {},
+      "sign_faces": [
+        {
+          "node": "Sign face",
+          "material": "Sign face · Sidewalk Swinger Sign",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        },
+        {
+          "node": "Sign face back",
+          "material": "Sign face back · Sidewalk Swinger Sign",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-sidewalk-swinger-sign-lod1.glb",
+      "triangle_count": 156,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-sidewalk-swinger-sign-lod2.glb",
+      "triangle_count": 148,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-shop-signs",
+    "collection_ids": [
+      "low-poly-shop-signs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

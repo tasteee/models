@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "32bbb98b-23b5-5a1f-8868-160f1d5124da",
+  "name": "Low-Poly Hanging Blade Sign",
+  "slug": "low-poly-blade-sign-hanging",
+  "description": "Iron wall bracket with a scroll brace and a wooden sign hanging on two chains; each side has its own sign face. The origin is on the wall.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs",
+    "wall-signs"
+  ],
+  "tags": [
+    "outdoor",
+    "retail",
+    "storefront",
+    "street",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "shop sign",
+    "projecting sign",
+    "hanging sign",
+    "pub sign",
+    "Hanging Blade Sign"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.07,
+    "height": 0.68,
+    "depth": 0.845,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.035,
+      0.16,
+      0.0
+    ],
+    "max": [
+      0.035,
+      0.84,
+      0.845
+    ],
+    "center": [
+      0.0,
+      0.5,
+      0.4225
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "black",
+    "brown",
+    "cream"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.07,
+      0.68,
+      0.845
+    ],
+    "offset": [
+      0.0,
+      0.5,
+      0.4225
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 744,
+    "vertex_count": 1005,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 35588,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-blade-sign-hanging.glb",
+    "thumbnail": "low-poly-blade-sign-hanging.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Sign board"
+    },
+    {
+      "id": "part-2",
+      "node": "Bracket"
+    },
+    {
+      "id": "part-3",
+      "node": "Sign face"
+    },
+    {
+      "id": "part-4",
+      "node": "Sign face back"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Sign board · Hanging Blade Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bracket · Hanging Blade Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Sign face · Hanging Blade Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Sign face back · Hanging Blade Sign",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-blade-sign-hanging.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "storefront",
+      "family": "wall-signs",
+      "design_id": "SG-02",
+      "shape": "blade",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.84,
+          0
+        ]
+      },
+      "sign_faces": [
+        {
+          "node": "Sign face",
+          "material": "Sign face · Hanging Blade Sign",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        },
+        {
+          "node": "Sign face back",
+          "material": "Sign face back · Hanging Blade Sign",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ],
+      "suggested_mount_height_m": 2.4,
+      "mount": "wall; the back sits on the wall plane at the origin and the piece reaches out along +Z"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-blade-sign-hanging-lod1.glb",
+      "triangle_count": 664,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-blade-sign-hanging-lod2.glb",
+      "triangle_count": 570,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-shop-signs",
+    "collection_ids": [
+      "low-poly-shop-signs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

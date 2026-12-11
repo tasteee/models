@@ -1,0 +1,221 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d3f3de3d-1d14-5a53-8100-403a26f1f893",
+  "name": "Low-Poly Sack of Potatoes",
+  "slug": "low-poly-sack-potatoes",
+  "description": "Open burlap sack with a rolled rim, full of potatoes.",
+  "category": "containers",
+  "subcategories": [
+    "sacks",
+    "produce"
+  ],
+  "tags": [
+    "market",
+    "food",
+    "produce",
+    "rustic",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "potato sack",
+    "potatoes",
+    "Sack of Potatoes"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.506,
+    "height": 0.616,
+    "depth": 0.481234,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.253,
+      0.0,
+      -0.240617
+    ],
+    "max": [
+      0.253,
+      0.616,
+      0.240617
+    ],
+    "center": [
+      0.0,
+      0.308,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "food"
+  ],
+  "colors": [
+    "tan",
+    "brown"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.506,
+      0.616,
+      0.481234
+    ],
+    "offset": [
+      0.0,
+      0.308,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1248,
+    "vertex_count": 1599,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 55304,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-sack-potatoes.glb",
+    "thumbnail": "low-poly-sack-potatoes.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Potatoes"
+    },
+    {
+      "id": "part-2",
+      "node": "Rolled rim"
+    },
+    {
+      "id": "part-3",
+      "node": "Sack"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Potatoes · Sack of Potatoes",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Rolled rim · Sack of Potatoes",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Sack · Sack of Potatoes",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-sack-potatoes.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "market",
+      "family": "sacks",
+      "design_id": "CB-09",
+      "shape": "sack-open",
+      "static": true,
+      "placement_anchors_m": {}
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-sack-potatoes-lod1.glb",
+      "triangle_count": 1046,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-sack-potatoes-lod2.glb",
+      "triangle_count": 954,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-crates-and-barrels",
+    "collection_ids": [
+      "low-poly-crates-and-barrels"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

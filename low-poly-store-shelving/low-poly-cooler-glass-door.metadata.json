@@ -1,0 +1,426 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e07b1348-ff80-528c-96b1-6c531d101f75",
+  "name": "Low-Poly Glass Door Cooler",
+  "slug": "low-poly-cooler-glass-door",
+  "description": "Black two-door glass reach-in cooler stocked with milk, soda bottles and cans, with a lit header sign face; both doors are hinged.",
+  "category": "appliances",
+  "subcategories": [
+    "retail",
+    "refrigeration"
+  ],
+  "tags": [
+    "indoor",
+    "retail",
+    "grocery",
+    "store",
+    "refrigerated",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "drink cooler",
+    "reach-in cooler",
+    "beverage fridge",
+    "display fridge",
+    "Glass Door Cooler"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.5,
+    "height": 2.05,
+    "depth": 0.86,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.75,
+      0.0,
+      -0.39
+    ],
+    "max": [
+      0.75,
+      2.05,
+      0.47
+    ],
+    "center": [
+      0.0,
+      1.025,
+      0.04
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "plastic"
+  ],
+  "colors": [
+    "black",
+    "white",
+    "red",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.5,
+      2.05,
+      0.86
+    ],
+    "offset": [
+      0.0,
+      1.025,
+      0.04
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2492,
+    "vertex_count": 3916,
+    "mesh_count": 14,
+    "primitive_count": 14,
+    "material_count": 14,
+    "texture_count": 0,
+    "file_size_bytes": 134440,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-cooler-glass-door.glb",
+    "thumbnail": "low-poly-cooler-glass-door.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Cabinet"
+    },
+    {
+      "id": "part-2",
+      "node": "Soda bottles"
+    },
+    {
+      "id": "part-3",
+      "node": "Cans"
+    },
+    {
+      "id": "part-4",
+      "node": "Milk"
+    },
+    {
+      "id": "part-5",
+      "node": "Vent grille"
+    },
+    {
+      "id": "part-6",
+      "node": "Interior"
+    },
+    {
+      "id": "part-7",
+      "node": "Left door",
+      "pivot": [
+        -0.7,
+        0.16,
+        0.415
+      ]
+    },
+    {
+      "id": "part-8",
+      "node": "Left glass",
+      "parent_part": "part-7"
+    },
+    {
+      "id": "part-9",
+      "node": "Left handle",
+      "parent_part": "part-7"
+    },
+    {
+      "id": "part-10",
+      "node": "Right door",
+      "pivot": [
+        0.7,
+        0.16,
+        0.415
+      ]
+    },
+    {
+      "id": "part-11",
+      "node": "Right glass",
+      "parent_part": "part-10"
+    },
+    {
+      "id": "part-12",
+      "node": "Right handle",
+      "parent_part": "part-10"
+    },
+    {
+      "id": "part-13",
+      "node": "Shelves"
+    },
+    {
+      "id": "part-14",
+      "node": "Sign face"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cabinet · Glass Door Cooler",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Soda bottles · Glass Door Cooler",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Cans · Glass Door Cooler",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Milk · Glass Door Cooler",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Vent grille · Glass Door Cooler",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Interior · Glass Door Cooler",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Left door · Glass Door Cooler",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Left glass · Glass Door Cooler",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Left handle · Glass Door Cooler",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Right door · Glass Door Cooler",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Right glass · Glass Door Cooler",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Right handle · Glass Door Cooler",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Shelves · Glass Door Cooler",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Sign face · Glass Door Cooler",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-cooler-glass-door.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "store",
+      "family": "refrigerated-cases",
+      "design_id": "SS-05",
+      "shape": "two-door",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          2.05,
+          0
+        ]
+      },
+      "sign_faces": [
+        {
+          "node": "Sign face",
+          "material": "Sign face · Glass Door Cooler",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-cooler-glass-door-lod1.glb",
+      "triangle_count": 1884,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-cooler-glass-door-lod2.glb",
+      "triangle_count": 1772,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-store-shelving",
+    "collection_ids": [
+      "low-poly-store-shelving"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-7-swing",
+      "node": "Left door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.7,
+        0.16,
+        0.415
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "part-10-swing",
+      "node": "Right door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.75,
+      "default": 0.0,
+      "pivot": [
+        0.7,
+        0.16,
+        0.415
+      ],
+      "parent_part": null
+    }
+  ]
+}

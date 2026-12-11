@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "417aac3f-bb3d-5240-94b6-d0f2e34ba3b3",
+  "name": "Low-Poly Striped Wall Awning",
+  "slug": "low-poly-awning-striped-wall",
+  "description": "Red and white striped shop awning, 2.4 m wide, sloping out 1 m from the wall on iron arms, with a valance. The origin is on the wall.",
+  "category": "architecture",
+  "subcategories": [
+    "storefront",
+    "awnings"
+  ],
+  "tags": [
+    "outdoor",
+    "retail",
+    "storefront",
+    "cafe",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "awning",
+    "canopy",
+    "shop awning",
+    "shade",
+    "Striped Wall Awning"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.41,
+    "height": 0.66,
+    "depth": 1.014,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.205,
+      0.0,
+      0.0
+    ],
+    "max": [
+      1.205,
+      0.66,
+      1.014
+    ],
+    "center": [
+      0.0,
+      0.33,
+      0.507
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "red",
+    "white",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.41,
+      0.66,
+      1.014
+    ],
+    "offset": [
+      0.0,
+      0.33,
+      0.507
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 368,
+    "vertex_count": 636,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 20056,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-awning-striped-wall.glb",
+    "thumbnail": "low-poly-awning-striped-wall.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Canopy"
+    },
+    {
+      "id": "part-2",
+      "node": "Canopy stripe"
+    },
+    {
+      "id": "part-3",
+      "node": "Frame"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Canopy · Striped Awning",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Canopy stripe · Striped Awning",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Frame · Striped Awning",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and sign-face UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly market and shop props round",
+      "market-shop/src/low-poly-awning-striped-wall.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "market_shop": {
+      "room": "storefront",
+      "family": "awnings",
+      "design_id": "SG-06",
+      "shape": "awning",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.66,
+          0
+        ]
+      },
+      "suggested_mount_height_m": 2.2,
+      "mount": "wall; the back sits on the wall plane at the origin and the piece reaches out along +Z"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-awning-striped-wall-lod1.glb",
+      "triangle_count": 368,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-awning-striped-wall-lod2.glb",
+      "triangle_count": 368,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-shop-signs",
+    "collection_ids": [
+      "low-poly-shop-signs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
