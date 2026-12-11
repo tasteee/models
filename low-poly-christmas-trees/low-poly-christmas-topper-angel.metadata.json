@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "4a1ba460-1217-5f04-ab5f-60f35b9839f5",
+  "name": "Low-Poly Angel Tree Topper",
+  "slug": "low-poly-christmas-topper-angel",
+  "description": "Little angel tree topper, 30 cm tall, in an ivory gown with gold-edged wings and a glowing halo, hollow at the bottom to sit on the tree tip.",
+  "category": "decoration",
+  "subcategories": [
+    "christmas-trees",
+    "holiday-decor"
+  ],
+  "tags": [
+    "indoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "tree-topper",
+    "angel",
+    "halo",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "christmas tree",
+    "xmas tree",
+    "holiday tree",
+    "fir",
+    "tree topper",
+    "Angel Tree Topper"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.26,
+    "height": 0.347978,
+    "depth": 0.133148,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.13,
+      0.0,
+      -0.066574
+    ],
+    "max": [
+      0.13,
+      0.347978,
+      0.066574
+    ],
+    "center": [
+      0.0,
+      0.173989,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point",
+      "tabletop"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.26,
+      0.347978,
+      0.133148
+    ],
+    "offset": [
+      0.0,
+      0.173989,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 430,
+    "vertex_count": 499,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 23412,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-topper-angel.glb",
+    "thumbnail": "low-poly-christmas-topper-angel.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "topper",
+      "node": "Topper"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Halo · Angel Tree Topper",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Gown · Angel Tree Topper",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Face · Angel Tree Topper",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Hair · Angel Tree Topper",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Wings · Angel Tree Topper",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XT-AN); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_trees.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-trees",
+      "design_id": "XT-AN",
+      "shape": "figure",
+      "static": true,
+      "glow_materials": [
+        "Halo · Angel Tree Topper"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ],
+      "role": "christmas-tree"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-topper-angel-lod1.glb",
+      "triangle_count": 282,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-topper-angel-lod2.glb",
+      "triangle_count": 250,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-trees",
+    "collection_ids": [
+      "low-poly-christmas-trees"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

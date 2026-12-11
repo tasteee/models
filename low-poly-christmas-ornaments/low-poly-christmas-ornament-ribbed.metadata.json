@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ffa9844d-b987-59ad-a53a-e8d4d5f02d50",
+  "name": "Low-Poly Ribbed Ball Ornament",
+  "slug": "low-poly-christmas-ornament-ribbed",
+  "description": "Ribbed 8 cm glass bauble with a cream band around its middle.",
+  "category": "decoration",
+  "subcategories": [
+    "ornaments",
+    "holiday-decor"
+  ],
+  "tags": [
+    "indoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "ornament",
+    "tree-decoration",
+    "bauble",
+    "ribbed",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "ornament",
+    "bauble",
+    "christmas ball",
+    "tree decoration",
+    "Ribbed Ball Ornament"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.081,
+    "height": 0.109193,
+    "depth": 0.081,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.0405,
+      0.0,
+      -0.0405
+    ],
+    "max": [
+      0.0405,
+      0.109193,
+      0.0405
+    ],
+    "center": [
+      0.0,
+      0.054596,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "blue",
+    "cream",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.081,
+      0.109193,
+      0.081
+    ],
+    "offset": [
+      0.0,
+      0.054596,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 472,
+    "vertex_count": 470,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 20964,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-ornament-ribbed.glb",
+    "thumbnail": "low-poly-christmas-ornament-ribbed.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "hang",
+      "type": "hang",
+      "position": [
+        0.0,
+        0.108,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "ornament",
+      "node": "Ornament"
+    },
+    {
+      "id": "cap-and-loop",
+      "node": "Cap and loop"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cap and loop · Ribbed Ball Ornament",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Ornament · Ribbed Ball Ornament",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Accent · Ribbed Ball Ornament",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XO-RB); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_small.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-ornaments",
+      "design_id": "XO-RB",
+      "shape": "ball",
+      "static": true,
+      "mount": "tree-branch"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-ornament-ribbed-lod1.glb",
+      "triangle_count": 226,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-ornament-ribbed-lod2.glb",
+      "triangle_count": 218,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-ornaments",
+    "collection_ids": [
+      "low-poly-christmas-ornaments"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

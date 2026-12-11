@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c50a18d5-f852-5bc9-87b9-17ff0323b0d3",
+  "name": "Low-Poly Snowy Lit Spruce",
+  "slug": "low-poly-christmas-tree-snowy-lit-spruce",
+  "description": "Outdoor 3.6 m spruce with snow on every tier and a snow mound at its foot, wrapped in big multicolor C9 bulbs.",
+  "category": "decoration",
+  "subcategories": [
+    "christmas-trees",
+    "holiday-decor"
+  ],
+  "tags": [
+    "outdoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "christmas-tree",
+    "spruce",
+    "snowy",
+    "lights",
+    "c9",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "christmas tree",
+    "xmas tree",
+    "holiday tree",
+    "fir",
+    "tree topper",
+    "Snowy Lit Spruce"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.911696,
+    "height": 3.6,
+    "depth": 1.911928,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.955848,
+      0.0,
+      -0.955964
+    ],
+    "max": [
+      0.955848,
+      3.6,
+      0.955964
+    ],
+    "center": [
+      0.0,
+      1.8,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "natural",
+    "plastic"
+  ],
+  "colors": [
+    "green",
+    "white",
+    "multicolor"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.911696,
+      3.6,
+      1.911928
+    ],
+    "offset": [
+      0.0,
+      1.8,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 5316,
+    "vertex_count": 7183,
+    "mesh_count": 3,
+    "primitive_count": 10,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 267664,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-tree-snowy-lit-spruce.glb",
+    "thumbnail": "low-poly-christmas-tree-snowy-lit-spruce.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "tree",
+      "node": "Tree"
+    },
+    {
+      "id": "snow",
+      "node": "Snow"
+    },
+    {
+      "id": "bulbs",
+      "node": "Bulbs"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "C9 bulbs red · Snowy Lit Spruce",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "C9 bulbs green · Snowy Lit Spruce",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "C9 bulbs blue · Snowy Lit Spruce",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "C9 bulbs amber · Snowy Lit Spruce",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "C9 bulbs pink · Snowy Lit Spruce",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Snow · Snowy Lit Spruce",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Trunk · Snowy Lit Spruce",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Needles · Snowy Lit Spruce",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Needles light · Snowy Lit Spruce",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Light wire · Snowy Lit Spruce",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XT-SS); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_trees.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-trees",
+      "design_id": "XT-SS",
+      "shape": "cone",
+      "static": true,
+      "glow_materials": [
+        "C9 bulbs amber · Snowy Lit Spruce",
+        "C9 bulbs blue · Snowy Lit Spruce",
+        "C9 bulbs green · Snowy Lit Spruce",
+        "C9 bulbs pink · Snowy Lit Spruce",
+        "C9 bulbs red · Snowy Lit Spruce"
+      ],
+      "glow_nodes": [
+        "Bulbs"
+      ],
+      "snowy": true,
+      "role": "christmas-tree"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-tree-snowy-lit-spruce-lod1.glb",
+      "triangle_count": 3228,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-tree-snowy-lit-spruce-lod2.glb",
+      "triangle_count": 2152,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-trees",
+    "collection_ids": [
+      "low-poly-christmas-trees"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

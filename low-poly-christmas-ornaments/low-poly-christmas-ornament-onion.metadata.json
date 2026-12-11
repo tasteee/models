@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "944ec925-359c-51f5-a43f-cbfed187e86a",
+  "name": "Low-Poly Onion Dome Ornament",
+  "slug": "low-poly-christmas-ornament-onion",
+  "description": "Vintage 13 cm onion-shaped glass ornament with a gold ring.",
+  "category": "decoration",
+  "subcategories": [
+    "ornaments",
+    "holiday-decor"
+  ],
+  "tags": [
+    "indoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "ornament",
+    "tree-decoration",
+    "onion",
+    "vintage",
+    "glass",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "ornament",
+    "bauble",
+    "christmas ball",
+    "tree decoration",
+    "Onion Dome Ornament"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.085,
+    "height": 0.159193,
+    "depth": 0.085,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.0425,
+      0.0,
+      -0.0425
+    ],
+    "max": [
+      0.0425,
+      0.159193,
+      0.0425
+    ],
+    "center": [
+      0.0,
+      0.079597,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "purple",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.085,
+      0.159193,
+      0.085
+    ],
+    "offset": [
+      0.0,
+      0.079597,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 336,
+    "vertex_count": 427,
+    "mesh_count": 2,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 18772,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-ornament-onion.glb",
+    "thumbnail": "low-poly-christmas-ornament-onion.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "hang",
+      "type": "hang",
+      "position": [
+        0.0,
+        0.158,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "ornament",
+      "node": "Ornament"
+    },
+    {
+      "id": "cap-and-loop",
+      "node": "Cap and loop"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cap and loop · Onion Dome Ornament",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Ornament · Onion Dome Ornament",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Accent · Onion Dome Ornament",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XO-ON); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_small.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-ornaments",
+      "design_id": "XO-ON",
+      "shape": "onion",
+      "static": true,
+      "mount": "tree-branch"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-ornament-onion-lod1.glb",
+      "triangle_count": 222,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-ornament-onion-lod2.glb",
+      "triangle_count": 168,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-ornaments",
+    "collection_ids": [
+      "low-poly-christmas-ornaments"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "aa4f213f-2bed-56cb-9385-e2bb40565b1d",
+  "name": "Low-Poly Potted Porch Christmas Tree",
+  "slug": "low-poly-christmas-tree-potted-porch",
+  "description": "Small 1.05 m live-look Christmas tree in a dark porch urn with a red velvet bow tied on the front.",
+  "category": "decoration",
+  "subcategories": [
+    "christmas-trees",
+    "holiday-decor"
+  ],
+  "tags": [
+    "outdoor",
+    "indoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "christmas-tree",
+    "potted",
+    "porch",
+    "bow",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "christmas tree",
+    "xmas tree",
+    "holiday tree",
+    "fir",
+    "tree topper",
+    "Potted Porch Christmas Tree"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.551674,
+    "height": 1.05,
+    "depth": 0.52064,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.275837,
+      0.0,
+      -0.26032
+    ],
+    "max": [
+      0.275837,
+      1.05,
+      0.26032
+    ],
+    "center": [
+      0.0,
+      0.525,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "ceramic",
+    "fabric"
+  ],
+  "colors": [
+    "green",
+    "red",
+    "gray"
+  ],
+  "environment": [
+    "outdoor",
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.551674,
+      1.05,
+      0.52064
+    ],
+    "offset": [
+      0.0,
+      0.525,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 924,
+    "vertex_count": 1060,
+    "mesh_count": 2,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 45128,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-tree-potted-porch.glb",
+    "thumbnail": "low-poly-christmas-tree-potted-porch.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "stand-and-skirt",
+      "node": "Stand and skirt"
+    },
+    {
+      "id": "tree",
+      "node": "Tree"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Urn · Potted Porch Christmas Tree",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Soil · Potted Porch Christmas Tree",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bow · Potted Porch Christmas Tree",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Trunk · Potted Porch Christmas Tree",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Needles · Potted Porch Christmas Tree",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Needles light · Potted Porch Christmas Tree",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XT-PP); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_trees.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-trees",
+      "design_id": "XT-PP",
+      "shape": "cone",
+      "static": true,
+      "role": "christmas-tree"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-tree-potted-porch-lod1.glb",
+      "triangle_count": 580,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-tree-potted-porch-lod2.glb",
+      "triangle_count": 410,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-trees",
+    "collection_ids": [
+      "low-poly-christmas-trees"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

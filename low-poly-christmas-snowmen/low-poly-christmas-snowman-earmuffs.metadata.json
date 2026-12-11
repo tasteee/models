@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "a41f4dec-4f0f-5027-a68d-12d3158a7ffe",
+  "name": "Low-Poly Earmuff Snowman",
+  "slug": "low-poly-christmas-snowman-earmuffs",
+  "description": "Three-ball snowman wearing fluffy pink earmuffs, a purple scarf and matching mittens on its twig arms.",
+  "category": "decoration",
+  "subcategories": [
+    "snowmen",
+    "holiday-decor"
+  ],
+  "tags": [
+    "outdoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "snowman",
+    "snow",
+    "earmuffs",
+    "mittens",
+    "yard",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "snowman",
+    "snow man",
+    "frosty",
+    "snow figure",
+    "Earmuff Snowman"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.388696,
+    "height": 1.404838,
+    "depth": 0.650522,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.694348,
+      0.0,
+      -0.325261
+    ],
+    "max": [
+      0.694348,
+      1.404838,
+      0.325261
+    ],
+    "center": [
+      0.0,
+      0.702419,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "snow",
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "white",
+    "pink",
+    "purple"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.388696,
+      1.404838,
+      0.650522
+    ],
+    "offset": [
+      0.0,
+      0.702419,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1530,
+    "vertex_count": 1754,
+    "mesh_count": 4,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 72060,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-snowman-earmuffs.glb",
+    "thumbnail": "low-poly-christmas-snowman-earmuffs.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "snow-body",
+      "node": "Snow body"
+    },
+    {
+      "id": "face-and-buttons",
+      "node": "Face and buttons"
+    },
+    {
+      "id": "hat-and-scarf",
+      "node": "Hat and scarf"
+    },
+    {
+      "id": "arms",
+      "node": "Arms"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Twig arms · Earmuff Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Coal · Earmuff Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Carrot nose · Earmuff Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Scarf · Earmuff Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Hat band · Earmuff Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Hat · Earmuff Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Snow · Earmuff Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XS-EM); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_small.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-snowmen",
+      "design_id": "XS-EM",
+      "shape": "figure",
+      "static": true,
+      "snowy": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-snowman-earmuffs-lod1.glb",
+      "triangle_count": 1026,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-snowman-earmuffs-lod2.glb",
+      "triangle_count": 972,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-snowmen",
+    "collection_ids": [
+      "low-poly-christmas-snowmen"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

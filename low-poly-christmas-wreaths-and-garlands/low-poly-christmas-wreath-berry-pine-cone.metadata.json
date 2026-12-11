@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "55a76f19-3b24-54a9-a1a1-736cc0437ea7",
+  "name": "Low-Poly Berry and Pine Cone Wreath",
+  "slug": "low-poly-christmas-wreath-berry-pine-cone",
+  "description": "Rustic 62 cm evergreen wreath studded with pine cones and red berry clusters, with a burgundy bow at the top.",
+  "category": "decoration",
+  "subcategories": [
+    "wreaths",
+    "garlands",
+    "holiday-decor"
+  ],
+  "tags": [
+    "indoor",
+    "outdoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "wreath",
+    "door",
+    "pine-cone",
+    "berries",
+    "rustic",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "wreath",
+    "garland",
+    "swag",
+    "door wreath",
+    "christmas wreath",
+    "Berry and Pine Cone Wreath"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.628142,
+    "height": 0.62381,
+    "depth": 0.235544,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.314071,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.314071,
+      0.62381,
+      0.235544
+    ],
+    "center": [
+      0.0,
+      0.311905,
+      0.117772
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "natural"
+  ],
+  "colors": [
+    "green",
+    "brown",
+    "red"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.628142,
+      0.62381,
+      0.235544
+    ],
+    "offset": [
+      0.0,
+      0.311905,
+      0.117772
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3456,
+    "vertex_count": 4295,
+    "mesh_count": 3,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 163312,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-wreath-berry-pine-cone.glb",
+    "thumbnail": "low-poly-christmas-wreath-berry-pine-cone.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "greenery",
+      "node": "Greenery"
+    },
+    {
+      "id": "decorations",
+      "node": "Decorations"
+    },
+    {
+      "id": "bow",
+      "node": "Bow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bow · Berry and Pine Cone Wreath",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Pine cones · Berry and Pine Cone Wreath",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Berries · Berry and Pine Cone Wreath",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Greenery · Berry and Pine Cone Wreath",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Greenery light · Berry and Pine Cone Wreath",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XW-BC); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_wreaths.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-wreaths-and-garlands",
+      "design_id": "XW-BC",
+      "shape": "ring",
+      "static": true,
+      "mount": "wall-or-door"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-wreath-berry-pine-cone-lod1.glb",
+      "triangle_count": 1860,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-wreath-berry-pine-cone-lod2.glb",
+      "triangle_count": 1370,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-wreaths-and-garlands",
+    "collection_ids": [
+      "low-poly-christmas-wreaths-and-garlands"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

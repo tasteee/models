@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "0d38e57f-a86f-5cf9-adfc-cb96a9570e4a",
+  "name": "Low-Poly Gift Tower",
+  "slug": "low-poly-christmas-gift-tower",
+  "description": "Three gifts stacked in a twisted tower, about 65 cm tall, with a bow on the top box.",
+  "category": "decoration",
+  "subcategories": [
+    "gifts",
+    "holiday-decor"
+  ],
+  "tags": [
+    "indoor",
+    "outdoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "gift",
+    "present",
+    "wrapped",
+    "under-tree",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "present",
+    "gift",
+    "wrapped present",
+    "gift box",
+    "Gift Tower"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.426,
+    "height": 0.672826,
+    "depth": 0.426,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.213,
+      0.0,
+      -0.213
+    ],
+    "max": [
+      0.213,
+      0.672826,
+      0.213
+    ],
+    "center": [
+      0.0,
+      0.336413,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "paper",
+    "fabric"
+  ],
+  "colors": [
+    "red",
+    "green",
+    "gold"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.426,
+      0.672826,
+      0.426
+    ],
+    "offset": [
+      0.0,
+      0.336413,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 432,
+    "vertex_count": 628,
+    "mesh_count": 1,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 26172,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-gift-tower.glb",
+    "thumbnail": "low-poly-christmas-gift-tower.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "gifts",
+      "node": "Gifts"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Paper · Gift Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Ribbon · Gift Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Paper green · Gift Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Paper cream · Gift Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XG-TW); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_small.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-gifts",
+      "design_id": "XG-TW",
+      "shape": "stack",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-gift-tower-lod1.glb",
+      "triangle_count": 312,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-gift-tower-lod2.glb",
+      "triangle_count": 216,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-gifts",
+    "collection_ids": [
+      "low-poly-christmas-gifts"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

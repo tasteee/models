@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e561e88d-4e9b-5921-b147-f620d945491c",
+  "name": "Low-Poly Melting Snowman",
+  "slug": "low-poly-christmas-snowman-melting",
+  "description": "Slumped, half-melted snowman sitting in a slush mound and puddle, its top hat slipping and its twig arms fallen on the ground.",
+  "category": "decoration",
+  "subcategories": [
+    "snowmen",
+    "holiday-decor"
+  ],
+  "tags": [
+    "outdoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "snowman",
+    "snow",
+    "melting",
+    "funny",
+    "yard",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "snowman",
+    "snow man",
+    "frosty",
+    "snow figure",
+    "Melting Snowman"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.503266,
+    "height": 1.003428,
+    "depth": 1.5,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.751633,
+      0.0,
+      -0.75
+    ],
+    "max": [
+      0.751633,
+      1.003428,
+      0.75
+    ],
+    "center": [
+      0.0,
+      0.501714,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "snow",
+    "water",
+    "fabric"
+  ],
+  "colors": [
+    "white",
+    "red",
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.503266,
+      1.003428,
+      1.5
+    ],
+    "offset": [
+      0.0,
+      0.501714,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1316,
+    "vertex_count": 1414,
+    "mesh_count": 5,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 61012,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-snowman-melting.glb",
+    "thumbnail": "low-poly-christmas-snowman-melting.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "snow-body",
+      "node": "Snow body"
+    },
+    {
+      "id": "face-and-buttons",
+      "node": "Face and buttons"
+    },
+    {
+      "id": "hat-and-scarf",
+      "node": "Hat and scarf"
+    },
+    {
+      "id": "arms",
+      "node": "Arms"
+    },
+    {
+      "id": "props",
+      "node": "Props"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Twig arms · Melting Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Coal · Melting Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Carrot nose · Melting Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Scarf · Melting Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Hat · Melting Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Hat band · Melting Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Meltwater · Melting Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Snow · Melting Snowman",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XS-ML); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_small.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-snowmen",
+      "design_id": "XS-ML",
+      "shape": "figure",
+      "static": true,
+      "snowy": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-snowman-melting-lod1.glb",
+      "triangle_count": 922,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-snowman-melting-lod2.glb",
+      "triangle_count": 818,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-snowmen",
+    "collection_ids": [
+      "low-poly-christmas-snowmen"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

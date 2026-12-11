@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "dfd2d0ea-a427-5bfc-a684-82bfa8b84965",
+  "name": "Low-Poly Bauble Wreath",
+  "slug": "low-poly-christmas-wreath-bauble",
+  "description": "Round 56 cm wreath made entirely of red, gold and white glass baubles in three rings, hung from a ribbon with a bow.",
+  "category": "decoration",
+  "subcategories": [
+    "wreaths",
+    "garlands",
+    "holiday-decor"
+  ],
+  "tags": [
+    "indoor",
+    "outdoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "wreath",
+    "door",
+    "ornaments",
+    "baubles",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "wreath",
+    "garland",
+    "swag",
+    "door wreath",
+    "christmas wreath",
+    "Bauble Wreath"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.570356,
+    "height": 0.630577,
+    "depth": 0.127513,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.285178,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.285178,
+      0.630577,
+      0.127513
+    ],
+    "center": [
+      0.0,
+      0.315289,
+      0.063756
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "fabric"
+  ],
+  "colors": [
+    "red",
+    "gold",
+    "white"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.570356,
+      0.630577,
+      0.127513
+    ],
+    "offset": [
+      0.0,
+      0.315289,
+      0.063756
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3908,
+    "vertex_count": 4802,
+    "mesh_count": 3,
+    "primitive_count": 5,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 174772,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-wreath-bauble.glb",
+    "thumbnail": "low-poly-christmas-wreath-bauble.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "hanger",
+      "node": "Hanger"
+    },
+    {
+      "id": "decorations",
+      "node": "Decorations"
+    },
+    {
+      "id": "bow",
+      "node": "Bow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bow · Bauble Wreath",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Baubles red · Bauble Wreath",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Baubles gold · Bauble Wreath",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Baubles white · Bauble Wreath",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XW-OR); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_wreaths.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-wreaths-and-garlands",
+      "design_id": "XW-OR",
+      "shape": "ring",
+      "static": true,
+      "mount": "wall-or-door"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-wreath-bauble-lod1.glb",
+      "triangle_count": 1548,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-wreath-bauble-lod2.glb",
+      "triangle_count": 1268,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-wreaths-and-garlands",
+    "collection_ids": [
+      "low-poly-christmas-wreaths-and-garlands"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f206f964-efe7-5b9a-82f0-a1cdeb3cceac",
+  "name": "Low-Poly Snowman with Broom",
+  "slug": "low-poly-christmas-snowman-broom",
+  "description": "Three-ball snowman in a top hat and scarf standing beside an old straw broom.",
+  "category": "decoration",
+  "subcategories": [
+    "snowmen",
+    "holiday-decor"
+  ],
+  "tags": [
+    "outdoor",
+    "christmas",
+    "holiday",
+    "winter",
+    "snowman",
+    "snow",
+    "broom",
+    "top-hat",
+    "yard",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "snowman",
+    "snow man",
+    "frosty",
+    "snow figure",
+    "Snowman with Broom"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.534874,
+    "height": 1.675485,
+    "depth": 0.718998,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.767437,
+      0.0,
+      -0.359499
+    ],
+    "max": [
+      0.767437,
+      1.675485,
+      0.359499
+    ],
+    "center": [
+      0.0,
+      0.837742,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "snow",
+    "wood",
+    "straw"
+  ],
+  "colors": [
+    "white",
+    "red",
+    "black",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.534874,
+      1.675485,
+      0.718998
+    ],
+    "offset": [
+      0.0,
+      0.837742,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1372,
+    "vertex_count": 1584,
+    "mesh_count": 5,
+    "primitive_count": 10,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 68120,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-christmas-snowman-broom.glb",
+    "thumbnail": "low-poly-christmas-snowman-broom.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "snow-body",
+      "node": "Snow body"
+    },
+    {
+      "id": "face-and-buttons",
+      "node": "Face and buttons"
+    },
+    {
+      "id": "hat-and-scarf",
+      "node": "Hat and scarf"
+    },
+    {
+      "id": "arms",
+      "node": "Arms"
+    },
+    {
+      "id": "props",
+      "node": "Props"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Twig arms · Snowman with Broom",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Coal · Snowman with Broom",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Carrot nose · Snowman with Broom",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Scarf · Snowman with Broom",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Hat · Snowman with Broom",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Hat band · Snowman with Broom",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Broom handle · Snowman with Broom",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Broom straw · Snowman with Broom",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Snow · Snowman with Broom",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Christmas set (XS-BR); fresh take, not a copy of the earlier Christmas folders",
+      "tools/yard.py and tools/specs_small.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "christmas": {
+      "family": "low-poly-christmas-snowmen",
+      "design_id": "XS-BR",
+      "shape": "figure",
+      "static": true,
+      "snowy": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-christmas-snowman-broom-lod1.glb",
+      "triangle_count": 972,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-christmas-snowman-broom-lod2.glb",
+      "triangle_count": 898,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-christmas-snowmen",
+    "collection_ids": [
+      "low-poly-christmas-snowmen"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
