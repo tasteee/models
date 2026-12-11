@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "a3753d77-264a-5e20-8017-912f33987442",
+  "slug": "frontier-depot-wall-clock",
+  "name": "Depot wall clock with separate hands",
+  "description": "Depot wall clock with separate hands. Back has a centered wall contact at Y=0. Original clock art; hour and minute hands plus pendulum parented to separate pivots.",
+  "category": "decoration",
+  "subcategories": [
+    "ornaments"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Rail Depot and Telegraph",
+    "Comanche",
+    "residential exterior",
+    "wall mount"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.369,
+    "height": 0.701,
+    "depth": 0.126,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.183,
+      -0.344,
+      0.0
+    ],
+    "max": [
+      0.186,
+      0.357,
+      0.126
+    ],
+    "center": [
+      0.0015,
+      0.0065,
+      0.063
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood",
+    "glass"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "white",
+    "black",
+    "orange",
+    "green"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "minute-hand-pivot",
+      "type": "attachment",
+      "node": "frontier-depot-wall-clock::minute-hand-pivot",
+      "position": [
+        0.0,
+        0.134,
+        0.117
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "hour-hand-pivot",
+      "type": "attachment",
+      "node": "frontier-depot-wall-clock::hour-hand-pivot",
+      "position": [
+        0.0,
+        0.134,
+        0.1145
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "pendulum-hanger",
+      "type": "attachment",
+      "node": "frontier-depot-wall-clock::pendulum-hanger",
+      "position": [
+        0.0,
+        -0.072,
+        0.096
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-center",
+      "type": "wall-mount",
+      "node": "frontier-depot-wall-clock::wall-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1364,
+    "vertex_count": 2598,
+    "mesh_count": 15,
+    "primitive_count": 15,
+    "material_count": 8,
+    "texture_count": 1,
+    "file_size_bytes": 337224,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "frontier-depot-wall-clock.glb",
+    "thumbnail": "frontier-depot-wall-clock.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Back has a centered wall contact at Y=0. Original clock art; hour and minute hands plus pendulum parented to separate pivots."
+    },
+    "roadmap_key": "K14-07"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

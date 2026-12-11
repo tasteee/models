@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3ee56baa-6b64-52da-a0ca-3327341777f6",
+  "slug": "frontier-counter-balance",
+  "name": "Counter balance with separate pans",
+  "description": "Counter balance with separate pans; original low-poly frontier merchant art. Independent balance beam and measured pan anchors; art only.",
+  "category": "furniture",
+  "subcategories": [
+    "tables"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "General Store and Dry Goods",
+    "Comanche",
+    "residential home",
+    "tabletop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.472,
+    "height": 0.3025,
+    "depth": 0.178053,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.236,
+      0.0,
+      -0.089027
+    ],
+    "max": [
+      0.236,
+      0.3025,
+      0.089027
+    ],
+    "center": [
+      0.0,
+      0.15125,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "beam-pivot",
+      "type": "attachment",
+      "node": "frontier-counter-balance::beam-pivot",
+      "position": [
+        0.0,
+        0.281,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "left-pan-pivot",
+      "type": "attachment",
+      "node": "frontier-counter-balance::left-pan-pivot",
+      "position": [
+        -0.158,
+        0.251,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "right-pan-pivot",
+      "type": "attachment",
+      "node": "frontier-counter-balance::right-pan-pivot",
+      "position": [
+        0.158,
+        0.251,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "tabletop",
+      "type": "attachment",
+      "node": "frontier-counter-balance::tabletop",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1332,
+    "vertex_count": 2508,
+    "mesh_count": 17,
+    "primitive_count": 17,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 85468,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "frontier-counter-balance.glb",
+    "thumbnail": "frontier-counter-balance.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Independent balance beam and measured pan anchors; art only."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

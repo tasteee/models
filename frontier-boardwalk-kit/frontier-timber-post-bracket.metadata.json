@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "09cf841a-f9d9-50f2-9c98-b7c542c383b4",
+  "slug": "frontier-timber-post-bracket",
+  "name": "Timber post with diagonal bracket",
+  "description": "Timber post with diagonal bracket. 2.310 m post with an independent porch bracket projecting toward -Y Blender.",
+  "category": "architecture",
+  "subcategories": [
+    "columns"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Old West",
+    "frontier town",
+    "solid porch column",
+    "diagonal arcade bracket"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.211,
+    "height": 2.31,
+    "depth": 0.871,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1055,
+      0.0,
+      -0.103
+    ],
+    "max": [
+      0.1055,
+      2.31,
+      0.768
+    ],
+    "center": [
+      0.0,
+      1.155,
+      0.3325
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "tan",
+    "brown",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "bracket-mount",
+      "type": "attachment",
+      "node": "frontier-timber-post-bracket::bracket-mount",
+      "position": [
+        0.0,
+        1.645,
+        0.078
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "floor",
+      "type": "attachment",
+      "node": "frontier-timber-post-bracket::floor",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "porch-ceiling-contact",
+      "type": "attachment",
+      "node": "frontier-timber-post-bracket::porch-ceiling-contact",
+      "position": [
+        0.0,
+        2.31,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "overhang-contact",
+      "type": "attachment",
+      "node": "frontier-timber-post-bracket::overhang-contact",
+      "position": [
+        0.0,
+        2.31,
+        0.721
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 248,
+    "vertex_count": 528,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 23252,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "frontier-timber-post-bracket.glb",
+    "thumbnail": "frontier-timber-post-bracket.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "2.310 m post with an independent porch bracket projecting toward -Y Blender."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

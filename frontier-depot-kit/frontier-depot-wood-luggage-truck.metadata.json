@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0de7fa18-4901-5bc0-bf6c-71538d3470b1",
+  "slug": "frontier-depot-wood-luggage-truck",
+  "name": "Wood luggage truck",
+  "description": "Wood luggage truck. Two separate wheel assemblies and a parked pair of front feet, plus upright push frame. Bed height .2575 m.",
+  "category": "miscellaneous",
+  "subcategories": [
+    "other"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Rail Depot and Telegraph",
+    "Comanche",
+    "residential exterior",
+    "floor prop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.80398,
+    "height": 1.1845,
+    "depth": 0.841,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4017,
+      0.0,
+      -0.5555
+    ],
+    "max": [
+      0.40228,
+      1.1845,
+      0.2855
+    ],
+    "center": [
+      0.00029,
+      0.59225,
+      -0.135
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "truck-left-wheel-pivot",
+      "type": "attachment",
+      "node": "frontier-depot-wood-luggage-truck::truck-left-wheel-pivot",
+      "position": [
+        -0.364,
+        0.153,
+        0.105
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "truck-right-wheel-pivot",
+      "type": "attachment",
+      "node": "frontier-depot-wood-luggage-truck::truck-right-wheel-pivot",
+      "position": [
+        0.364,
+        0.153,
+        0.105
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "luggage-bed-center",
+      "type": "attachment",
+      "node": "frontier-depot-wood-luggage-truck::luggage-bed-center",
+      "position": [
+        0.0,
+        0.2575,
+        -0.125
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "push-rail",
+      "type": "attachment",
+      "node": "frontier-depot-wood-luggage-truck::push-rail",
+      "position": [
+        0.0,
+        1.153,
+        0.257
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1524,
+    "vertex_count": 2844,
+    "mesh_count": 24,
+    "primitive_count": 24,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 104708,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "frontier-depot-wood-luggage-truck.glb",
+    "thumbnail": "frontier-depot-wood-luggage-truck.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Two separate wheel assemblies and a parked pair of front feet, plus upright push frame. Bed height .2575 m."
+    },
+    "roadmap_key": "K14-02"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

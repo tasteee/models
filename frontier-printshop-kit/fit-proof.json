@@ -1,0 +1,174 @@
+{
+  "visual_only": true,
+  "bounds": {
+    "frontier-county-filing-ledger": {
+      "gltf_min_m": [
+        -0.155,
+        0.0,
+        -0.1135
+      ],
+      "gltf_max_m": [
+        0.1595,
+        0.0645,
+        0.1135
+      ]
+    },
+    "frontier-handfed-job-press": {
+      "gltf_min_m": [
+        -0.3385,
+        0.0,
+        -0.293
+      ],
+      "gltf_max_m": [
+        0.402121,
+        1.062157,
+        0.3835
+      ]
+    },
+    "frontier-letterpress-chase": {
+      "gltf_min_m": [
+        -0.171,
+        0.0,
+        -0.131
+      ],
+      "gltf_max_m": [
+        0.171,
+        0.0232,
+        0.131
+      ]
+    },
+    "frontier-mail-route-satchel": {
+      "gltf_min_m": [
+        -0.182,
+        0.0,
+        -0.226
+      ],
+      "gltf_max_m": [
+        0.177,
+        0.242,
+        0.079
+      ]
+    },
+    "frontier-open-handle-ink-roller": {
+      "gltf_min_m": [
+        -0.094,
+        0.0,
+        -0.085
+      ],
+      "gltf_max_m": [
+        0.094,
+        0.056,
+        0.099
+      ]
+    },
+    "frontier-paper-stacking-rack": {
+      "gltf_min_m": [
+        -0.19,
+        0.0,
+        -0.13
+      ],
+      "gltf_max_m": [
+        0.19,
+        0.316,
+        0.13
+      ]
+    },
+    "frontier-postal-sorting-cubby": {
+      "gltf_min_m": [
+        -0.522,
+        -0.2805,
+        0.0
+      ],
+      "gltf_max_m": [
+        0.522,
+        0.2745,
+        0.237
+      ]
+    },
+    "frontier-print-drying-line": {
+      "gltf_min_m": [
+        -0.487,
+        -0.233395,
+        0.0
+      ],
+      "gltf_max_m": [
+        0.487,
+        0.044,
+        0.1236
+      ]
+    },
+    "frontier-printer-type-drawer": {
+      "gltf_min_m": [
+        -0.2495,
+        0.0,
+        -0.155
+      ],
+      "gltf_max_m": [
+        0.2495,
+        0.0595,
+        0.190785
+      ]
+    },
+    "frontier-telegram-forms-in-tray": {
+      "gltf_min_m": [
+        -0.129,
+        0.0,
+        -0.0925
+      ],
+      "gltf_max_m": [
+        0.129,
+        0.0395,
+        0.0915
+      ]
+    }
+  },
+  "fit_checks": {
+    "press_chase": {
+      "seat_triangle_samples": 49,
+      "largest_seat_plane_error_m": 1.3753867664176248e-08,
+      "side_rail_samples": 14,
+      "left_right_clearance_mm_each": 3,
+      "lower_lip_clearance_mm": 2.5,
+      "static_assets": true,
+      "seat_transform_gltf": {
+        "translation_m": [
+          0,
+          0.8349999785423279,
+          -0.050999999046325684
+        ],
+        "unit_quaternion": [
+          0.5948228240013123,
+          0,
+          0,
+          0.8038568496704102
+        ]
+      }
+    },
+    "cubby": {
+      "open_bay_approach_probes": 17,
+      "wall_plane_datum": true,
+      "depth_to_back_wall_front_m": 0.016
+    },
+    "stacking_rack": {
+      "shelf_surface_height_m": [
+        0.04399999976158142,
+        0.16300000250339508,
+        0.29600000381469727
+      ],
+      "shelf_probes": 27
+    },
+    "print_drying_line": {
+      "separate_sheet_nodes": 4,
+      "separate_visible_clip_nodes": 4,
+      "wall_mount_nodes": 2
+    },
+    "roller": {
+      "separable_axle_parts": 3,
+      "base_y_gltf_m": 0.0
+    },
+    "drawer": {
+      "open_divider_bay_bottom_probes": 5,
+      "placeable_type_blocks": 8
+    }
+  }
+}

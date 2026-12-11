@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "b4f9a50c-5686-59bb-a993-1bdb70fc815d",
+  "slug": "frontier-boardwalk-outside-corner",
+  "name": "Boardwalk outside corner",
+  "description": "Boardwalk outside corner. West and south seams meet the 1.20 m deck at .360 m. See layout JSON.",
+  "category": "architecture",
+  "subcategories": [
+    "floors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Old West",
+    "frontier town",
+    "modular 90 degree bend",
+    "wraparound wood sidewalk"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.8,
+    "height": 0.36,
+    "depth": 1.8,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.2,
+      0.0,
+      -0.6
+    ],
+    "max": [
+      0.6,
+      0.36,
+      1.2
+    ],
+    "center": [
+      -0.3,
+      0.18,
+      0.3
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "tan",
+    "brown",
+    "dark-brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "frontier-boardwalk-outside-corner::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-west",
+      "type": "attachment",
+      "node": "frontier-boardwalk-outside-corner::join-west",
+      "position": [
+        -1.2,
+        0.36,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "join-south",
+      "type": "attachment",
+      "node": "frontier-boardwalk-outside-corner::join-south",
+      "position": [
+        0.0,
+        0.36,
+        1.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1048,
+    "vertex_count": 2208,
+    "mesh_count": 50,
+    "primitive_count": 50,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 111720,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "frontier-boardwalk-outside-corner.glb",
+    "thumbnail": "frontier-boardwalk-outside-corner.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "West and south seams meet the 1.20 m deck at .360 m. See layout JSON."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

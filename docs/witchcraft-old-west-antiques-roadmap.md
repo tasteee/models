@@ -10,6 +10,8 @@ For the game: witchcraft goes from ordinary cottage tools to understated superna
 
 **Kits 06–10 shipped:** [Curiosity Shop and Woodland Clearing](curiosity-shop-and-woodland-clearing.md) (50 models).
 
+**Kits 11–15 shipped:** [Frontier Main Street](frontier-main-street.md) (50 models).
+
 | Kits | Wave | First assembly to test |
 | --- | --- | --- |
 | 01–05 | Witch’s workroom | Altar → herb table → potion bench → card reading → writing desk. |
@@ -197,76 +199,76 @@ Build a short frontier main street first. The second wave carries the same visua
 
 Use existing building shells where they fit; build only period-specific modules and dressing.
 
-- [ ] `K11-01` **Raised boardwalk straight bay.** plank seams and repeatable end-to-end dimensions.
-- [ ] `K11-02` **Boardwalk outside corner.** continuous walking surface at the same grade.
-- [ ] `K11-03` **Boardwalk two-step entry.** tread edges join the walkway without gaps.
-- [ ] `K11-04` **False-front upper parapet.** stepped silhouette above a simple roof.
-- [ ] `K11-05` **Timber post and diagonal bracket.** two separate mounts for porch and overhang.
-- [ ] `K11-06` **Shop fascia sign blank.** carved corners and a replaceable painted face.
-- [ ] `K11-07` **Open frontage produce bin.** sloped display shelf and braced legs.
-- [ ] `K11-08` **Hitching rail.** scalloped roundwood post tops and supported crossbeam.
-- [ ] `K11-09` **Timber horse trough.** stave-shaped vessel with removable low water insert.
-- [ ] `K11-10` **Mercantile handbill board.** narrow frame, replaceable paper, and stable wall anchors.
+- [x] `K11-01` **Raised boardwalk straight bay.** plank seams and repeatable end-to-end dimensions.
+- [x] `K11-02` **Boardwalk outside corner.** continuous walking surface at the same grade.
+- [x] `K11-03` **Boardwalk two-step entry.** tread edges join the walkway without gaps.
+- [x] `K11-04` **False-front upper parapet.** stepped silhouette above a simple roof.
+- [x] `K11-05` **Timber post and diagonal bracket.** two separate mounts for porch and overhang.
+- [x] `K11-06` **Shop fascia sign blank.** carved corners and a replaceable painted face.
+- [x] `K11-07` **Open frontage produce bin.** sloped display shelf and braced legs.
+- [x] `K11-08` **Hitching rail.** scalloped roundwood post tops and supported crossbeam.
+- [x] `K11-09` **Timber horse trough.** stave-shaped vessel with removable low water insert.
+- [x] `K11-10` **Mercantile handbill board.** narrow frame, replaceable paper, and stable wall anchors.
 
 #### Kit 12: General store and dry goods
 
 Make props that also work in a museum, attic, barn, or antique shop.
 
-- [ ] `K12-01` **Glass-topped button drawer.** divided interior and a removable top pane.
-- [ ] `K12-02` **Bolt-of-cloth rack.** slanted shelf with slots for reusable fabric rolls.
-- [ ] `K12-03` **Fabric bolt.** rectangular wrapped cloth core with loose folded end.
-- [ ] `K12-04` **Open dry-goods sack.** folded collar and removable grain-shaped surface.
-- [ ] `K12-05` **Hanging scoop.** wide curved bowl and thin metal grip.
-- [ ] `K12-06` **Counter balance.** visible central pivot and two scale pans.
-- [ ] `K12-07` **Merchant's wall cubby.** shallow square dividers and reusable label slots.
-- [ ] `K12-08` **Counter cracker barrel.** open top and lid pivot, with a worn rim.
-- [ ] `K12-09` **Wooden apple bushel.** supported slats and a removable fruit insert.
-- [ ] `K12-10` **Wooden sales scrip box.** narrow change slots and a recessed lid handle.
+- [x] `K12-01` **Glass-topped button drawer.** divided interior and a removable top pane.
+- [x] `K12-02` **Bolt-of-cloth rack.** slanted shelf with slots for reusable fabric rolls.
+- [x] `K12-03` **Fabric bolt.** rectangular wrapped cloth core with loose folded end.
+- [x] `K12-04` **Open dry-goods sack.** folded collar and removable grain-shaped surface.
+- [x] `K12-05` **Hanging scoop.** wide curved bowl and thin metal grip.
+- [x] `K12-06` **Counter balance.** visible central pivot and two scale pans.
+- [x] `K12-07` **Merchant's wall cubby.** shallow square dividers and reusable label slots.
+- [x] `K12-08` **Counter cracker barrel.** open top and lid pivot, with a worn rim.
+- [x] `K12-09` **Wooden apple bushel.** supported slats and a removable fruit insert.
+- [x] `K12-10` **Wooden sales scrip box.** narrow change slots and a recessed lid handle.
 
 #### Kit 13: Hotel, boardinghouse, and saloon
 
 Reuse modern furniture only where the silhouette would still look appropriate.
 
-- [ ] `K13-01` **Saloon batwing door pair.** individual leaves with separately pivoted hinges.
-- [ ] `K13-02` **Back-bar bottle tier.** stepped mirrored back and empty bottle shelves.
-- [ ] `K13-03` **Brass foot-rail kit.** rod, return end, and brackets sharing a fixed joint.
-- [ ] `K13-04` **Punched-metal spittoon.** flared mouth with a modeled hollow interior.
-- [ ] `K13-05` **Sloped guest-register stand.** angled writing deck and foot rest.
-- [ ] `K13-06` **Hotel cubby key rack.** numbered hooks and replaceable numbers.
-- [ ] `K13-07` **Boardinghouse brass bed frame.** open rails, separate mattress-fit volume.
-- [ ] `K13-08` **Washstand with lower towel bar.** braces that actually reach the legs.
-- [ ] `K13-09` **Earthenware wash pitcher and fitting basin.** compatible two-prop assembly.
-- [ ] `K13-10` **Portable bath screen.** three panels with separate pivots and stable feet.
+- [x] `K13-01` **Saloon batwing door pair.** individual leaves with separately pivoted hinges.
+- [x] `K13-02` **Back-bar bottle tier.** stepped mirrored back and empty bottle shelves.
+- [x] `K13-03` **Brass foot-rail kit.** rod, return end, and brackets sharing a fixed joint.
+- [x] `K13-04` **Punched-metal spittoon.** flared mouth with a modeled hollow interior.
+- [x] `K13-05` **Sloped guest-register stand.** angled writing deck and foot rest.
+- [x] `K13-06` **Hotel cubby key rack.** numbered hooks and replaceable numbers.
+- [x] `K13-07` **Boardinghouse brass bed frame.** open rails, separate mattress-fit volume.
+- [x] `K13-08` **Washstand with lower towel bar.** braces that actually reach the legs.
+- [x] `K13-09` **Earthenware wash pitcher and fitting basin.** compatible two-prop assembly.
+- [x] `K13-10` **Portable bath screen.** three panels with separate pivots and stable feet.
 
 #### Kit 14: Rail depot and telegraph
 
 Railside props only; no locomotive system or station rebuild required.
 
-- [ ] `K14-01` **Manual depot baggage cart.** separate wheel hubs and a loop handle.
-- [ ] `K14-02` **Wood luggage truck.** flat planked bed and an upright push frame.
-- [ ] `K14-03` **Labeled depot trunk.** metal ribbing, latches, and an opening lid.
-- [ ] `K14-04` **Wooden depot platform ramp.** low plank run and shared top-grade anchor.
-- [ ] `K14-05` **Rail-side mail hook post.** broad decorative support and rounded hook end.
-- [ ] `K14-06` **Depot platform bench.** curved cast ends and a connected slat seat.
-- [ ] `K14-07` **Wall clock with separate hands.** long rail-station case and replaceable dial.
-- [ ] `K14-08` **Desktop telegraph key.** art-only hinged lever and visible binding posts.
-- [ ] `K14-09` **Telegraph sounder on a resonator box.** pivoted visual arm and walnut housing.
-- [ ] `K14-10` **Depot timetable case.** glass cover and swappable fictional destination board.
+- [x] `K14-01` **Manual depot baggage cart.** separate wheel hubs and a loop handle.
+- [x] `K14-02` **Wood luggage truck.** flat planked bed and an upright push frame.
+- [x] `K14-03` **Labeled depot trunk.** metal ribbing, latches, and an opening lid.
+- [x] `K14-04` **Wooden depot platform ramp.** low plank run and shared top-grade anchor.
+- [x] `K14-05` **Rail-side mail hook post.** broad decorative support and rounded hook end.
+- [x] `K14-06` **Depot platform bench.** curved cast ends and a connected slat seat.
+- [x] `K14-07` **Wall clock with separate hands.** long rail-station case and replaceable dial.
+- [x] `K14-08` **Desktop telegraph key.** art-only hinged lever and visible binding posts.
+- [x] `K14-09` **Telegraph sounder on a resonator box.** pivoted visual arm and walnut housing.
+- [x] `K14-10` **Depot timetable case.** glass cover and swappable fictional destination board.
 
 #### Kit 15: Courier, print shop, and town office
 
 Small storytelling props for storefronts and public interiors.
 
-- [ ] `K15-01` **Desktop letterpress chase.** rectangular frame and movable-looking type blocks, no simulation.
-- [ ] `K15-02` **Hand-fed job press.** visible platen and flywheel, static museum-style model.
-- [ ] `K15-03` **Printer's type drawer.** varied compartments and a centered handle.
-- [ ] `K15-04` **Wall-mounted postal sorting cubby.** mixed letter and package bays.
-- [ ] `K15-05` **Mail route satchel.** curved body and restrained strap hardware.
-- [ ] `K15-06` **In-tray telegram forms.** squarish stack with replaceable printed face.
-- [ ] `K15-07` **Ink roller with open handle.** cylinder and side pins joined to a U-shaped grip.
-- [ ] `K15-08` **Paper stacking rack.** thin levels with supported corners.
-- [ ] `K15-09` **Notice-print drying line.** supported cord with separate clips and sheets.
-- [ ] `K15-10` **County filing ledger.** thick volume with a tabbed spine and swappable title.
+- [x] `K15-01` **Desktop letterpress chase.** rectangular frame and movable-looking type blocks, no simulation.
+- [x] `K15-02` **Hand-fed job press.** visible platen and flywheel, static museum-style model.
+- [x] `K15-03` **Printer's type drawer.** varied compartments and a centered handle.
+- [x] `K15-04` **Wall-mounted postal sorting cubby.** mixed letter and package bays.
+- [x] `K15-05` **Mail route satchel.** curved body and restrained strap hardware.
+- [x] `K15-06` **In-tray telegram forms.** squarish stack with replaceable printed face.
+- [x] `K15-07` **Ink roller with open handle.** cylinder and side pins joined to a U-shaped grip.
+- [x] `K15-08` **Paper stacking rack.** thin levels with supported corners.
+- [x] `K15-09` **Notice-print drying line.** supported cord with separate clips and sheets.
+- [x] `K15-10` **County filing ledger.** thick volume with a tabbed spine and swappable title.
 
 ### Ranch and backcountry
 

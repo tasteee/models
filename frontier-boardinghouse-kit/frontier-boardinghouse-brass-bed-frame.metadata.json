@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "3797c173-4644-5e9d-b40a-440a255ef1df",
+  "slug": "frontier-boardinghouse-brass-bed-frame",
+  "name": "Boardinghouse brass bed frame",
+  "description": "Art-only turned brass and dark iron frame, with real fitted slats and a nominal mattress-fit span 1.385 by 1.970 m.",
+  "category": "furniture",
+  "subcategories": [
+    "beds"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Hotel Boardinghouse and Saloon",
+    "Comanche",
+    "residential home",
+    "floor"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.518,
+    "height": 1.21,
+    "depth": 2.092,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.759,
+      0.0,
+      -1.046
+    ],
+    "max": [
+      0.759,
+      1.21,
+      1.046
+    ],
+    "center": [
+      0.0,
+      0.605,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "mattress-support-datum",
+      "type": "attachment",
+      "node": "frontier-boardinghouse-brass-bed-frame::mattress-support-datum",
+      "position": [
+        0.0,
+        0.347,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "nominal-bed-width-left",
+      "type": "attachment",
+      "node": "frontier-boardinghouse-brass-bed-frame::nominal-bed-width-left",
+      "position": [
+        -0.6925,
+        0.347,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "nominal-bed-width-right",
+      "type": "attachment",
+      "node": "frontier-boardinghouse-brass-bed-frame::nominal-bed-width-right",
+      "position": [
+        0.6925,
+        0.347,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "nominal-bed-length-head",
+      "type": "attachment",
+      "node": "frontier-boardinghouse-brass-bed-frame::nominal-bed-length-head",
+      "position": [
+        0.0,
+        0.347,
+        -0.985
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "nominal-bed-length-foot",
+      "type": "attachment",
+      "node": "frontier-boardinghouse-brass-bed-frame::nominal-bed-length-foot",
+      "position": [
+        0.0,
+        0.347,
+        0.985
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "frontier-boardinghouse-brass-bed-frame::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1732,
+    "vertex_count": 3342,
+    "mesh_count": 66,
+    "primitive_count": 66,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 160588,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "frontier-boardinghouse-brass-bed-frame.glb",
+    "thumbnail": "frontier-boardinghouse-brass-bed-frame.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Art-only turned brass and dark iron frame, with real fitted slats and a nominal mattress-fit span 1.385 by 1.970 m.",
+      "visual_art_only": true,
+      "mattress_fit_m": [
+        1.385,
+        1.97
+      ],
+      "support_height_m": 0.347
+    },
+    "production": {
+      "roadmap_checklist": "K13-07"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

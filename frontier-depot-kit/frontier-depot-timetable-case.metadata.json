@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "86c083a7-ae0c-59f4-bd37-428838746971",
+  "slug": "frontier-depot-timetable-case",
+  "name": "Depot timetable case",
+  "description": "Depot timetable case. Mount with center of the back flush against the wall. Original fictional destinations on a separate UV image plane; glazed case front can open around left hinge.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Rail Depot and Telegraph",
+    "Comanche",
+    "residential exterior",
+    "wall mount"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.725,
+    "height": 0.947,
+    "depth": 0.113,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3625,
+      -0.473,
+      0.0
+    ],
+    "max": [
+      0.3625,
+      0.474,
+      0.113
+    ],
+    "center": [
+      0.0,
+      0.0005,
+      0.0565
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood",
+    "glass"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "white",
+    "orange",
+    "green"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "glazed-cover-hinge",
+      "type": "attachment",
+      "node": "frontier-depot-timetable-case::glazed-cover-hinge",
+      "position": [
+        -0.305,
+        0.0,
+        0.087
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "wall-center",
+      "type": "wall-mount",
+      "node": "frontier-depot-timetable-case::wall-center",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "schedule-art-center",
+      "type": "attachment",
+      "node": "frontier-depot-timetable-case::schedule-art-center",
+      "position": [
+        0.0,
+        0.004,
+        0.061
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 748,
+    "vertex_count": 1572,
+    "mesh_count": 19,
+    "primitive_count": 19,
+    "material_count": 9,
+    "texture_count": 1,
+    "file_size_bytes": 420056,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "frontier-depot-timetable-case.glb",
+    "thumbnail": "frontier-depot-timetable-case.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Mount with center of the back flush against the wall. Original fictional destinations on a separate UV image plane; glazed case front can open around left hinge."
+    },
+    "roadmap_key": "K14-10"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

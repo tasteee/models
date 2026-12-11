@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7ff2134c-bbb6-51f0-80bf-8bd8ca141307",
+  "slug": "frontier-saloon-batwing-door-pair",
+  "name": "Saloon batwing door pair",
+  "description": "Paired real hinged leaves on a 40-inch reveal, in the neutral closed pose. Separate left/right door objects and matching jamb anchors.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "Hotel Boardinghouse and Saloon",
+    "Comanche",
+    "residential home",
+    "attachment-point"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.027,
+    "height": 0.669902,
+    "depth": 0.081,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5135,
+      0.774098,
+      -0.0405
+    ],
+    "max": [
+      0.5135,
+      1.444,
+      0.0405
+    ],
+    "center": [
+      0.0,
+      1.109049,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "orange",
+    "brown",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "left-hinge",
+      "type": "attachment",
+      "node": "frontier-saloon-batwing-door-pair::left-hinge",
+      "position": [
+        -0.465,
+        0.772,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "right-hinge",
+      "type": "attachment",
+      "node": "frontier-saloon-batwing-door-pair::right-hinge",
+      "position": [
+        0.465,
+        0.772,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "left-jamb-reveal",
+      "type": "attachment",
+      "node": "frontier-saloon-batwing-door-pair::left-jamb-reveal",
+      "position": [
+        -0.508,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "right-jamb-reveal",
+      "type": "attachment",
+      "node": "frontier-saloon-batwing-door-pair::right-jamb-reveal",
+      "position": [
+        0.508,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "walkway-floor",
+      "type": "attachment",
+      "node": "frontier-saloon-batwing-door-pair::walkway-floor",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "support-datum",
+      "type": "attachment",
+      "node": "frontier-saloon-batwing-door-pair::support-datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1616,
+    "vertex_count": 3120,
+    "mesh_count": 52,
+    "primitive_count": 52,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 142808,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "frontier-saloon-batwing-door-pair.glb",
+    "thumbnail": "frontier-saloon-batwing-door-pair.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Paired real hinged leaves on a 40-inch reveal, in the neutral closed pose. Separate left/right door objects and matching jamb anchors.",
+      "visual_art_only": true,
+      "hinge_axis_gltf": "+Y",
+      "reveal_nominal_width_m": 1.016
+    },
+    "production": {
+      "roadmap_checklist": "K13-01"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
