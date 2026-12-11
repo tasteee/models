@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "eb4fd3e6-3a56-5e94-9381-e634bd3fba3f",
+  "slug": "dingwall-bridge-end-guardrail-transition",
+  "name": "Dingwall bridge-end concrete-to-steel transition",
+  "description": "Concrete-side cross-section copied from the existing bridge parapet template; steel side is a game-art design. Fit at an exposed parapet end, or trim an existing parapet before inserting.",
+  "category": "infrastructure",
+  "subcategories": [
+    "barriers"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "comanche",
+    "park-to-square",
+    "modular",
+    "illustrative"
+  ],
+  "aliases": [
+    "Dingwall Overpass Connections",
+    "Dingwall Overpass"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.1,
+    "height": 0.79,
+    "depth": 0.704,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      0.0,
+      -0.444
+    ],
+    "max": [
+      4.1,
+      0.79,
+      0.26
+    ],
+    "center": [
+      2.05,
+      0.395,
+      -0.092
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "concrete-rail-entry",
+      "type": "attachment",
+      "node": "dingwall-bridge-end-guardrail-transition::concrete-rail-entry",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "steel-rail-exit",
+      "type": "attachment",
+      "node": "dingwall-bridge-end-guardrail-transition::steel-rail-exit",
+      "position": [
+        4.1,
+        0.61,
+        -0.28
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 650,
+    "vertex_count": 1358,
+    "mesh_count": 13,
+    "primitive_count": 13,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 43508,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dingwall-bridge-end-guardrail-transition.glb",
+    "thumbnail": "dingwall-bridge-end-guardrail-transition.webp"
+  },
+  "extensions": {
+    "reference": {
+      "confidence": "illustrative-modular-gameplay",
+      "historical_site_details_confirmed": false,
+      "dimensions": "model dimensions, not survey",
+      "pack_queue_slot": 28
+    },
+    "fit": {
+      "art_only": true,
+      "placement_note": "Concrete-side cross-section copied from the existing bridge parapet template; steel side is a game-art design. Fit at an exposed parapet end, or trim an existing parapet before inserting."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original Blender low-poly modeling."
+  },
+  "date_added": "2026-12-11"
+}

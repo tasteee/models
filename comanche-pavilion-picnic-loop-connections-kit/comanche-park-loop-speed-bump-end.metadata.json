@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "aefd931f-b02e-5f29-ab6e-6681ad0b7291",
+  "slug": "comanche-park-loop-speed-bump-end",
+  "name": "Loop-road speed bump tapered end",
+  "description": "Rounded asphalt bump taper from a 0.075 m center profile to the ground. Joins a straight speed bump or works as a left/right road-edge cap after rotation.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "outdoor",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "Comanche Park Picnic Loop Extras",
+    "Comanche City Park",
+    "Comanche park to square"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.88,
+    "height": 0.172,
+    "depth": 0.52,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.44,
+      -0.094,
+      -0.26
+    ],
+    "max": [
+      0.44,
+      0.078,
+      0.26
+    ],
+    "center": [
+      0.0,
+      -0.008,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "stone"
+  ],
+  "colors": [
+    "gray",
+    "yellow"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "straight-seam",
+      "type": "attachment",
+      "node": "comanche-park-loop-speed-bump-end::straight-seam",
+      "position": [
+        -0.44,
+        0.075,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "road-surface",
+      "type": "attachment",
+      "node": "comanche-park-loop-speed-bump-end::road-surface",
+      "position": [
+        0.42,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 70,
+    "vertex_count": 122,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 6252,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-park-loop-speed-bump-end.glb",
+    "thumbnail": "comanche-park-loop-speed-bump-end.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use the authored placement origin and named attachment points. These art-only dimensions are not surveyed."
+    },
+    "historical_reference": {
+      "confidence": "reusable-approximation",
+      "dimensions_measured_on_model_only": true,
+      "art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original procedural/manual low-poly Blender art. No source imagery embedded."
+  }
+}

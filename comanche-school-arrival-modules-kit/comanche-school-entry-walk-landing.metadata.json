@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "7970b9c4-6ef0-5194-afdd-59ef4155f507",
+  "slug": "comanche-school-entry-walk-landing",
+  "name": "School entry walk and curb landing",
+  "description": "Reusable recessed school approach with a sloped entrance apron and transverse joint. Layout and grading are illustrative.",
+  "category": "infrastructure",
+  "subcategories": [
+    "sidewalks"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "vintage"
+  ],
+  "aliases": [
+    "Comanche School Arrival Modules",
+    "Comanche",
+    "civic recreation",
+    "ground approach"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.62,
+    "height": 0.17,
+    "depth": 2.275,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.31,
+      0.0,
+      -1.28
+    ],
+    "max": [
+      1.31,
+      0.17,
+      0.995
+    ],
+    "center": [
+      0.0,
+      0.085,
+      -0.1425
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "walk-end",
+      "type": "attachment",
+      "node": "SNAP::walk-end",
+      "position": [
+        0.0,
+        0.0,
+        -1.28
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "street-end",
+      "type": "attachment",
+      "node": "SNAP::street-end",
+      "position": [
+        0.0,
+        0.0,
+        0.995
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 60,
+    "vertex_count": 120,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 7836,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-school-entry-walk-landing.glb",
+    "thumbnail": "comanche-school-entry-walk-landing.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Meters; Blender -Y front becomes GLB +Z; attachment markers identify interfaces."
+    },
+    "reference_confidence": {
+      "confidence": "Original approach connector. No historical siting or accessibility compliance claimed.",
+      "sources": [],
+      "estimated_dimensions": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

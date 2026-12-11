@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "0e604edf-54b6-5efb-bc07-6851435f5975",
+  "slug": "dingwall-crowned-expansion-joint",
+  "name": "Dingwall crowned expansion joint insert",
+  "description": "Full two-roadway crowned joint with a median gap. Requires a 0.15 m cutout for replacing the existing join area. No changes to route colliders.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "comanche",
+    "park-to-square",
+    "modular",
+    "illustrative"
+  ],
+  "aliases": [
+    "Dingwall Overpass Connections",
+    "Dingwall Overpass"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.15,
+    "height": 0.17665,
+    "depth": 20.35,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.075,
+      -0.119782,
+      -10.175
+    ],
+    "max": [
+      0.075,
+      0.056868,
+      10.175
+    ],
+    "center": [
+      0.0,
+      -0.031457,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "rubber"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "joint-crest",
+      "type": "attachment",
+      "node": "dingwall-crowned-expansion-joint::joint-crest",
+      "position": [
+        0,
+        0.047,
+        -4.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "joint-crest-opposite",
+      "type": "attachment",
+      "node": "dingwall-crowned-expansion-joint::joint-crest-opposite",
+      "position": [
+        0,
+        0.047,
+        4.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1152,
+    "vertex_count": 2484,
+    "mesh_count": 30,
+    "primitive_count": 30,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 80984,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dingwall-crowned-expansion-joint.glb",
+    "thumbnail": "dingwall-crowned-expansion-joint.webp"
+  },
+  "extensions": {
+    "reference": {
+      "confidence": "illustrative-modular-gameplay",
+      "historical_site_details_confirmed": false,
+      "dimensions": "model dimensions, not survey",
+      "pack_queue_slot": 30
+    },
+    "fit": {
+      "art_only": true,
+      "placement_note": "Full two-roadway crowned joint with a median gap. Requires a 0.15 m cutout for replacing the existing join area. No changes to route colliders."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original Blender low-poly modeling."
+  },
+  "date_added": "2026-12-11"
+}

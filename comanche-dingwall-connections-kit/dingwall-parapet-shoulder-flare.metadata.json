@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f0314475-9d01-5885-b7e2-6eacdfa95f1b",
+  "slug": "dingwall-parapet-shoulder-flare",
+  "name": "Dingwall parapet-to-shoulder flare",
+  "description": "Alternative taper matching the original cast parapet section exactly at local X=0; exits toward the verge.",
+  "category": "infrastructure",
+  "subcategories": [
+    "barriers"
+  ],
+  "tags": [
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "comanche",
+    "park-to-square",
+    "modular",
+    "illustrative"
+  ],
+  "aliases": [
+    "Dingwall Overpass Connections",
+    "Dingwall Overpass"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.96,
+    "height": 0.881,
+    "depth": 1.8274,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.091,
+      -1.5674
+    ],
+    "max": [
+      3.96,
+      0.79,
+      0.26
+    ],
+    "center": [
+      1.98,
+      0.3495,
+      -0.6537
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "parapet-entry",
+      "type": "attachment",
+      "node": "dingwall-parapet-shoulder-flare::parapet-entry",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "shoulder-exit",
+      "type": "attachment",
+      "node": "dingwall-parapet-shoulder-flare::shoulder-exit",
+      "position": [
+        3.96,
+        -0.091,
+        -1.18
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 116,
+    "vertex_count": 224,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 8988,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "dingwall-parapet-shoulder-flare.glb",
+    "thumbnail": "dingwall-parapet-shoulder-flare.webp"
+  },
+  "extensions": {
+    "reference": {
+      "confidence": "illustrative-modular-gameplay",
+      "historical_site_details_confirmed": false,
+      "dimensions": "model dimensions, not survey",
+      "pack_queue_slot": 29
+    },
+    "fit": {
+      "art_only": true,
+      "placement_note": "Alternative taper matching the original cast parapet section exactly at local X=0; exits toward the verge."
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original Blender low-poly modeling."
+  },
+  "date_added": "2026-12-11"
+}

@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "985b507a-2f45-50b0-834b-5e1c51c5ee9f",
+  "slug": "comanche-ballfield-turf-chalk-break",
+  "name": "Foul-line chalk break at turf",
+  "description": "Above-grade chalk overlay with separate clay and grass geometry; recess terrain if desired.",
+  "category": "terrain",
+  "subcategories": [
+    "ground"
+  ],
+  "tags": [
+    "ChatGPT",
+    "low-poly",
+    "comanche",
+    "outdoor",
+    "next-75",
+    "kit-companion"
+  ],
+  "aliases": [
+    "Foul-line chalk break at turf",
+    "City Park baseball"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.72,
+    "height": 0.039,
+    "depth": 1.9,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.86,
+      0.0,
+      -0.96
+    ],
+    "max": [
+      0.86,
+      0.039,
+      0.94
+    ],
+    "center": [
+      0.0,
+      0.0195,
+      -0.01
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "clay",
+    "grass",
+    "chalk"
+  ],
+  "colors": [
+    "clay-orange",
+    "green",
+    "brown",
+    "olive",
+    "cream"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "datum",
+      "type": "attachment",
+      "node": "comanche-ballfield-turf-chalk-break::datum",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "chalk-clay-end",
+      "type": "attachment",
+      "node": "comanche-ballfield-turf-chalk-break::chalk-clay-end",
+      "position": [
+        -0.04,
+        0.039,
+        0.93
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "chalk-grass-end",
+      "type": "attachment",
+      "node": "comanche-ballfield-turf-chalk-break::chalk-grass-end",
+      "position": [
+        -0.015,
+        0.039,
+        -0.94
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 164,
+    "vertex_count": 328,
+    "mesh_count": 1,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 13176,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-ballfield-turf-chalk-break.glb",
+    "thumbnail": "comanche-ballfield-turf-chalk-break.webp"
+  },
+  "extensions": {
+    "reference_confidence": "unverified reusable gameplay companion, not the measured appearance of a specific object",
+    "physical_size": "measured GLB bounds only; not a site survey"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creator": "ChatGPT",
+    "creation_method": "Original authored low-poly Blender game art",
+    "references": []
+  }
+}

@@ -1,0 +1,466 @@
+{
+  "axes": "Blender X/Y horizontal, Z up; glTF X,-Z horizontal, Y up",
+  "checks": [
+    {
+      "shell": "comanche-park-walkin-north-shell",
+      "entry": "west",
+      "open_samples": 61,
+      "closed_blocked": true,
+      "adjacent_wall_blocked": true
+    },
+    {
+      "shell": "comanche-park-walkin-north-shell",
+      "entry": "east",
+      "open_samples": 61,
+      "closed_blocked": true,
+      "adjacent_wall_blocked": true
+    },
+    {
+      "shell": "comanche-park-walkin-south-shell",
+      "entry": "west",
+      "open_samples": 61,
+      "closed_blocked": true,
+      "adjacent_wall_blocked": true
+    },
+    {
+      "shell": "comanche-park-walkin-south-shell",
+      "entry": "east",
+      "open_samples": 61,
+      "closed_blocked": true,
+      "adjacent_wall_blocked": true
+    }
+  ],
+  "test": "Analytic swept 0.62 m x 1.85 m player clearance envelope sampled along each threshold with the authored static boxes and closed/90-degree-open leaf. This is not a Rapier or game test.",
+  "shells": {
+    "comanche-park-walkin-north-shell": {
+      "roof_width_m": 4.805,
+      "roof_depth_m": 11.445,
+      "roof_peak_m": 2.82,
+      "plan": "fictional; both entrances placed on long walls",
+      "clear_rough_w_m": 0.9652,
+      "clear_rough_h_m": 2.1336,
+      "door_openings": [
+        {
+          "name": "west",
+          "wall_plane_x_m": -2.2624999999999997,
+          "center_y_m": -1.75,
+          "opening_bottom_m": 0,
+          "outward_axis": [
+            -1,
+            0,
+            0
+          ],
+          "hinge_blender_xyz_m": [
+            -2.2354999999999996,
+            -1.2844,
+            0
+          ]
+        },
+        {
+          "name": "east",
+          "wall_plane_x_m": 2.2624999999999997,
+          "center_y_m": 1.75,
+          "opening_bottom_m": 0,
+          "outward_axis": [
+            1,
+            0,
+            0
+          ],
+          "hinge_blender_xyz_m": [
+            2.2354999999999996,
+            1.2844,
+            0
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "name": "Slab / walkable top at zero",
+          "center_m": [
+            0.0,
+            0.0,
+            -0.0762
+          ],
+          "size_m": [
+            4.5249999999999995,
+            11.105,
+            0.1524
+          ]
+        },
+        {
+          "name": "West wall 0",
+          "center_m": [
+            -2.1862999999999997,
+            -3.89255,
+            1.28
+          ],
+          "size_m": [
+            0.1524000000000001,
+            3.3199,
+            2.56
+          ]
+        },
+        {
+          "name": "West wall 1",
+          "center_m": [
+            -2.1862999999999997,
+            2.14255,
+            1.28
+          ],
+          "size_m": [
+            0.1524000000000001,
+            6.8199000000000005,
+            2.56
+          ]
+        },
+        {
+          "name": "West wall 2",
+          "center_m": [
+            -2.1862999999999997,
+            -1.75,
+            2.3468
+          ],
+          "size_m": [
+            0.1524000000000001,
+            0.9652000000000001,
+            0.4264000000000001
+          ]
+        },
+        {
+          "name": "Gable end wall",
+          "center_m": [
+            0.0,
+            -5.4763,
+            1.28
+          ],
+          "size_m": [
+            4.220199999999999,
+            0.1524000000000001,
+            2.56
+          ]
+        },
+        {
+          "name": "Gable end wall",
+          "center_m": [
+            0.0,
+            5.4763,
+            1.28
+          ],
+          "size_m": [
+            4.220199999999999,
+            0.1524000000000001,
+            2.56
+          ]
+        },
+        {
+          "name": "East wall 0",
+          "center_m": [
+            2.1862999999999997,
+            -2.14255,
+            1.28
+          ],
+          "size_m": [
+            0.1524000000000001,
+            6.8199000000000005,
+            2.56
+          ]
+        },
+        {
+          "name": "East wall 1",
+          "center_m": [
+            2.1862999999999997,
+            3.89255,
+            1.28
+          ],
+          "size_m": [
+            0.1524000000000001,
+            3.3199,
+            2.56
+          ]
+        },
+        {
+          "name": "East wall 2",
+          "center_m": [
+            2.1862999999999997,
+            1.75,
+            2.3468
+          ],
+          "size_m": [
+            0.1524000000000001,
+            0.9652000000000001,
+            0.4264000000000001
+          ]
+        },
+        {
+          "name": "Full length interior divider",
+          "center_m": [
+            0.0,
+            0.0,
+            1.28
+          ],
+          "size_m": [
+            0.15,
+            10.8002,
+            2.56
+          ]
+        },
+        {
+          "name": "Privacy wing",
+          "center_m": [
+            -0.8937499999999998,
+            1.11,
+            0.995
+          ],
+          "size_m": [
+            1.6374999999999997,
+            0.08000000000000007,
+            1.99
+          ]
+        },
+        {
+          "name": "Privacy wing",
+          "center_m": [
+            0.8937499999999998,
+            -1.11,
+            0.995
+          ],
+          "size_m": [
+            1.6374999999999997,
+            0.08000000000000007,
+            1.99
+          ]
+        }
+      ]
+    },
+    "comanche-park-walkin-south-shell": {
+      "roof_width_m": 3.856,
+      "roof_depth_m": 13.569,
+      "roof_peak_m": 2.69,
+      "plan": "fictional; both entrances placed on long walls",
+      "clear_rough_w_m": 0.9652,
+      "clear_rough_h_m": 2.1336,
+      "door_openings": [
+        {
+          "name": "west",
+          "wall_plane_x_m": -1.7879999999999998,
+          "center_y_m": -1.32,
+          "opening_bottom_m": 0,
+          "outward_axis": [
+            -1,
+            0,
+            0
+          ],
+          "hinge_blender_xyz_m": [
+            -1.761,
+            -0.8544000000000002,
+            0
+          ]
+        },
+        {
+          "name": "east",
+          "wall_plane_x_m": 1.7879999999999998,
+          "center_y_m": 1.32,
+          "opening_bottom_m": 0,
+          "outward_axis": [
+            1,
+            0,
+            0
+          ],
+          "hinge_blender_xyz_m": [
+            1.761,
+            0.8544000000000002,
+            0
+          ]
+        }
+      ],
+      "colliders": [
+        {
+          "name": "Slab / walkable top at zero",
+          "center_m": [
+            0.0,
+            0.0,
+            -0.0762
+          ],
+          "size_m": [
+            3.5759999999999996,
+            13.229000000000001,
+            0.1524
+          ]
+        },
+        {
+          "name": "West wall 0",
+          "center_m": [
+            -1.7117999999999998,
+            -4.208550000000001,
+            1.2625
+          ],
+          "size_m": [
+            0.1524000000000001,
+            4.8119000000000005,
+            2.525
+          ]
+        },
+        {
+          "name": "West wall 1",
+          "center_m": [
+            -1.7117999999999998,
+            2.8885500000000004,
+            1.2625
+          ],
+          "size_m": [
+            0.1524000000000001,
+            7.4519,
+            2.525
+          ]
+        },
+        {
+          "name": "West wall 2",
+          "center_m": [
+            -1.7117999999999998,
+            -1.32,
+            2.3293
+          ],
+          "size_m": [
+            0.1524000000000001,
+            0.9651999999999998,
+            0.39139999999999997
+          ]
+        },
+        {
+          "name": "Gable end wall",
+          "center_m": [
+            0.0,
+            -6.5383000000000004,
+            1.2625
+          ],
+          "size_m": [
+            3.2711999999999994,
+            0.1524000000000001,
+            2.525
+          ]
+        },
+        {
+          "name": "Gable end wall",
+          "center_m": [
+            0.0,
+            6.5383000000000004,
+            1.2625
+          ],
+          "size_m": [
+            3.2711999999999994,
+            0.1524000000000001,
+            2.525
+          ]
+        },
+        {
+          "name": "East wall 0",
+          "center_m": [
+            1.7117999999999998,
+            -2.8885500000000004,
+            1.2625
+          ],
+          "size_m": [
+            0.1524000000000001,
+            7.4519,
+            2.525
+          ]
+        },
+        {
+          "name": "East wall 1",
+          "center_m": [
+            1.7117999999999998,
+            4.208550000000001,
+            1.2625
+          ],
+          "size_m": [
+            0.1524000000000001,
+            4.8119000000000005,
+            2.525
+          ]
+        },
+        {
+          "name": "East wall 2",
+          "center_m": [
+            1.7117999999999998,
+            1.32,
+            2.3293
+          ],
+          "size_m": [
+            0.1524000000000001,
+            0.9651999999999998,
+            0.39139999999999997
+          ]
+        },
+        {
+          "name": "Full length interior divider",
+          "center_m": [
+            0.0,
+            0.0,
+            1.2625
+          ],
+          "size_m": [
+            0.15,
+            12.9242,
+            2.525
+          ]
+        },
+        {
+          "name": "Privacy wing",
+          "center_m": [
+            -0.6564999999999999,
+            1.11,
+            0.995
+          ],
+          "size_m": [
+            1.1629999999999998,
+            0.08000000000000007,
+            1.99
+          ]
+        },
+        {
+          "name": "Privacy wing",
+          "center_m": [
+            0.6564999999999999,
+            -1.11,
+            0.995
+          ],
+          "size_m": [
+            1.1629999999999998,
+            0.08000000000000007,
+            1.99
+          ]
+        }
+      ]
+    }
+  },
+  "exported_mesh_ray_checks": [
+    {
+      "shell": "comanche-park-walkin-north-shell",
+      "entry": "west",
+      "clear_mesh_rays": 121,
+      "both_jamb_sides_blocked": true,
+      "lintel_blocked": true
+    },
+    {
+      "shell": "comanche-park-walkin-north-shell",
+      "entry": "east",
+      "clear_mesh_rays": 121,
+      "both_jamb_sides_blocked": true,
+      "lintel_blocked": true
+    },
+    {
+      "shell": "comanche-park-walkin-south-shell",
+      "entry": "west",
+      "clear_mesh_rays": 121,
+      "both_jamb_sides_blocked": true,
+      "lintel_blocked": true
+    },
+    {
+      "shell": "comanche-park-walkin-south-shell",
+      "entry": "east",
+      "clear_mesh_rays": 121,
+      "both_jamb_sides_blocked": true,
+      "lintel_blocked": true
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f1637410-d567-5347-8e82-682cc146beab",
+  "slug": "comanche-park-gravel-concrete-apron-transition",
+  "name": "Gravel to concrete pavilion apron",
+  "description": "Broad limestone approach compacted into a shallow cast walk apron. Meters at two explicit seam marks; match terrain before use.",
+  "category": "infrastructure",
+  "subcategories": [
+    "sidewalks"
+  ],
+  "tags": [
+    "modular",
+    "outdoor",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "Comanche Park Picnic Loop Extras",
+    "Comanche City Park",
+    "Comanche park to square"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.76,
+    "height": 0.315,
+    "depth": 2.1,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.88,
+      -0.18,
+      -0.9
+    ],
+    "max": [
+      0.88,
+      0.135,
+      1.2
+    ],
+    "center": [
+      0.0,
+      -0.0225,
+      0.15
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "soil",
+    "stone"
+  ],
+  "colors": [
+    "brown",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "gravel-seam",
+      "type": "attachment",
+      "node": "comanche-park-gravel-concrete-apron-transition::gravel-seam",
+      "position": [
+        0.0,
+        0.0,
+        1.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "concrete-seam",
+      "type": "attachment",
+      "node": "comanche-park-gravel-concrete-apron-transition::concrete-seam",
+      "position": [
+        0.0,
+        0.135,
+        -0.9
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 432,
+    "vertex_count": 1272,
+    "mesh_count": 36,
+    "primitive_count": 36,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 52056,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-park-gravel-concrete-apron-transition.glb",
+    "thumbnail": "comanche-park-gravel-concrete-apron-transition.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use the authored placement origin and named attachment points. These art-only dimensions are not surveyed."
+    },
+    "historical_reference": {
+      "confidence": "reusable-approximation",
+      "dimensions_measured_on_model_only": true,
+      "art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original procedural/manual low-poly Blender art. No source imagery embedded."
+  }
+}

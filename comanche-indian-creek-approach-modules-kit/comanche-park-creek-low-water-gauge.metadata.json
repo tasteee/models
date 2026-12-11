@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "76bf1d8c-7f82-537a-bb29-aafaecbffd90",
+  "slug": "comanche-park-creek-low-water-gauge",
+  "name": "Low-water depth staff",
+  "description": "Decorative high contrast water-height ruler with a durable channel stake. No inference that such a ruler stands at the real crossing.",
+  "category": "signage",
+  "subcategories": [
+    "road-signs"
+  ],
+  "tags": [
+    "modular",
+    "outdoor",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "Comanche Indian Creek Crossing Extras",
+    "Comanche City Park",
+    "Comanche park to square"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.22,
+    "height": 1.463,
+    "depth": 0.1255,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.11,
+      -0.0005,
+      -0.0455
+    ],
+    "max": [
+      0.11,
+      1.4625,
+      0.08
+    ],
+    "center": [
+      0.0,
+      0.731,
+      0.01725
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "gray",
+    "yellow"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "bed-grade",
+      "type": "attachment",
+      "node": "comanche-park-creek-low-water-gauge::bed-grade",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "gauge-zero",
+      "type": "attachment",
+      "node": "comanche-park-creek-low-water-gauge::gauge-zero",
+      "position": [
+        0.0,
+        0.204,
+        0.067
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 256,
+    "vertex_count": 504,
+    "mesh_count": 20,
+    "primitive_count": 20,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 25072,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-park-creek-low-water-gauge.glb",
+    "thumbnail": "comanche-park-creek-low-water-gauge.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use the authored placement origin and named attachment points. These art-only dimensions are not surveyed."
+    },
+    "historical_reference": {
+      "confidence": "reusable-approximation",
+      "dimensions_measured_on_model_only": true,
+      "art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original procedural/manual low-poly Blender art. No source imagery embedded."
+  }
+}

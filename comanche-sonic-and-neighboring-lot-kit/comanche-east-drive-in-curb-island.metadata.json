@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "dc519397-dfb6-58b2-b03f-1c1d31668cad",
+  "slug": "comanche-east-drive-in-curb-island",
+  "name": "Drive-in approach curb island",
+  "description": "Raised tapered lot island, scaled as a reusable insert. The curb shape, grass and placement are approximations.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "East Central: Sonic and the Gray House",
+    "Comanche",
+    "East Central Avenue",
+    "island"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.4,
+    "height": 0.267,
+    "depth": 4.28,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.7,
+      0.0,
+      -2.1
+    ],
+    "max": [
+      0.7,
+      0.267,
+      2.18
+    ],
+    "center": [
+      0.0,
+      0.1335,
+      0.04
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "nose",
+      "type": "attachment",
+      "node": "comanche-east-drive-in-curb-island::nose",
+      "position": [
+        0.0,
+        0.0,
+        2.18
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "origin",
+      "type": "attachment",
+      "node": "comanche-east-drive-in-curb-island::origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 96,
+    "vertex_count": 176,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 8428,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-east-drive-in-curb-island.glb",
+    "thumbnail": "comanche-east-drive-in-curb-island.webp"
+  },
+  "extensions": {
+    "queue_index": 60,
+    "fit": {
+      "note": "Ground origin at island center. Use nose marker as a turnaround fitting, not a road-grid convention."
+    },
+    "reference": {
+      "classification": "2010 aerial and verified location; part details are illustrative, not a 2008 storefront match",
+      "notes": "The aerial supports the long stall-roof arrangement and approach context. The exported individual bay spacing, colors, menu box, canopy elevation and tie-in geometry are interpretive and reusable. Side elevations and signage of the period are not verified.",
+      "game_blockout": true,
+      "historical_verified": false,
+      "views": [
+        {
+          "label": "2010 USDA NAIP / Texas Geographic Information Office aerial",
+          "url": "https://imagery.geographic.texas.gov/server/rest/services/NAIP/NAIP10_NCCIR_1m/ImageServer/exportImage?bbox=-10975578.590610046%2C3749509.400303801%2C-10974509.923498431%2C3750283.0055401456&bboxSR=3857&imageSR=3857&size=1018%2C737&format=jpg&bandIds=0%2C1%2C2&f=image"
+        },
+        {
+          "label": "Official Sonic store 1808 at 1202 E Central",
+          "url": "https://www.sonicdrivein.com/locations/us/tx/comanche/1202-e--central/store-1808/"
+        },
+        {
+          "label": "The Comanche Chief, Oct 24 2013 (address history, not architecture)",
+          "url": "https://texashistory.unt.edu/ark:/67531/metapth831415/m1/7/"
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; no source image pixels embedded."
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "6e7d9f45-3257-51a4-aaf2-9a5243c10b0e",
+  "slug": "comanche-east-canopy-building-return",
+  "name": "Drive-in canopy-to-building connector",
+  "description": "End roof adapter aligned to canopy-roof elevation, with building-line mount datum. A design piece, not a verified building joint.",
+  "category": "architecture",
+  "subcategories": [
+    "roofs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "East Central: Sonic and the Gray House",
+    "Comanche",
+    "East Central Avenue",
+    "connector"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 5.664,
+    "height": 3.22,
+    "depth": 3.2,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.832,
+      0.0,
+      -1.6
+    ],
+    "max": [
+      2.832,
+      3.22,
+      1.6
+    ],
+    "center": [
+      0.0,
+      1.61,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "building-fit",
+      "type": "attachment",
+      "node": "comanche-east-canopy-building-return::building-fit",
+      "position": [
+        0.0,
+        2.96,
+        -1.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "canopy-fit",
+      "type": "attachment",
+      "node": "comanche-east-canopy-building-return::canopy-fit",
+      "position": [
+        0.0,
+        2.96,
+        1.6
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "origin",
+      "type": "attachment",
+      "node": "comanche-east-canopy-building-return::origin",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 168,
+    "vertex_count": 336,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 16348,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-east-canopy-building-return.glb",
+    "thumbnail": "comanche-east-canopy-building-return.webp"
+  },
+  "extensions": {
+    "queue_index": 61,
+    "fit": {
+      "note": "Use canopy-fit to align with deck datum at 2.96 m; put building-fit on the game facade line. The fitted connector is an illustrative game piece."
+    },
+    "reference": {
+      "classification": "2010 aerial and verified location; part details are illustrative, not a 2008 storefront match",
+      "notes": "The aerial supports the long stall-roof arrangement and approach context. The exported individual bay spacing, colors, menu box, canopy elevation and tie-in geometry are interpretive and reusable. Side elevations and signage of the period are not verified.",
+      "game_blockout": true,
+      "historical_verified": false,
+      "views": [
+        {
+          "label": "2010 USDA NAIP / Texas Geographic Information Office aerial",
+          "url": "https://imagery.geographic.texas.gov/server/rest/services/NAIP/NAIP10_NCCIR_1m/ImageServer/exportImage?bbox=-10975578.590610046%2C3749509.400303801%2C-10974509.923498431%2C3750283.0055401456&bboxSR=3857&imageSR=3857&size=1018%2C737&format=jpg&bandIds=0%2C1%2C2&f=image"
+        },
+        {
+          "label": "Official Sonic store 1808 at 1202 E Central",
+          "url": "https://www.sonicdrivein.com/locations/us/tx/comanche/1202-e--central/store-1808/"
+        },
+        {
+          "label": "The Comanche Chief, Oct 24 2013 (address history, not architecture)",
+          "url": "https://texashistory.unt.edu/ark:/67531/metapth831415/m1/7/"
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; no source image pixels embedded."
+  }
+}

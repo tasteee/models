@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "57a0d042-da62-5aaa-9611-4b03e51ca4b2",
+  "slug": "comanche-park-creek-concrete-crossing-lip",
+  "name": "Concrete low-water crossing lip",
+  "description": "A 5.7 m-wide low-water apron edge detail matching the existing dip asphalt width. Set road seam datum at the local road edge elevation.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "outdoor",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "Comanche Indian Creek Crossing Extras",
+    "Comanche City Park",
+    "Comanche park to square"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 5.7,
+    "height": 0.255,
+    "depth": 1.06,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.85,
+      -0.23,
+      -0.45
+    ],
+    "max": [
+      2.85,
+      0.025,
+      0.61
+    ],
+    "center": [
+      0.0,
+      -0.1025,
+      0.08
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "soil"
+  ],
+  "colors": [
+    "brown",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "attachment-point"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "road-edge",
+      "type": "attachment",
+      "node": "comanche-park-creek-concrete-crossing-lip::road-edge",
+      "position": [
+        0.0,
+        0.0,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "downstream-toe",
+      "type": "attachment",
+      "node": "comanche-park-creek-concrete-crossing-lip::downstream-toe",
+      "position": [
+        0.0,
+        -0.041,
+        0.61
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "seam-left",
+      "type": "attachment",
+      "node": "comanche-park-creek-concrete-crossing-lip::seam-left",
+      "position": [
+        -2.85,
+        0.0,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "seam-right",
+      "type": "attachment",
+      "node": "comanche-park-creek-concrete-crossing-lip::seam-right",
+      "position": [
+        2.85,
+        0.0,
+        -0.45
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 44,
+    "vertex_count": 82,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 6892,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-park-creek-concrete-crossing-lip.glb",
+    "thumbnail": "comanche-park-creek-concrete-crossing-lip.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use the authored placement origin and named attachment points. These art-only dimensions are not surveyed."
+    },
+    "historical_reference": {
+      "confidence": "reusable-approximation",
+      "dimensions_measured_on_model_only": true,
+      "art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original procedural/manual low-poly Blender art. No source imagery embedded."
+  }
+}

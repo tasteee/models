@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e58ec4f0-6417-54b0-a8e1-260a6bdb24e5",
+  "slug": "comanche-park-riffle-bed-underlay",
+  "name": "Shallow limestone riffle bed underlay",
+  "description": "Mostly exposed stepped underlying stone. A separately named static water tongue can be hidden or replaced in an editor.",
+  "category": "terrain",
+  "subcategories": [
+    "water"
+  ],
+  "tags": [
+    "modular",
+    "outdoor",
+    "low-poly",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "Comanche Indian Creek Crossing Extras",
+    "Comanche City Park",
+    "Comanche park to square"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 5.66595,
+    "height": 0.578,
+    "depth": 2.37,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.812784,
+      -0.42,
+      -1.19
+    ],
+    "max": [
+      2.853166,
+      0.158,
+      1.18
+    ],
+    "center": [
+      0.020191,
+      -0.131,
+      -0.005
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone",
+    "water"
+  ],
+  "colors": [
+    "brown",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "upstream",
+      "type": "attachment",
+      "node": "comanche-park-riffle-bed-underlay::upstream",
+      "position": [
+        -2.8,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "downstream",
+      "type": "attachment",
+      "node": "comanche-park-riffle-bed-underlay::downstream",
+      "position": [
+        2.8,
+        -0.13,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "water-datum",
+      "type": "attachment",
+      "node": "comanche-park-riffle-bed-underlay::water-datum",
+      "position": [
+        0.0,
+        0.075,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 472,
+    "vertex_count": 1256,
+    "mesh_count": 37,
+    "primitive_count": 37,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 53888,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-park-riffle-bed-underlay.glb",
+    "thumbnail": "comanche-park-riffle-bed-underlay.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use the authored placement origin and named attachment points. These art-only dimensions are not surveyed."
+    },
+    "historical_reference": {
+      "confidence": "reusable-approximation",
+      "dimensions_measured_on_model_only": true,
+      "art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original procedural/manual low-poly Blender art. No source imagery embedded."
+  }
+}

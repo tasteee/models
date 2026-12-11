@@ -1,0 +1,174 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "74ec3cf7-c320-504f-9169-8fa3983ffaa7",
+  "slug": "comanche-school-brick-wing-return",
+  "name": "Elementary classroom masonry return",
+  "description": "Right-angle masonry and fascia return keyed to the public elevation materials; unverified design, not a surveyed side elevation.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "vintage"
+  ],
+  "aliases": [
+    "Comanche School Arrival Modules",
+    "Comanche",
+    "civic recreation",
+    "wall"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.91,
+    "height": 3.577,
+    "depth": 2.835,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.875,
+      0.0,
+      -2.8
+    ],
+    "max": [
+      0.035,
+      3.577,
+      0.035
+    ],
+    "center": [
+      -1.42,
+      1.7885,
+      -1.3825
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "brick"
+  ],
+  "colors": [
+    "brown",
+    "orange",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "front-wall",
+      "type": "wall-mount",
+      "node": "SNAP::front-wall",
+      "position": [
+        -2.8,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "side-wall",
+      "type": "wall-mount",
+      "node": "SNAP::side-wall",
+      "position": [
+        0.0,
+        0.0,
+        -2.8
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 552,
+    "vertex_count": 1104,
+    "mesh_count": 46,
+    "primitive_count": 46,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 71756,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-school-brick-wing-return.glb",
+    "thumbnail": "comanche-school-brick-wing-return.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Meters; Blender -Y front becomes GLB +Z; attachment markers identify interfaces."
+    },
+    "reference_confidence": {
+      "confidence": "Original connector based on facade palette only. Not evidenced on the real school.",
+      "sources": [
+        {
+          "date": "2008-01",
+          "url": "https://www.google.com/maps/@31.9039164,-98.602159,425a,75y,171.11h,90t/data=!3m8!1e1!3m6!1sD-XPTsg3q7KC6WeN3loUVQ!2e0!5s20080101T000000!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DD-XPTsg3q7KC6WeN3loUVQ%26yaw%3D171.11376728631333!7i3328!8i1664?entry=ttu&g_ep=EgoyMDI2MTEzMC4wIKXMDSoASAFQAw%3D%3D",
+          "use": "Public facade visual context only"
+        }
+      ],
+      "estimated_dimensions": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
