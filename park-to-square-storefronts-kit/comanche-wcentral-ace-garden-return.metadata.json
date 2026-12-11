@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c407e3b2-bc1a-50e4-bbff-690c7694194c",
+  "slug": "comanche-wcentral-ace-garden-return",
+  "name": "Hardware garden-side frontage return",
+  "description": "Deep covered commercial-side frontage and pale cladding as suggested by the highway views. The rack bays and supports are illustrative. Separate from the existing Ace sign and central canopy demo.",
+  "category": "architecture",
+  "subcategories": [
+    "roofs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modern"
+  ],
+  "aliases": [
+    "West Central Storefront Exteriors",
+    "Comanche",
+    "West Central Avenue",
+    "canopy"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 13.93,
+    "height": 3.565,
+    "depth": 8.905,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -6.965,
+      0.0,
+      -3.75
+    ],
+    "max": [
+      6.965,
+      3.565,
+      5.155
+    ],
+    "center": [
+      0.0,
+      1.7825,
+      0.7025
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "front-to-existing-shell",
+      "type": "attachment",
+      "node": "comanche-wcentral-ace-garden-return::front-to-existing-shell",
+      "position": [
+        0.0,
+        0.0,
+        -3.75
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "comanche-wcentral-ace-garden-return::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 444,
+    "vertex_count": 888,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 36820,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-wcentral-ace-garden-return.glb",
+    "thumbnail": "comanche-wcentral-ace-garden-return.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin at ground-center; Blender +Z up, frontage toward −Y. Use reference-fit estimates, not surveyed dimensions."
+    },
+    "reference": {
+      "classification": "modern street-view exterior; stylized reconstruction, not survey",
+      "game_blockout": true,
+      "historical_verified": false,
+      "views": [
+        {
+          "filename": "05b-elm-south.jpg",
+          "imagery_date": "Feb 2025",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.89739,-98.61182&heading=185&pitch=0&fov=85"
+        },
+        {
+          "filename": "05c-ace-hardware-front.jpg",
+          "imagery_date": "Feb 2025",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.8974,-98.61152&heading=180&pitch=0&fov=78"
+        },
+        {
+          "filename": "05d-hardware-from-elm-side.jpg",
+          "imagery_date": "Feb 2025",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.89714,-98.6115&heading=113&pitch=0&fov=74"
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

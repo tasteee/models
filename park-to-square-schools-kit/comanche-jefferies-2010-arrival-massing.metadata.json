@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "502837d0-fa2e-5a2a-9f5e-8100579314d9",
+  "slug": "comanche-jefferies-2010-arrival-massing",
+  "name": "Jefferies Junior High, 2010 west-wing arrival mass",
+  "description": "West-wing roof and setback study from 2010 aerial imagery. The wall rhythm, entrance geometry and finish are unverified placeholders.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "High School and Junior High Arrival",
+    "Comanche",
+    "civic recreation",
+    "exterior",
+    "school facade study",
+    "school entry",
+    "public arrival",
+    "2010 massing"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 30.355,
+    "height": 4.123,
+    "depth": 18.74,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -15.18,
+      0.0,
+      -15.185
+    ],
+    "max": [
+      15.175,
+      4.123,
+      3.555
+    ],
+    "center": [
+      -0.0025,
+      2.0615,
+      -5.815
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "brick",
+    "concrete",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "tan",
+    "gray",
+    "brown",
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "public-entrance-axis-001",
+      "type": "attachment",
+      "node": "SNAP::public-entrance-axis.001",
+      "position": [
+        5.56,
+        0.0,
+        2.96
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "arrival-axis",
+      "type": "attachment",
+      "node": "SNAP::arrival-axis",
+      "position": [
+        5.6,
+        0.0,
+        3.55
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1020,
+    "vertex_count": 2040,
+    "mesh_count": 85,
+    "primitive_count": 85,
+    "material_count": 11,
+    "texture_count": 0,
+    "file_size_bytes": 132844,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-jefferies-2010-arrival-massing.glb",
+    "thumbnail": "comanche-jefferies-2010-arrival-massing.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Set +Z forward to the public-facing street direction; grade origin."
+    },
+    "reference_confidence": {
+      "confidence": "aerial massing only",
+      "sources": [
+        {
+          "url": "https://imagery.geographic.texas.gov/server/rest/services/NAIP/NAIP10_NCCIR_1m/ImageServer/exportImage?bbox=-10975890.285184268%2C3751174.6798670404%2C-10974532.187396588%2C3752250.0218427023&bboxSR=3857&imageSR=3857&size=1293%2C1024&format=jpg&bandIds=0%2C1%2C2&f=image",
+          "date": "2010",
+          "use": "Aerial crop for rough massing only"
+        },
+        {
+          "url": "https://www.comancheisd.net/page/contact",
+          "date": "current",
+          "use": "School names and campus addresses only"
+        }
+      ],
+      "estimated_dimensions": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

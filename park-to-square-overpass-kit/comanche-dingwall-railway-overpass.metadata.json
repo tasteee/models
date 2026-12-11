@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "bedeeceb-1b59-55f0-a14f-622cac506309",
+  "slug": "comanche-dingwall-railway-overpass",
+  "name": "Dingwall overpass four-lane railway span",
+  "description": "Divided highway art blockout with narrow central barrier, continuous cast edges, a slightly raised crest, and open relief over the railway. Bridge support treatment and span dimensions are not surveyed.",
+  "category": "infrastructure",
+  "subcategories": [
+    "bridges"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modern"
+  ],
+  "aliases": [
+    "Dingwall Railway Overpass and Approaches",
+    "Comanche",
+    "Comanche park to square",
+    "US 67 and US 377 Dingwall Overpass"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 52.0,
+    "height": 6.88,
+    "depth": 20.92,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -26.0,
+      0.0,
+      -10.46
+    ],
+    "max": [
+      26.0,
+      6.88,
+      10.46
+    ],
+    "center": [
+      0.0,
+      3.44,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "stone"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "white",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "west-deck",
+      "type": "attachment",
+      "node": "comanche-dingwall-railway-overpass::west-deck",
+      "position": [
+        -26.0,
+        5.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "east-deck",
+      "type": "attachment",
+      "node": "comanche-dingwall-railway-overpass::east-deck",
+      "position": [
+        26.0,
+        5.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "rail-clearance-centre",
+      "type": "attachment",
+      "node": "comanche-dingwall-railway-overpass::rail-clearance-centre",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "edge-lamp",
+      "type": "attachment",
+      "node": "comanche-dingwall-railway-overpass::edge-lamp",
+      "position": [
+        11.0,
+        6.49,
+        -10.2
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1112,
+    "vertex_count": 2064,
+    "mesh_count": 54,
+    "primitive_count": 54,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 84684,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-dingwall-railway-overpass.glb",
+    "thumbnail": "comanche-dingwall-railway-overpass.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use the authored placement origin.",
+      "art_only": true
+    },
+    "reference": {
+      "source": "Google Street View Feb 2025; see collection README for original panorama links.",
+      "image_keys": "11 / 12 / 12b / 13",
+      "legacy_2008_2010_confirmed": false,
+      "geometry_dimensions": "estimated art dimensions"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

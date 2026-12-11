@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "e7ebb8cb-150d-5df3-968a-abf364115fe6",
+  "slug": "comanche-high-school-2010-wing-massing",
+  "name": "Comanche High School, 2010 front-wing massing",
+  "description": "2010 aerial-informed original single-story front-wing scale study; colors, doors and canopy are illustrative, not a historical facade.",
+  "category": "architecture",
+  "subcategories": [
+    "walls"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "High School and Junior High Arrival",
+    "Comanche",
+    "civic recreation",
+    "exterior",
+    "school facade study",
+    "school entry",
+    "public arrival",
+    "2010 massing"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 40.220001,
+    "height": 4.03,
+    "depth": 21.3615,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -20.110001,
+      0.0,
+      -17.565
+    ],
+    "max": [
+      20.110001,
+      4.03,
+      3.7965
+    ],
+    "center": [
+      0.0,
+      2.015,
+      -6.88425
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "brick",
+    "concrete",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "tan",
+    "gray",
+    "brown",
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "public-entrance-axis",
+      "type": "attachment",
+      "node": "SNAP::public-entrance-axis",
+      "position": [
+        4.48,
+        0.0,
+        3.72
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "public-forecourt",
+      "type": "attachment",
+      "node": "SNAP::public-forecourt",
+      "position": [
+        4.48,
+        0.0,
+        3.72
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1068,
+    "vertex_count": 2136,
+    "mesh_count": 89,
+    "primitive_count": 89,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 138672,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-high-school-2010-wing-massing.glb",
+    "thumbnail": "comanche-high-school-2010-wing-massing.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Set +Z forward to the public-facing street direction; grade origin."
+    },
+    "reference_confidence": {
+      "confidence": "aerial massing only",
+      "sources": [
+        {
+          "url": "https://imagery.geographic.texas.gov/server/rest/services/NAIP/NAIP10_NCCIR_1m/ImageServer/exportImage?bbox=-10975890.285184268%2C3751174.6798670404%2C-10974532.187396588%2C3752250.0218427023&bboxSR=3857&imageSR=3857&size=1293%2C1024&format=jpg&bandIds=0%2C1%2C2&f=image",
+          "date": "2010",
+          "use": "Aerial crop for rough massing only"
+        },
+        {
+          "url": "https://www.comancheisd.net/page/contact",
+          "date": "current",
+          "use": "School names and campus addresses only"
+        },
+        {
+          "url": "https://www.brwarch.com/projects/comanche-isd/",
+          "date": "modern project",
+          "use": "Original one-story description and new design; not period facade photo"
+        },
+        {
+          "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2025012881",
+          "date": "modern",
+          "use": "New work record, not historical reference"
+        }
+      ],
+      "estimated_dimensions": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

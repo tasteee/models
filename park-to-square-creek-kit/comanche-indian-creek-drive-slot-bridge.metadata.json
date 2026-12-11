@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "027852ad-b6cc-5118-97ec-24e9af2833f8",
+  "slug": "comanche-indian-creek-drive-slot-bridge",
+  "name": "Indian Creek Drive slotted concrete crossing",
+  "description": "Short pale bridge with low, open horizontal slots between concrete piers. Separate reference location from the unguarded park-exit dip.",
+  "category": "infrastructure",
+  "subcategories": [
+    "bridges"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modern"
+  ],
+  "aliases": [
+    "Comanche Park and Indian Creek Crossings",
+    "Comanche",
+    "Comanche park to square",
+    "low-water crossing"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 12.0,
+    "height": 2.08,
+    "depth": 6.92,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -6.0,
+      0.01,
+      -3.46
+    ],
+    "max": [
+      6.0,
+      2.09,
+      3.46
+    ],
+    "center": [
+      0.0,
+      1.05,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "orange",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "approach-west",
+      "type": "attachment",
+      "node": "comanche-indian-creek-drive-slot-bridge::approach-west",
+      "position": [
+        -6.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "approach-east",
+      "type": "attachment",
+      "node": "comanche-indian-creek-drive-slot-bridge::approach-east",
+      "position": [
+        6.0,
+        1.3,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "channel-axis",
+      "type": "attachment",
+      "node": "comanche-indian-creek-drive-slot-bridge::channel-axis",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 402,
+    "vertex_count": 790,
+    "mesh_count": 29,
+    "primitive_count": 29,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 37268,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-indian-creek-drive-slot-bridge.glb",
+    "thumbnail": "comanche-indian-creek-drive-slot-bridge.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use the authored placement origin.",
+      "art_only": true
+    },
+    "reference": {
+      "source": "Google Street View Feb 2025; see collection README for original panorama links.",
+      "image_keys": "P06a / P06b",
+      "legacy_2008_2010_confirmed": false,
+      "geometry_dimensions": "estimated art dimensions"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

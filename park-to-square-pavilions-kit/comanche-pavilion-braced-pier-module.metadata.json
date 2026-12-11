@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "91b1b9d0-840b-519b-9398-6c7478d1d79c",
+  "slug": "comanche-pavilion-braced-pier-module",
+  "name": "Twin-braced pavilion support pier module",
+  "description": "Standalone concrete shoe, steel post, and twin braces meeting the cap. Use for alternate shelter assembly.",
+  "category": "architecture",
+  "subcategories": [
+    "columns"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche Park Pavilions",
+    "Comanche",
+    "Comanche City Park",
+    "prop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.51,
+    "height": 2.3975,
+    "depth": 0.49,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.755,
+      0.0,
+      -0.245
+    ],
+    "max": [
+      0.755,
+      2.3975,
+      0.245
+    ],
+    "center": [
+      0.0,
+      1.19875,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "comanche-pavilion-braced-pier-module::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "beam-top",
+      "type": "attachment",
+      "node": "comanche-pavilion-braced-pier-module::beam-top",
+      "position": [
+        0.0,
+        2.3975,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 196,
+    "vertex_count": 360,
+    "mesh_count": 11,
+    "primitive_count": 11,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 16564,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-pavilion-braced-pier-module.glb",
+    "thumbnail": "comanche-pavilion-braced-pier-module.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use the authored placement origin."
+    },
+    "historical_reference": {
+      "confidence": "reusable-approximation",
+      "dimensions_measured_on_model_only": true,
+      "art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "8b0c2935-07cd-59f0-bd54-33e2ba98267d",
+  "slug": "comanche-dingwall-stamped-sidewalk-toe",
+  "name": "Dingwall stamped sidewalk-toe module",
+  "description": "Short pale/tan side street curb and stamped paving toe for the ribbed retaining wall. Single continuous tiled bay ends at exact 6 m seams. Approximate artwork detail.",
+  "category": "infrastructure",
+  "subcategories": [
+    "sidewalks"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modern"
+  ],
+  "aliases": [
+    "Dingwall Railway Overpass and Approaches",
+    "Comanche",
+    "Comanche park to square",
+    "US 67 and US 377 Dingwall Overpass"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 6.0,
+    "height": 0.336415,
+    "depth": 1.861,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.17,
+      -1.811
+    ],
+    "max": [
+      6.0,
+      0.166415,
+      0.05
+    ],
+    "center": [
+      3.0,
+      -0.001792,
+      -0.8805
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "joint-left",
+      "type": "attachment",
+      "node": "comanche-dingwall-stamped-sidewalk-toe::joint-left",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "joint-right",
+      "type": "attachment",
+      "node": "comanche-dingwall-stamped-sidewalk-toe::joint-right",
+      "position": [
+        6.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "retaining-wall-face",
+      "type": "wall-mount",
+      "node": "comanche-dingwall-stamped-sidewalk-toe::retaining-wall-face",
+      "position": [
+        3.0,
+        0.145,
+        -1.78
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 158,
+    "vertex_count": 314,
+    "mesh_count": 67,
+    "primitive_count": 67,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 46560,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-dingwall-stamped-sidewalk-toe.glb",
+    "thumbnail": "comanche-dingwall-stamped-sidewalk-toe.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use the authored placement origin.",
+      "art_only": true
+    },
+    "reference": {
+      "source": "Google Street View Feb 2025; see collection README for original panorama links.",
+      "image_keys": "14b",
+      "legacy_2008_2010_confirmed": false,
+      "geometry_dimensions": "estimated art dimensions"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

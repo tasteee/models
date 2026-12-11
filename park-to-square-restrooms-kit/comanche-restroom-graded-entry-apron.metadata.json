@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "05b2d631-424f-598d-bcd6-6be066037ef8",
+  "slug": "comanche-restroom-graded-entry-apron",
+  "name": "Sloped concrete facility entry apron",
+  "description": "Reusable transition from park path to the modeled sill datum. Illustrative fit; not engineering or accessibility certification.",
+  "category": "infrastructure",
+  "subcategories": [
+    "sidewalks"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "Comanche Park Restroom Exterior Studies",
+    "Comanche",
+    "Comanche City Park",
+    "prop"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.54,
+    "height": 0.149,
+    "depth": 2.8,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.77,
+      0.0,
+      -1.4
+    ],
+    "max": [
+      0.77,
+      0.149,
+      1.4
+    ],
+    "center": [
+      0.0,
+      0.0745,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "comanche-restroom-graded-entry-apron::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "path-start",
+      "type": "attachment",
+      "node": "comanche-restroom-graded-entry-apron::path-start",
+      "position": [
+        0.0,
+        0.025,
+        1.4
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "threshold",
+      "type": "attachment",
+      "node": "comanche-restroom-graded-entry-apron::threshold",
+      "position": [
+        0.0,
+        0.14,
+        -1.4
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 168,
+    "vertex_count": 336,
+    "mesh_count": 14,
+    "primitive_count": 14,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 17396,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-restroom-graded-entry-apron.glb",
+    "thumbnail": "comanche-restroom-graded-entry-apron.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use the authored placement origin."
+    },
+    "historical_reference": {
+      "confidence": "reusable-approximation",
+      "dimensions_measured_on_model_only": true,
+      "art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

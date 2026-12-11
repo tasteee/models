@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ea868a9c-a55c-5ce4-9cab-6b68826a0aa9",
+  "slug": "comanche-park-low-water-dip",
+  "name": "Comanche park west-exit low-water dip",
+  "description": "A gently descending, unguarded road dip with a pale crossing apron, patch repairs and shallow dry verges. The inlet away from the crossing is separate.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modern"
+  ],
+  "aliases": [
+    "Comanche Park and Indian Creek Crossings",
+    "Comanche",
+    "Comanche park to square",
+    "low-water crossing"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 14.0,
+    "height": 1.075,
+    "depth": 12.0,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -7.0,
+      -1.04,
+      -6.0
+    ],
+    "max": [
+      7.0,
+      0.035,
+      6.0
+    ],
+    "center": [
+      0.0,
+      -0.5025,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "stone"
+  ],
+  "colors": [
+    "gray",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "west-road",
+      "type": "attachment",
+      "node": "comanche-park-low-water-dip::west-road",
+      "position": [
+        -7.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "east-road",
+      "type": "attachment",
+      "node": "comanche-park-low-water-dip::east-road",
+      "position": [
+        7.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "dip-centre",
+      "type": "attachment",
+      "node": "comanche-park-low-water-dip::dip-centre",
+      "position": [
+        0.0,
+        -0.575,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "creek-axis-north",
+      "type": "attachment",
+      "node": "comanche-park-low-water-dip::creek-axis-north",
+      "position": [
+        0.0,
+        -0.79,
+        -6.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "creek-axis-south",
+      "type": "attachment",
+      "node": "comanche-park-low-water-dip::creek-axis-south",
+      "position": [
+        0.0,
+        -0.79,
+        6.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 252,
+    "vertex_count": 418,
+    "mesh_count": 11,
+    "primitive_count": 11,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 19520,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-park-low-water-dip.glb",
+    "thumbnail": "comanche-park-low-water-dip.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use the authored placement origin.",
+      "art_only": true
+    },
+    "reference": {
+      "source": "Google Street View Feb 2025; see collection README for original panorama links.",
+      "image_keys": "P05a / P05c / P05e",
+      "legacy_2008_2010_confirmed": false,
+      "geometry_dimensions": "estimated art dimensions"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

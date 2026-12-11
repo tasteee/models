@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "c2cfb266-7939-580b-912a-0f292f2a92c5",
+  "slug": "comanche-wcentral-lot-apron",
+  "name": "West Central flared driveway apron",
+  "description": "A visual connector for the broad paved highway entrances, combining visible approach cues rather than tracing one surveyed parcel.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modern"
+  ],
+  "aliases": [
+    "West Central Highway Landmarks",
+    "Comanche",
+    "West Central Avenue",
+    "driveway"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 11.874941,
+    "height": 0.1885,
+    "depth": 5.467235,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -5.942608,
+      0.0,
+      -2.719687
+    ],
+    "max": [
+      5.932333,
+      0.1885,
+      2.747548
+    ],
+    "center": [
+      -0.005137,
+      0.09425,
+      0.013931
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "stone"
+  ],
+  "colors": [
+    "gray",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "street-edge",
+      "type": "attachment",
+      "node": "comanche-wcentral-lot-apron::street-edge",
+      "position": [
+        0.0,
+        0.0,
+        2.7
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "lot-edge",
+      "type": "attachment",
+      "node": "comanche-wcentral-lot-apron::lot-edge",
+      "position": [
+        0.0,
+        0.0,
+        -2.7
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "comanche-wcentral-lot-apron::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 148,
+    "vertex_count": 288,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 13304,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-wcentral-lot-apron.glb",
+    "thumbnail": "comanche-wcentral-lot-apron.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Origin at ground-center; Blender +Z up, frontage toward −Y. Use reference-fit estimates, not surveyed dimensions."
+    },
+    "reference": {
+      "classification": "modern street-view exterior; stylized reconstruction, not survey",
+      "game_blockout": true,
+      "historical_verified": false,
+      "views": [
+        {
+          "filename": "04a-north-frontage-between-9th-and-elm.jpg",
+          "imagery_date": "Feb 2025",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.897395,-98.61247&heading=0&pitch=0&fov=85"
+        },
+        {
+          "filename": "07b-travis-south.jpg",
+          "imagery_date": "Feb 2025",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.8974,-98.60982&heading=180&pitch=0&fov=85"
+        },
+        {
+          "filename": "05c-ace-hardware-front.jpg",
+          "imagery_date": "Feb 2025",
+          "url": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=31.8974,-98.61152&heading=180&pitch=0&fov=78"
+        }
+      ]
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

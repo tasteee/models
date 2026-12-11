@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "8326082a-211d-5b8c-a439-4efe37563a4d",
+  "slug": "comanche-dingwall-east-fall",
+  "name": "Dingwall east approach fall",
+  "description": "Matched approach wedge with the observed four-lane silhouette, inward lane lines and tall concrete edge. Approach profile is hand-tuned for a compact game scene, not a geographic distance or verified engineering grade.",
+  "category": "infrastructure",
+  "subcategories": [
+    "roads"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor",
+    "modern"
+  ],
+  "aliases": [
+    "Dingwall Railway Overpass and Approaches",
+    "Comanche",
+    "Comanche park to square",
+    "US 67 and US 377 Dingwall Overpass"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 38.0,
+    "height": 6.74,
+    "depth": 20.92,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      0.0,
+      -0.25,
+      -10.46
+    ],
+    "max": [
+      38.0,
+      6.49,
+      10.46
+    ],
+    "center": [
+      19.0,
+      3.12,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "stone"
+  ],
+  "colors": [
+    "gray",
+    "orange",
+    "white",
+    "brown"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "deck-high",
+      "type": "attachment",
+      "node": "comanche-dingwall-east-fall::deck-high",
+      "position": [
+        0.0,
+        5.7,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "street-low",
+      "type": "attachment",
+      "node": "comanche-dingwall-east-fall::street-low",
+      "position": [
+        38.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": "decorative-wall-toe",
+      "type": "wall-mount",
+      "node": "comanche-dingwall-east-fall::decorative-wall-toe",
+      "position": [
+        19.0,
+        0.0,
+        -10.33
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 636,
+    "vertex_count": 1164,
+    "mesh_count": 29,
+    "primitive_count": 29,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 48168,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "comanche-dingwall-east-fall.glb",
+    "thumbnail": "comanche-dingwall-east-fall.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Use the authored placement origin.",
+      "art_only": true
+    },
+    "reference": {
+      "source": "Google Street View Feb 2025; see collection README for original panorama links.",
+      "image_keys": "11 / 13 / 14b",
+      "legacy_2008_2010_confirmed": false,
+      "geometry_dimensions": "estimated art dimensions"
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
