@@ -6,7 +6,7 @@
   "id": "40fa81a8-6a64-59cf-b3b0-c45919b307f8",
   "name": "Low-Poly Pizza by the Slice Display Case",
   "slug": "low-poly-pizzeria-slice-display-case",
-  "description": "Countertop heated pizza display case 0.8 m wide and 0.84 m tall: a black base with a red band and control knob, glass front and sides, a red hood with a HOT PIZZA sign and a glowing heat lamp, two shelves of pizza pans holding pepperoni, veggie and margherita pizzas with slices taken, and a rear glass door that slides open.",
+  "description": "Countertop pizza warmer merchandiser 0.84 m wide and 0.9 m tall: a chamfered black base on chrome bun feet with a red control band, two chrome knobs, a green power light and side vents, a curved front glass and side glass between chrome corner posts, a red chamfered hood with chrome trims and a lit HOT PIZZA header sign, warm light strips under the hood, a whole pepperoni pizza and a veggie pizza with slices taken on the lower deck, an upper shelf with a front rail and price tags holding a whole margherita and a tray of single pepperoni, veggie and margherita slices, a pizza server and paper plates on top, and a rear glass door that slides open.",
   "category": "appliances",
   "subcategories": [
     "pizzeria",
@@ -16,7 +16,7 @@
     "indoor",
     "pizzeria",
     "pizza-display",
-    "warming-case",
+    "pizza-warmer",
     "pizza-by-the-slice",
     "countertop",
     "heated-display",
@@ -39,25 +39,25 @@
     "version": 1
   },
   "dimensions": {
-    "width": 0.84,
-    "height": 0.84,
-    "depth": 0.6,
+    "width": 0.835,
+    "height": 0.9,
+    "depth": 0.635014,
     "unit": "meters"
   },
   "bounds": {
     "min": [
-      -0.42,
+      -0.4175,
       0.0,
-      -0.3
+      -0.317507
     ],
     "max": [
-      0.42,
-      0.84,
-      0.3
+      0.4175,
+      0.9,
+      0.317507
     ],
     "center": [
       0.0,
-      0.42,
+      0.45,
       0.0
     ]
   },
@@ -83,7 +83,7 @@
   "colors": [
     "red",
     "black",
-    "golden"
+    "chrome"
   ],
   "environment": [
     "indoor"
@@ -112,24 +112,24 @@
     "type": "box",
     "is_solid": true,
     "dimensions": [
-      0.84,
-      0.84,
-      0.6
+      0.835,
+      0.9,
+      0.635014
     ],
     "offset": [
       0.0,
-      0.42,
+      0.45,
       0.0
     ]
   },
   "geometry": {
-    "triangle_count": 6844,
-    "vertex_count": 9716,
+    "triangle_count": 8932,
+    "vertex_count": 12204,
     "mesh_count": 5,
-    "primitive_count": 19,
-    "material_count": 17,
+    "primitive_count": 25,
+    "material_count": 22,
     "texture_count": 0,
-    "file_size_bytes": 367828,
+    "file_size_bytes": 465480,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": true,
@@ -159,7 +159,7 @@
       "pivot": [
         0.0,
         0.44,
-        -0.28
+        -0.2975
       ]
     },
     {
@@ -171,22 +171,6 @@
   "material_slots": [
     {
       "id": "finish-1",
-      "material": "Black · Pizza by the Slice Display Case",
-      "properties": [
-        "base-color",
-        "roughness"
-      ]
-    },
-    {
-      "id": "finish-2",
-      "material": "Red trim · Pizza by the Slice Display Case",
-      "properties": [
-        "base-color",
-        "roughness"
-      ]
-    },
-    {
-      "id": "finish-3",
       "material": "Chrome · Pizza by the Slice Display Case",
       "properties": [
         "base-color",
@@ -194,8 +178,24 @@
       ]
     },
     {
+      "id": "finish-2",
+      "material": "Black · Pizza by the Slice Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Red trim · Pizza by the Slice Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
       "id": "finish-4",
-      "material": "Power light · Pizza by the Slice Display Case",
+      "material": "Vents · Pizza by the Slice Display Case",
       "properties": [
         "base-color",
         "roughness"
@@ -203,7 +203,7 @@
     },
     {
       "id": "finish-5",
-      "material": "Sign panel · Pizza by the Slice Display Case",
+      "material": "Pizza pans · Pizza by the Slice Display Case",
       "properties": [
         "base-color",
         "roughness"
@@ -219,14 +219,6 @@
     },
     {
       "id": "finish-7",
-      "material": "Pizza pans · Pizza by the Slice Display Case",
-      "properties": [
-        "base-color",
-        "roughness"
-      ]
-    },
-    {
-      "id": "finish-8",
       "material": "Pizza crust · Pizza by the Slice Display Case",
       "properties": [
         "base-color",
@@ -234,7 +226,7 @@
       ]
     },
     {
-      "id": "finish-9",
+      "id": "finish-8",
       "material": "Melted cheese · Pizza by the Slice Display Case",
       "properties": [
         "base-color",
@@ -242,7 +234,7 @@
       ]
     },
     {
-      "id": "finish-10",
+      "id": "finish-9",
       "material": "Pepperoni · Pizza by the Slice Display Case",
       "properties": [
         "base-color",
@@ -250,15 +242,7 @@
       ]
     },
     {
-      "id": "finish-11",
-      "material": "Green peppers · Pizza by the Slice Display Case",
-      "properties": [
-        "base-color",
-        "roughness"
-      ]
-    },
-    {
-      "id": "finish-12",
+      "id": "finish-10",
       "material": "Mushrooms · Pizza by the Slice Display Case",
       "properties": [
         "base-color",
@@ -266,7 +250,7 @@
       ]
     },
     {
-      "id": "finish-13",
+      "id": "finish-11",
       "material": "Black olives · Pizza by the Slice Display Case",
       "properties": [
         "base-color",
@@ -274,15 +258,23 @@
       ]
     },
     {
-      "id": "finish-14",
-      "material": "Basil · Pizza by the Slice Display Case",
+      "id": "finish-12",
+      "material": "Green peppers · Pizza by the Slice Display Case",
       "properties": [
         "base-color",
         "roughness"
       ]
     },
     {
-      "id": "finish-15",
+      "id": "finish-13",
+      "material": "Price tags · Pizza by the Slice Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
       "material": "Mozzarella · Pizza by the Slice Display Case",
       "properties": [
         "base-color",
@@ -290,8 +282,16 @@
       ]
     },
     {
+      "id": "finish-15",
+      "material": "Basil · Pizza by the Slice Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
       "id": "finish-16",
-      "material": "Clear glass · Pizza by the Slice Display Case",
+      "material": "Paper liner · Pizza by the Slice Display Case",
       "properties": [
         "base-color",
         "roughness"
@@ -299,7 +299,47 @@
     },
     {
       "id": "finish-17",
-      "material": "Heat lamp · Pizza by the Slice Display Case",
+      "material": "Server handle · Pizza by the Slice Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-18",
+      "material": "Paper plates · Pizza by the Slice Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-19",
+      "material": "Case glass · Pizza by the Slice Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-20",
+      "material": "Power light · Pizza by the Slice Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-21",
+      "material": "Lit sign · Pizza by the Slice Display Case",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-22",
+      "material": "Warming lights · Pizza by the Slice Display Case",
       "properties": [
         "base-color",
         "roughness"
@@ -329,8 +369,9 @@
       "static": false,
       "role": "display",
       "glow_materials": [
-        "Heat lamp · Pizza by the Slice Display Case",
-        "Power light · Pizza by the Slice Display Case"
+        "Lit sign · Pizza by the Slice Display Case",
+        "Power light · Pizza by the Slice Display Case",
+        "Warming lights · Pizza by the Slice Display Case"
       ],
       "glow_nodes": [
         "Glow"
@@ -345,13 +386,13 @@
     {
       "level": 1,
       "file": "low-poly-pizzeria-slice-display-case-lod1.glb",
-      "triangle_count": 5438,
+      "triangle_count": 7176,
       "screen_coverage_threshold": 0.25
     },
     {
       "level": 2,
       "file": "low-poly-pizzeria-slice-display-case-lod2.glb",
-      "triangle_count": 5078,
+      "triangle_count": 6424,
       "screen_coverage_threshold": 0.08
     }
   ],
@@ -381,7 +422,7 @@
       "pivot": [
         0.0,
         0.44,
-        -0.28
+        -0.2975
       ],
       "parent_part": null
     }

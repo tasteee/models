@@ -6,7 +6,7 @@
   "id": "e580ac15-4166-5c46-a0bf-e45cbd044c76",
   "name": "Low-Poly Taiko Drum on Stand",
   "slug": "low-poly-dojo-taiko-drum-stand",
-  "description": "Japanese taiko drum about 1 m tall tilted on a dark wood cradle stand: a red-lacquered barrel body with rows of iron tacks, rawhide heads with a red circle and black three-comma emblem, iron carry rings on the sides and two wooden sticks resting on the rail.",
+  "description": "Japanese taiko drum 1.2 m tall leaning back on a black-lacquered slant stand: a red-lacquered barrel body with rows of iron tacks and rawhide heads with a red circle and black three-comma emblem, cradled in two curved saddles with felt pads on slanted side rails, four splayed legs with brass shoes, collars and corner plates, arched cross rails with vermilion trim, purple tassels hanging from the iron carry rings and a small lacquered holder with a pair of bachi sticks.",
   "category": "decoration",
   "subcategories": [
     "dojo",
@@ -41,25 +41,25 @@
     "version": 1
   },
   "dimensions": {
-    "width": 0.629726,
-    "height": 1.064247,
-    "depth": 0.652462,
+    "width": 0.827,
+    "height": 1.122052,
+    "depth": 1.097874,
     "unit": "meters"
   },
   "bounds": {
     "min": [
-      -0.314863,
+      -0.4135,
       0.0,
-      -0.326231
+      -0.548937
     ],
     "max": [
-      0.314863,
-      1.064247,
-      0.326231
+      0.4135,
+      1.122052,
+      0.548937
     ],
     "center": [
       0.0,
-      0.532123,
+      0.561026,
       0.0
     ]
   },
@@ -80,12 +80,14 @@
   "materials": [
     "wood",
     "rawhide",
-    "iron"
+    "lacquer",
+    "brass"
   ],
   "colors": [
     "red",
-    "cream",
-    "black"
+    "black",
+    "gold",
+    "cream"
   ],
   "environment": [
     "indoor"
@@ -112,24 +114,24 @@
     "type": "box",
     "is_solid": true,
     "dimensions": [
-      0.629726,
-      1.064247,
-      0.652462
+      0.827,
+      1.122052,
+      1.097874
     ],
     "offset": [
       0.0,
-      0.532123,
+      0.561026,
       0.0
     ]
   },
   "geometry": {
-    "triangle_count": 4576,
-    "vertex_count": 4882,
+    "triangle_count": 7064,
+    "vertex_count": 8321,
     "mesh_count": 1,
-    "primitive_count": 9,
-    "material_count": 9,
+    "primitive_count": 13,
+    "material_count": 13,
     "texture_count": 0,
-    "file_size_bytes": 191892,
+    "file_size_bytes": 319916,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": false,
@@ -197,7 +199,7 @@
     },
     {
       "id": "finish-7",
-      "material": "Stand · Taiko Drum on Stand",
+      "material": "Black lacquer · Taiko Drum on Stand",
       "properties": [
         "base-color",
         "roughness"
@@ -205,7 +207,7 @@
     },
     {
       "id": "finish-8",
-      "material": "Cradle pads · Taiko Drum on Stand",
+      "material": "Vermilion lacquer · Taiko Drum on Stand",
       "properties": [
         "base-color",
         "roughness"
@@ -213,7 +215,39 @@
     },
     {
       "id": "finish-9",
+      "material": "Brass fittings · Taiko Drum on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Cradle felt · Taiko Drum on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Purple tassel · Taiko Drum on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
       "material": "Drumsticks · Taiko Drum on Stand",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Stick grips · Taiko Drum on Stand",
       "properties": [
         "base-color",
         "roughness"
@@ -248,13 +282,13 @@
     {
       "level": 1,
       "file": "low-poly-dojo-taiko-drum-stand-lod1.glb",
-      "triangle_count": 3770,
+      "triangle_count": 6034,
       "screen_coverage_threshold": 0.25
     },
     {
       "level": 2,
       "file": "low-poly-dojo-taiko-drum-stand-lod2.glb",
-      "triangle_count": 3024,
+      "triangle_count": 4520,
       "screen_coverage_threshold": 0.08
     }
   ],

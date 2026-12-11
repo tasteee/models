@@ -6,7 +6,7 @@
   "id": "869d9d62-a316-5dc7-bed8-af1487d289ca",
   "name": "Low-Poly Pipe Periscope on Post",
   "slug": "low-poly-treehouse-pipe-periscope-post",
-  "description": "Homemade backyard periscope 2 m tall: a green pipe with yellow tape bands and elbows at both ends, a mirror window looking forward at the top and an eyepiece looking back at the bottom, clamped to a wooden post on crossed feet with braces, and a step crate behind. The periscope turns on its post.",
+  "description": "Kid-built backyard lookout periscope 2.4 m tall: a chunky striped post braced and rope-lashed on an upturned crate platform with a LOOKOUT sign and a step crate behind, holding a blue painted pipe with stars and stripes, white elbow fittings, a red hood with a yellow visor and a mirror window looking forward, an eyepiece with red-gripped handles looking back and a red pennant on top, plus a red bucket and toy binoculars on the deck. The periscope turns in its clamps.",
   "category": "toys",
   "subcategories": [
     "treehouse",
@@ -40,25 +40,25 @@
     "version": 1
   },
   "dimensions": {
-    "width": 0.9,
-    "height": 2.065,
-    "depth": 1.005,
+    "width": 1.06,
+    "height": 2.601,
+    "depth": 1.16,
     "unit": "meters"
   },
   "bounds": {
     "min": [
-      -0.45,
+      -0.53,
       0.0,
-      -0.5025
+      -0.58
     ],
     "max": [
-      0.45,
-      2.065,
-      0.5025
+      0.53,
+      2.601,
+      0.58
     ],
     "center": [
       0.0,
-      1.0325,
+      1.3005,
       0.0
     ]
   },
@@ -82,7 +82,8 @@
     "glass"
   ],
   "colors": [
-    "green",
+    "blue",
+    "red",
     "yellow",
     "brown"
   ],
@@ -112,24 +113,24 @@
     "type": "box",
     "is_solid": true,
     "dimensions": [
-      0.9,
-      2.065,
-      1.005
+      1.06,
+      2.601,
+      1.16
     ],
     "offset": [
       0.0,
-      1.0325,
+      1.3005,
       0.0
     ]
   },
   "geometry": {
-    "triangle_count": 1096,
-    "vertex_count": 1356,
+    "triangle_count": 5736,
+    "vertex_count": 7957,
     "mesh_count": 3,
-    "primitive_count": 8,
-    "material_count": 7,
+    "primitive_count": 20,
+    "material_count": 15,
     "texture_count": 0,
-    "file_size_bytes": 57272,
+    "file_size_bytes": 304092,
     "has_animations": false,
     "has_skinning": false,
     "uses_transparency": true,
@@ -151,12 +152,13 @@
       "pivot": [
         0.0,
         0.0,
-        0.1625
+        0.132
       ]
     },
     {
       "id": "glass",
-      "node": "Glass"
+      "node": "Glass",
+      "parent_part": "periscope"
     }
   ],
   "material_slots": [
@@ -170,22 +172,6 @@
     },
     {
       "id": "finish-2",
-      "material": "Plank wood · Pipe Periscope on Post",
-      "properties": [
-        "base-color",
-        "roughness"
-      ]
-    },
-    {
-      "id": "finish-3",
-      "material": "Galvanized metal · Pipe Periscope on Post",
-      "properties": [
-        "base-color",
-        "roughness"
-      ]
-    },
-    {
-      "id": "finish-4",
       "material": "Pale planks · Pipe Periscope on Post",
       "properties": [
         "base-color",
@@ -193,8 +179,24 @@
       ]
     },
     {
+      "id": "finish-3",
+      "material": "Plank wood · Pipe Periscope on Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Crate shadow · Pipe Periscope on Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
       "id": "finish-5",
-      "material": "Mirror glass · Pipe Periscope on Post",
+      "material": "Blue paint · Pipe Periscope on Post",
       "properties": [
         "base-color",
         "roughness"
@@ -202,7 +204,7 @@
     },
     {
       "id": "finish-6",
-      "material": "Green pipe · Pipe Periscope on Post",
+      "material": "Yellow paint · Pipe Periscope on Post",
       "properties": [
         "base-color",
         "roughness"
@@ -210,7 +212,71 @@
     },
     {
       "id": "finish-7",
-      "material": "Yellow paint · Pipe Periscope on Post",
+      "material": "Galvanized metal · Pipe Periscope on Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Red paint · Pipe Periscope on Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Rope · Pipe Periscope on Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "White paint · Pipe Periscope on Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Green paint · Pipe Periscope on Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Dark metal · Pipe Periscope on Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Mirror glass · Pipe Periscope on Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Blue pipe · Pipe Periscope on Post",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Pipe fittings · Pipe Periscope on Post",
       "properties": [
         "base-color",
         "roughness"
@@ -248,13 +314,13 @@
     {
       "level": 1,
       "file": "low-poly-treehouse-pipe-periscope-post-lod1.glb",
-      "triangle_count": 824,
+      "triangle_count": 4946,
       "screen_coverage_threshold": 0.25
     },
     {
       "level": 2,
       "file": "low-poly-treehouse-pipe-periscope-post-lod2.glb",
-      "triangle_count": 604,
+      "triangle_count": 3172,
       "screen_coverage_threshold": 0.08
     }
   ],
@@ -284,7 +350,7 @@
       "pivot": [
         0.0,
         0.0,
-        0.1625
+        0.132
       ],
       "parent_part": null
     }
