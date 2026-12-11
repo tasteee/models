@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "8e95fe06-e23a-57c5-a94b-c5763db18e00",
+  "slug": "lived-roadside-community-bulletin",
+  "name": "Roofed community bulletin board",
+  "description": "Roofed community bulletin board with period-neutral surface details and meter scale.",
+  "category": "signage",
+  "subcategories": [
+    "shop-signs"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "roadside",
+    "Comanche",
+    "Roofed community bulletin board"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.973,
+    "height": 1.713,
+    "depth": 0.277,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.4865,
+      0.0,
+      -0.085
+    ],
+    "max": [
+      0.4865,
+      1.713,
+      0.192
+    ],
+    "center": [
+      0.0,
+      0.8565,
+      0.0535
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "rubber",
+    "wood",
+    "paper"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "orange",
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "lived-roadside-community-bulletin::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 884,
+    "vertex_count": 1956,
+    "mesh_count": 41,
+    "primitive_count": 41,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 97112,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "lived-roadside-community-bulletin.glb",
+    "thumbnail": "lived-roadside-community-bulletin.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Front faces glTF +Z. Origin is support-surface height at the horizontal center.",
+      "mount_node": "lived-roadside-community-bulletin::ground",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

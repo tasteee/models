@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "f40f357b-912b-570c-92af-e6574c703cf5",
+  "slug": "lived-roadside-newspaper-box",
+  "name": "Single-copy newspaper box",
+  "description": "Single-copy newspaper box with period-neutral surface details and meter scale.",
+  "category": "containers",
+  "subcategories": [
+    "boxes"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "outdoor"
+  ],
+  "aliases": [
+    "roadside",
+    "Comanche",
+    "Single-copy newspaper box"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.392,
+    "height": 0.9525,
+    "depth": 0.447,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.196,
+      0.0,
+      -0.185
+    ],
+    "max": [
+      0.196,
+      0.9525,
+      0.262
+    ],
+    "center": [
+      0.0,
+      0.47625,
+      0.0385
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic",
+    "paper"
+  ],
+  "colors": [
+    "gray",
+    "brown",
+    "orange",
+    "green",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "ground",
+      "type": "attachment",
+      "node": "lived-roadside-newspaper-box::ground",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 632,
+    "vertex_count": 1344,
+    "mesh_count": 22,
+    "primitive_count": 22,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 62488,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "lived-roadside-newspaper-box.glb",
+    "thumbnail": "lived-roadside-newspaper-box.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Front faces glTF +Z. Origin is support-surface height at the horizontal center.",
+      "mount_node": "lived-roadside-newspaper-box::ground",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}

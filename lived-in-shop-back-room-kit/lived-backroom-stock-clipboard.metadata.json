@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 3,
+  "version": 1,
+  "id": "ce90ed1d-dbee-59a8-9cdb-e66258517e38",
+  "slug": "lived-backroom-stock-clipboard",
+  "name": "Stock count clipboard",
+  "description": "Stock count clipboard with period-neutral surface details and meter scale.",
+  "category": "tools",
+  "subcategories": [
+    "hand-tools"
+  ],
+  "tags": [
+    "modular",
+    "low-poly",
+    "ChatGPT",
+    "indoor"
+  ],
+  "aliases": [
+    "back room",
+    "Comanche",
+    "Stock count clipboard"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.233,
+    "height": 0.334,
+    "depth": 0.047,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1165,
+      -0.167,
+      -0.0005
+    ],
+    "max": [
+      0.1165,
+      0.167,
+      0.0465
+    ],
+    "center": [
+      0.0,
+      0.0,
+      0.023
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "authored-attachment-datum",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood",
+    "paper"
+  ],
+  "colors": [
+    "brown",
+    "orange",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "attachment_points": [
+    {
+      "id": "wall-mount",
+      "type": "wall-mount",
+      "node": "lived-backroom-stock-clipboard::wall-mount",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  ],
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 336,
+    "vertex_count": 696,
+    "mesh_count": 16,
+    "primitive_count": 16,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 36924,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "lived-backroom-stock-clipboard.glb",
+    "thumbnail": "lived-backroom-stock-clipboard.webp"
+  },
+  "extensions": {
+    "fit": {
+      "note": "Front faces glTF +Z. Origin is the center of the wall plane unless noted: the cubbies origin is bottom-center.",
+      "mount_node": "lived-backroom-stock-clipboard::wall-mount",
+      "static_art_only": true
+    }
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "provenance": {
+    "creation_method": "Original low-poly Blender game art; illustrative, nonfunctional props."
+  }
+}
