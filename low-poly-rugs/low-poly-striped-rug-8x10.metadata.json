@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "9e9aa747-14bd-512a-b952-eac31158b6e2",
+  "name": "Low-Poly Striped Area Rug 8x10",
+  "slug": "low-poly-striped-rug-8x10",
+  "description": "8x10 ft cream area rug with charcoal bands of three widths.",
+  "category": "textiles",
+  "subcategories": [
+    "rugs"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "living-room",
+    "dining-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "area rug",
+    "striped rug",
+    "large rug",
+    "Striped Area Rug 8x10"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.44,
+    "height": 0.014,
+    "depth": 3.05,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.22,
+      0.0,
+      -1.525
+    ],
+    "max": [
+      1.22,
+      0.014,
+      1.525
+    ],
+    "center": [
+      0.0,
+      0.007,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "white",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false,
+    "dimensions": [
+      2.44,
+      0.014,
+      3.05
+    ],
+    "offset": [
+      0.0,
+      0.007,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": true,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 96,
+    "vertex_count": 192,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 8108,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-striped-rug-8x10.glb",
+    "thumbnail": "low-poly-striped-rug-8x10.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Field"
+    },
+    {
+      "id": "part-2",
+      "node": "Stripes"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Field · Striped Area Rug 8x10",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Stripes · Striped Area Rug 8x10",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-striped-rug-8x10.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "area-rugs",
+      "design_id": "RG-02",
+      "shape": "8x10",
+      "static": true,
+      "image_materials": [
+        "Field · Striped Area Rug 8x10"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-striped-rug-8x10-lod1.glb",
+      "triangle_count": 96,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-striped-rug-8x10-lod2.glb",
+      "triangle_count": 96,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-rugs",
+    "collection_ids": [
+      "low-poly-rugs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

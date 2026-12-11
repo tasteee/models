@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "9e589e67-76a0-5b0b-8316-269203f6748a",
+  "name": "Low-Poly Roller Shade",
+  "slug": "low-poly-roller-shade",
+  "description": "Gray roller shade, half lowered, in a white cassette inside the 36x48 in window. The origin is the window sill.",
+  "category": "textiles",
+  "subcategories": [
+    "blinds"
+  ],
+  "tags": [
+    "indoor",
+    "window",
+    "modern",
+    "office",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "roller blind",
+    "roller shade",
+    "window shade",
+    "Roller Shade"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.9,
+    "height": 0.865,
+    "depth": 0.06,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.45,
+      0.354,
+      0.005
+    ],
+    "max": [
+      0.45,
+      1.219,
+      0.065
+    ],
+    "center": [
+      0.0,
+      0.7865,
+      0.035
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "window-sill-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.9,
+      0.865,
+      0.06
+    ],
+    "offset": [
+      0.0,
+      0.7865,
+      0.035
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 214,
+    "vertex_count": 304,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 12660,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-roller-shade.glb",
+    "thumbnail": "low-poly-roller-shade.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Bottom bar"
+    },
+    {
+      "id": "part-2",
+      "node": "Cassette"
+    },
+    {
+      "id": "part-3",
+      "node": "Pull cord"
+    },
+    {
+      "id": "part-4",
+      "node": "Shade"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bottom bar · Roller Shade",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cassette · Roller Shade",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Pull cord · Roller Shade",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Shade · Roller Shade",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-roller-shade.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "office",
+      "family": "blinds",
+      "design_id": "WT-05",
+      "shape": "roller",
+      "static": true,
+      "suggested_mount_height_m": 0.914,
+      "image_materials": [
+        "Shade · Roller Shade"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-roller-shade-lod1.glb",
+      "triangle_count": 186,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-roller-shade-lod2.glb",
+      "triangle_count": 186,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-window-treatments",
+    "collection_ids": [
+      "low-poly-window-treatments"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

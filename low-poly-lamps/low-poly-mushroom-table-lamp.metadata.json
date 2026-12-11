@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b36e8049-2e84-5e7e-a08e-f010618a2797",
+  "name": "Low-Poly Mushroom Table Lamp",
+  "slug": "low-poly-mushroom-table-lamp",
+  "description": "White mushroom table lamp with an opal glass dome shade.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps",
+    "table-lamps"
+  ],
+  "tags": [
+    "indoor",
+    "retro",
+    "bedroom",
+    "living-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "mushroom lamp",
+    "bedside lamp",
+    "table lamp",
+    "Mushroom Table Lamp"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.32,
+    "height": 0.335,
+    "depth": 0.32,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.16,
+      0.0,
+      -0.16
+    ],
+    "max": [
+      0.16,
+      0.335,
+      0.16
+    ],
+    "center": [
+      0.0,
+      0.1675,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "ceramic",
+    "glass"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.32,
+      0.335,
+      0.32
+    ],
+    "offset": [
+      0.0,
+      0.1675,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 416,
+    "vertex_count": 510,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 19964,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-mushroom-table-lamp.glb",
+    "thumbnail": "low-poly-mushroom-table-lamp.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Base"
+    },
+    {
+      "id": "part-2",
+      "node": "Bulb"
+    },
+    {
+      "id": "part-3",
+      "node": "Shade"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Base · Mushroom Table Lamp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bulb · Mushroom Table Lamp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Shade · Mushroom Table Lamp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-mushroom-table-lamp.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "table-lamps",
+      "design_id": "LA-08",
+      "shape": "mushroom",
+      "static": true,
+      "emissive_parts": [
+        "Bulb"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-mushroom-table-lamp-lod1.glb",
+      "triangle_count": 308,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-mushroom-table-lamp-lod2.glb",
+      "triangle_count": 208,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-lamps",
+    "collection_ids": [
+      "low-poly-lamps"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "lights": [
+    {
+      "id": "light-1",
+      "type": "point",
+      "position": [
+        0,
+        0.215,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "intensity": 450.0,
+      "intensity_unit": "lumen",
+      "color": [
+        1.0,
+        0.84,
+        0.62
+      ],
+      "temperature_k": 2700,
+      "range_m": 5,
+      "casts_shadow": true,
+      "enabled": true,
+      "node": "Bulb",
+      "emissive_material": "Bulb · Mushroom Table Lamp"
+    }
+  ]
+}

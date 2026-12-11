@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b56d5979-23e0-5aeb-8694-42b91f4fd1d6",
+  "name": "Low-Poly Large Square Canvas",
+  "slug": "low-poly-large-square-canvas",
+  "description": "1 m square canvas in a black floater frame. The front face is its own material, Art, with 0 to 1 UVs.",
+  "category": "decoration",
+  "subcategories": [
+    "art"
+  ],
+  "tags": [
+    "indoor",
+    "wall-mounted",
+    "art",
+    "modern",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "canvas",
+    "large art",
+    "abstract painting",
+    "Large Square Canvas"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.05,
+    "height": 1.05,
+    "depth": 0.045,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.525,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.525,
+      1.05,
+      0.045
+    ],
+    "center": [
+      0.0,
+      0.525,
+      0.0225
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-plane-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "black",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.05,
+      1.05,
+      0.045
+    ],
+    "offset": [
+      0.0,
+      0.525,
+      0.0225
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 68,
+    "vertex_count": 120,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 6648,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-large-square-canvas.glb",
+    "thumbnail": "low-poly-large-square-canvas.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Art"
+    },
+    {
+      "id": "part-2",
+      "node": "Frame back"
+    },
+    {
+      "id": "part-3",
+      "node": "Canvas edges"
+    },
+    {
+      "id": "part-4",
+      "node": "Floater frame"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Art · Large Square Canvas",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Frame back · Large Square Canvas",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Canvas edges · Large Square Canvas",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Floater frame · Large Square Canvas",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-large-square-canvas.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "wall-art",
+      "design_id": "WD-03",
+      "shape": "square",
+      "static": true,
+      "suggested_mount_height_m": 0.95,
+      "image_materials": [
+        "Art · Large Square Canvas"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-large-square-canvas-lod1.glb",
+      "triangle_count": 68,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-large-square-canvas-lod2.glb",
+      "triangle_count": 68,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-wall-decor",
+    "collection_ids": [
+      "low-poly-wall-decor"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

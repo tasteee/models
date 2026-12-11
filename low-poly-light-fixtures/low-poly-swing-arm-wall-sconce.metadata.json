@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "613352bf-d763-536e-8f3b-59b55c849a4c",
+  "name": "Low-Poly Swing-Arm Wall Sconce",
+  "slug": "low-poly-swing-arm-wall-sconce",
+  "description": "Brass swing-arm wall sconce with a small linen shade for beside a bed or reading chair; the origin is the bottom of the wall plate.",
+  "category": "lighting",
+  "subcategories": [
+    "wall-lights",
+    "sconces"
+  ],
+  "tags": [
+    "indoor",
+    "traditional",
+    "bedroom",
+    "wall-mounted",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "wall sconce",
+    "reading light",
+    "bedside sconce",
+    "Swing-Arm Wall Sconce"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.22,
+    "height": 0.26,
+    "depth": 0.467242,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.11,
+      0.02,
+      0.0
+    ],
+    "max": [
+      0.11,
+      0.28,
+      0.467242
+    ],
+    "center": [
+      0.0,
+      0.15,
+      0.233621
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-plane-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "fabric"
+  ],
+  "colors": [
+    "gold",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.22,
+      0.26,
+      0.467242
+    ],
+    "offset": [
+      0.0,
+      0.15,
+      0.233621
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 558,
+    "vertex_count": 685,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 26724,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-swing-arm-wall-sconce.glb",
+    "thumbnail": "low-poly-swing-arm-wall-sconce.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Arm"
+    },
+    {
+      "id": "part-2",
+      "node": "Bulb"
+    },
+    {
+      "id": "part-3",
+      "node": "Wall plate"
+    },
+    {
+      "id": "part-4",
+      "node": "Shade"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Arm · Swing-Arm Wall Sconce",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bulb · Swing-Arm Wall Sconce",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Wall plate · Swing-Arm Wall Sconce",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Shade · Swing-Arm Wall Sconce",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-swing-arm-wall-sconce.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "wall-sconces",
+      "design_id": "LF-06",
+      "shape": "swing-arm",
+      "static": true,
+      "suggested_mount_height_m": 1.2,
+      "emissive_parts": [
+        "Bulb"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-swing-arm-wall-sconce-lod1.glb",
+      "triangle_count": 420,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-swing-arm-wall-sconce-lod2.glb",
+      "triangle_count": 312,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-light-fixtures",
+    "collection_ids": [
+      "low-poly-light-fixtures"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "lights": [
+    {
+      "id": "light-1",
+      "type": "point",
+      "position": [
+        0,
+        0.2,
+        0.36
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "intensity": 450.0,
+      "intensity_unit": "lumen",
+      "color": [
+        1.0,
+        0.84,
+        0.62
+      ],
+      "temperature_k": 2700,
+      "range_m": 5,
+      "casts_shadow": true,
+      "enabled": true,
+      "node": "Bulb",
+      "emissive_material": "Bulb · Swing-Arm Wall Sconce"
+    }
+  ]
+}

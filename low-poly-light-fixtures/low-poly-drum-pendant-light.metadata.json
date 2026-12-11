@@ -1,0 +1,264 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "061300ab-03b3-5c27-9103-2674526de78e",
+  "name": "Low-Poly Drum Pendant Light",
+  "slug": "low-poly-drum-pendant-light",
+  "description": "Large linen drum pendant with an opal diffuser on a nickel cord and canopy.",
+  "category": "lighting",
+  "subcategories": [
+    "ceiling-lights",
+    "pendant-lights"
+  ],
+  "tags": [
+    "indoor",
+    "transitional",
+    "bedroom",
+    "living-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "drum light",
+    "drum pendant",
+    "fabric pendant",
+    "Drum Pendant Light"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.64,
+    "height": 0.96,
+    "depth": 0.64,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.32,
+      -0.96,
+      -0.32
+    ],
+    "max": [
+      0.32,
+      0.0,
+      0.32
+    ],
+    "center": [
+      0.0,
+      -0.48,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ceiling-plane-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ceiling"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.64,
+      0.96,
+      0.64
+    ],
+    "offset": [
+      0.0,
+      -0.48,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 600,
+    "vertex_count": 724,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 28048,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-drum-pendant-light.glb",
+    "thumbnail": "low-poly-drum-pendant-light.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Bulb"
+    },
+    {
+      "id": "part-2",
+      "node": "Canopy and cord"
+    },
+    {
+      "id": "part-3",
+      "node": "Diffuser"
+    },
+    {
+      "id": "part-4",
+      "node": "Shade"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bulb · Drum Pendant Light",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Canopy and cord · Drum Pendant Light",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Diffuser · Drum Pendant Light",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Shade · Drum Pendant Light",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-drum-pendant-light.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "pendant-lights",
+      "design_id": "LF-03",
+      "shape": "drum",
+      "static": true,
+      "emissive_parts": [
+        "Bulb"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-drum-pendant-light-lod1.glb",
+      "triangle_count": 448,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-drum-pendant-light-lod2.glb",
+      "triangle_count": 296,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-light-fixtures",
+    "collection_ids": [
+      "low-poly-light-fixtures"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "lights": [
+    {
+      "id": "light-1",
+      "type": "point",
+      "position": [
+        0,
+        -0.78,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "intensity": 1800.0,
+      "intensity_unit": "lumen",
+      "color": [
+        1.0,
+        0.84,
+        0.62
+      ],
+      "temperature_k": 2700,
+      "range_m": 5,
+      "casts_shadow": true,
+      "enabled": true,
+      "node": "Bulb",
+      "emissive_material": "Bulb · Drum Pendant Light"
+    }
+  ]
+}

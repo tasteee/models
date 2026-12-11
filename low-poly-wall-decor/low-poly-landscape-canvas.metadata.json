@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "69118e36-f0fa-5217-941f-569b32be3bfa",
+  "name": "Low-Poly Landscape Canvas",
+  "slug": "low-poly-landscape-canvas",
+  "description": "90x60 cm gallery-wrapped canvas. The front face is its own material, Art, with 0 to 1 UVs, so any image can be set in code.",
+  "category": "decoration",
+  "subcategories": [
+    "art"
+  ],
+  "tags": [
+    "indoor",
+    "wall-mounted",
+    "art",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "canvas",
+    "wall art",
+    "painting",
+    "Landscape Canvas"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.9,
+    "height": 0.6,
+    "depth": 0.037,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.45,
+      0.0,
+      0.0
+    ],
+    "max": [
+      0.45,
+      0.6,
+      0.037
+    ],
+    "center": [
+      0.0,
+      0.3,
+      0.0185
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-plane-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "wood"
+  ],
+  "colors": [
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.9,
+      0.6,
+      0.037
+    ],
+    "offset": [
+      0.0,
+      0.3,
+      0.0185
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 24,
+    "vertex_count": 48,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 3076,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-landscape-canvas.glb",
+    "thumbnail": "low-poly-landscape-canvas.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Art"
+    },
+    {
+      "id": "part-2",
+      "node": "Canvas edges"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Art · Landscape Canvas",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Canvas edges · Landscape Canvas",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-landscape-canvas.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "wall-art",
+      "design_id": "WD-01",
+      "shape": "landscape",
+      "static": true,
+      "suggested_mount_height_m": 1.15,
+      "image_materials": [
+        "Art · Landscape Canvas"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-landscape-canvas-lod1.glb",
+      "triangle_count": 24,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-landscape-canvas-lod2.glb",
+      "triangle_count": 24,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-wall-decor",
+    "collection_ids": [
+      "low-poly-wall-decor"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "f02d7a13-8896-5d88-ad4c-646733d99757",
+  "name": "Low-Poly Kentia Palm",
+  "slug": "low-poly-kentia-palm",
+  "description": "Kentia palm with seven arching fronds in a black pot, about 1.6 m tall.",
+  "category": "vegetation",
+  "subcategories": [
+    "houseplants"
+  ],
+  "tags": [
+    "indoor",
+    "plant",
+    "houseplant",
+    "palm",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "kentia palm",
+    "indoor palm",
+    "parlor palm",
+    "Kentia Palm"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.742399,
+    "height": 1.437668,
+    "depth": 1.714566,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.874712,
+      0.0,
+      -0.931213
+    ],
+    "max": [
+      0.867687,
+      1.437668,
+      0.783353
+    ],
+    "center": [
+      -0.003513,
+      0.718834,
+      -0.07393
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plant",
+    "ceramic"
+  ],
+  "colors": [
+    "green",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.742399,
+      1.437668,
+      1.714566
+    ],
+    "offset": [
+      -0.003513,
+      0.718834,
+      -0.07393
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 4222,
+    "vertex_count": 5808,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 191932,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-kentia-palm.glb",
+    "thumbnail": "low-poly-kentia-palm.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Leaves"
+    },
+    {
+      "id": "part-2",
+      "node": "Pot"
+    },
+    {
+      "id": "part-3",
+      "node": "Soil"
+    },
+    {
+      "id": "part-4",
+      "node": "Stems"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Leaves · Kentia Palm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Pot · Kentia Palm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Soil · Kentia Palm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Stems · Kentia Palm",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-kentia-palm.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "houseplants",
+      "design_id": "HP-07",
+      "shape": "palm",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-kentia-palm-lod1.glb",
+      "triangle_count": 2362,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-kentia-palm-lod2.glb",
+      "triangle_count": 1534,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-houseplants",
+    "collection_ids": [
+      "low-poly-houseplants"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

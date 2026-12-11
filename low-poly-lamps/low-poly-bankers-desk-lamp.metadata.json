@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "8416a6cf-dc43-5747-a435-3c9747295273",
+  "name": "Low-Poly Banker's Desk Lamp",
+  "slug": "low-poly-bankers-desk-lamp",
+  "description": "Classic banker's desk lamp: brass base and stem with a green glass half-round shade over a tube bulb.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps",
+    "desk-lamps"
+  ],
+  "tags": [
+    "indoor",
+    "traditional",
+    "office",
+    "library",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "banker's lamp",
+    "desk lamp",
+    "library lamp",
+    "Banker's Desk Lamp"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.32,
+    "height": 0.425,
+    "depth": 0.15,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.16,
+      0.0,
+      -0.075
+    ],
+    "max": [
+      0.16,
+      0.425,
+      0.075
+    ],
+    "center": [
+      0.0,
+      0.2125,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "gold",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "tabletop",
+      "shelf",
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.32,
+      0.425,
+      0.15
+    ],
+    "offset": [
+      0.0,
+      0.2125,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 112,
+    "vertex_count": 178,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 8892,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-bankers-desk-lamp.glb",
+    "thumbnail": "low-poly-bankers-desk-lamp.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Base"
+    },
+    {
+      "id": "part-2",
+      "node": "Bulb"
+    },
+    {
+      "id": "part-3",
+      "node": "Shade"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Base · Banker's Desk Lamp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bulb · Banker's Desk Lamp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Shade · Banker's Desk Lamp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-bankers-desk-lamp.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "office",
+      "family": "desk-lamps",
+      "design_id": "LA-06",
+      "shape": "bankers",
+      "static": true,
+      "emissive_parts": [
+        "Bulb"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-bankers-desk-lamp-lod1.glb",
+      "triangle_count": 92,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-bankers-desk-lamp-lod2.glb",
+      "triangle_count": 72,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-lamps",
+    "collection_ids": [
+      "low-poly-lamps"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "lights": [
+    {
+      "id": "light-1",
+      "type": "point",
+      "position": [
+        0,
+        0.33,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "intensity": 500,
+      "intensity_unit": "lumen",
+      "color": [
+        1.0,
+        0.84,
+        0.62
+      ],
+      "temperature_k": 2700,
+      "range_m": 5,
+      "casts_shadow": true,
+      "enabled": true,
+      "node": "Bulb",
+      "emissive_material": "Bulb · Banker's Desk Lamp"
+    }
+  ]
+}

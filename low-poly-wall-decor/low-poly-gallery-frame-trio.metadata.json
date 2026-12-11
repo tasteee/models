@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "0d16a511-66da-51c5-a0b2-61f120ffedc3",
+  "name": "Low-Poly Gallery Frame Trio",
+  "slug": "low-poly-gallery-frame-trio",
+  "description": "Three 30x40 cm black frames with white mats, hung as a group. Each print has its own material (Art left, Art center, Art right) with 0 to 1 UVs.",
+  "category": "decoration",
+  "subcategories": [
+    "art"
+  ],
+  "tags": [
+    "indoor",
+    "wall-mounted",
+    "art",
+    "gallery-wall",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "gallery wall",
+    "picture frames",
+    "frame set",
+    "Gallery Frame Trio"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.06,
+    "height": 0.46,
+    "depth": 0.025,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.53,
+      -0.0,
+      0.0
+    ],
+    "max": [
+      0.53,
+      0.46,
+      0.025
+    ],
+    "center": [
+      0.0,
+      0.23,
+      0.0125
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-plane-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "paper"
+  ],
+  "colors": [
+    "black",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.06,
+      0.46,
+      0.025
+    ],
+    "offset": [
+      0.0,
+      0.23,
+      0.0125
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 228,
+    "vertex_count": 360,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 12472,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-gallery-frame-trio.glb",
+    "thumbnail": "low-poly-gallery-frame-trio.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Art center"
+    },
+    {
+      "id": "part-2",
+      "node": "Art left"
+    },
+    {
+      "id": "part-3",
+      "node": "Art right"
+    },
+    {
+      "id": "part-4",
+      "node": "Frames"
+    },
+    {
+      "id": "part-5",
+      "node": "Mats"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Art center · Gallery Frame Trio",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Art left · Gallery Frame Trio",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Art right · Gallery Frame Trio",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Frames · Gallery Frame Trio",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Mats · Gallery Frame Trio",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-gallery-frame-trio.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "hallway",
+      "family": "wall-art",
+      "design_id": "WD-05",
+      "shape": "trio",
+      "static": true,
+      "suggested_mount_height_m": 1.25,
+      "image_materials": [
+        "Art center · Gallery Frame Trio",
+        "Art left · Gallery Frame Trio",
+        "Art right · Gallery Frame Trio"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-gallery-frame-trio-lod1.glb",
+      "triangle_count": 228,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-gallery-frame-trio-lod2.glb",
+      "triangle_count": 228,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-wall-decor",
+    "collection_ids": [
+      "low-poly-wall-decor"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

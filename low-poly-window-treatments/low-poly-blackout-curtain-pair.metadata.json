@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2de91b1d-4e3b-57bd-b14c-a04d053b1381",
+  "name": "Low-Poly Blackout Curtain Pair",
+  "slug": "low-poly-blackout-curtain-pair",
+  "description": "Floor-length navy blackout curtain pair, drawn closed, on a brass rod 2.3 m up. The origin is on the floor at the wall.",
+  "category": "textiles",
+  "subcategories": [
+    "curtains"
+  ],
+  "tags": [
+    "indoor",
+    "wall-mounted",
+    "window",
+    "bedroom",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "blackout curtains",
+    "drapes",
+    "curtains",
+    "Blackout Curtain Pair"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.692,
+    "height": 2.316,
+    "depth": 0.135,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.846,
+      0.01,
+      0.0
+    ],
+    "max": [
+      0.846,
+      2.326,
+      0.135
+    ],
+    "center": [
+      0.0,
+      1.168,
+      0.0675
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "wall-plane-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "blue",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.692,
+      2.316,
+      0.135
+    ],
+    "offset": [
+      0.0,
+      1.168,
+      0.0675
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 614,
+    "vertex_count": 803,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 28352,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-blackout-curtain-pair.glb",
+    "thumbnail": "low-poly-blackout-curtain-pair.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Panels"
+    },
+    {
+      "id": "part-2",
+      "node": "Rod"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Panels · Blackout Curtain Pair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Rod · Blackout Curtain Pair",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-blackout-curtain-pair.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "curtains",
+      "design_id": "WT-02",
+      "shape": "pair-closed",
+      "static": true,
+      "suggested_mount_height_m": 0.0
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-blackout-curtain-pair-lod1.glb",
+      "triangle_count": 460,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-blackout-curtain-pair-lod2.glb",
+      "triangle_count": 360,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-window-treatments",
+    "collection_ids": [
+      "low-poly-window-treatments"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

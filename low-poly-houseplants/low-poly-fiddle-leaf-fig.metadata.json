@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b7021d86-99a0-5837-8a60-c7b30ae30d68",
+  "name": "Low-Poly Fiddle-Leaf Fig",
+  "slug": "low-poly-fiddle-leaf-fig",
+  "description": "Tall fiddle-leaf fig, about 1.7 m, with broad leaves up a single trunk in a woven basket.",
+  "category": "vegetation",
+  "subcategories": [
+    "houseplants"
+  ],
+  "tags": [
+    "indoor",
+    "plant",
+    "houseplant",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "fiddle leaf fig",
+    "indoor tree",
+    "ficus",
+    "Fiddle-Leaf Fig"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.511247,
+    "height": 1.512395,
+    "depth": 0.524524,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.232168,
+      0.0,
+      -0.284157
+    ],
+    "max": [
+      0.279079,
+      1.512395,
+      0.240367
+    ],
+    "center": [
+      0.023456,
+      0.756197,
+      -0.021895
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plant",
+    "wicker"
+  ],
+  "colors": [
+    "green",
+    "tan"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.511247,
+      1.512395,
+      0.524524
+    ],
+    "offset": [
+      0.023456,
+      0.756197,
+      -0.021895
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1752,
+    "vertex_count": 2600,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 88212,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-fiddle-leaf-fig.glb",
+    "thumbnail": "low-poly-fiddle-leaf-fig.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Basket bands"
+    },
+    {
+      "id": "part-2",
+      "node": "Leaves"
+    },
+    {
+      "id": "part-3",
+      "node": "Basket"
+    },
+    {
+      "id": "part-4",
+      "node": "Soil"
+    },
+    {
+      "id": "part-5",
+      "node": "Trunk"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Basket bands · Fiddle-Leaf Fig",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Leaves · Fiddle-Leaf Fig",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Basket · Fiddle-Leaf Fig",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Soil · Fiddle-Leaf Fig",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Trunk · Fiddle-Leaf Fig",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-fiddle-leaf-fig.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "houseplants",
+      "design_id": "HP-03",
+      "shape": "tree",
+      "static": true
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-fiddle-leaf-fig-lod1.glb",
+      "triangle_count": 1280,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-fiddle-leaf-fig-lod2.glb",
+      "triangle_count": 908,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-houseplants",
+    "collection_ids": [
+      "low-poly-houseplants"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

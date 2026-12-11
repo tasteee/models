@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "7f881569-e362-5069-a9de-592d9898b54d",
+  "name": "Low-Poly Cafe Curtain",
+  "slug": "low-poly-cafe-curtain",
+  "description": "Sage cafe curtain pair on a tension rod covering the lower half of the 36x48 in window, inside mount. The origin is the window sill.",
+  "category": "textiles",
+  "subcategories": [
+    "curtains"
+  ],
+  "tags": [
+    "indoor",
+    "window",
+    "kitchen",
+    "farmhouse",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "cafe curtain",
+    "tier curtain",
+    "kitchen curtain",
+    "Cafe Curtain"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.9,
+    "height": 0.618,
+    "depth": 0.046,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.45,
+      0.01,
+      0.014
+    ],
+    "max": [
+      0.45,
+      0.628,
+      0.06
+    ],
+    "center": [
+      0.0,
+      0.319,
+      0.037
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "window-sill-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "green",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.9,
+      0.618,
+      0.046
+    ],
+    "offset": [
+      0.0,
+      0.319,
+      0.037
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 148,
+    "vertex_count": 240,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 9788,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-cafe-curtain.glb",
+    "thumbnail": "low-poly-cafe-curtain.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Panels"
+    },
+    {
+      "id": "part-2",
+      "node": "Tension rod"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Panels · Cafe Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Tension rod · Cafe Curtain",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-cafe-curtain.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "curtains",
+      "design_id": "WT-04",
+      "shape": "cafe",
+      "static": true,
+      "suggested_mount_height_m": 0.914
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-cafe-curtain-lod1.glb",
+      "triangle_count": 92,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-cafe-curtain-lod2.glb",
+      "triangle_count": 84,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-window-treatments",
+    "collection_ids": [
+      "low-poly-window-treatments"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

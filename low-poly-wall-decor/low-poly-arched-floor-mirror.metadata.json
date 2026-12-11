@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "7f21e8e1-5bcd-5dfa-ad24-f6acbc69aa63",
+  "name": "Low-Poly Arched Floor Mirror",
+  "slug": "low-poly-arched-floor-mirror",
+  "description": "Full-length 66x175 cm arched floor mirror in a brass frame with a kickstand; stands on the floor facing +Z.",
+  "category": "decoration",
+  "subcategories": [
+    "mirrors"
+  ],
+  "tags": [
+    "indoor",
+    "mirror",
+    "bedroom",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "floor mirror",
+    "full length mirror",
+    "standing mirror",
+    "Arched Floor Mirror"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.66,
+    "height": 1.753296,
+    "depth": 0.439441,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.33,
+      -0.003296,
+      -0.409441
+    ],
+    "max": [
+      0.33,
+      1.75,
+      0.03
+    ],
+    "center": [
+      0.0,
+      0.873352,
+      -0.189721
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "gold",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.66,
+      1.753296,
+      0.439441
+    ],
+    "offset": [
+      0.0,
+      0.873352,
+      -0.189721
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 208,
+    "vertex_count": 278,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 12120,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-arched-floor-mirror.glb",
+    "thumbnail": "low-poly-arched-floor-mirror.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Frame"
+    },
+    {
+      "id": "part-2",
+      "node": "Mirror glass"
+    },
+    {
+      "id": "part-3",
+      "node": "Stand"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Arched Floor Mirror",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Mirror glass · Arched Floor Mirror",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Stand · Arched Floor Mirror",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-arched-floor-mirror.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "mirrors",
+      "design_id": "WD-09",
+      "shape": "floor-arched",
+      "static": true,
+      "image_materials": [
+        "Mirror glass · Arched Floor Mirror"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-arched-floor-mirror-lod1.glb",
+      "triangle_count": 160,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-arched-floor-mirror-lod2.glb",
+      "triangle_count": 160,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-wall-decor",
+    "collection_ids": [
+      "low-poly-wall-decor"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

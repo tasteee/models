@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b83d4350-f011-596d-86df-3d1f1a364016",
+  "name": "Low-Poly Braided Oval Rug",
+  "slug": "low-poly-braided-oval-rug",
+  "description": "Braided oval rug, about 7.7x5 ft, in blue with cream and rust braid rings.",
+  "category": "textiles",
+  "subcategories": [
+    "rugs"
+  ],
+  "tags": [
+    "indoor",
+    "farmhouse",
+    "cottage",
+    "bedroom",
+    "kitchen",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "braided rug",
+    "oval rug",
+    "rag rug",
+    "Braided Oval Rug"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.34,
+    "height": 0.014,
+    "depth": 1.53,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.17,
+      0.0,
+      -0.765
+    ],
+    "max": [
+      1.17,
+      0.014,
+      0.765
+    ],
+    "center": [
+      0.0,
+      0.007,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric"
+  ],
+  "colors": [
+    "blue",
+    "white",
+    "orange"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false,
+    "dimensions": [
+      2.34,
+      0.014,
+      1.53
+    ],
+    "offset": [
+      0.0,
+      0.007,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": true,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1004,
+    "vertex_count": 1224,
+    "mesh_count": 3,
+    "primitive_count": 3,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 43384,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-braided-oval-rug.glb",
+    "thumbnail": "low-poly-braided-oval-rug.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Braid cream"
+    },
+    {
+      "id": "part-2",
+      "node": "Braid rust"
+    },
+    {
+      "id": "part-3",
+      "node": "Field"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Braid cream · Braided Oval Rug",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Braid rust · Braided Oval Rug",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Field · Braided Oval Rug",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-braided-oval-rug.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "area-rugs",
+      "design_id": "RG-05",
+      "shape": "oval",
+      "static": true,
+      "image_materials": [
+        "Field · Braided Oval Rug"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-braided-oval-rug-lod1.glb",
+      "triangle_count": 752,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-braided-oval-rug-lod2.glb",
+      "triangle_count": 500,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-rugs",
+    "collection_ids": [
+      "low-poly-rugs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

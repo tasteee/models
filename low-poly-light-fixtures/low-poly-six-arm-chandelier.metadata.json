@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d10f4be7-029e-598e-8fa3-a952723560ec",
+  "name": "Low-Poly Six-Arm Chandelier",
+  "slug": "low-poly-six-arm-chandelier",
+  "description": "Brass six-arm chandelier with white candle sleeves and flame bulbs on a short rod.",
+  "category": "lighting",
+  "subcategories": [
+    "ceiling-lights",
+    "chandeliers"
+  ],
+  "tags": [
+    "indoor",
+    "traditional",
+    "dining-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "chandelier",
+    "candle chandelier",
+    "dining light",
+    "Six-Arm Chandelier"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6102,
+    "height": 0.549694,
+    "depth": 0.696,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3051,
+      -0.549694,
+      -0.348
+    ],
+    "max": [
+      0.3051,
+      0.0,
+      0.348
+    ],
+    "center": [
+      0.0,
+      -0.274847,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "ceiling-plane-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "gold",
+    "white"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ceiling"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.6102,
+      0.549694,
+      0.696
+    ],
+    "offset": [
+      0.0,
+      -0.274847,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 2062,
+    "vertex_count": 2682,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 91656,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-six-arm-chandelier.glb",
+    "thumbnail": "low-poly-six-arm-chandelier.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Bulbs"
+    },
+    {
+      "id": "part-2",
+      "node": "Candle sleeves"
+    },
+    {
+      "id": "part-3",
+      "node": "Cups"
+    },
+    {
+      "id": "part-4",
+      "node": "Frame"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bulbs · Six-Arm Chandelier",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Candle sleeves · Six-Arm Chandelier",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Cups · Six-Arm Chandelier",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Frame · Six-Arm Chandelier",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-six-arm-chandelier.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "dining-room",
+      "family": "chandeliers",
+      "design_id": "LF-05",
+      "shape": "six-arm",
+      "static": true,
+      "emissive_parts": [
+        "Bulbs"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-six-arm-chandelier-lod1.glb",
+      "triangle_count": 1626,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-six-arm-chandelier-lod2.glb",
+      "triangle_count": 1440,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-light-fixtures",
+    "collection_ids": [
+      "low-poly-light-fixtures"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "lights": [
+    {
+      "id": "light-1",
+      "type": "point",
+      "position": [
+        0,
+        -0.33,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "intensity": 2400,
+      "intensity_unit": "lumen",
+      "color": [
+        1.0,
+        0.84,
+        0.62
+      ],
+      "temperature_k": 2700,
+      "range_m": 5,
+      "casts_shadow": true,
+      "enabled": true,
+      "node": "Bulbs",
+      "emissive_material": "Bulbs · Six-Arm Chandelier"
+    }
+  ]
+}

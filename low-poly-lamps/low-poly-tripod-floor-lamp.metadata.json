@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "9870888b-2a5a-5685-b755-1d8d67c16955",
+  "name": "Low-Poly Tripod Floor Lamp",
+  "slug": "low-poly-tripod-floor-lamp",
+  "description": "Walnut tripod floor lamp with brass hardware and a linen drum shade; the bulb is its own emissive part.",
+  "category": "lighting",
+  "subcategories": [
+    "lamps",
+    "floor-lamps"
+  ],
+  "tags": [
+    "indoor",
+    "mid-century",
+    "living-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "tripod lamp",
+    "floor lamp",
+    "standing lamp",
+    "Tripod Floor Lamp"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.58343,
+    "height": 1.543865,
+    "depth": 0.564494,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.291715,
+      -0.003865,
+      -0.334494
+    ],
+    "max": [
+      0.291715,
+      1.54,
+      0.23
+    ],
+    "center": [
+      0.0,
+      0.768068,
+      -0.052247
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "fabric"
+  ],
+  "colors": [
+    "brown",
+    "white",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.58343,
+      1.543865,
+      0.564494
+    ],
+    "offset": [
+      0.0,
+      0.768068,
+      -0.052247
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 758,
+    "vertex_count": 960,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 35616,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-tripod-floor-lamp.glb",
+    "thumbnail": "low-poly-tripod-floor-lamp.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Bulb"
+    },
+    {
+      "id": "part-2",
+      "node": "Hardware"
+    },
+    {
+      "id": "part-3",
+      "node": "Legs"
+    },
+    {
+      "id": "part-4",
+      "node": "Shade"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bulb · Tripod Floor Lamp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Hardware · Tripod Floor Lamp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Legs · Tripod Floor Lamp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Shade · Tripod Floor Lamp",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt with fewer segments, leaves or pleats; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly lighting and decor round",
+      "low-poly-decor/src/low-poly-tripod-floor-lamp.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "floor-lamps",
+      "design_id": "LA-01",
+      "shape": "tripod",
+      "static": true,
+      "emissive_parts": [
+        "Bulb"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-tripod-floor-lamp-lod1.glb",
+      "triangle_count": 610,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-tripod-floor-lamp-lod2.glb",
+      "triangle_count": 462,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-lamps",
+    "collection_ids": [
+      "low-poly-lamps"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "lights": [
+    {
+      "id": "light-1",
+      "type": "point",
+      "position": [
+        0,
+        1.38,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "intensity": 1600.0,
+      "intensity_unit": "lumen",
+      "color": [
+        1.0,
+        0.84,
+        0.62
+      ],
+      "temperature_k": 2700,
+      "range_m": 5,
+      "casts_shadow": true,
+      "enabled": true,
+      "node": "Bulb",
+      "emissive_material": "Bulb · Tripod Floor Lamp"
+    }
+  ]
+}
