@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c5c4b295-84c8-5081-b7ca-dc9dc7807b22",
+  "name": "Low-Poly Steel Bowl Fire Pit",
+  "slug": "low-poly-fire-pit-steel-bowl",
+  "description": "Wood-burning steel bowl fire pit about 1 m across, on four curved legs joined by a low ring, with logs burning in the bowl.",
+  "category": "decoration",
+  "subcategories": [
+    "fire-pits",
+    "outdoor-heating"
+  ],
+  "tags": [
+    "outdoor",
+    "fire-pit",
+    "backyard",
+    "campfire",
+    "metal",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "fire pit",
+    "firepit",
+    "campfire",
+    "fire table",
+    "chiminea",
+    "Steel Bowl Fire Pit"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.0,
+    "height": 0.965946,
+    "depth": 1.0,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.5,
+      0.0,
+      -0.5
+    ],
+    "max": [
+      0.5,
+      0.965946,
+      0.5
+    ],
+    "center": [
+      0.0,
+      0.482973,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "black",
+    "brown",
+    "orange"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.0,
+      0.965946,
+      1.0
+    ],
+    "offset": [
+      0.0,
+      0.482973,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 874,
+    "vertex_count": 1070,
+    "mesh_count": 3,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 44388,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-fire-pit-steel-bowl.glb",
+    "thumbnail": "low-poly-fire-pit-steel-bowl.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "logs-and-fuel",
+      "node": "Logs and fuel"
+    },
+    {
+      "id": "flames",
+      "node": "Flames"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Bowl and legs · Steel Bowl Fire Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Rim · Steel Bowl Fire Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Flames · Steel Bowl Fire Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Logs · Steel Bowl Fire Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Ash and embers · Steel Bowl Fire Pit",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly backyard fun props (FP-SB)",
+      "tools/yard.py and tools/specs_fire.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "backyard_fun": {
+      "family": "low-poly-fire-pits",
+      "design_id": "FP-SB",
+      "shape": "bowl",
+      "static": true,
+      "role": "fire-pit"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-fire-pit-steel-bowl-lod1.glb",
+      "triangle_count": 662,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-fire-pit-steel-bowl-lod2.glb",
+      "triangle_count": 566,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-fire-pits",
+    "collection_ids": [
+      "low-poly-fire-pits"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "lights": [
+    {
+      "id": "light-fire",
+      "type": "point",
+      "position": [
+        0.0,
+        0.6559,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "intensity": 2000,
+      "intensity_unit": "lumen",
+      "color": [
+        1.0,
+        0.62,
+        0.3
+      ],
+      "temperature_k": 1900,
+      "range_m": 6.0,
+      "casts_shadow": true,
+      "enabled": true,
+      "node": "Flames",
+      "emissive_material": "Flames · Steel Bowl Fire Pit"
+    }
+  ]
+}

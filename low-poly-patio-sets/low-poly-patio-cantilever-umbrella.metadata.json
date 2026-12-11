@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "7374cc9b-9991-5714-bdb2-137fef863412",
+  "name": "Low-Poly Cantilever Umbrella",
+  "slug": "low-poly-patio-cantilever-umbrella",
+  "description": "Offset cantilever umbrella: a 3 m canopy hung from a curved arm off a side pole, on a cross base with four weight slabs, so the shade sits over a table without a center pole.",
+  "category": "furniture",
+  "subcategories": [
+    "outdoor-furniture"
+  ],
+  "tags": [
+    "outdoor",
+    "patio",
+    "backyard",
+    "umbrella",
+    "shade",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "patio set",
+    "patio furniture",
+    "outdoor dining set",
+    "patio umbrella",
+    "hammock",
+    "Cantilever Umbrella"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.607904,
+    "height": 2.808856,
+    "depth": 3.04,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.803952,
+      0.0,
+      -1.52
+    ],
+    "max": [
+      1.803952,
+      2.808856,
+      1.52
+    ],
+    "center": [
+      0.0,
+      1.404428,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fabric",
+    "metal",
+    "concrete"
+  ],
+  "colors": [
+    "beige",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.607904,
+      2.808856,
+      3.04
+    ],
+    "offset": [
+      0.0,
+      1.404428,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 740,
+    "vertex_count": 1108,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 44732,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-patio-cantilever-umbrella.glb",
+    "thumbnail": "low-poly-patio-cantilever-umbrella.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "stand",
+      "node": "Stand"
+    },
+    {
+      "id": "canopy",
+      "node": "Canopy"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Canopy · Cantilever Umbrella",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cross base · Cantilever Umbrella",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Base weights · Cantilever Umbrella",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pole and arm · Cantilever Umbrella",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Crank · Cantilever Umbrella",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly backyard fun props (PA-CU)",
+      "tools/yard.py and tools/specs_patio.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "backyard_fun": {
+      "family": "low-poly-patio-sets",
+      "design_id": "PA-CU",
+      "shape": "umbrella",
+      "static": true,
+      "role": "patio"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-patio-cantilever-umbrella-lod1.glb",
+      "triangle_count": 590,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-patio-cantilever-umbrella-lod2.glb",
+      "triangle_count": 394,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-patio-sets",
+    "collection_ids": [
+      "low-poly-patio-sets"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

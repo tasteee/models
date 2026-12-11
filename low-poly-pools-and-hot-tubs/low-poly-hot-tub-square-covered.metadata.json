@@ -1,0 +1,318 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "0af72ffd-be44-52e1-92e6-1b1df495b9d0",
+  "name": "Low-Poly Covered Hot Tub",
+  "slug": "low-poly-hot-tub-square-covered",
+  "description": "Square acrylic hot tub, 2.13 m across and 92 cm tall: gray composite skirt with panel lines, white shell with a long lounger and seats, three head pillows, a control panel and front steps. The insulated cover is its own `Cover` node, hinged at the back with an `open` joint.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "pools",
+    "hot-tubs"
+  ],
+  "tags": [
+    "outdoor",
+    "hot-tub",
+    "spa",
+    "backyard",
+    "patio",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "pool",
+    "swimming pool",
+    "hot tub",
+    "spa",
+    "pool float",
+    "pool ladder",
+    "Covered Hot Tub"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.18,
+    "height": 1.03,
+    "depth": 2.77,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.09,
+      0.0,
+      -1.385
+    ],
+    "max": [
+      1.09,
+      1.03,
+      1.385
+    ],
+    "center": [
+      0.0,
+      0.515,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "acrylic",
+    "composite",
+    "vinyl"
+  ],
+  "colors": [
+    "white",
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.18,
+      1.03,
+      2.77
+    ],
+    "offset": [
+      0.0,
+      0.515,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1264,
+    "vertex_count": 1990,
+    "mesh_count": 4,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 79048,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-hot-tub-square-covered.glb",
+    "thumbnail": "low-poly-hot-tub-square-covered.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "water-surface",
+      "type": "water",
+      "position": [
+        0.0,
+        0.74,
+        -0.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "pool-shell",
+      "node": "Pool shell"
+    },
+    {
+      "id": "fittings",
+      "node": "Fittings"
+    },
+    {
+      "id": "cover",
+      "node": "Cover",
+      "pivot": [
+        0.0,
+        0.92,
+        -1.385
+      ]
+    },
+    {
+      "id": "water",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cover · Covered Hot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cover seam and straps · Covered Hot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Pillows · Covered Hot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Control panel · Covered Hot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Steps · Covered Hot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Skirt · Covered Hot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Panel lines · Covered Hot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Acrylic shell · Covered Hot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Water · Covered Hot Tub",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly backyard fun props (PO-HC)",
+      "tools/yard.py and tools/specs_pools.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "backyard_fun": {
+      "family": "low-poly-pools-and-hot-tubs",
+      "design_id": "PO-HC",
+      "shape": "hot-tub",
+      "static": false,
+      "role": "pool"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-hot-tub-square-covered-lod1.glb",
+      "triangle_count": 1200,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-hot-tub-square-covered-lod2.glb",
+      "triangle_count": 752,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-pools-and-hot-tubs",
+    "collection_ids": [
+      "low-poly-pools-and-hot-tubs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "cover-open",
+      "node": "Cover",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.9,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        0.92,
+        -1.385
+      ],
+      "parent_part": null
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "aad52e65-4737-52ec-845b-20dea451b630",
+  "name": "Low-Poly Kidney In-Ground Pool",
+  "slug": "low-poly-pool-kidney-in-ground",
+  "description": "Kidney-shaped in-ground pool, about 6.4 by 3.2 m: curved walls 1.6 m deep with corner entry steps, a waterline tile band and a rounded coping edge. Cut the terrain under the coping.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "pools",
+    "hot-tubs"
+  ],
+  "tags": [
+    "outdoor",
+    "pool",
+    "swimming-pool",
+    "backyard",
+    "in-ground",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "pool",
+    "swimming pool",
+    "hot tub",
+    "spa",
+    "pool float",
+    "pool ladder",
+    "Kidney In-Ground Pool"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 6.8,
+    "height": 1.73,
+    "depth": 3.233131,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -3.4,
+      -1.68,
+      -1.616565
+    ],
+    "max": [
+      3.4,
+      0.05,
+      1.616566
+    ],
+    "center": [
+      0.0,
+      -0.815,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "deck",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "stone",
+    "tile"
+  ],
+  "colors": [
+    "blue",
+    "white",
+    "beige"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      6.8,
+      1.73,
+      3.233131
+    ],
+    "offset": [
+      0.0,
+      -0.815,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1180,
+    "vertex_count": 1284,
+    "mesh_count": 3,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 51296,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-pool-kidney-in-ground.glb",
+    "thumbnail": "low-poly-pool-kidney-in-ground.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "water-surface",
+      "type": "water",
+      "position": [
+        0.0,
+        -0.15,
+        -0.1834
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "pool-shell",
+      "node": "Pool shell"
+    },
+    {
+      "id": "coping",
+      "node": "Coping"
+    },
+    {
+      "id": "water",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Coping · Kidney In-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Plaster · Kidney In-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Waterline tile · Kidney In-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Steps · Kidney In-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Water · Kidney In-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly backyard fun props (PO-KD)",
+      "tools/yard.py and tools/specs_pools.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "backyard_fun": {
+      "family": "low-poly-pools-and-hot-tubs",
+      "design_id": "PO-KD",
+      "shape": "kidney",
+      "static": true,
+      "below_ground": true,
+      "ground_level_y": 0.0,
+      "role": "pool"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-pool-kidney-in-ground-lod1.glb",
+      "triangle_count": 796,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-pool-kidney-in-ground-lod2.glb",
+      "triangle_count": 668,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-pools-and-hot-tubs",
+    "collection_ids": [
+      "low-poly-pools-and-hot-tubs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

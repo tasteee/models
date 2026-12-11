@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "49addee5-9ffb-529a-a48a-f5bb1b0dd6a8",
+  "name": "Low-Poly Above-Ground Pool",
+  "slug": "low-poly-pool-above-ground-round",
+  "description": "Round above-ground pool, 4.6 m across and 1.32 m tall: steel wall with a blue liner, white top rail and twelve uprights, and a skimmer at the front.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "pools",
+    "hot-tubs"
+  ],
+  "tags": [
+    "outdoor",
+    "pool",
+    "swimming-pool",
+    "backyard",
+    "above-ground",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "pool",
+    "swimming pool",
+    "hot tub",
+    "spa",
+    "pool float",
+    "pool ladder",
+    "Above-Ground Pool"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.84,
+    "height": 1.39,
+    "depth": 4.84,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.42,
+      0.0,
+      -2.42
+    ],
+    "max": [
+      2.42,
+      1.39,
+      2.42
+    ],
+    "center": [
+      0.0,
+      0.695,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "vinyl"
+  ],
+  "colors": [
+    "blue",
+    "white"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      4.84,
+      1.39,
+      4.84
+    ],
+    "offset": [
+      0.0,
+      0.695,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1772,
+    "vertex_count": 2460,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 93324,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-pool-above-ground-round.glb",
+    "thumbnail": "low-poly-pool-above-ground-round.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "water-surface",
+      "type": "water",
+      "position": [
+        0.0,
+        1.14,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "pool-shell",
+      "node": "Pool shell"
+    },
+    {
+      "id": "coping",
+      "node": "Coping"
+    },
+    {
+      "id": "fittings",
+      "node": "Fittings"
+    },
+    {
+      "id": "water",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Top rail and uprights · Above-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Skimmer · Above-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Wall and liner · Above-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Water · Above-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly backyard fun props (PO-AG)",
+      "tools/yard.py and tools/specs_pools.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "backyard_fun": {
+      "family": "low-poly-pools-and-hot-tubs",
+      "design_id": "PO-AG",
+      "shape": "round",
+      "static": true,
+      "role": "pool"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-pool-above-ground-round-lod1.glb",
+      "triangle_count": 1196,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-pool-above-ground-round-lod2.glb",
+      "triangle_count": 512,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-pools-and-hot-tubs",
+    "collection_ids": [
+      "low-poly-pools-and-hot-tubs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

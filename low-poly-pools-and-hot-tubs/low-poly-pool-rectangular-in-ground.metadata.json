@@ -1,0 +1,268 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "a2587057-58f4-568b-b894-c9b255f5a5b4",
+  "name": "Low-Poly Rectangular In-Ground Pool",
+  "slug": "low-poly-pool-rectangular-in-ground",
+  "description": "Rectangular in-ground pool, 8 by 4 m inside: shallow end with three wide entry steps sloping to a 2 m deep end, dark blue waterline tile and a stone coping edge. Set the coping on the ground and cut the terrain under it.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "pools",
+    "hot-tubs"
+  ],
+  "tags": [
+    "outdoor",
+    "pool",
+    "swimming-pool",
+    "backyard",
+    "in-ground",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "pool",
+    "swimming pool",
+    "hot tub",
+    "spa",
+    "pool float",
+    "pool ladder",
+    "Rectangular In-Ground Pool"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 8.72,
+    "height": 2.17,
+    "depth": 4.72,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -4.36,
+      -2.12,
+      -2.36
+    ],
+    "max": [
+      4.36,
+      0.05,
+      2.36
+    ],
+    "center": [
+      0.0,
+      -1.035,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "deck",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete",
+    "stone",
+    "tile"
+  ],
+  "colors": [
+    "blue",
+    "white",
+    "beige"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      8.72,
+      2.17,
+      4.72
+    ],
+    "offset": [
+      0.0,
+      -1.035,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 412,
+    "vertex_count": 678,
+    "mesh_count": 4,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 29780,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-pool-rectangular-in-ground.glb",
+    "thumbnail": "low-poly-pool-rectangular-in-ground.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "water-surface",
+      "type": "water",
+      "position": [
+        0.0,
+        -0.15,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "pool-shell",
+      "node": "Pool shell"
+    },
+    {
+      "id": "coping",
+      "node": "Coping"
+    },
+    {
+      "id": "fittings",
+      "node": "Fittings"
+    },
+    {
+      "id": "water",
+      "node": "Water"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Coping · Rectangular In-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Skimmer and drain · Rectangular In-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Plaster · Rectangular In-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Steps · Rectangular In-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Waterline tile · Rectangular In-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Water · Rectangular In-Ground Pool",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly backyard fun props (PO-RC)",
+      "tools/yard.py and tools/specs_pools.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "backyard_fun": {
+      "family": "low-poly-pools-and-hot-tubs",
+      "design_id": "PO-RC",
+      "shape": "rectangular",
+      "static": true,
+      "below_ground": true,
+      "ground_level_y": 0.0,
+      "role": "pool"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-pool-rectangular-in-ground-lod1.glb",
+      "triangle_count": 400,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-pool-rectangular-in-ground-lod2.glb",
+      "triangle_count": 272,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-pools-and-hot-tubs",
+    "collection_ids": [
+      "low-poly-pools-and-hot-tubs"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

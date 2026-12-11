@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e6437766-aa32-5685-98f0-ad5828560e2c",
+  "name": "Low-Poly Portable Tabletop Grill",
+  "slug": "low-poly-grill-portable-tabletop",
+  "description": "Small red portable propane grill for camping or the patio, with folding feet, a hinged lid, a front control knob and a one-pound propane canister at the side.",
+  "category": "appliances",
+  "subcategories": [
+    "grills"
+  ],
+  "tags": [
+    "outdoor",
+    "grill",
+    "bbq",
+    "camping",
+    "tabletop",
+    "propane",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "grill",
+    "barbecue",
+    "bbq",
+    "smoker",
+    "Portable Tabletop Grill"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.683,
+    "height": 0.29,
+    "depth": 0.39,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3415,
+      0.0,
+      -0.195
+    ],
+    "max": [
+      0.3415,
+      0.29,
+      0.195
+    ],
+    "center": [
+      0.0,
+      0.145,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "red",
+    "black",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.683,
+      0.29,
+      0.39
+    ],
+    "offset": [
+      0.0,
+      0.145,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 476,
+    "vertex_count": 694,
+    "mesh_count": 2,
+    "primitive_count": 7,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 31424,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-grill-portable-tabletop.glb",
+    "thumbnail": "low-poly-grill-portable-tabletop.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "lid",
+      "node": "Lid",
+      "pivot": [
+        -0.0685,
+        0.2,
+        -0.195
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Feet and latches · Portable Tabletop Grill",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Body · Portable Tabletop Grill",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Knob · Portable Tabletop Grill",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Propane canister · Portable Tabletop Grill",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Lid · Portable Tabletop Grill",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Handle · Portable Tabletop Grill",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly backyard fun props (GR-TT)",
+      "tools/yard.py and tools/specs_grills.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "backyard_fun": {
+      "family": "low-poly-grills",
+      "design_id": "GR-TT",
+      "shape": "portable-grill",
+      "static": false,
+      "role": "grill"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-grill-portable-tabletop-lod1.glb",
+      "triangle_count": 428,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-grill-portable-tabletop-lod2.glb",
+      "triangle_count": 220,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-grills",
+    "collection_ids": [
+      "low-poly-grills"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "lid-open",
+      "node": "Lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.9,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.0685,
+        0.2,
+        -0.195
+      ],
+      "parent_part": null
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "4800a9a9-8772-5cca-9822-5fd40f642fd7",
+  "name": "Low-Poly Climbing Dome",
+  "slug": "low-poly-climbing-dome",
+  "description": "Half-sphere climbing dome, 3 m across and 1.5 m tall, made of red and blue bars.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "playground"
+  ],
+  "tags": [
+    "outdoor",
+    "playground",
+    "climber",
+    "backyard",
+    "kids",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "playground",
+    "swing set",
+    "slide",
+    "sandbox",
+    "playhouse",
+    "trampoline",
+    "seesaw",
+    "jungle gym",
+    "Climbing Dome"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 3.05858,
+    "height": 1.539387,
+    "depth": 3.05858,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.52929,
+      0.0,
+      -1.52929
+    ],
+    "max": [
+      1.52929,
+      1.539387,
+      1.52929
+    ],
+    "center": [
+      0.0,
+      0.769694,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "red",
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      3.05858,
+      1.539387,
+      3.05858
+    ],
+    "offset": [
+      0.0,
+      0.769694,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 1688,
+    "vertex_count": 2006,
+    "mesh_count": 1,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 76472,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-climbing-dome.glb",
+    "thumbnail": "low-poly-climbing-dome.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Red bars · Climbing Dome",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Blue bars · Climbing Dome",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly backyard fun props (PL-CD)",
+      "tools/yard.py and tools/specs_play.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "backyard_fun": {
+      "family": "low-poly-playground",
+      "design_id": "PL-CD",
+      "shape": "dome",
+      "static": true,
+      "role": "play"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-climbing-dome-lod1.glb",
+      "triangle_count": 652,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-climbing-dome-lod2.glb",
+      "triangle_count": 516,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-playground",
+    "collection_ids": [
+      "low-poly-playground"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

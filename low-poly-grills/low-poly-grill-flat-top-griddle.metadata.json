@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "7ba71238-1d8c-5b70-b677-fc42ee97952c",
+  "name": "Low-Poly Flat Top Griddle",
+  "slug": "low-poly-grill-flat-top-griddle",
+  "description": "Four-burner flat top griddle cart, about 92 cm wide: steel griddle plate under a hinged hood, four front knobs, side shelves, a grease cup and four casters.",
+  "category": "appliances",
+  "subcategories": [
+    "grills"
+  ],
+  "tags": [
+    "outdoor",
+    "grill",
+    "griddle",
+    "bbq",
+    "backyard",
+    "cooking",
+    "propane",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "grill",
+    "barbecue",
+    "bbq",
+    "smoker",
+    "Flat Top Griddle"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.6,
+    "height": 1.07,
+    "depth": 0.64,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.8,
+      0.0,
+      -0.32
+    ],
+    "max": [
+      0.8,
+      1.07,
+      0.32
+    ],
+    "center": [
+      0.0,
+      0.535,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "black"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.6,
+      1.07,
+      0.64
+    ],
+    "offset": [
+      0.0,
+      0.535,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 984,
+    "vertex_count": 1494,
+    "mesh_count": 4,
+    "primitive_count": 13,
+    "material_count": 10,
+    "texture_count": 0,
+    "file_size_bytes": 62688,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-grill-flat-top-griddle.glb",
+    "thumbnail": "low-poly-grill-flat-top-griddle.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "lid",
+      "node": "Lid",
+      "pivot": [
+        0.0,
+        0.885,
+        -0.32
+      ]
+    },
+    {
+      "id": "side-shelves",
+      "node": "Side shelves"
+    },
+    {
+      "id": "wheels",
+      "node": "Wheels"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · Flat Top Griddle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Shelves · Flat Top Griddle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Firebox · Flat Top Griddle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Griddle plate · Flat Top Griddle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Knobs · Flat Top Griddle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Grease cup · Flat Top Griddle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Hood · Flat Top Griddle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Handle · Flat Top Griddle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Caster forks · Flat Top Griddle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Casters · Flat Top Griddle",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly backyard fun props (GR-GD)",
+      "tools/yard.py and tools/specs_grills.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "backyard_fun": {
+      "family": "low-poly-grills",
+      "design_id": "GR-GD",
+      "shape": "griddle",
+      "static": false,
+      "role": "grill"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-grill-flat-top-griddle-lod1.glb",
+      "triangle_count": 852,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-grill-flat-top-griddle-lod2.glb",
+      "triangle_count": 476,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-grills",
+    "collection_ids": [
+      "low-poly-grills"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "lid-open",
+      "node": "Lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.9,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        0.885,
+        -0.32
+      ],
+      "parent_part": null
+    }
+  ]
+}

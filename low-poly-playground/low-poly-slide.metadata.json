@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "422456e7-e9f0-5e24-bb25-3ad26bd707e4",
+  "name": "Low-Poly Backyard Slide",
+  "slug": "low-poly-slide",
+  "description": "Freestanding backyard slide: a ladder up to a small deck 1.2 m high and a red slide running 2.2 m down toward the front, with a flat run-out at the bottom.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "playground"
+  ],
+  "tags": [
+    "outdoor",
+    "playground",
+    "slide",
+    "backyard",
+    "kids",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "playground",
+    "swing set",
+    "slide",
+    "sandbox",
+    "playhouse",
+    "trampoline",
+    "seesaw",
+    "jungle gym",
+    "Backyard Slide"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.68,
+    "height": 1.75,
+    "depth": 3.24,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.34,
+      0.0,
+      -1.62
+    ],
+    "max": [
+      0.34,
+      1.75,
+      1.62
+    ],
+    "center": [
+      0.0,
+      0.875,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "red",
+    "blue",
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.68,
+      1.75,
+      3.24
+    ],
+    "offset": [
+      0.0,
+      0.875,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 756,
+    "vertex_count": 1136,
+    "mesh_count": 3,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 45644,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-slide.glb",
+    "thumbnail": "low-poly-slide.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "deck-and-roof",
+      "node": "Deck and roof"
+    },
+    {
+      "id": "slide",
+      "node": "Slide"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Deck · Backyard Slide",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Posts · Backyard Slide",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Rails · Backyard Slide",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Ladder rungs · Backyard Slide",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Slide · Backyard Slide",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly backyard fun props (PL-SL)",
+      "tools/yard.py and tools/specs_play.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "backyard_fun": {
+      "family": "low-poly-playground",
+      "design_id": "PL-SL",
+      "shape": "slide",
+      "static": true,
+      "role": "play"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-slide-lod1.glb",
+      "triangle_count": 724,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-slide-lod2.glb",
+      "triangle_count": 244,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-playground",
+    "collection_ids": [
+      "low-poly-playground"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

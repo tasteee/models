@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "751d63dd-2c8c-5723-83a3-f4d1b651fed7",
+  "name": "Low-Poly Sandbox",
+  "slug": "low-poly-sandbox",
+  "description": "Square wooden sandbox 1.8 m across with corner seats, filled with sand, plus a blue bucket and a red shovel. The sand is its own `Sand` node.",
+  "category": "sports-and-recreation",
+  "subcategories": [
+    "playground"
+  ],
+  "tags": [
+    "outdoor",
+    "playground",
+    "sandbox",
+    "backyard",
+    "kids",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "playground",
+    "swing set",
+    "slide",
+    "sandbox",
+    "playhouse",
+    "trampoline",
+    "seesaw",
+    "jungle gym",
+    "Sandbox"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.88,
+    "height": 0.35,
+    "depth": 1.88,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.94,
+      0.0,
+      -0.94
+    ],
+    "max": [
+      0.94,
+      0.35,
+      0.94
+    ],
+    "center": [
+      0.0,
+      0.175,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "sand",
+    "plastic"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.88,
+      0.35,
+      1.88
+    ],
+    "offset": [
+      0.0,
+      0.175,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 596,
+    "vertex_count": 830,
+    "mesh_count": 3,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 35656,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-sandbox.glb",
+    "thumbnail": "low-poly-sandbox.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "frame",
+      "node": "Frame"
+    },
+    {
+      "id": "sand",
+      "node": "Sand"
+    },
+    {
+      "id": "toys",
+      "node": "Toys"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Boards · Sandbox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Corner seats · Sandbox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Sand · Sandbox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Bucket · Sandbox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Bucket handle · Sandbox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Shovel · Sandbox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly backyard fun props (PL-SB)",
+      "tools/yard.py and tools/specs_play.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "backyard_fun": {
+      "family": "low-poly-playground",
+      "design_id": "PL-SB",
+      "shape": "sandbox",
+      "static": true,
+      "role": "play"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-sandbox-lod1.glb",
+      "triangle_count": 536,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-sandbox-lod2.glb",
+      "triangle_count": 256,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-playground",
+    "collection_ids": [
+      "low-poly-playground"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
