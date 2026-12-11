@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "07a1f7d9-2216-5010-b6ca-e65e399a572b",
+  "name": "Low-Poly Toaster Oven",
+  "slug": "low-poly-toaster-oven",
+  "description": "Stainless toaster oven with a glass door that drops open on a bottom hinge, and three knobs.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "kitchen",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "toaster oven",
+    "countertop oven",
+    "Toaster Oven"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.44,
+    "height": 0.252,
+    "depth": 0.3825,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.22,
+      0.0,
+      -0.17
+    ],
+    "max": [
+      0.22,
+      0.252,
+      0.2125
+    ],
+    "center": [
+      0.0,
+      0.126,
+      0.02125
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "silver",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.44,
+      0.252,
+      0.3825
+    ],
+    "offset": [
+      0.0,
+      0.126,
+      0.02125
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 220,
+    "vertex_count": 396,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 17204,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-toaster-oven.glb",
+    "thumbnail": "low-poly-toaster-oven.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Case"
+    },
+    {
+      "id": "part-2",
+      "node": "Door",
+      "pivot": [
+        -0.05,
+        0.027,
+        0.17
+      ]
+    },
+    {
+      "id": "part-3",
+      "node": "Feet"
+    },
+    {
+      "id": "part-4",
+      "node": "Door handle",
+      "parent_part": "part-2"
+    },
+    {
+      "id": "part-5",
+      "node": "Knobs"
+    },
+    {
+      "id": "part-6",
+      "node": "Door glass",
+      "parent_part": "part-2"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Case · Toaster Oven",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Door · Toaster Oven",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Feet · Toaster Oven",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Door handle · Toaster Oven",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Knobs · Toaster Oven",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Door glass · Toaster Oven",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-toaster-oven.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "toaster-ovens",
+      "design_id": "SA-03",
+      "shape": "countertop",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.252,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-toaster-oven-lod1.glb",
+      "triangle_count": 180,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-toaster-oven-lod2.glb",
+      "triangle_count": 144,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-small-appliances",
+    "collection_ids": [
+      "low-poly-small-appliances"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-2-door",
+      "node": "Door",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": 0.0,
+      "maximum": 1.57,
+      "default": 0.0,
+      "pivot": [
+        -0.05,
+        0.027,
+        0.17
+      ],
+      "parent_part": null
+    }
+  ]
+}

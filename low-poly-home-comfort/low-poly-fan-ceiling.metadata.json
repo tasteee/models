@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c18b1853-4185-5562-918a-442ed39053f1",
+  "name": "Low-Poly Ceiling Fan",
+  "slug": "low-poly-fan-ceiling",
+  "description": "Five-blade oak ceiling fan with a walnut motor, brass downrod and a light bowl; the origin is at the ceiling and the blades spin.",
+  "category": "appliances",
+  "subcategories": [
+    "home-comfort",
+    "lighting"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "living-room",
+    "ceiling-mounted",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "ceiling fan",
+    "fan",
+    "fan light",
+    "Ceiling Fan"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.341155,
+    "height": 0.43,
+    "depth": 1.410174,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.611155,
+      -0.43,
+      -0.705087
+    ],
+    "max": [
+      0.73,
+      0.0,
+      0.705087
+    ],
+    "center": [
+      0.059422,
+      -0.215,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "top-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "tan",
+    "brown",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ceiling"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.341155,
+      0.43,
+      1.410174
+    ],
+    "offset": [
+      0.059422,
+      -0.215,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 392,
+    "vertex_count": 606,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 24320,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-fan-ceiling.glb",
+    "thumbnail": "low-poly-fan-ceiling.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Blades",
+      "pivot": [
+        0,
+        -0.34,
+        0
+      ]
+    },
+    {
+      "id": "part-2",
+      "node": "Blade irons",
+      "parent_part": "part-1"
+    },
+    {
+      "id": "part-3",
+      "node": "Light bowl",
+      "parent_part": "part-1"
+    },
+    {
+      "id": "part-4",
+      "node": "Motor housing"
+    },
+    {
+      "id": "part-5",
+      "node": "Canopy and downrod"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Blades · Ceiling Fan",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Blade irons · Ceiling Fan",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Light bowl · Ceiling Fan",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Motor housing · Ceiling Fan",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Canopy and downrod · Ceiling Fan",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-fan-ceiling.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "fans",
+      "design_id": "HC-05",
+      "shape": "five-blade",
+      "static": false,
+      "placement_anchors_m": {},
+      "mount": "ceiling; origin at the ceiling plane, the fan hangs below it"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-fan-ceiling-lod1.glb",
+      "triangle_count": 260,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-fan-ceiling-lod2.glb",
+      "triangle_count": 216,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-home-comfort",
+    "collection_ids": [
+      "low-poly-home-comfort"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-1-spin",
+      "node": "Blades",
+      "type": "continuous",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0,
+        -0.34,
+        0
+      ],
+      "parent_part": null
+    }
+  ]
+}

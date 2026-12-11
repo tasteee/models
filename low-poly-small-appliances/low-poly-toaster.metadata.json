@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "35293318-593a-5c0b-a67f-a1256fb07388",
+  "name": "Low-Poly Toaster",
+  "slug": "low-poly-toaster",
+  "description": "Cream two-slot toaster with rounded corners on a chrome base, with a lever and a browning knob.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "indoor",
+    "retro",
+    "kitchen",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "toaster",
+    "Toaster"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.3275,
+    "height": 0.202,
+    "depth": 0.18,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.15,
+      0.0,
+      -0.09
+    ],
+    "max": [
+      0.1775,
+      0.202,
+      0.09
+    ],
+    "center": [
+      0.01375,
+      0.101,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "cream",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.3275,
+      0.202,
+      0.18
+    ],
+    "offset": [
+      0.01375,
+      0.101,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 188,
+    "vertex_count": 324,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 14072,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-toaster.glb",
+    "thumbnail": "low-poly-toaster.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Chrome band"
+    },
+    {
+      "id": "part-2",
+      "node": "Base"
+    },
+    {
+      "id": "part-3",
+      "node": "Body"
+    },
+    {
+      "id": "part-4",
+      "node": "Lever and knob"
+    },
+    {
+      "id": "part-5",
+      "node": "Slots"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Chrome band · Toaster",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Base · Toaster",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Body · Toaster",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Lever and knob · Toaster",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Slots · Toaster",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-toaster.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "toasters",
+      "design_id": "SA-02",
+      "shape": "two-slot",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.202,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-toaster-lod1.glb",
+      "triangle_count": 132,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-toaster-lod2.glb",
+      "triangle_count": 120,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-small-appliances",
+    "collection_ids": [
+      "low-poly-small-appliances"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d428863e-1216-5c8e-90f7-dcbf52f5da3e",
+  "name": "Low-Poly Oil-Filled Radiator",
+  "slug": "low-poly-space-heater-radiator",
+  "description": "White oil-filled radiator heater with seven fins, a control box with two knobs, and wheels.",
+  "category": "appliances",
+  "subcategories": [
+    "home-comfort"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "bedroom",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "space heater",
+    "radiator",
+    "heater",
+    "Oil-Filled Radiator"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.505,
+    "height": 0.66,
+    "depth": 0.3,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.21,
+      0.0,
+      -0.15
+    ],
+    "max": [
+      0.295,
+      0.66,
+      0.15
+    ],
+    "center": [
+      0.0425,
+      0.33,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.505,
+      0.66,
+      0.3
+    ],
+    "offset": [
+      0.0425,
+      0.33,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 472,
+    "vertex_count": 792,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 29920,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-space-heater-radiator.glb",
+    "thumbnail": "low-poly-space-heater-radiator.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Control box"
+    },
+    {
+      "id": "part-2",
+      "node": "Feet and wheels"
+    },
+    {
+      "id": "part-3",
+      "node": "Fins"
+    },
+    {
+      "id": "part-4",
+      "node": "Knobs"
+    },
+    {
+      "id": "part-5",
+      "node": "Rails"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Control box · Oil-Filled Radiator",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Feet and wheels · Oil-Filled Radiator",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Fins · Oil-Filled Radiator",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Knobs · Oil-Filled Radiator",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Rails · Oil-Filled Radiator",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-space-heater-radiator.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "heaters",
+      "design_id": "HC-03",
+      "shape": "radiator",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.66,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-space-heater-radiator-lod1.glb",
+      "triangle_count": 312,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-space-heater-radiator-lod2.glb",
+      "triangle_count": 240,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-home-comfort",
+    "collection_ids": [
+      "low-poly-home-comfort"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

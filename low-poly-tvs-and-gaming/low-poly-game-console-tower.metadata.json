@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "5db1375e-1005-50cb-95e9-7156334c7c9a",
+  "name": "Low-Poly Tower Game Console",
+  "slug": "low-poly-game-console-tower",
+  "description": "Upright game console with white side shells on a stand, plus a matching controller lying beside it.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "gaming"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "living-room",
+    "gaming",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "game console",
+    "video game console",
+    "controller",
+    "Tower Game Console"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.310182,
+    "height": 0.346,
+    "depth": 0.328199,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.065,
+      0.0,
+      -0.17
+    ],
+    "max": [
+      0.245182,
+      0.346,
+      0.158199
+    ],
+    "center": [
+      0.090091,
+      0.173,
+      -0.005901
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.310182,
+      0.346,
+      0.328199
+    ],
+    "offset": [
+      0.090091,
+      0.173,
+      -0.005901
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 278,
+    "vertex_count": 457,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 19328,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-game-console-tower.glb",
+    "thumbnail": "low-poly-game-console-tower.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Controller"
+    },
+    {
+      "id": "part-2",
+      "node": "Core"
+    },
+    {
+      "id": "part-3",
+      "node": "Light strip"
+    },
+    {
+      "id": "part-4",
+      "node": "Side shells"
+    },
+    {
+      "id": "part-5",
+      "node": "Stand"
+    },
+    {
+      "id": "part-6",
+      "node": "Controller sticks"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Controller · Tower Game Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Core · Tower Game Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Light strip · Tower Game Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Side shells · Tower Game Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Stand · Tower Game Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Controller sticks · Tower Game Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-game-console-tower.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "game-consoles",
+      "design_id": "GC-01",
+      "shape": "tower",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.346,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-game-console-tower-lod1.glb",
+      "triangle_count": 182,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-game-console-tower-lod2.glb",
+      "triangle_count": 162,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-tvs-and-gaming",
+    "collection_ids": [
+      "low-poly-tvs-and-gaming"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

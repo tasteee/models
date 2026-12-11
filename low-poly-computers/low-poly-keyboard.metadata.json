@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "d9e5fbb0-2b8c-50ff-8e0e-33be92641c60",
+  "name": "Low-Poly Keyboard",
+  "slug": "low-poly-keyboard",
+  "description": "Charcoal computer keyboard with grouped key rows and a space bar.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "computers"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "keyboard",
+    "computer keyboard",
+    "Keyboard"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.44,
+    "height": 0.037856,
+    "depth": 0.141194,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.22,
+      -0.004856,
+      -0.070597
+    ],
+    "max": [
+      0.22,
+      0.033,
+      0.070597
+    ],
+    "center": [
+      0.0,
+      0.014072,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.44,
+      0.037856,
+      0.141194
+    ],
+    "offset": [
+      0.0,
+      0.014072,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 232,
+    "vertex_count": 456,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 16296,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-keyboard.glb",
+    "thumbnail": "low-poly-keyboard.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Body"
+    },
+    {
+      "id": "part-2",
+      "node": "Keys"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Body · Keyboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Keys · Keyboard",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-keyboard.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "office",
+      "family": "peripherals",
+      "design_id": "PC-05",
+      "shape": "full-size",
+      "static": true,
+      "placement_anchors_m": {}
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-keyboard-lod1.glb",
+      "triangle_count": 216,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-keyboard-lod2.glb",
+      "triangle_count": 216,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-computers",
+    "collection_ids": [
+      "low-poly-computers"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

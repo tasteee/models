@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "69c37869-c586-55af-8a8f-1b06248a41b1",
+  "name": "Low-Poly 65-Inch Wall TV",
+  "slug": "low-poly-tv-65-inch-wall",
+  "description": "65-inch flat TV on a wall bracket; the origin is the bottom of the TV, so hang it at the suggested height.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "televisions"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "living-room",
+    "wall-mounted",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "wall tv",
+    "mounted tv",
+    "television",
+    "65-Inch Wall TV"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.459,
+    "height": 0.8295,
+    "depth": 0.105,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.7295,
+      -5e-05,
+      -0.088
+    ],
+    "max": [
+      0.7295,
+      0.82945,
+      0.017
+    ],
+    "center": [
+      0.0,
+      0.4147,
+      -0.0355
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.459,
+      0.8295,
+      0.105
+    ],
+    "offset": [
+      0.0,
+      0.4147,
+      -0.0355
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 128,
+    "vertex_count": 196,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 9212,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-tv-65-inch-wall.glb",
+    "thumbnail": "low-poly-tv-65-inch-wall.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Frame"
+    },
+    {
+      "id": "part-2",
+      "node": "Power light"
+    },
+    {
+      "id": "part-3",
+      "node": "Screen"
+    },
+    {
+      "id": "part-4",
+      "node": "Wall bracket"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · 65-inch Wall TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Power light · 65-inch Wall TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Screen · 65-inch Wall TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Wall bracket · 65-inch Wall TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-tv-65-inch-wall.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "flat-tvs",
+      "design_id": "TV-03",
+      "shape": "65-inch-wall",
+      "static": true,
+      "placement_anchors_m": {},
+      "screens": [
+        {
+          "node": "Screen",
+          "material": "Screen · 65-inch Wall TV",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ],
+      "suggested_mount_height_m": 0.75
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-tv-65-inch-wall-lod1.glb",
+      "triangle_count": 64,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-tv-65-inch-wall-lod2.glb",
+      "triangle_count": 64,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-tvs-and-gaming",
+    "collection_ids": [
+      "low-poly-tvs-and-gaming"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

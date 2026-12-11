@@ -1,0 +1,250 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "da9e2132-b2bd-5d36-bcca-2566c1bf01e1",
+  "name": "Low-Poly Floor-Standing Speaker",
+  "slug": "low-poly-speaker-floor-standing",
+  "description": "Tall oak tower speaker with three woofers and a tweeter on a black plinth with chrome spikes.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "audio"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "living-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "tower speaker",
+    "floor speaker",
+    "speaker",
+    "Floor-Standing Speaker"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.27,
+    "height": 1.05,
+    "depth": 0.34,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.135,
+      0.0,
+      -0.17
+    ],
+    "max": [
+      0.135,
+      1.05,
+      0.17
+    ],
+    "center": [
+      0.0,
+      0.525,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "tan",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.27,
+      1.05,
+      0.34
+    ],
+    "offset": [
+      0.0,
+      0.525,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 324,
+    "vertex_count": 492,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 20068,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-speaker-floor-standing.glb",
+    "thumbnail": "low-poly-speaker-floor-standing.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Baffle"
+    },
+    {
+      "id": "part-2",
+      "node": "Cabinet"
+    },
+    {
+      "id": "part-3",
+      "node": "Drivers"
+    },
+    {
+      "id": "part-4",
+      "node": "Plinth"
+    },
+    {
+      "id": "part-5",
+      "node": "Spikes"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Baffle · Floor-Standing Speaker",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cabinet · Floor-Standing Speaker",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Drivers · Floor-Standing Speaker",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Plinth · Floor-Standing Speaker",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Spikes · Floor-Standing Speaker",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-speaker-floor-standing.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "speakers",
+      "design_id": "AU-03",
+      "shape": "tower",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          1.05,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-speaker-floor-standing-lod1.glb",
+      "triangle_count": 236,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-speaker-floor-standing-lod2.glb",
+      "triangle_count": 188,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-audio",
+    "collection_ids": [
+      "low-poly-audio"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

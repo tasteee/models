@@ -1,0 +1,269 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "ecde7222-c760-5b1b-b051-aa2140a0182f",
+  "name": "Low-Poly Pedestal Fan",
+  "slug": "low-poly-fan-pedestal",
+  "description": "White pedestal fan with blue blades in a wire guard; the blades spin on their own pivot.",
+  "category": "appliances",
+  "subcategories": [
+    "home-comfort"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "bedroom",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "fan",
+    "standing fan",
+    "oscillating fan",
+    "Pedestal Fan"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.41,
+    "height": 1.205,
+    "depth": 0.34,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.205,
+      0.0,
+      -0.17
+    ],
+    "max": [
+      0.205,
+      1.205,
+      0.17
+    ],
+    "center": [
+      0.0,
+      0.6025,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.41,
+      1.205,
+      0.34
+    ],
+    "offset": [
+      0.0,
+      0.6025,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 1926,
+    "vertex_count": 2832,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 95780,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-fan-pedestal.glb",
+    "thumbnail": "low-poly-fan-pedestal.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Blades",
+      "pivot": [
+        0,
+        1.0,
+        0.02
+      ]
+    },
+    {
+      "id": "part-2",
+      "node": "Guard"
+    },
+    {
+      "id": "part-3",
+      "node": "Control knob"
+    },
+    {
+      "id": "part-4",
+      "node": "Motor housing"
+    },
+    {
+      "id": "part-5",
+      "node": "Base and pole"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Blades · Pedestal Fan",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Guard · Pedestal Fan",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Control knob · Pedestal Fan",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Motor housing · Pedestal Fan",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Base and pole · Pedestal Fan",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-fan-pedestal.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "fans",
+      "design_id": "HC-01",
+      "shape": "pedestal",
+      "static": false,
+      "placement_anchors_m": {}
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-fan-pedestal-lod1.glb",
+      "triangle_count": 1634,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-fan-pedestal-lod2.glb",
+      "triangle_count": 1274,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-home-comfort",
+    "collection_ids": [
+      "low-poly-home-comfort"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-1-spin",
+      "node": "Blades",
+      "type": "continuous",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0,
+        1.0,
+        0.02
+      ],
+      "parent_part": null
+    }
+  ]
+}

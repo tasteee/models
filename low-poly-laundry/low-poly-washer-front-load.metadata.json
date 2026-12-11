@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "a88547b8-49bd-5067-a29c-e56a17f0597a",
+  "name": "Low-Poly Front-Load Washer",
+  "slug": "low-poly-washer-front-load",
+  "description": "White 27-inch front-load washer with a round glass door hinged on the left, a detergent drawer, a dial and a display.",
+  "category": "appliances",
+  "subcategories": [
+    "laundry"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "laundry",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "washer",
+    "washing machine",
+    "front loader",
+    "Front-Load Washer"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.686,
+    "height": 0.98,
+    "depth": 0.825,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.343,
+      0.0,
+      -0.38
+    ],
+    "max": [
+      0.343,
+      0.98,
+      0.445
+    ],
+    "center": [
+      0.0,
+      0.49,
+      0.0325
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "gray"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.686,
+      0.98,
+      0.825
+    ],
+    "offset": [
+      0.0,
+      0.49,
+      0.0325
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 376,
+    "vertex_count": 508,
+    "mesh_count": 9,
+    "primitive_count": 9,
+    "material_count": 9,
+    "texture_count": 0,
+    "file_size_bytes": 22964,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-washer-front-load.glb",
+    "thumbnail": "low-poly-washer-front-load.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Washer cabinet"
+    },
+    {
+      "id": "part-2",
+      "node": "Washer display"
+    },
+    {
+      "id": "part-3",
+      "node": "Washer door",
+      "pivot": [
+        -0.21,
+        0.45,
+        0.38
+      ]
+    },
+    {
+      "id": "part-4",
+      "node": "Detergent drawer"
+    },
+    {
+      "id": "part-5",
+      "node": "Washer handle",
+      "parent_part": "part-3"
+    },
+    {
+      "id": "part-6",
+      "node": "Washer kick panel"
+    },
+    {
+      "id": "part-7",
+      "node": "Washer dial"
+    },
+    {
+      "id": "part-8",
+      "node": "Washer control panel"
+    },
+    {
+      "id": "part-9",
+      "node": "Washer door glass",
+      "parent_part": "part-3"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Washer cabinet · Front-Load Washer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Washer display · Front-Load Washer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Washer door · Front-Load Washer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Detergent drawer · Front-Load Washer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Washer handle · Front-Load Washer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Washer kick panel · Front-Load Washer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Washer dial · Front-Load Washer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Washer control panel · Front-Load Washer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Washer door glass · Front-Load Washer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-washer-front-load.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "laundry",
+      "family": "washers",
+      "design_id": "LD-01",
+      "shape": "front-load",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.98,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-washer-front-load-lod1.glb",
+      "triangle_count": 284,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-washer-front-load-lod2.glb",
+      "triangle_count": 212,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-laundry",
+    "collection_ids": [
+      "low-poly-laundry"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-3-door",
+      "node": "Washer door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.21,
+        0.45,
+        0.38
+      ],
+      "parent_part": null
+    }
+  ]
+}

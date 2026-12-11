@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "329eafe9-dfa2-520f-8288-6da09d733e58",
+  "name": "Low-Poly 43-Inch TV",
+  "slug": "low-poly-tv-43-inch",
+  "description": "Black 43-inch flat TV on two angled feet; the screen is its own node and material with 0-to-1 UVs for an image or glow.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "televisions"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "living-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "tv",
+    "television",
+    "flat screen",
+    "43-Inch TV"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.972,
+    "height": 0.631482,
+    "depth": 0.22,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.486,
+      -0.000932,
+      -0.1
+    ],
+    "max": [
+      0.486,
+      0.63055,
+      0.12
+    ],
+    "center": [
+      0.0,
+      0.314809,
+      0.01
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.972,
+      0.631482,
+      0.22
+    ],
+    "offset": [
+      0.0,
+      0.314809,
+      0.01
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 196,
+    "vertex_count": 309,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 13268,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-tv-43-inch.glb",
+    "thumbnail": "low-poly-tv-43-inch.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Frame"
+    },
+    {
+      "id": "part-2",
+      "node": "Power light"
+    },
+    {
+      "id": "part-3",
+      "node": "Screen"
+    },
+    {
+      "id": "part-4",
+      "node": "Feet"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Frame · 43-inch TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Power light · 43-inch TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Screen · 43-inch TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Feet · 43-inch TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-tv-43-inch.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "flat-tvs",
+      "design_id": "TV-01",
+      "shape": "43-inch",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.6306,
+          0
+        ]
+      },
+      "screens": [
+        {
+          "node": "Screen",
+          "material": "Screen · 43-inch TV",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-tv-43-inch-lod1.glb",
+      "triangle_count": 132,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-tv-43-inch-lod2.glb",
+      "triangle_count": 132,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-tvs-and-gaming",
+    "collection_ids": [
+      "low-poly-tvs-and-gaming"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

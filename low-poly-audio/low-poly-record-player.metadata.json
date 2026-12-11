@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "267cd326-ab84-5c0b-b0d7-68c8a526c6c0",
+  "name": "Low-Poly Record Player",
+  "slug": "low-poly-record-player",
+  "description": "Walnut turntable with a record on the platter, a chrome tonearm and a smoked dust cover hinged open at the back.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "audio"
+  ],
+  "tags": [
+    "indoor",
+    "retro",
+    "living-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "turntable",
+    "record player",
+    "vinyl player",
+    "Record Player"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.44,
+    "height": 0.440153,
+    "depth": 0.388191,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.22,
+      0.0,
+      -0.208191
+    ],
+    "max": [
+      0.22,
+      0.440153,
+      0.18
+    ],
+    "center": [
+      0.0,
+      0.220077,
+      -0.014095
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "brown",
+    "black",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.44,
+      0.440153,
+      0.388191
+    ],
+    "offset": [
+      0.0,
+      0.220077,
+      -0.014095
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 560,
+    "vertex_count": 818,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 33656,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-record-player.glb",
+    "thumbnail": "low-poly-record-player.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Feet"
+    },
+    {
+      "id": "part-2",
+      "node": "Speed knob"
+    },
+    {
+      "id": "part-3",
+      "node": "Record label"
+    },
+    {
+      "id": "part-4",
+      "node": "Dust cover",
+      "pivot": [
+        0,
+        0.101,
+        -0.18
+      ]
+    },
+    {
+      "id": "part-5",
+      "node": "Platter"
+    },
+    {
+      "id": "part-6",
+      "node": "Plinth"
+    },
+    {
+      "id": "part-7",
+      "node": "Record"
+    },
+    {
+      "id": "part-8",
+      "node": "Tonearm"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Feet · Record Player",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Speed knob · Record Player",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Record label · Record Player",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Dust cover · Record Player",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Platter · Record Player",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Plinth · Record Player",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Record · Record Player",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Tonearm · Record Player",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-record-player.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "turntables",
+      "design_id": "AU-04",
+      "shape": "turntable",
+      "static": false,
+      "placement_anchors_m": {}
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-record-player-lod1.glb",
+      "triangle_count": 432,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-record-player-lod2.glb",
+      "triangle_count": 340,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-audio",
+    "collection_ids": [
+      "low-poly-audio"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-4-swing",
+      "node": "Dust cover",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -0.2,
+      "maximum": 1.22,
+      "default": 0.0,
+      "pivot": [
+        0,
+        0.101,
+        -0.18
+      ],
+      "parent_part": null
+    }
+  ]
+}

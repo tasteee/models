@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "80d43410-f906-550b-914f-cc34a643bbb6",
+  "name": "Low-Poly Blender",
+  "slug": "low-poly-blender",
+  "description": "Countertop blender with a black motor base, a tapered square jar with a red smoothie inside, and a lid.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "kitchen",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "blender",
+    "smoothie maker",
+    "Blender"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.224,
+    "height": 0.435,
+    "depth": 0.198,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.09,
+      0.0,
+      -0.09
+    ],
+    "max": [
+      0.134,
+      0.435,
+      0.108
+    ],
+    "center": [
+      0.022,
+      0.2175,
+      0.009
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "black",
+    "red"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.224,
+      0.435,
+      0.198
+    ],
+    "offset": [
+      0.022,
+      0.2175,
+      0.009
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 200,
+    "vertex_count": 310,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 15256,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-blender.glb",
+    "thumbnail": "low-poly-blender.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Motor base"
+    },
+    {
+      "id": "part-2",
+      "node": "Speed dial"
+    },
+    {
+      "id": "part-3",
+      "node": "Jar handle"
+    },
+    {
+      "id": "part-4",
+      "node": "Jar"
+    },
+    {
+      "id": "part-5",
+      "node": "Lid"
+    },
+    {
+      "id": "part-6",
+      "node": "Smoothie"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Motor base · Blender",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Speed dial · Blender",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Jar handle · Blender",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Jar · Blender",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Lid · Blender",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Smoothie · Blender",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-blender.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "blenders",
+      "design_id": "SA-07",
+      "shape": "jar",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.435,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-blender-lod1.glb",
+      "triangle_count": 180,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-blender-lod2.glb",
+      "triangle_count": 168,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-small-appliances",
+    "collection_ids": [
+      "low-poly-small-appliances"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

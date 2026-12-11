@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "68bbd74b-b9eb-5f56-83fd-acebec45bc1c",
+  "name": "Low-Poly Boombox",
+  "slug": "low-poly-boombox",
+  "description": "Retro boombox with two big speakers, a cassette window, tape keys, a chrome handle and an antenna.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "audio"
+  ],
+  "tags": [
+    "indoor",
+    "outdoor",
+    "retro",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "boombox",
+    "ghetto blaster",
+    "radio",
+    "Boombox"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.579965,
+    "height": 0.560977,
+    "depth": 0.153,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.26,
+      0.01,
+      -0.07
+    ],
+    "max": [
+      0.319965,
+      0.570977,
+      0.083
+    ],
+    "center": [
+      0.029982,
+      0.290488,
+      0.0065
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "silver",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.579965,
+      0.560977,
+      0.153
+    ],
+    "offset": [
+      0.029982,
+      0.290488,
+      0.0065
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 468,
+    "vertex_count": 640,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 27668,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-boombox.glb",
+    "thumbnail": "low-poly-boombox.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Antenna"
+    },
+    {
+      "id": "part-2",
+      "node": "Body"
+    },
+    {
+      "id": "part-3",
+      "node": "Speaker cones"
+    },
+    {
+      "id": "part-4",
+      "node": "Cassette window"
+    },
+    {
+      "id": "part-5",
+      "node": "Handle"
+    },
+    {
+      "id": "part-6",
+      "node": "Tape keys"
+    },
+    {
+      "id": "part-7",
+      "node": "Speaker rings"
+    },
+    {
+      "id": "part-8",
+      "node": "Tuner window"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Antenna · Boombox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Body · Boombox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Speaker cones · Boombox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Cassette window · Boombox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Handle · Boombox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Tape keys · Boombox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Speaker rings · Boombox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Tuner window · Boombox",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-boombox.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "portable-audio",
+      "design_id": "AU-06",
+      "shape": "boombox",
+      "static": true,
+      "placement_anchors_m": {},
+      "screens": [
+        {
+          "node": "Tuner window",
+          "material": "Tuner window · Boombox",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-boombox-lod1.glb",
+      "triangle_count": 388,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-boombox-lod2.glb",
+      "triangle_count": 324,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-audio",
+    "collection_ids": [
+      "low-poly-audio"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

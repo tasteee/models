@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "e453898a-e1e0-5174-a02f-5bff8bbf031b",
+  "name": "Low-Poly Laundry Basket",
+  "slug": "low-poly-laundry-basket",
+  "description": "Teal plastic laundry basket with handles and side slots, holding two towels and a shirt.",
+  "category": "containers",
+  "subcategories": [
+    "laundry",
+    "storage"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "laundry",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "laundry basket",
+    "clothes basket",
+    "hamper",
+    "Laundry Basket"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.58,
+    "height": 0.296734,
+    "depth": 0.42,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.29,
+      0.0,
+      -0.21
+    ],
+    "max": [
+      0.29,
+      0.296734,
+      0.21
+    ],
+    "center": [
+      0.0,
+      0.148367,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "fabric"
+  ],
+  "colors": [
+    "teal",
+    "white",
+    "orange",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.58,
+      0.296734,
+      0.42
+    ],
+    "offset": [
+      0.0,
+      0.148367,
+      0.0
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 432,
+    "vertex_count": 576,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 22448,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-laundry-basket.glb",
+    "thumbnail": "low-poly-laundry-basket.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Basket"
+    },
+    {
+      "id": "part-2",
+      "node": "Shirt"
+    },
+    {
+      "id": "part-3",
+      "node": "Folded towel"
+    },
+    {
+      "id": "part-4",
+      "node": "Bath towel"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Basket · Laundry Basket",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Shirt · Laundry Basket",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Folded towel · Laundry Basket",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Bath towel · Laundry Basket",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-laundry-basket.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "laundry",
+      "family": "laundry-baskets",
+      "design_id": "LD-05",
+      "shape": "basket",
+      "static": true,
+      "placement_anchors_m": {}
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-laundry-basket-lod1.glb",
+      "triangle_count": 384,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-laundry-basket-lod2.glb",
+      "triangle_count": 384,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-laundry",
+    "collection_ids": [
+      "low-poly-laundry"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

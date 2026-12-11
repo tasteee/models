@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "820bdf4a-80a0-52d9-8762-1cb4f4549c91",
+  "name": "Low-Poly Drip Coffee Maker",
+  "slug": "low-poly-coffee-maker",
+  "description": "Black drip coffee maker with a glass carafe of coffee on the warming plate and a clock display.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "kitchen",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "coffee maker",
+    "coffee machine",
+    "coffee pot",
+    "Drip Coffee Maker"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.242,
+    "height": 0.38,
+    "depth": 0.26,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.11,
+      0.0,
+      -0.12
+    ],
+    "max": [
+      0.132,
+      0.38,
+      0.14
+    ],
+    "center": [
+      0.011,
+      0.19,
+      0.01
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.242,
+      0.38,
+      0.26
+    ],
+    "offset": [
+      0.011,
+      0.19,
+      0.01
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 504,
+    "vertex_count": 683,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 28424,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-coffee-maker.glb",
+    "thumbnail": "low-poly-coffee-maker.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Body"
+    },
+    {
+      "id": "part-2",
+      "node": "Carafe"
+    },
+    {
+      "id": "part-3",
+      "node": "Coffee"
+    },
+    {
+      "id": "part-4",
+      "node": "Carafe lid and handle"
+    },
+    {
+      "id": "part-5",
+      "node": "Warming plate"
+    },
+    {
+      "id": "part-6",
+      "node": "Clock display"
+    },
+    {
+      "id": "part-7",
+      "node": "Water window"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Body · Drip Coffee Maker",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Carafe · Drip Coffee Maker",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Coffee · Drip Coffee Maker",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Carafe lid and handle · Drip Coffee Maker",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Warming plate · Drip Coffee Maker",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Clock display · Drip Coffee Maker",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Water window · Drip Coffee Maker",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-coffee-maker.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "coffee-makers",
+      "design_id": "SA-05",
+      "shape": "drip",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.38,
+          0
+        ]
+      },
+      "screens": [
+        {
+          "node": "Clock display",
+          "material": "Clock display · Drip Coffee Maker",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-coffee-maker-lod1.glb",
+      "triangle_count": 356,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-coffee-maker-lod2.glb",
+      "triangle_count": 296,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-small-appliances",
+    "collection_ids": [
+      "low-poly-small-appliances"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

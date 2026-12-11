@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "dffbbb6a-c1b2-5133-a02e-817611bd8dfc",
+  "name": "Low-Poly Hybrid Game Console",
+  "slug": "low-poly-game-console-hybrid",
+  "description": "Handheld game console with red and blue side controllers, sitting in its TV dock; the screen is its own node.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "gaming"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "living-room",
+    "gaming",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "handheld console",
+    "game console",
+    "portable console",
+    "Hybrid Game Console"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.245,
+    "height": 0.13,
+    "depth": 0.0745,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.1225,
+      0.0,
+      -0.0395
+    ],
+    "max": [
+      0.1225,
+      0.13,
+      0.035
+    ],
+    "center": [
+      0.0,
+      0.065,
+      -0.00225
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "glass"
+  ],
+  "colors": [
+    "black",
+    "red",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.245,
+      0.13,
+      0.0745
+    ],
+    "offset": [
+      0.0,
+      0.065,
+      -0.00225
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 180,
+    "vertex_count": 312,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 12936,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-game-console-hybrid.glb",
+    "thumbnail": "low-poly-game-console-hybrid.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Handheld"
+    },
+    {
+      "id": "part-2",
+      "node": "Dock"
+    },
+    {
+      "id": "part-3",
+      "node": "Left controller"
+    },
+    {
+      "id": "part-4",
+      "node": "Right controller"
+    },
+    {
+      "id": "part-5",
+      "node": "Screen"
+    },
+    {
+      "id": "part-6",
+      "node": "Sticks"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Handheld · Hybrid Game Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Dock · Hybrid Game Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Left controller · Hybrid Game Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Right controller · Hybrid Game Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Screen · Hybrid Game Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Sticks · Hybrid Game Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-game-console-hybrid.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "game-consoles",
+      "design_id": "GC-02",
+      "shape": "docked",
+      "static": true,
+      "placement_anchors_m": {},
+      "screens": [
+        {
+          "node": "Screen",
+          "material": "Screen · Hybrid Game Console",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-game-console-hybrid-lod1.glb",
+      "triangle_count": 100,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-game-console-hybrid-lod2.glb",
+      "triangle_count": 92,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-tvs-and-gaming",
+    "collection_ids": [
+      "low-poly-tvs-and-gaming"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

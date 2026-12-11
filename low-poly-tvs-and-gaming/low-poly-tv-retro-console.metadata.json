@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6dcba5a8-465e-5629-98a2-a2527e5a5188",
+  "name": "Low-Poly Retro Console TV",
+  "slug": "low-poly-tv-retro-console",
+  "description": "Mid-century teak console TV on tapered legs, with the screen on the left, a cloth speaker panel and brass knobs.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "televisions"
+  ],
+  "tags": [
+    "indoor",
+    "retro",
+    "mid-century",
+    "living-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "console tv",
+    "vintage tv",
+    "cabinet tv",
+    "Retro Console TV"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.96,
+    "height": 0.82,
+    "depth": 0.484,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.48,
+      -0.02,
+      -0.23
+    ],
+    "max": [
+      0.48,
+      0.8,
+      0.254
+    ],
+    "center": [
+      0.0,
+      0.39,
+      0.012
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "glass",
+    "fabric",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "tan",
+    "gold"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.96,
+      0.82,
+      0.484
+    ],
+    "offset": [
+      0.0,
+      0.39,
+      0.012
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 392,
+    "vertex_count": 672,
+    "mesh_count": 7,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 26112,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-tv-retro-console.glb",
+    "thumbnail": "low-poly-tv-retro-console.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Screen surround"
+    },
+    {
+      "id": "part-2",
+      "node": "Cabinet"
+    },
+    {
+      "id": "part-3",
+      "node": "Leg caps"
+    },
+    {
+      "id": "part-4",
+      "node": "Speaker cloth"
+    },
+    {
+      "id": "part-5",
+      "node": "Knobs"
+    },
+    {
+      "id": "part-6",
+      "node": "Legs"
+    },
+    {
+      "id": "part-7",
+      "node": "Screen"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Screen surround · Retro Console TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cabinet · Retro Console TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Leg caps · Retro Console TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Speaker cloth · Retro Console TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Knobs · Retro Console TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Legs · Retro Console TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Screen · Retro Console TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-tv-retro-console.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "retro-tvs",
+      "design_id": "TV-06",
+      "shape": "console",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.8,
+          0
+        ]
+      },
+      "screens": [
+        {
+          "node": "Screen",
+          "material": "Screen · Retro Console TV",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-tv-retro-console-lod1.glb",
+      "triangle_count": 264,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-tv-retro-console-lod2.glb",
+      "triangle_count": 208,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-tvs-and-gaming",
+    "collection_ids": [
+      "low-poly-tvs-and-gaming"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

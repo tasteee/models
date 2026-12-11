@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "a9d71976-4d96-5fa3-9e80-8bbdf998a848",
+  "name": "Low-Poly CRT TV",
+  "slug": "low-poly-tv-crt",
+  "description": "Chunky gray tube TV with a deep back, a rounded screen, two knobs and rabbit-ear antennas.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "televisions"
+  ],
+  "tags": [
+    "indoor",
+    "retro",
+    "living-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "old tv",
+    "tube tv",
+    "crt television",
+    "CRT TV"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.6,
+    "height": 0.876827,
+    "depth": 0.506,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.3,
+      0.0,
+      -0.24
+    ],
+    "max": [
+      0.3,
+      0.876827,
+      0.266
+    ],
+    "center": [
+      0.0,
+      0.438414,
+      0.013
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "glass",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "black",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.6,
+      0.876827,
+      0.506
+    ],
+    "offset": [
+      0.0,
+      0.438414,
+      0.013
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 400,
+    "vertex_count": 670,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 25984,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-tv-crt.glb",
+    "thumbnail": "low-poly-tv-crt.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Rabbit ears"
+    },
+    {
+      "id": "part-2",
+      "node": "Bezel"
+    },
+    {
+      "id": "part-3",
+      "node": "Case"
+    },
+    {
+      "id": "part-4",
+      "node": "Knobs and buttons"
+    },
+    {
+      "id": "part-5",
+      "node": "Speaker slots"
+    },
+    {
+      "id": "part-6",
+      "node": "Screen"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Rabbit ears · CRT TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Bezel · CRT TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Case · CRT TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Knobs and buttons · CRT TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Speaker slots · CRT TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Screen · CRT TV",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-tv-crt.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "retro-tvs",
+      "design_id": "TV-05",
+      "shape": "crt",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.8768,
+          0
+        ]
+      },
+      "screens": [
+        {
+          "node": "Screen",
+          "material": "Screen · CRT TV",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-tv-crt-lod1.glb",
+      "triangle_count": 280,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-tv-crt-lod2.glb",
+      "triangle_count": 244,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-tvs-and-gaming",
+    "collection_ids": [
+      "low-poly-tvs-and-gaming"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

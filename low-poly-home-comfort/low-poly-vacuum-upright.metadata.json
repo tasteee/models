@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "88555acb-bf7f-571d-8795-1ca54cd688b3",
+  "name": "Low-Poly Upright Vacuum",
+  "slug": "low-poly-vacuum-upright",
+  "description": "Red upright vacuum with a clear dust bin, a floor head on wheels, a steel wand and cord hooks.",
+  "category": "appliances",
+  "subcategories": [
+    "home-comfort",
+    "cleaning"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "utility",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "vacuum",
+    "vacuum cleaner",
+    "hoover",
+    "Upright Vacuum"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.32,
+    "height": 1.12,
+    "depth": 0.355,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.16,
+      0.0,
+      -0.16
+    ],
+    "max": [
+      0.16,
+      1.12,
+      0.195
+    ],
+    "center": [
+      0.0,
+      0.56,
+      0.0175
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "red",
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.32,
+      1.12,
+      0.355
+    ],
+    "offset": [
+      0.0,
+      0.56,
+      0.0175
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 328,
+    "vertex_count": 480,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 21192,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-vacuum-upright.glb",
+    "thumbnail": "low-poly-vacuum-upright.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Dust bin"
+    },
+    {
+      "id": "part-2",
+      "node": "Body"
+    },
+    {
+      "id": "part-3",
+      "node": "Bumper"
+    },
+    {
+      "id": "part-4",
+      "node": "Grip"
+    },
+    {
+      "id": "part-5",
+      "node": "Floor head"
+    },
+    {
+      "id": "part-6",
+      "node": "Cord hooks"
+    },
+    {
+      "id": "part-7",
+      "node": "Wand"
+    },
+    {
+      "id": "part-8",
+      "node": "Wheels"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Dust bin · Upright Vacuum",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Body · Upright Vacuum",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bumper · Upright Vacuum",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Grip · Upright Vacuum",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Floor head · Upright Vacuum",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Cord hooks · Upright Vacuum",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Wand · Upright Vacuum",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Wheels · Upright Vacuum",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-vacuum-upright.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "utility",
+      "family": "vacuums",
+      "design_id": "HC-06",
+      "shape": "upright",
+      "static": true,
+      "placement_anchors_m": {}
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-vacuum-upright-lod1.glb",
+      "triangle_count": 240,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-vacuum-upright-lod2.glb",
+      "triangle_count": 204,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-home-comfort",
+    "collection_ids": [
+      "low-poly-home-comfort"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

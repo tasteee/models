@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "bd5fc47d-0d9d-5827-bbfc-c78632e08cd0",
+  "name": "Low-Poly Desktop Tower",
+  "slug": "low-poly-desktop-tower",
+  "description": "Black gaming PC tower with a smoked glass side, a front mesh and glowing blue fan rings.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "computers"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "gaming",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "pc",
+    "computer tower",
+    "gaming pc",
+    "Desktop Tower"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.214,
+    "height": 0.485,
+    "depth": 0.456,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.109,
+      0.0,
+      -0.225
+    ],
+    "max": [
+      0.105,
+      0.485,
+      0.231
+    ],
+    "center": [
+      -0.002,
+      0.2425,
+      0.003
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "plastic"
+  ],
+  "colors": [
+    "black",
+    "blue"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.214,
+      0.485,
+      0.456
+    ],
+    "offset": [
+      -0.002,
+      0.2425,
+      0.003
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 520,
+    "vertex_count": 710,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 28288,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-desktop-tower.glb",
+    "thumbnail": "low-poly-desktop-tower.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Power button"
+    },
+    {
+      "id": "part-2",
+      "node": "Case"
+    },
+    {
+      "id": "part-3",
+      "node": "Fan rings"
+    },
+    {
+      "id": "part-4",
+      "node": "Feet"
+    },
+    {
+      "id": "part-5",
+      "node": "Side glass"
+    },
+    {
+      "id": "part-6",
+      "node": "Front mesh"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Power button · Desktop Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Case · Desktop Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Fan rings · Desktop Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Feet · Desktop Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Side glass · Desktop Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Front mesh · Desktop Tower",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-desktop-tower.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "office",
+      "family": "desktop-computers",
+      "design_id": "PC-04",
+      "shape": "mid-tower",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.485,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-desktop-tower-lod1.glb",
+      "triangle_count": 400,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-desktop-tower-lod2.glb",
+      "triangle_count": 292,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-computers",
+    "collection_ids": [
+      "low-poly-computers"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

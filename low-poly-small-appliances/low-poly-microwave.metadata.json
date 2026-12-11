@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "64d61f4a-a08d-59da-8942-47a5394ab48f",
+  "name": "Low-Poly Microwave",
+  "slug": "low-poly-microwave",
+  "description": "Stainless countertop microwave with a black door hinged on the left, a window, a keypad and a display.",
+  "category": "appliances",
+  "subcategories": [
+    "small-appliances"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "kitchen",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "microwave",
+    "microwave oven",
+    "Microwave"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.52,
+    "height": 0.31,
+    "depth": 0.4445,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.26,
+      0.0,
+      -0.2
+    ],
+    "max": [
+      0.26,
+      0.31,
+      0.2445
+    ],
+    "center": [
+      0.0,
+      0.155,
+      0.02225
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "glass",
+    "plastic"
+  ],
+  "colors": [
+    "silver",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.52,
+      0.31,
+      0.4445
+    ],
+    "offset": [
+      0.0,
+      0.155,
+      0.02225
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 280,
+    "vertex_count": 552,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 8,
+    "texture_count": 0,
+    "file_size_bytes": 22708,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-microwave.glb",
+    "thumbnail": "low-poly-microwave.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Buttons"
+    },
+    {
+      "id": "part-2",
+      "node": "Case"
+    },
+    {
+      "id": "part-3",
+      "node": "Door",
+      "pivot": [
+        -0.255,
+        0.02,
+        0.2
+      ]
+    },
+    {
+      "id": "part-4",
+      "node": "Feet"
+    },
+    {
+      "id": "part-5",
+      "node": "Door handle",
+      "parent_part": "part-3"
+    },
+    {
+      "id": "part-6",
+      "node": "Control panel"
+    },
+    {
+      "id": "part-7",
+      "node": "Display"
+    },
+    {
+      "id": "part-8",
+      "node": "Door window",
+      "parent_part": "part-3"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Buttons · Microwave",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Case · Microwave",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Door · Microwave",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Feet · Microwave",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Door handle · Microwave",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Control panel · Microwave",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Display · Microwave",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Door window · Microwave",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-microwave.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "kitchen",
+      "family": "microwaves",
+      "design_id": "SA-01",
+      "shape": "countertop",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.31,
+          0
+        ]
+      },
+      "screens": [
+        {
+          "node": "Display",
+          "material": "Display · Microwave",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-microwave-lod1.glb",
+      "triangle_count": 264,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-microwave-lod2.glb",
+      "triangle_count": 264,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-small-appliances",
+    "collection_ids": [
+      "low-poly-small-appliances"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-3-door",
+      "node": "Door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.75,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.255,
+        0.02,
+        0.2
+      ],
+      "parent_part": null
+    }
+  ]
+}

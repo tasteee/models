@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c6e60b0b-201b-5f8b-96c0-885f463e801d",
+  "name": "Low-Poly Robot Vacuum",
+  "slug": "low-poly-vacuum-robot",
+  "description": "White round robot vacuum with a dark bumper, a sensor turret, a side brush and a green button.",
+  "category": "appliances",
+  "subcategories": [
+    "home-comfort",
+    "cleaning"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "living-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "robot vacuum",
+    "robo vac",
+    "vacuum",
+    "Robot Vacuum"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.34,
+    "height": 0.102,
+    "depth": 0.342,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.17,
+      0.0,
+      -0.17
+    ],
+    "max": [
+      0.17,
+      0.102,
+      0.172
+    ],
+    "center": [
+      0.0,
+      0.051,
+      0.001
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.34,
+      0.102,
+      0.342
+    ],
+    "offset": [
+      0.0,
+      0.051,
+      0.001
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 344,
+    "vertex_count": 510,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 22140,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-vacuum-robot.glb",
+    "thumbnail": "low-poly-vacuum-robot.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Body"
+    },
+    {
+      "id": "part-2",
+      "node": "Side brush"
+    },
+    {
+      "id": "part-3",
+      "node": "Bumper"
+    },
+    {
+      "id": "part-4",
+      "node": "Button"
+    },
+    {
+      "id": "part-5",
+      "node": "Sensor turret"
+    },
+    {
+      "id": "part-6",
+      "node": "Wheels"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Body · Robot Vacuum",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Side brush · Robot Vacuum",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Bumper · Robot Vacuum",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Button · Robot Vacuum",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Sensor turret · Robot Vacuum",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Wheels · Robot Vacuum",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-vacuum-robot.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "vacuums",
+      "design_id": "HC-07",
+      "shape": "robot",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.102,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-vacuum-robot-lod1.glb",
+      "triangle_count": 236,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-vacuum-robot-lod2.glb",
+      "triangle_count": 176,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-home-comfort",
+    "collection_ids": [
+      "low-poly-home-comfort"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

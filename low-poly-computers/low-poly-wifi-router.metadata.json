@@ -1,0 +1,232 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "adae2438-82e6-560d-8018-1f6cf8f1d6b2",
+  "name": "Low-Poly Wi-Fi Router",
+  "slug": "low-poly-wifi-router",
+  "description": "Black Wi-Fi router with four antennas and a row of green status lights.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "computers"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "router",
+    "wifi",
+    "modem",
+    "Wi-Fi Router"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.26,
+    "height": 0.199718,
+    "depth": 0.185791,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.13,
+      0.0,
+      -0.101791
+    ],
+    "max": [
+      0.13,
+      0.199718,
+      0.084
+    ],
+    "center": [
+      0.0,
+      0.099859,
+      -0.008896
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "black",
+    "green"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.26,
+      0.199718,
+      0.185791
+    ],
+    "offset": [
+      0.0,
+      0.099859,
+      -0.008896
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 248,
+    "vertex_count": 440,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 17760,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-wifi-router.glb",
+    "thumbnail": "low-poly-wifi-router.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Antennas"
+    },
+    {
+      "id": "part-2",
+      "node": "Body"
+    },
+    {
+      "id": "part-3",
+      "node": "Feet"
+    },
+    {
+      "id": "part-4",
+      "node": "Lights"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Antennas · Wi-Fi Router",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Body · Wi-Fi Router",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Feet · Wi-Fi Router",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Lights · Wi-Fi Router",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-wifi-router.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "office",
+      "family": "networking",
+      "design_id": "PC-08",
+      "shape": "four-antenna",
+      "static": true,
+      "placement_anchors_m": {}
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-wifi-router-lod1.glb",
+      "triangle_count": 168,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-wifi-router-lod2.glb",
+      "triangle_count": 168,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-computers",
+    "collection_ids": [
+      "low-poly-computers"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

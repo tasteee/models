@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6c5ed96c-a13d-592d-848a-7c5b329ec050",
+  "name": "Low-Poly Bookshelf Speakers",
+  "slug": "low-poly-speakers-bookshelf-pair",
+  "description": "Pair of walnut bookshelf speakers with black baffles, woofers and tweeters, as one piece.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "audio"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "living-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "speakers",
+    "bookshelf speakers",
+    "stereo speakers",
+    "Bookshelf Speakers"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.69,
+    "height": 0.28,
+    "depth": 0.238,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.345,
+      0.0,
+      -0.11
+    ],
+    "max": [
+      0.345,
+      0.28,
+      0.128
+    ],
+    "center": [
+      0.0,
+      0.14,
+      0.009
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "plastic",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.69,
+      0.28,
+      0.238
+    ],
+    "offset": [
+      0.0,
+      0.14,
+      0.009
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 328,
+    "vertex_count": 520,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 20544,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-speakers-bookshelf-pair.glb",
+    "thumbnail": "low-poly-speakers-bookshelf-pair.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Baffles"
+    },
+    {
+      "id": "part-2",
+      "node": "Cabinets"
+    },
+    {
+      "id": "part-3",
+      "node": "Dust caps"
+    },
+    {
+      "id": "part-4",
+      "node": "Drivers"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Baffles · Bookshelf Speakers",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Cabinets · Bookshelf Speakers",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Dust caps · Bookshelf Speakers",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Drivers · Bookshelf Speakers",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-speakers-bookshelf-pair.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "speakers",
+      "design_id": "AU-02",
+      "shape": "pair",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.28,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-speakers-bookshelf-pair-lod1.glb",
+      "triangle_count": 232,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-speakers-bookshelf-pair-lod2.glb",
+      "triangle_count": 160,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-audio",
+    "collection_ids": [
+      "low-poly-audio"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

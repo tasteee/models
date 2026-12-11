@@ -1,0 +1,270 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "3d36131e-0cbf-5014-9c6f-0bdf4773198f",
+  "name": "Low-Poly Stereo Receiver",
+  "slug": "low-poly-stereo-receiver",
+  "description": "Black stereo receiver with a brushed steel face, a display, a big volume knob and small input knobs.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "audio"
+  ],
+  "tags": [
+    "indoor",
+    "retro",
+    "living-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "amplifier",
+    "stereo",
+    "receiver",
+    "Stereo Receiver"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.43,
+    "height": 0.156,
+    "depth": 0.3765,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.215,
+      0.0,
+      -0.17
+    ],
+    "max": [
+      0.215,
+      0.156,
+      0.2065
+    ],
+    "center": [
+      0.0,
+      0.078,
+      0.01825
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal",
+    "plastic"
+  ],
+  "colors": [
+    "black",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.43,
+      0.156,
+      0.3765
+    ],
+    "offset": [
+      0.0,
+      0.078,
+      0.01825
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 368,
+    "vertex_count": 630,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 24616,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-stereo-receiver.glb",
+    "thumbnail": "low-poly-stereo-receiver.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Case"
+    },
+    {
+      "id": "part-2",
+      "node": "Feet"
+    },
+    {
+      "id": "part-3",
+      "node": "Knobs"
+    },
+    {
+      "id": "part-4",
+      "node": "Front panel"
+    },
+    {
+      "id": "part-5",
+      "node": "Display"
+    },
+    {
+      "id": "part-6",
+      "node": "Top vents"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Case · Stereo Receiver",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Feet · Stereo Receiver",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Knobs · Stereo Receiver",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Front panel · Stereo Receiver",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Display · Stereo Receiver",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Top vents · Stereo Receiver",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-stereo-receiver.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "receivers",
+      "design_id": "AU-05",
+      "shape": "receiver",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.156,
+          0
+        ]
+      },
+      "screens": [
+        {
+          "node": "Display",
+          "material": "Display · Stereo Receiver",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-stereo-receiver-lod1.glb",
+      "triangle_count": 288,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-stereo-receiver-lod2.glb",
+      "triangle_count": 240,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-audio",
+    "collection_ids": [
+      "low-poly-audio"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

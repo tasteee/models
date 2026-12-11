@@ -1,0 +1,297 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "346a7a50-0f21-5cf0-994e-9690c0d0bd1b",
+  "name": "Low-Poly Printer",
+  "slug": "low-poly-printer",
+  "description": "White inkjet printer with a scanner lid hinged at the back, a paper slot, an output tray with a sheet and a small control screen.",
+  "category": "electronics",
+  "subcategories": [
+    "electronics",
+    "computers"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "office",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "printer",
+    "scanner",
+    "inkjet",
+    "Printer"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.42,
+    "height": 0.21,
+    "depth": 0.47,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.21,
+      0.0,
+      -0.18
+    ],
+    "max": [
+      0.21,
+      0.21,
+      0.29
+    ],
+    "center": [
+      0.0,
+      0.105,
+      0.055
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "white",
+    "gray",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "tabletop",
+      "shelf"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.42,
+      0.21,
+      0.47
+    ],
+    "offset": [
+      0.0,
+      0.105,
+      0.055
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": false,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 104,
+    "vertex_count": 192,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 9276,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-printer.glb",
+    "thumbnail": "low-poly-printer.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Body"
+    },
+    {
+      "id": "part-2",
+      "node": "Scanner lid",
+      "pivot": [
+        0,
+        0.21,
+        -0.18
+      ]
+    },
+    {
+      "id": "part-3",
+      "node": "Paper"
+    },
+    {
+      "id": "part-4",
+      "node": "Control screen"
+    },
+    {
+      "id": "part-5",
+      "node": "Paper slot"
+    },
+    {
+      "id": "part-6",
+      "node": "Output tray"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Body · Printer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Scanner lid · Printer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Paper · Printer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Control screen · Printer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Paper slot · Printer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Output tray · Printer",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); hinge pivots and screen UVs set with glTF-Transform; LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Low-poly appliances and electronics round",
+      "low-poly-appliances/src/low-poly-printer.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "office",
+      "family": "printers",
+      "design_id": "PC-07",
+      "shape": "all-in-one",
+      "static": false,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.21,
+          0
+        ]
+      },
+      "screens": [
+        {
+          "node": "Control screen",
+          "material": "Control screen · Printer",
+          "uv": "planar 0..1 across the face, top-left at (0, 0)"
+        }
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-printer-lod1.glb",
+      "triangle_count": 72,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-printer-lod2.glb",
+      "triangle_count": 72,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-computers",
+    "collection_ids": [
+      "low-poly-computers"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "part-2-swing",
+      "node": "Scanner lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.9,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0,
+        0.21,
+        -0.18
+      ],
+      "parent_part": null
+    }
+  ]
+}
