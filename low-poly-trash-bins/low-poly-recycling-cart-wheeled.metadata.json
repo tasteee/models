@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "23003e88-3c1c-5efa-91e2-e99eec011686",
+  "name": "Low-Poly Wheeled Recycling Cart",
+  "slug": "low-poly-recycling-cart-wheeled",
+  "description": "Blue curbside recycling cart, the same size and shape as the trash cart, with a lid hinged at the back.",
+  "category": "containers",
+  "subcategories": [
+    "waste-bins"
+  ],
+  "tags": [
+    "outdoor",
+    "suburban",
+    "curbside",
+    "recycling",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "trash can",
+    "garbage can",
+    "bin",
+    "recycling bin",
+    "litter bin",
+    "Wheeled Recycling Cart"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.64,
+    "height": 1.06,
+    "depth": 0.87,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.32,
+      0.0,
+      -0.435
+    ],
+    "max": [
+      0.32,
+      1.06,
+      0.435
+    ],
+    "center": [
+      0.0,
+      0.53,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "plastic"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.64,
+      1.06,
+      0.87
+    ],
+    "offset": [
+      0.0,
+      0.53,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 452,
+    "vertex_count": 660,
+    "mesh_count": 3,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 28760,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-recycling-cart-wheeled.glb",
+    "thumbnail": "low-poly-recycling-cart-wheeled.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "wheels",
+      "node": "Wheels"
+    },
+    {
+      "id": "lid",
+      "node": "Lid",
+      "pivot": [
+        0.0,
+        1.04,
+        -0.335
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Cart body · Wheeled Recycling Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Label · Wheeled Recycling Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Lid · Wheeled Recycling Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Axle · Wheeled Recycling Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Wheels · Wheeled Recycling Cart",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly yard and street props (BN-RC)",
+      "tools/yard.py and tools/specs_bins.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "yard_props": {
+      "family": "low-poly-trash-bins",
+      "design_id": "BN-RC",
+      "shape": "wheeled-cart",
+      "static": false,
+      "role": "bin"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-recycling-cart-wheeled-lod1.glb",
+      "triangle_count": 380,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-recycling-cart-wheeled-lod2.glb",
+      "triangle_count": 196,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-trash-bins",
+    "collection_ids": [
+      "low-poly-trash-bins"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "lid-open",
+      "node": "Lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.9,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        1.04,
+        -0.335
+      ],
+      "parent_part": null
+    }
+  ]
+}

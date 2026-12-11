@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "115ed14d-d639-51d4-95cc-51acd5593485",
+  "name": "Low-Poly Square Street Bin with Rain Hood",
+  "slug": "low-poly-street-bin-rain-hood",
+  "description": "Square dark green steel street bin with ribbed sides and a hinged rain hood with a front drop opening and a pyramid top.",
+  "category": "containers",
+  "subcategories": [
+    "waste-bins"
+  ],
+  "tags": [
+    "outdoor",
+    "urban",
+    "street",
+    "trash",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "trash can",
+    "garbage can",
+    "bin",
+    "recycling bin",
+    "litter bin",
+    "Square Street Bin with Rain Hood"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.56,
+    "height": 1.16,
+    "depth": 0.56,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.28,
+      0.0,
+      -0.28
+    ],
+    "max": [
+      0.28,
+      1.16,
+      0.28
+    ],
+    "center": [
+      0.0,
+      0.58,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "green"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.56,
+      1.16,
+      0.56
+    ],
+    "offset": [
+      0.0,
+      0.58,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 252,
+    "vertex_count": 414,
+    "mesh_count": 2,
+    "primitive_count": 5,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 19268,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-street-bin-rain-hood.glb",
+    "thumbnail": "low-poly-street-bin-rain-hood.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "lid",
+      "node": "Lid",
+      "pivot": [
+        0.0,
+        0.88,
+        -0.27
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Steel · Square Street Bin with Rain Hood",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Base · Square Street Bin with Rain Hood",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Ribs · Square Street Bin with Rain Hood",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Opening · Square Street Bin with Rain Hood",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly yard and street props (BN-SS)",
+      "tools/yard.py and tools/specs_bins.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "yard_props": {
+      "family": "low-poly-trash-bins",
+      "design_id": "BN-SS",
+      "shape": "street-bin",
+      "static": false,
+      "role": "bin"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-street-bin-rain-hood-lod1.glb",
+      "triangle_count": 252,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-street-bin-rain-hood-lod2.glb",
+      "triangle_count": 156,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-trash-bins",
+    "collection_ids": [
+      "low-poly-trash-bins"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "lid-open",
+      "node": "Lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.9,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        0.88,
+        -0.27
+      ],
+      "parent_part": null
+    }
+  ]
+}

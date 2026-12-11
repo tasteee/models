@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c22d3733-d35e-5e10-933f-6d94b88510af",
+  "name": "Low-Poly Galvanized Trash Can",
+  "slug": "low-poly-trash-can-galvanized",
+  "description": "Classic ribbed galvanized steel trash can with side handles and a domed lid with a bail handle.",
+  "category": "containers",
+  "subcategories": [
+    "waste-bins"
+  ],
+  "tags": [
+    "outdoor",
+    "backyard",
+    "alley",
+    "trash",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "trash can",
+    "garbage can",
+    "bin",
+    "recycling bin",
+    "litter bin",
+    "Galvanized Trash Can"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.53875,
+    "height": 0.780538,
+    "depth": 0.458216,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.269375,
+      0.0,
+      -0.229108
+    ],
+    "max": [
+      0.269375,
+      0.780538,
+      0.229108
+    ],
+    "center": [
+      0.0,
+      0.390269,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "metal"
+  ],
+  "colors": [
+    "silver"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.53875,
+      0.780538,
+      0.458216
+    ],
+    "offset": [
+      0.0,
+      0.390269,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 568,
+    "vertex_count": 724,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 1,
+    "texture_count": 0,
+    "file_size_bytes": 28644,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-trash-can-galvanized.glb",
+    "thumbnail": "low-poly-trash-can-galvanized.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "lid",
+      "node": "Lid",
+      "pivot": [
+        -0.0005,
+        0.66,
+        -0.235
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Galvanized steel · Galvanized Trash Can",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly yard and street props (BN-GC)",
+      "tools/yard.py and tools/specs_bins.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "yard_props": {
+      "family": "low-poly-trash-bins",
+      "design_id": "BN-GC",
+      "shape": "round-can",
+      "static": false,
+      "role": "bin"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-trash-can-galvanized-lod1.glb",
+      "triangle_count": 384,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-trash-can-galvanized-lod2.glb",
+      "triangle_count": 288,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-trash-bins",
+    "collection_ids": [
+      "low-poly-trash-bins"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "lid-open",
+      "node": "Lid",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.9,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        -0.0005,
+        0.66,
+        -0.235
+      ],
+      "parent_part": null
+    }
+  ]
+}

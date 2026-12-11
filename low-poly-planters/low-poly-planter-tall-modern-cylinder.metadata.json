@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "4cbe4db5-26a3-5564-8b91-70968b1fa2df",
+  "name": "Low-Poly Tall Modern Cylinder Planter",
+  "slug": "low-poly-planter-tall-modern-cylinder",
+  "description": "Tall straight charcoal fiberglass cylinder planter on a slim recessed base. About 75 cm tall.",
+  "category": "containers",
+  "subcategories": [
+    "planters"
+  ],
+  "tags": [
+    "outdoor",
+    "modern",
+    "patio",
+    "entryway",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "planter",
+    "flower pot",
+    "garden pot",
+    "plant pot",
+    "Tall Modern Cylinder Planter"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.4,
+    "height": 0.75,
+    "depth": 0.389972,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.2,
+      0.0,
+      -0.194986
+    ],
+    "max": [
+      0.2,
+      0.75,
+      0.194986
+    ],
+    "center": [
+      0.0,
+      0.375,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fiberglass"
+  ],
+  "colors": [
+    "charcoal"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.4,
+      0.75,
+      0.389972
+    ],
+    "offset": [
+      0.0,
+      0.375,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 224,
+    "vertex_count": 260,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 11840,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-planter-tall-modern-cylinder.glb",
+    "thumbnail": "low-poly-planter-tall-modern-cylinder.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "plant",
+      "type": "plant",
+      "position": [
+        0.0,
+        0.721,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "planter",
+      "node": "Planter"
+    },
+    {
+      "id": "soil",
+      "node": "Soil"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Fiberglass · Tall Modern Cylinder Planter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Soil · Tall Modern Cylinder Planter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly yard and street props (PL-CY)",
+      "tools/yard.py and tools/specs_planters.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "yard_props": {
+      "family": "low-poly-planters",
+      "design_id": "PL-CY",
+      "shape": "cylinder",
+      "static": true,
+      "role": "planter"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-planter-tall-modern-cylinder-lod1.glb",
+      "triangle_count": 144,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-planter-tall-modern-cylinder-lod2.glb",
+      "triangle_count": 96,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-planters",
+    "collection_ids": [
+      "low-poly-planters"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

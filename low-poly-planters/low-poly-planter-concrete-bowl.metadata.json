@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "4b3d0934-a142-5dee-b695-6085d345ddda",
+  "name": "Low-Poly Concrete Bowl Planter",
+  "slug": "low-poly-planter-concrete-bowl",
+  "description": "Wide shallow concrete bowl on a round foot, for succulents or seasonal flowers. About 94 cm across.",
+  "category": "containers",
+  "subcategories": [
+    "planters"
+  ],
+  "tags": [
+    "outdoor",
+    "modern",
+    "patio",
+    "bowl",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "planter",
+    "flower pot",
+    "garden pot",
+    "plant pot",
+    "Concrete Bowl Planter"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 0.94,
+    "height": 0.36,
+    "depth": 0.94,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.47,
+      0.0,
+      -0.47
+    ],
+    "max": [
+      0.47,
+      0.36,
+      0.47
+    ],
+    "center": [
+      0.0,
+      0.18,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "concrete"
+  ],
+  "colors": [
+    "gray"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "ground",
+      "terrain"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": true,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      0.94,
+      0.36,
+      0.94
+    ],
+    "offset": [
+      0.0,
+      0.18,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 320,
+    "vertex_count": 328,
+    "mesh_count": 2,
+    "primitive_count": 2,
+    "material_count": 2,
+    "texture_count": 0,
+    "file_size_bytes": 14572,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-planter-concrete-bowl.glb",
+    "thumbnail": "low-poly-planter-concrete-bowl.webp"
+  },
+  "attachment_points": [
+    {
+      "id": "plant",
+      "type": "plant",
+      "position": [
+        0.0,
+        0.341,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "id": "planter",
+      "node": "Planter"
+    },
+    {
+      "id": "soil",
+      "node": "Soil"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Concrete · Concrete Bowl Planter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Soil · Concrete Bowl Planter",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New design for the low-poly yard and street props (PL-BW)",
+      "tools/yard.py and tools/specs_planters.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "yard_props": {
+      "family": "low-poly-planters",
+      "design_id": "PL-BW",
+      "shape": "bowl",
+      "static": true,
+      "role": "planter"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-planter-concrete-bowl-lod1.glb",
+      "triangle_count": 220,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-planter-concrete-bowl-lod2.glb",
+      "triangle_count": 140,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-planters",
+    "collection_ids": [
+      "low-poly-planters"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
