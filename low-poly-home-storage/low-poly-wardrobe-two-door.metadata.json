@@ -1,0 +1,255 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "8b722d38-4d33-599d-9ab6-ed1a0f6c7d91",
+  "name": "Low-Poly Two-Door Wardrobe",
+  "slug": "low-poly-wardrobe-two-door",
+  "description": "White two-door wardrobe over two drawers, with long black pulls, a walnut top and a dark plinth.",
+  "category": "furniture",
+  "subcategories": [
+    "cabinets"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "bedroom",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "wardrobe",
+    "closet cabinet",
+    "clothes cabinet",
+    "Two-Door Wardrobe"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.04,
+    "height": 2.0,
+    "depth": 0.642,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.52,
+      0.0,
+      -0.3
+    ],
+    "max": [
+      0.52,
+      2.0,
+      0.342
+    ],
+    "center": [
+      0.0,
+      1.0,
+      0.021
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "white",
+    "brown",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.04,
+      2.0,
+      0.642
+    ],
+    "offset": [
+      0.0,
+      1.0,
+      0.021
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 148,
+    "vertex_count": 288,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 13240,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-wardrobe-two-door.glb",
+    "thumbnail": "low-poly-wardrobe-two-door.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Case"
+    },
+    {
+      "id": "part-2",
+      "node": "Doors"
+    },
+    {
+      "id": "part-3",
+      "node": "Drawer fronts"
+    },
+    {
+      "id": "part-4",
+      "node": "Plinth"
+    },
+    {
+      "id": "part-5",
+      "node": "Pulls"
+    },
+    {
+      "id": "part-6",
+      "node": "Top"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Case · Two-Door Wardrobe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Doors · Two-Door Wardrobe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Drawer fronts · Two-Door Wardrobe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Plinth · Two-Door Wardrobe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Pulls · Two-Door Wardrobe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Top · Two-Door Wardrobe",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Sculta boxy home pieces round",
+      "low-poly-home-storage/src/low-poly-wardrobe-two-door.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "bedroom",
+      "family": "wardrobes",
+      "design_id": "HS-01",
+      "shape": "two-door",
+      "static": true,
+      "placement_anchors_m": {}
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-wardrobe-two-door-lod1.glb",
+      "triangle_count": 132,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-wardrobe-two-door-lod2.glb",
+      "triangle_count": 132,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-home-storage",
+    "collection_ids": [
+      "low-poly-home-storage"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}

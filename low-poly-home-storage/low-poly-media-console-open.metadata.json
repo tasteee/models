@@ -1,0 +1,249 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "2485d02e-be70-50b8-8677-0c637a764c84",
+  "name": "Low-Poly Media Console",
+  "slug": "low-poly-media-console-open",
+  "description": "Low charcoal media console with an open middle bay, two oak doors, an oak top and black metal legs.",
+  "category": "furniture",
+  "subcategories": [
+    "media-storage"
+  ],
+  "tags": [
+    "indoor",
+    "modern",
+    "living-room",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "tv stand",
+    "media console",
+    "entertainment center",
+    "Media Console"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.62,
+    "height": 0.555,
+    "depth": 0.46,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.81,
+      -0.0,
+      -0.21
+    ],
+    "max": [
+      0.81,
+      0.555,
+      0.25
+    ],
+    "center": [
+      0.0,
+      0.2775,
+      0.02
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "gray",
+    "tan",
+    "black"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.62,
+      0.555,
+      0.46
+    ],
+    "offset": [
+      0.0,
+      0.2775,
+      0.02
+    ]
+  },
+  "navigation": {
+    "blocks_navigation": true,
+    "walkable": false,
+    "climbable": false
+  },
+  "geometry": {
+    "triangle_count": 144,
+    "vertex_count": 280,
+    "mesh_count": 5,
+    "primitive_count": 5,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 12688,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-media-console-open.glb",
+    "thumbnail": "low-poly-media-console-open.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "part-1",
+      "node": "Case"
+    },
+    {
+      "id": "part-2",
+      "node": "Doors"
+    },
+    {
+      "id": "part-3",
+      "node": "Legs"
+    },
+    {
+      "id": "part-4",
+      "node": "Pulls"
+    },
+    {
+      "id": "part-5",
+      "node": "Top"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Case · Media Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Doors · Media Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Legs · Media Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Pulls · Media Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Top · Media Console",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Sculta 0.4.6 (sculta-3d, Sculta-Pipe scripts); LODs rebuilt without bevels and at lower segment counts; previews rendered in Blender 4.0",
+    "references": [
+      "Sculta boxy home pieces round",
+      "low-poly-home-storage/src/low-poly-media-console-open.sculta"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "home_interiors": {
+      "room": "living-room",
+      "family": "media-consoles",
+      "design_id": "HS-05",
+      "shape": "open-center",
+      "static": true,
+      "placement_anchors_m": {
+        "top_center": [
+          0,
+          0.555,
+          0
+        ]
+      }
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-media-console-open-lod1.glb",
+      "triangle_count": 136,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-media-console-open-lod2.glb",
+      "triangle_count": 136,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-home-storage",
+    "collection_ids": [
+      "low-poly-home-storage"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
