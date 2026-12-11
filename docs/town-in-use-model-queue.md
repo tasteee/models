@@ -1,0 +1,281 @@
+# Comanche Model Queue: Town in Use
+
+**200 proposed models · 20 kits · four 50-model waves.** This continues the 300-model Witchcraft, Old West, and Antiques roadmap. The kits add things people leave behind, stow away, or handle every day to scenes already built.
+
+Before building, check the current catalog. Reuse equivalent props, then choose a genuinely different design for that slot. Each release needs distinct GLBs, measured metadata, stable IDs and Date Added, per-model previews, and an assembly check. Materials and color variants are not extra models. Blender sources stay private. Check items off only after the release is verified.
+
+## After the Rain
+
+Puddles and runoff first, then sheltered thresholds and cleanup. Stage a route from a house porch through a shop doorway to a creek overlook.
+
+### T01 · Pavement after rain
+
+- [ ] `T01-01` Crowned curbside puddle strip
+- [ ] `T01-02` Broken sidewalk puddle at a settled joint
+- [ ] `T01-03` Gravel shoulder rut with twin pools
+- [ ] `T01-04` Pothole water insert with broken edge
+- [ ] `T01-05` Low ramp splashguard
+- [ ] `T01-06` Downhill parking-lot rill
+- [ ] `T01-07` Wet shop threshold strip
+- [ ] `T01-08` Waterlogged brick sill patch
+- [ ] `T01-09` Shallow crosswalk reflective patch
+- [ ] `T01-10` Circular grate water iris
+
+### T02 · Rain on the porch
+
+- [ ] `T02-01` Canvas awning drip strip
+- [ ] `T02-02` Overflowing rain-chain cup insert
+- [ ] `T02-03` Storm shoe tray
+- [ ] `T02-04` Pooled umbrella stand
+- [ ] `T02-05` Folded wet umbrella with strap
+- [ ] `T02-06` Open umbrella hooked to rail
+- [ ] `T02-07` Rain-beaded newspaper sleeve
+- [ ] `T02-08` Clear porch tote rain cover
+- [ ] `T02-09` Crooked window deflector with runoff lip
+- [ ] `T02-10` Split boot mat with leaf trap
+
+### T03 · Runoff and storm traces
+
+- [ ] `T03-01` Caught-leaf gutter wedge
+- [ ] `T03-02` Creek driftwood snarled on post
+- [ ] `T03-03` Long shallow ditch silt fan
+- [ ] `T03-04` Culvert-deposited pebble crescent
+- [ ] `T03-05` Bridge-stone scum-line patch
+- [ ] `T03-06` Fence-snagged rain sheet
+- [ ] `T03-07` Brush pile against grate
+- [ ] `T03-08` Washed-out gravel edge repeat
+- [ ] `T03-09` Fresh erosion seam
+- [ ] `T03-10` Creek waterline ribbon
+
+### T04 · Outage window stories
+
+- [ ] `T04-01` Lantern-lit kitchen silhouette insert
+- [ ] `T04-02` Half-drawn blackout quilt frame
+- [ ] `T04-03` Suction window lantern hook
+- [ ] `T04-04` Flashlight tabletop tripod rest
+- [ ] `T04-05` Cardboard lampshade baffle
+- [ ] `T04-06` Candle set in canning jar
+- [ ] `T04-07` Backup light pack with indicator insert
+- [ ] `T04-08` Portable utility light with separate emitter
+- [ ] `T04-09` Power-outage notice in weighted frame
+- [ ] `T04-10` Dark shop window plane and display cards
+
+### T05 · Cleanup morning
+
+- [ ] `T05-01` Brush and squeegee caddy
+- [ ] `T05-02` Two-wheel mop bucket with pull ring
+- [ ] `T05-03` Wet cloth tucked under door
+- [ ] `T05-04` Waterlogged cardboard box with inward folds
+- [ ] `T05-05` Rolled dry mat rack
+- [ ] `T05-06` Dripping rag over pail
+- [ ] `T05-07` Wet paper in wire tray
+- [ ] `T05-08` Traffic marker with water-weight base
+- [ ] `T05-09` Swept leaf pile against curb
+- [ ] `T05-10` Shop window cleanup tray
+
+## Lives Between Rooms
+
+Build small period-flexible things that show who lives here. Stage a porch, family car, and two interior corners.
+
+### T06 · Porch conversations
+
+- [ ] `T06-01` Two-tumbler condensation ring set
+- [ ] `T06-02` Occupied-chair cushion imprint
+- [ ] `T06-03` Off-center armrest drink caddy
+- [ ] `T06-04` Porch domino board in progress
+- [ ] `T06-05` Cardboard rocker seat shim
+- [ ] `T06-06` Railed porch plant drip pan
+- [ ] `T06-07` Loose screen-door catch
+- [ ] `T06-08` Wrapped porch telephone cord
+- [ ] `T06-09` Screen replacement patch
+- [ ] `T06-10` Sweater slumped over railing
+
+### T07 · Family car day
+
+- [ ] `T07-01` Back-seat lap desk with map insert
+- [ ] `T07-02` Hood-up catchcloth
+- [ ] `T07-03` Glovebox map with repair slips
+- [ ] `T07-04` Visor parking-pass tab
+- [ ] `T07-05` Suction-cup back-window plate
+- [ ] `T07-06` Loose dashboard sunglasses case
+- [ ] `T07-07` Trunk groceries in organizer
+- [ ] `T07-08` Trunk travel blanket roll
+- [ ] `T07-09` Rear shelf box of travel tapes
+- [ ] `T07-10` Carport appointment-paper clip
+
+### T08 · Secondhand storage
+
+- [ ] `T08-01` Sagging stacked record crates
+- [ ] `T08-02` Playing-card tin divider
+- [ ] `T08-03` Garage-sale tag tray
+- [ ] `T08-04` Part-open house-key drawer
+- [ ] `T08-05` Spare-hinge keeper box
+- [ ] `T08-06` Brittle shelf paper roll
+- [ ] `T08-07` Inventory cards clipped to garment rail
+- [ ] `T08-08` Stack of photo-frame backs
+- [ ] `T08-09` Nested recipe boxes
+- [ ] `T08-10` House floor-plan tube
+
+### T09 · Dormant bedrooms
+
+- [ ] `T09-01` Mismatched drawer liner panel
+- [ ] `T09-02` School photo pinned to dresser mirror
+- [ ] `T09-03` Photo strip tucked under lamp
+- [ ] `T09-04` Faded wall rectangle after poster removal
+- [ ] `T09-05` Peeling ceiling sticker patch
+- [ ] `T09-06` Repaired fabric shade edge
+- [ ] `T09-07` Squashed sock bundle under bed
+- [ ] `T09-08` Desk organizer with old binder clips
+- [ ] `T09-09` Face-down notebook with curling cover
+- [ ] `T09-10` Folded sock drawer divider
+
+### T10 · Busy household corners
+
+- [ ] `T10-01` Grocery list on magnetic clip
+- [ ] `T10-02` Lumpy stacked bath towels
+- [ ] `T10-03` TV remote tucked in sofa pocket
+- [ ] `T10-04` Work badge and lanyard tray
+- [ ] `T10-05` Wall charging cable guide
+- [ ] `T10-06` Tissue box with folded paper slot
+- [ ] `T10-07` Cloth bag crumpled on laundry hook
+- [ ] `T10-08` Freezer note with replaceable handwriting
+- [ ] `T10-09` Car keys and loose change bowl
+- [ ] `T10-10` Boot tray with dried mud
+
+## A Town Opens and Closes
+
+Props for delivery, restocking, closing up, and everyday errands.
+
+### T11 · Shop delivery morning
+
+- [ ] `T11-01` Door wedge loop outside stockroom
+- [ ] `T11-02` Broken-down boxes tied into bale
+- [ ] `T11-03` Nesting return crate with fold-down sides
+- [ ] `T11-04` Parcel transfer table with manifest clip
+- [ ] `T11-05` Stack of drink flats
+- [ ] `T11-06` Rolling carton sort rack
+- [ ] `T11-07` Shelf restock walkway spacer
+- [ ] `T11-08` Detached shelving pricing strip
+- [ ] `T11-09` Empty deli trays in a tote
+- [ ] `T11-10` Stockroom lint tray
+
+### T12 · Food prep side of the counter
+
+- [ ] `T12-01` Restaurant order clip rail
+- [ ] `T12-02` Spoon rest near kettle stand
+- [ ] `T12-03` Daily-special plastic sleeve
+- [ ] `T12-04` Dish rack drip tray insert
+- [ ] `T12-05` Lidded condiment pail rack
+- [ ] `T12-06` Pie-slice display cover
+- [ ] `T12-07` Grease pencil board over prep shelf
+- [ ] `T12-08` Folded soup cup sleeves
+- [ ] `T12-09` Condiment bottle return caddy
+- [ ] `T12-10` Half-curled pastry display liner
+
+### T13 · End-of-shift store
+
+- [ ] `T13-01` Hinged till tray counting mat
+- [ ] `T13-02` Closed-out card receipt basket
+- [ ] `T13-03` Shop coat hook with apron
+- [ ] `T13-04` Checkout lane rope with floor bases
+- [ ] `T13-05` Throw cloth over a carton
+- [ ] `T13-06` Freezer-stock dividers
+- [ ] `T13-07` Half-boxed display placard
+- [ ] `T13-08` Taped chalkboard cover
+- [ ] `T13-09` Folded register dust cover
+- [ ] `T13-10` Coin-roll sorting tray
+
+### T14 · Lots between destinations
+
+- [ ] `T14-01` Paving stencil laydown prop
+- [ ] `T14-02` Skewed directional sign base
+- [ ] `T14-03` Fence pocket litter catcher
+- [ ] `T14-04` Curb-edge paint insert
+- [ ] `T14-05` Cart rope pickup loop display
+- [ ] `T14-06` Dumped roadside paper stack tie
+- [ ] `T14-07` Parking crate tied to rail
+- [ ] `T14-08` Painted visitor space number block
+- [ ] `T14-09` Pass-through service-lot gate
+- [ ] `T14-10` Pavement-level reflector cap
+
+### T15 · Small errands that tell stories
+
+- [ ] `T15-01` Grocery-cart toddler-seat blanket
+- [ ] `T15-02` Greeting card left by counter
+- [ ] `T15-03` Takeout box on passenger seat
+- [ ] `T15-04` Clear lost-and-found folding tray
+- [ ] `T15-05` Old phone card display rack
+- [ ] `T15-06` Paint sample tabs on key ring
+- [ ] `T15-07` Taxi-call chalkboard notes
+- [ ] `T15-08` Counter house-key envelope
+- [ ] `T15-09` Porch ticket under doormat
+- [ ] `T15-10` Clear window drawing sheet
+
+## Memory Routes
+
+Reusable art anchors for clues and town routes. Static mounts, visual swaps, and separately addressable emissive slots.
+
+### T16 · Memory displays and clue anchors
+
+- [ ] `T16-01` Family photo flip-cover display
+- [ ] `T16-02` Dual-sided memory slip holder
+- [ ] `T16-03` Clue folded into book spine pocket
+- [ ] `T16-04` Masking flat for memory overlay
+- [ ] `T16-05` Under-seat keepsake mount strip
+- [ ] `T16-06` Low clue shelf with curved bracket
+- [ ] `T16-07` Inverted picture hanger and frame
+- [ ] `T16-08` Open courier pouch reveal mat
+- [ ] `T16-09` Glass-front shadow stage frame
+- [ ] `T16-10` Faded place label on pedestal
+
+### T17 · Back door shortcuts
+
+- [ ] `T17-01` Fold-down utility work platform
+- [ ] `T17-02` Side-yard transfer step
+- [ ] `T17-03` Cold-weather narrow door sweep
+- [ ] `T17-04` Hinged fence pass-through return
+- [ ] `T17-05` Low gate corner stop
+- [ ] `T17-06` Indoor-to-alley threshold wedge
+- [ ] `T17-07` Overhang guard for service ladder
+- [ ] `T17-08` Short roof-hatch landing mat
+- [ ] `T17-09` Ground-drain bridge patch
+- [ ] `T17-10` Quarter-turn handrail inserts
+
+### T18 · Readability without UI
+
+- [ ] `T18-01` Indirect switch halo strip
+- [ ] `T18-02` Break-room searchlight shell
+- [ ] `T18-03` Amber doorway strip and housing
+- [ ] `T18-04` Lens cover with star aperture
+- [ ] `T18-05` Spotlight foot bracket
+- [ ] `T18-06` Route beacon with two emitter faces
+- [ ] `T18-07` Handheld arrow reflector shell
+- [ ] `T18-08` Marker rung for old ladder
+- [ ] `T18-09` Side-view ledger pointer frame
+- [ ] `T18-10` Rear-alley number silhouette
+
+### T19 · Memory scene swap states
+
+- [ ] `T19-01` Books toppled to one side
+- [ ] `T19-02` Restored shelf endcap
+- [ ] `T19-03` Peeled flyer backing rectangle
+- [ ] `T19-04` Loose standing mirror
+- [ ] `T19-05` Repaired awning splice connector
+- [ ] `T19-06` Patch for broken shelf back edge
+- [ ] `T19-07` Clean-wiped sign window
+- [ ] `T19-08` Imprint for removed garden plaque
+- [ ] `T19-09` Blanking plate for old mail hook
+- [ ] `T19-10` Vacated memorial shelf still life
+
+### T20 · Quiet places between levels
+
+- [ ] `T20-01` Bench arm drape with thermos loop
+- [ ] `T20-02` Rest nook window liner
+- [ ] `T20-03` Repaired picnic bench top
+- [ ] `T20-04` Folded waiting-room magazine stand
+- [ ] `T20-05` Scalloped pavilion divider
+- [ ] `T20-06` Outdoor waiting stool
+- [ ] `T20-07` Concrete stoop seat insert
+- [ ] `T20-08` Bag hook under pavilion sill
+- [ ] `T20-09` Little free library latch cover
+- [ ] `T20-10` Weighted community notice station
