@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "6e431218-ab37-5a51-b643-778c4ca0152d",
+  "name": "Low-Poly Kerosene Heater",
+  "slug": "low-poly-arctic-kerosene-convection-heater",
+  "description": "Round convection kerosene heater about 75 cm tall on a rubber mat: a cream enamel tank with a fuel gauge, wick knob and red ignition button, a glowing orange burner chimney inside a round wire guard, a vented top plate and a carry handle with a black grip, next to a blue kerosene can with a siphon pump. The handle folds on its lugs.",
+  "category": "appliances",
+  "subcategories": [
+    "arctic-outpost",
+    "polar-research-station"
+  ],
+  "tags": [
+    "indoor",
+    "arctic-outpost",
+    "kerosene-heater",
+    "space-heater",
+    "convection-heater",
+    "camp-heating",
+    "polar-hut",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "arctic",
+    "antarctic",
+    "polar station",
+    "research station",
+    "igloo",
+    "expedition camp",
+    "snow camp",
+    "polar base",
+    "weather station",
+    "Kerosene Heater"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.13,
+    "height": 0.755,
+    "depth": 0.7,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.565,
+      0.0,
+      -0.35
+    ],
+    "max": [
+      0.565,
+      0.755,
+      0.35
+    ],
+    "center": [
+      0.0,
+      0.3775,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "enamel",
+    "glass"
+  ],
+  "colors": [
+    "cream",
+    "orange",
+    "silver"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.13,
+      0.755,
+      0.7
+    ],
+    "offset": [
+      0.0,
+      0.3775,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2552,
+    "vertex_count": 3118,
+    "mesh_count": 3,
+    "primitive_count": 16,
+    "material_count": 15,
+    "texture_count": 0,
+    "file_size_bytes": 128320,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-arctic-kerosene-convection-heater.glb",
+    "thumbnail": "low-poly-arctic-kerosene-convection-heater.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "handle",
+      "node": "Handle",
+      "pivot": [
+        -0.185,
+        0.612,
+        -0.03
+      ]
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Base tray · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Enamel body · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Dark · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Control panel · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Fuel gauge · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Red parts · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Wick knob · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Wire guard · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Kerosene can · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Can band · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Can cap · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Siphon pump · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Rubber mat · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Burner glow · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Handle grip · Kerosene Heater",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Arctic Outpost set (AR-KH)",
+      "tools/yard.py and tools/specs_arctic.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-arctic-outpost",
+      "design_id": "AR-KH",
+      "shape": "heater",
+      "static": false,
+      "role": "heater",
+      "glow_materials": [
+        "Burner glow · Kerosene Heater"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-arctic-kerosene-convection-heater-lod1.glb",
+      "triangle_count": 1898,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-arctic-kerosene-convection-heater-lod2.glb",
+      "triangle_count": 1432,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-arctic-outpost",
+    "collection_ids": [
+      "low-poly-arctic-outpost"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "handle-fold",
+      "node": "Handle",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.4,
+      "maximum": 1.4,
+      "default": 0.0,
+      "pivot": [
+        -0.185,
+        0.612,
+        -0.03
+      ],
+      "parent_part": null
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c91d968c-1b19-5b75-b098-f50ef398ade2",
+  "name": "Low-Poly Stage Spotlight on Tripod",
+  "slug": "low-poly-dance-studio-stage-spotlight-tripod",
+  "description": "Stage spotlight about 2 m tall: a black Fresnel lamp with cooling fins, a carry handle, a glowing warm Fresnel lens, a gel frame with a pink gel edge and four barn doors, held in a U-yoke with pink tilt knobs on a telescoping tripod stand with braces and rubber feet, and a cable running down to a plug. The yoke pans on the stand and the head tilts in the yoke.",
+  "category": "lighting",
+  "subcategories": [
+    "dance-studio",
+    "ballet-studio"
+  ],
+  "tags": [
+    "indoor",
+    "dance-studio",
+    "stage-light",
+    "spotlight",
+    "fresnel",
+    "theater-lighting",
+    "tripod",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "dance studio",
+    "ballet studio",
+    "ballet",
+    "barre",
+    "dance class",
+    "recital",
+    "tutu",
+    "jazz dance",
+    "tap dance",
+    "rehearsal room",
+    "Stage Spotlight on Tripod"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.080314,
+    "height": 2.172266,
+    "depth": 1.104,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.540157,
+      0.0,
+      -0.552
+    ],
+    "max": [
+      0.540157,
+      2.172266,
+      0.552
+    ],
+    "center": [
+      0.0,
+      1.086133,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "aluminum",
+    "glass"
+  ],
+  "colors": [
+    "black",
+    "warm-white",
+    "pink"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.080314,
+      2.172266,
+      1.104
+    ],
+    "offset": [
+      0.0,
+      1.086133,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2684,
+    "vertex_count": 3043,
+    "mesh_count": 4,
+    "primitive_count": 14,
+    "material_count": 12,
+    "texture_count": 0,
+    "file_size_bytes": 125980,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-dance-studio-stage-spotlight-tripod.glb",
+    "thumbnail": "low-poly-dance-studio-stage-spotlight-tripod.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "yoke",
+      "node": "Yoke",
+      "pivot": [
+        -0.0398,
+        1.62,
+        -0.022
+      ]
+    },
+    {
+      "id": "head",
+      "node": "Head",
+      "parent_part": "yoke",
+      "pivot": [
+        -0.0398,
+        1.83,
+        -0.022
+      ]
+    },
+    {
+      "id": "glow",
+      "node": "Glow",
+      "parent_part": "head"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Black stand · Stage Spotlight on Tripod",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Inner post · Stage Spotlight on Tripod",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Knobs · Stage Spotlight on Tripod",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Rubber feet · Stage Spotlight on Tripod",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Cable · Stage Spotlight on Tripod",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Fresnel lens · Stage Spotlight on Tripod",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Lamp housing · Stage Spotlight on Tripod",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Cooling fins · Stage Spotlight on Tripod",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Gel frame · Stage Spotlight on Tripod",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Gel edge · Stage Spotlight on Tripod",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Barn doors · Stage Spotlight on Tripod",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Yoke · Stage Spotlight on Tripod",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Dance Studio set (DS-SL)",
+      "tools/yard.py and tools/specs_dance.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-dance-studio",
+      "design_id": "DS-SL",
+      "shape": "light",
+      "static": false,
+      "role": "light",
+      "glow_materials": [
+        "Fresnel lens · Stage Spotlight on Tripod"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-dance-studio-stage-spotlight-tripod-lod1.glb",
+      "triangle_count": 1900,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-dance-studio-stage-spotlight-tripod-lod2.glb",
+      "triangle_count": 1300,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-dance-studio",
+    "collection_ids": [
+      "low-poly-dance-studio"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "yoke-pan",
+      "node": "Yoke",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -3.1,
+      "maximum": 3.1,
+      "default": 0.0,
+      "pivot": [
+        -0.0398,
+        1.62,
+        -0.022
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "head-tilt",
+      "node": "Head",
+      "type": "revolute",
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -0.8,
+      "maximum": 0.8,
+      "default": 0.0,
+      "pivot": [
+        -0.0398,
+        1.83,
+        -0.022
+      ],
+      "parent_part": "yoke"
+    }
+  ]
+}

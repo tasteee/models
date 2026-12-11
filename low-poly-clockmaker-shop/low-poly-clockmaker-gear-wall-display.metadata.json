@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "21912ca6-a428-5543-b8bf-0147abf3caf7",
+  "name": "Low-Poly Gear Wall Display",
+  "slug": "low-poly-clockmaker-gear-wall-display",
+  "description": "Wall-mounted clockwork display 1.5 m wide and 1.25 m tall: a dark wooden board in a framed edge carrying a train of seven meshing spur gears in brass, copper and steel, each with spokes and a dark hub on its axle, plus a saw-toothed escape wheel and a rocking steel escapement anchor in the top corner and an engraved brass nameplate. Every gear and the escape wheel spin on their axles and the anchor rocks.",
+  "category": "decoration",
+  "subcategories": [
+    "clockmaker-shop",
+    "watchmaker"
+  ],
+  "tags": [
+    "indoor",
+    "clockmaker-shop",
+    "gears",
+    "clockwork",
+    "wall-display",
+    "escapement",
+    "steampunk",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "clockmaker",
+    "clock shop",
+    "watchmaker",
+    "horologist",
+    "clock repair",
+    "grandfather clock",
+    "cuckoo clock",
+    "pocket watch",
+    "gears",
+    "hourglass",
+    "Gear Wall Display"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 1.48,
+    "height": 1.24,
+    "depth": 0.12,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -0.74,
+      0.0,
+      -0.06
+    ],
+    "max": [
+      0.74,
+      1.24,
+      0.06
+    ],
+    "center": [
+      0.0,
+      0.62,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "brass",
+    "copper",
+    "steel"
+  ],
+  "colors": [
+    "brown",
+    "gold",
+    "copper"
+  ],
+  "environment": [
+    "indoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      1.48,
+      1.24,
+      0.12
+    ],
+    "offset": [
+      0.0,
+      0.62,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3884,
+    "vertex_count": 6190,
+    "mesh_count": 10,
+    "primitive_count": 22,
+    "material_count": 6,
+    "texture_count": 0,
+    "file_size_bytes": 232924,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-clockmaker-gear-wall-display.glb",
+    "thumbnail": "low-poly-clockmaker-gear-wall-display.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "gear-1",
+      "node": "Gear 1",
+      "pivot": [
+        0.0,
+        0.62,
+        0.02
+      ]
+    },
+    {
+      "id": "gear-2",
+      "node": "Gear 2",
+      "pivot": [
+        0.403,
+        0.432,
+        0.02
+      ]
+    },
+    {
+      "id": "gear-3",
+      "node": "Gear 3",
+      "pivot": [
+        -0.437,
+        0.779,
+        0.02
+      ]
+    },
+    {
+      "id": "gear-4",
+      "node": "Gear 4",
+      "pivot": [
+        -0.534,
+        0.511,
+        0.02
+      ]
+    },
+    {
+      "id": "gear-5",
+      "node": "Gear 5",
+      "pivot": [
+        0.515,
+        0.672,
+        0.02
+      ]
+    },
+    {
+      "id": "gear-6",
+      "node": "Gear 6",
+      "pivot": [
+        0.334,
+        0.176,
+        0.02
+      ]
+    },
+    {
+      "id": "gear-7",
+      "node": "Gear 7",
+      "pivot": [
+        -0.069,
+        1.009,
+        0.02
+      ]
+    },
+    {
+      "id": "escape-wheel",
+      "node": "Escape wheel",
+      "pivot": [
+        0.42,
+        0.98,
+        0.02
+      ]
+    },
+    {
+      "id": "anchor",
+      "node": "Anchor",
+      "pivot": [
+        0.42,
+        1.13,
+        0.04
+      ]
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Steel · Gear Wall Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Axles · Gear Wall Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Backboard · Gear Wall Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Frame · Gear Wall Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Brass · Gear Wall Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Copper · Gear Wall Display",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Clockmaker Shop set (CK-GW)",
+      "tools/yard.py and tools/specs_clock.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-clockmaker-shop",
+      "design_id": "CK-GW",
+      "shape": "display",
+      "static": false,
+      "role": "display"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-clockmaker-gear-wall-display-lod1.glb",
+      "triangle_count": 3246,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-clockmaker-gear-wall-display-lod2.glb",
+      "triangle_count": 2766,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-clockmaker-shop",
+    "collection_ids": [
+      "low-poly-clockmaker-shop"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "gear-1-spin",
+      "node": "Gear 1",
+      "type": "continuous",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.0,
+        0.62,
+        0.02
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "gear-2-spin",
+      "node": "Gear 2",
+      "type": "continuous",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.403,
+        0.432,
+        0.02
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "gear-3-spin",
+      "node": "Gear 3",
+      "type": "continuous",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        -0.437,
+        0.779,
+        0.02
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "gear-4-spin",
+      "node": "Gear 4",
+      "type": "continuous",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        -0.534,
+        0.511,
+        0.02
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "gear-5-spin",
+      "node": "Gear 5",
+      "type": "continuous",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.515,
+        0.672,
+        0.02
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "gear-6-spin",
+      "node": "Gear 6",
+      "type": "continuous",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.334,
+        0.176,
+        0.02
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "gear-7-spin",
+      "node": "Gear 7",
+      "type": "continuous",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        -0.069,
+        1.009,
+        0.02
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "escape-wheel-spin",
+      "node": "Escape wheel",
+      "type": "continuous",
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.42,
+        0.98,
+        0.02
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "anchor-rock",
+      "node": "Anchor",
+      "type": "revolute",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "unit": "radians",
+      "minimum": -0.15,
+      "maximum": 0.15,
+      "default": 0.0,
+      "pivot": [
+        0.42,
+        1.13,
+        0.04
+      ],
+      "parent_part": null
+    }
+  ]
+}

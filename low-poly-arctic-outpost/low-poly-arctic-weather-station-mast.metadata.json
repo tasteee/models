@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "b40adb0f-ba2a-51ca-847f-ae6004226c1b",
+  "name": "Low-Poly Weather Station Mast",
+  "slug": "low-poly-arctic-weather-station-mast",
+  "description": "Automatic weather station 3.6 m tall on a snow mound: a guyed galvanized mast with a crossarm carrying a three-cup anemometer and a wind vane, a red beacon and lightning rod on top, a tilted solar panel, a stacked white radiation shield for the temperature sensor, a downward-looking snow depth sensor, and a white data logger box with conduits. The anemometer and the wind vane spin.",
+  "category": "infrastructure",
+  "subcategories": [
+    "arctic-outpost",
+    "polar-research-station"
+  ],
+  "tags": [
+    "outdoor",
+    "arctic-outpost",
+    "weather-station",
+    "anemometer",
+    "wind-vane",
+    "meteorology",
+    "research-equipment",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "arctic",
+    "antarctic",
+    "polar station",
+    "research station",
+    "igloo",
+    "expedition camp",
+    "snow camp",
+    "polar base",
+    "weather station",
+    "Weather Station Mast"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 2.861002,
+    "height": 3.6,
+    "depth": 3.021682,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -1.430501,
+      0.0,
+      -1.510841
+    ],
+    "max": [
+      1.430501,
+      3.6,
+      1.510841
+    ],
+    "center": [
+      0.0,
+      1.8,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "steel",
+    "aluminum",
+    "plastic"
+  ],
+  "colors": [
+    "silver",
+    "white",
+    "red"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      2.861002,
+      3.6,
+      3.021682
+    ],
+    "offset": [
+      0.0,
+      1.8,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 2656,
+    "vertex_count": 3304,
+    "mesh_count": 4,
+    "primitive_count": 21,
+    "material_count": 17,
+    "texture_count": 0,
+    "file_size_bytes": 139668,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-arctic-weather-station-mast.glb",
+    "thumbnail": "low-poly-arctic-weather-station-mast.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "anemometer",
+      "node": "Anemometer",
+      "pivot": [
+        -0.6188,
+        3.17,
+        0.0212
+      ]
+    },
+    {
+      "id": "wind-vane",
+      "node": "Wind vane",
+      "pivot": [
+        0.5812,
+        3.17,
+        0.0212
+      ]
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Galvanized mast · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Sensor housings · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Anemometer cups · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Snow · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Base plate · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Collars · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Guy wires · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Guy markers · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Crossarms · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Dark · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Panel frame · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Solar cells · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Radiation shield · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Logger box · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Logger door · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-16",
+      "material": "Label · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-17",
+      "material": "Beacon · Weather Station Mast",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Arctic Outpost set (AR-WS)",
+      "tools/yard.py and tools/specs_arctic.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-arctic-outpost",
+      "design_id": "AR-WS",
+      "shape": "mast",
+      "static": false,
+      "role": "mast",
+      "glow_materials": [
+        "Beacon · Weather Station Mast"
+      ],
+      "glow_nodes": [
+        "Glow"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-arctic-weather-station-mast-lod1.glb",
+      "triangle_count": 1994,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-arctic-weather-station-mast-lod2.glb",
+      "triangle_count": 1436,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-arctic-outpost",
+    "collection_ids": [
+      "low-poly-arctic-outpost"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "anemometer-spin",
+      "node": "Anemometer",
+      "type": "continuous",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        -0.6188,
+        3.17,
+        0.0212
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "wind-vane-spin",
+      "node": "Wind vane",
+      "type": "continuous",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": null,
+      "maximum": null,
+      "default": 0.0,
+      "pivot": [
+        0.5812,
+        3.17,
+        0.0212
+      ],
+      "parent_part": null
+    }
+  ]
+}

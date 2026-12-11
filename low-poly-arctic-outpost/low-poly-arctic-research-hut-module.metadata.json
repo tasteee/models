@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "72fe92c1-94a9-5047-819f-03acefef93a2",
+  "name": "Low-Poly Research Hut Module",
+  "slug": "low-poly-arctic-research-hut-module",
+  "description": "Red prefab polar research hut 3.2 m long on six steel stilts with braces: a rounded fiberglass shell with a white stripe, round porthole windows on the front and sides, a yellow door with its own porthole and a lamp above, a grated landing with yellow-railed steps, a vent cowl, an antenna with a red beacon, a small satellite dish and a solar panel on the roof, and snow on the pad and roof. The door swings open.",
+  "category": "architecture",
+  "subcategories": [
+    "arctic-outpost",
+    "polar-research-station"
+  ],
+  "tags": [
+    "outdoor",
+    "arctic-outpost",
+    "research-hut",
+    "polar-station",
+    "prefab-module",
+    "field-camp",
+    "shelter",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "arctic",
+    "antarctic",
+    "polar station",
+    "research station",
+    "igloo",
+    "expedition camp",
+    "snow camp",
+    "polar base",
+    "weather station",
+    "Research Hut Module"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 4.950948,
+    "height": 4.155,
+    "depth": 5.340904,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.475474,
+      0.0,
+      -2.670452
+    ],
+    "max": [
+      2.475474,
+      4.155,
+      2.670452
+    ],
+    "center": [
+      0.0,
+      2.0775,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "fiberglass",
+    "steel",
+    "glass"
+  ],
+  "colors": [
+    "red",
+    "white",
+    "yellow"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      4.950948,
+      4.155,
+      5.340904
+    ],
+    "offset": [
+      0.0,
+      2.0775,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 3364,
+    "vertex_count": 4016,
+    "mesh_count": 6,
+    "primitive_count": 18,
+    "material_count": 15,
+    "texture_count": 0,
+    "file_size_bytes": 163428,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-arctic-research-hut-module.glb",
+    "thumbnail": "low-poly-arctic-research-hut-module.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    },
+    {
+      "id": "door",
+      "node": "Door",
+      "pivot": [
+        0.1766,
+        0.73,
+        0.9705
+      ]
+    },
+    {
+      "id": "door-glass",
+      "node": "Door glass",
+      "parent_part": "door",
+      "pivot": [
+        0.1766,
+        0.73,
+        0.9705
+      ]
+    },
+    {
+      "id": "glass",
+      "node": "Glass"
+    },
+    {
+      "id": "lights",
+      "node": "Lights"
+    },
+    {
+      "id": "glow",
+      "node": "Glow"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Snow · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Hut shell · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "White stripe · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Dark · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Steel legs · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Window frames · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Grating · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-8",
+      "material": "Handrails · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-9",
+      "material": "Satellite dish · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-10",
+      "material": "Solar panel · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-11",
+      "material": "Name plate · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-12",
+      "material": "Window glass · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-13",
+      "material": "Door · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-14",
+      "material": "Beacon · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-15",
+      "material": "Door lamp · Research Hut Module",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Arctic Outpost set (AR-RH)",
+      "tools/yard.py and tools/specs_arctic.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-arctic-outpost",
+      "design_id": "AR-RH",
+      "shape": "building",
+      "static": false,
+      "role": "building",
+      "glow_materials": [
+        "Beacon · Research Hut Module",
+        "Door lamp · Research Hut Module"
+      ],
+      "glow_nodes": [
+        "Lights",
+        "Glow"
+      ],
+      "glass_nodes": [
+        "Door glass",
+        "Glass"
+      ]
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-arctic-research-hut-module-lod1.glb",
+      "triangle_count": 2312,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-arctic-research-hut-module-lod2.glb",
+      "triangle_count": 1720,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-arctic-outpost",
+    "collection_ids": [
+      "low-poly-arctic-outpost"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "joints": [
+    {
+      "id": "door-open",
+      "node": "Door",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.6,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.1766,
+        0.73,
+        0.9705
+      ],
+      "parent_part": null
+    },
+    {
+      "id": "door-glass-open",
+      "node": "Door glass",
+      "type": "revolute",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "unit": "radians",
+      "minimum": -1.6,
+      "maximum": 0.0,
+      "default": 0.0,
+      "pivot": [
+        0.1766,
+        0.73,
+        0.9705
+      ],
+      "parent_part": "door"
+    }
+  ]
+}

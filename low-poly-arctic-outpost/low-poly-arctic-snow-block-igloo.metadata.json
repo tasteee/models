@@ -1,0 +1,251 @@
+{
+  "schema_version": 1,
+  "taxonomy_version": 4,
+  "version": 1,
+  "id": "c80a6e23-b8b7-599d-a524-28b2508e7b01",
+  "name": "Low-Poly Snow Block Igloo",
+  "slug": "low-poly-arctic-snow-block-igloo",
+  "description": "Snow block igloo 3.3 m across and 1.6 m tall: a dome of seven courses of cut snow blocks with visible joints, a clear ice block window, a capstone, and a vaulted block entrance tunnel at the front opening onto a dark interior, with an orange snow shovel stuck by the door and spare blocks on the snow pad.",
+  "category": "architecture",
+  "subcategories": [
+    "arctic-outpost",
+    "polar-research-station"
+  ],
+  "tags": [
+    "outdoor",
+    "arctic-outpost",
+    "igloo",
+    "snow-house",
+    "snow-blocks",
+    "shelter",
+    "polar",
+    "low-poly",
+    "claude"
+  ],
+  "aliases": [
+    "arctic",
+    "antarctic",
+    "polar station",
+    "research station",
+    "igloo",
+    "expedition camp",
+    "snow camp",
+    "polar base",
+    "weather station",
+    "Snow Block Igloo"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "width": 5.065066,
+    "height": 2.177023,
+    "depth": 5.023212,
+    "unit": "meters"
+  },
+  "bounds": {
+    "min": [
+      -2.532533,
+      0.0,
+      -2.511606
+    ],
+    "max": [
+      2.532533,
+      2.177023,
+      2.511606
+    ],
+    "center": [
+      0.0,
+      1.088512,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "floor-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "snow",
+    "ice"
+  ],
+  "colors": [
+    "white",
+    "pale-blue"
+  ],
+  "environment": [
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "floor",
+      "ground"
+    ],
+    "align_to_normal": false,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": true,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": false,
+    "allow_terrain_intersection": false,
+    "min_scale": 0.8,
+    "max_scale": 1.25
+  },
+  "collision": {
+    "type": "box",
+    "is_solid": true,
+    "dimensions": [
+      5.065066,
+      2.177023,
+      5.023212
+    ],
+    "offset": [
+      0.0,
+      1.088512,
+      0.0
+    ]
+  },
+  "geometry": {
+    "triangle_count": 4588,
+    "vertex_count": 5638,
+    "mesh_count": 1,
+    "primitive_count": 7,
+    "material_count": 7,
+    "texture_count": 0,
+    "file_size_bytes": 214312,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "low-poly-arctic-snow-block-igloo.glb",
+    "thumbnail": "low-poly-arctic-snow-block-igloo.webp"
+  },
+  "attachment_points": [],
+  "parts": [
+    {
+      "id": "body",
+      "node": "Body"
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "finish-1",
+      "material": "Snow · Snow Block Igloo",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-2",
+      "material": "Snow blocks shaded · Snow Block Igloo",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-3",
+      "material": "Snow blocks · Snow Block Igloo",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-4",
+      "material": "Interior shadow · Snow Block Igloo",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-5",
+      "material": "Shovel handle · Snow Block Igloo",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-6",
+      "material": "Shovel blade · Snow Block Igloo",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    },
+    {
+      "id": "finish-7",
+      "material": "Shovel grip · Snow Block Igloo",
+      "properties": [
+        "base-color",
+        "roughness"
+      ]
+    }
+  ],
+  "provenance": {
+    "creator": "Claude (Anthropic) for tasteee",
+    "creation_method": "procedural low-poly modelling in Blender 4.0 via the CLI-Anything Blender harness; LODs rebuilt at lower segment counts",
+    "references": [
+      "New low-poly design for the Low-Poly Arctic Outpost set (AR-IG)",
+      "tools/yard.py and tools/specs_arctic.py"
+    ]
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "extensions": {
+    "low_poly_sets": {
+      "family": "low-poly-arctic-outpost",
+      "design_id": "AR-IG",
+      "shape": "shelter",
+      "static": true,
+      "role": "shelter"
+    }
+  },
+  "lods": [
+    {
+      "level": 1,
+      "file": "low-poly-arctic-snow-block-igloo-lod1.glb",
+      "triangle_count": 4454,
+      "screen_coverage_threshold": 0.25
+    },
+    {
+      "level": 2,
+      "file": "low-poly-arctic-snow-block-igloo-lod2.glb",
+      "triangle_count": 4298,
+      "screen_coverage_threshold": 0.08
+    }
+  ],
+  "relationships": {
+    "family_id": "low-poly-arctic-outpost",
+    "collection_ids": [
+      "low-poly-arctic-outpost"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  }
+}
