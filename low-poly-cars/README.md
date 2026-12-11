@@ -4,7 +4,7 @@ Low-poly cars. So far one model, the Classic Fastback: a 1960s-style fastback sp
 
 It was built with [Sculta](https://github.com/wrong-nebula/sculta) (npm `sculta-3d`) as a trial against the Blender pipeline used for the [cars](../cars/) set, then finished in Blender with the same vehicle conventions:
 
-- Meter units, Y up, +Z forward, ground-center origin, real-world size (4.6 m long).
+- Meter units, Y up, +Z forward, ground-center origin, real-world size (4.7 m long).
 - Nodes `body`, `cabin`, `details` and four wheels (`wheel-front-l` and so on) under one root. Each wheel's origin sits at its hub, and the sidecar lists the pivots.
 - Body paint is the `paint` material, so it can be recoloured at runtime. Every mesh has one atlas UV set by facing direction, and `<slug>-mask.png` marks the painted areas (red channel). See `extensions.paint_prep` in each sidecar.
 - Three lower-detail LODs (`-lod1`, `-lod2`, `-lod3`). LOD3 merges the static parts into one `body` node for far distances.
