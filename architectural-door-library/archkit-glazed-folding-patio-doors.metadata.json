@@ -1,0 +1,247 @@
+{
+  "date_added": "2026-12-16T19:12:25Z",
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "15994cd4-a399-5509-b035-320a73e20ed8",
+  "name": "Glazed folding patio doors",
+  "slug": "archkit-glazed-folding-patio-doors",
+  "description": "Glazed folding patio doors. 98 × 84 in nominal opening in a 6 in wall; proposed opening profile; not integrated. Separate leaf nodes; runtime motion and collision are not wired.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "door",
+    "architectural-openings",
+    "specialty-door",
+    "residential",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "residential door"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.4892,
+    "height": 2.1336,
+    "depth": 0.1524
+  },
+  "bounds": {
+    "min": [
+      -1.2446,
+      0.0,
+      -0.0762
+    ],
+    "max": [
+      1.2446,
+      2.1336,
+      0.0762
+    ],
+    "center": [
+      0.0,
+      1.0668,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 1,
+    "max_scale": 1
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 5940,
+    "vertex_count": 6572,
+    "mesh_count": 55,
+    "primitive_count": 55,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 201616,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "archkit-glazed-folding-patio-doors.glb",
+    "thumbnail": "archkit-glazed-folding-patio-doors.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "frame",
+      "material": "frame",
+      "label": "Frame",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "metal",
+      "material": "metal",
+      "label": "Metal",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "provenance": {
+    "creator": "ChatGPT for tasteee",
+    "creation_method": "Procedural geometry authored in Blender",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "extensions": {
+    "fit": {
+      "opening": {
+        "width_ticks": 392,
+        "height_ticks": 336,
+        "sill_ticks": 0,
+        "wall_thickness_ticks": 24
+      },
+      "profile_status": "proposed opening profile; not integrated",
+      "shape": "rectangle",
+      "exterior_face": "+Z"
+    },
+    "motion": {
+      "runtime_wired": false,
+      "leaves": [
+        {
+          "node": "leaf-1",
+          "kind": "fold",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "direction": 1
+        },
+        {
+          "node": "leaf-2",
+          "kind": "fold",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "direction": 1
+        },
+        {
+          "node": "leaf-3",
+          "kind": "fold",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "direction": -1
+        },
+        {
+          "node": "leaf-4",
+          "kind": "fold",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "direction": -1
+        }
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "leaf-1",
+      "node": "leaf-1",
+      "parent_part": null
+    },
+    {
+      "id": "leaf-2",
+      "node": "leaf-2",
+      "parent_part": null
+    },
+    {
+      "id": "leaf-3",
+      "node": "leaf-3",
+      "parent_part": null
+    },
+    {
+      "id": "leaf-4",
+      "node": "leaf-4",
+      "parent_part": null
+    }
+  ]
+}

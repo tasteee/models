@@ -1,0 +1,201 @@
+{
+  "date_added": "2026-12-16T19:12:25Z",
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "b2a07416-9eb4-5947-821d-c2858552909e",
+  "name": "Tudor arched plank entry",
+  "slug": "archkit-tudor-arched-plank-entry",
+  "description": "Tudor arched plank entry. 38 × 84 in nominal opening in a 6 in wall; existing 38 × 84 in exterior rectangular envelope. Separate leaf nodes; runtime motion and collision are not wired.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "door",
+    "architectural-openings",
+    "exterior",
+    "residential",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "residential door"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.9652,
+    "height": 2.1336,
+    "depth": 0.1524
+  },
+  "bounds": {
+    "min": [
+      -0.4826,
+      0.0,
+      -0.0762
+    ],
+    "max": [
+      0.4826,
+      2.1336,
+      0.0762
+    ],
+    "center": [
+      0.0,
+      1.0668,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 1,
+    "max_scale": 1
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 4348,
+    "vertex_count": 4990,
+    "mesh_count": 38,
+    "primitive_count": 38,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 172960,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "archkit-tudor-arched-plank-entry.glb",
+    "thumbnail": "archkit-tudor-arched-plank-entry.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "frame",
+      "material": "frame",
+      "label": "Frame",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "metal",
+      "material": "metal",
+      "label": "Metal",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "provenance": {
+    "creator": "ChatGPT for tasteee",
+    "creation_method": "Procedural geometry authored in Blender",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "extensions": {
+    "fit": {
+      "opening": {
+        "width_ticks": 152,
+        "height_ticks": 336,
+        "sill_ticks": 0,
+        "wall_thickness_ticks": 24
+      },
+      "profile_status": "existing 38 × 84 in exterior rectangular envelope",
+      "shape": "rectangle",
+      "exterior_face": "+Z"
+    },
+    "motion": {
+      "runtime_wired": false,
+      "leaves": [
+        {
+          "node": "leaf-1",
+          "kind": "swing",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "direction": 1
+        }
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "leaf-1",
+      "node": "leaf-1",
+      "parent_part": null
+    }
+  ]
+}

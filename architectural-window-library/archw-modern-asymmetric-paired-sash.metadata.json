@@ -1,0 +1,217 @@
+{
+  "date_added": "2026-12-16T19:12:25Z",
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "6029f8c9-d65a-500f-b7de-cdc532c0554c",
+  "name": "Modern asymmetric paired sash",
+  "slug": "archw-modern-asymmetric-paired-sash",
+  "description": "Architectural window with asymmetric split. Uses a proposed opening profile; the game editor must support that cutout before placement.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "window",
+    "architecture",
+    "low-poly",
+    "multi-wide",
+    "double-wide",
+    "modern",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "wide window",
+    "double window"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.8288,
+    "height": 1.3716,
+    "depth": 0.1524
+  },
+  "nominal_dimensions": {
+    "unit": "meters",
+    "width": 1.8288,
+    "height": 1.3716,
+    "depth": 0.1524
+  },
+  "bounds": {
+    "min": [
+      -0.9144,
+      0,
+      -0.0762
+    ],
+    "max": [
+      0.9144,
+      1.3716,
+      0.0762
+    ],
+    "center": [
+      0.0,
+      0.6858,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 324,
+    "vertex_count": 504,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 17604,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "archw-modern-asymmetric-paired-sash.glb",
+    "thumbnail": "archw-modern-asymmetric-paired-sash.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "frame",
+      "node": "frame",
+      "parent_part": null
+    },
+    {
+      "id": "frame-trim-finish",
+      "node": "frame-trim-finish",
+      "parent_part": null
+    },
+    {
+      "id": "glass",
+      "node": "glass",
+      "parent_part": null
+    },
+    {
+      "id": "muntins",
+      "node": "muntins",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "frame-finish",
+      "material": "frame-finish",
+      "label": "Frame Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "glass",
+      "material": "glass",
+      "label": "Glass",
+      "properties": [
+        "base-color",
+        "opacity"
+      ]
+    },
+    {
+      "id": "trim-finish",
+      "material": "trim-finish",
+      "label": "Trim Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "provenance": {
+    "creator": "ChatGPT",
+    "creation_method": "Procedural geometry authored and rendered with Blender"
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "architectural-window-library"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "extensions": {
+    "fit": {
+      "opening_shape": "rectangular",
+      "opening": {
+        "width_m": 1.8288,
+        "height_m": 1.3716,
+        "width_ticks": 288,
+        "height_ticks": 216,
+        "sill_m": 0.9144
+      },
+      "wall_thickness_m": 0.1524,
+      "exterior_face": "+Z",
+      "profile_status": "proposed",
+      "collision_note": "Render asset only. Preserve wall cutout and generate gameplay collision from the opening profile; bay seat support is not included.",
+      "moving_sashes": false
+    }
+  }
+}

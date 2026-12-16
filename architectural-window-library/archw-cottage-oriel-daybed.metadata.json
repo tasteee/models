@@ -1,0 +1,253 @@
+{
+  "date_added": "2026-12-16T19:12:25Z",
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "edc47171-5370-53cd-8a66-974b62def447",
+  "name": "Cottage oriel daybed",
+  "slug": "archw-cottage-oriel-daybed",
+  "description": "Architectural window with shallow canted oriel and apron. Uses a proposed opening profile; the game editor must support that cutout before placement.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "window",
+    "architecture",
+    "low-poly",
+    "bay-window",
+    "window-seat",
+    "daybed",
+    "projecting",
+    "cottage",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "bay window",
+    "window seat",
+    "daybed window"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.882264,
+    "height": 1.44,
+    "depth": 0.649656
+  },
+  "nominal_dimensions": {
+    "unit": "meters",
+    "width": 1.8288,
+    "height": 1.27,
+    "depth": 0.1524
+  },
+  "bounds": {
+    "min": [
+      -0.941132,
+      -0.17,
+      -0.105156
+    ],
+    "max": [
+      0.941132,
+      1.27,
+      0.5445
+    ],
+    "center": [
+      0.0,
+      0.55,
+      0.219672
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 432,
+    "vertex_count": 804,
+    "mesh_count": 8,
+    "primitive_count": 8,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 27756,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "archw-cottage-oriel-daybed.glb",
+    "thumbnail": "archw-cottage-oriel-daybed.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "frame",
+      "node": "frame",
+      "parent_part": null
+    },
+    {
+      "id": "frame-trim-finish",
+      "node": "frame-trim-finish",
+      "parent_part": null
+    },
+    {
+      "id": "base-deck",
+      "node": "base-deck",
+      "parent_part": null
+    },
+    {
+      "id": "head-cap",
+      "node": "head-cap",
+      "parent_part": null
+    },
+    {
+      "id": "daybed-deck",
+      "node": "daybed-deck",
+      "parent_part": null
+    },
+    {
+      "id": "glass",
+      "node": "glass",
+      "parent_part": null
+    },
+    {
+      "id": "muntins",
+      "node": "muntins",
+      "parent_part": null
+    },
+    {
+      "id": "support",
+      "node": "support",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "frame-finish",
+      "material": "frame-finish",
+      "label": "Frame Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "glass",
+      "material": "glass",
+      "label": "Glass",
+      "properties": [
+        "base-color",
+        "opacity"
+      ]
+    },
+    {
+      "id": "seat-finish",
+      "material": "seat-finish",
+      "label": "Seat Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "trim-finish",
+      "material": "trim-finish",
+      "label": "Trim Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "provenance": {
+    "creator": "ChatGPT",
+    "creation_method": "Procedural geometry authored and rendered with Blender"
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "architectural-window-library"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "extensions": {
+    "fit": {
+      "opening_shape": "rectangular",
+      "opening": {
+        "width_m": 1.8288,
+        "height_m": 1.27,
+        "width_ticks": 288,
+        "height_ticks": 200,
+        "sill_m": 0.4572
+      },
+      "wall_thickness_m": 0.1524,
+      "exterior_face": "+Z",
+      "profile_status": "proposed",
+      "collision_note": "Render asset only. Preserve wall cutout and generate gameplay collision from the opening profile; bay seat support is not included.",
+      "moving_sashes": false,
+      "exterior_projection_m": 0.508,
+      "bay_seat": true,
+      "seat_deck_height_m": 0.125
+    }
+  }
+}

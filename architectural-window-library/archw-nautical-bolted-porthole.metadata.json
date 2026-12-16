@@ -1,0 +1,420 @@
+{
+  "date_added": "2026-12-16T19:12:25Z",
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "b648378e-5ca4-5d82-8ae5-8ff7109e25cc",
+  "name": "Nautical bolted porthole",
+  "slug": "archw-nautical-bolted-porthole",
+  "description": "Architectural window with bolted porthole flange. Uses a proposed opening profile; the game editor must support that cutout before placement.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "window",
+    "architecture",
+    "low-poly",
+    "round-window",
+    "nautical",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "round window",
+    "oculus window"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.6604,
+    "height": 0.6604,
+    "depth": 0.155448
+  },
+  "nominal_dimensions": {
+    "unit": "meters",
+    "width": 0.6604,
+    "height": 0.6604,
+    "depth": 0.1524
+  },
+  "bounds": {
+    "min": [
+      -0.3302,
+      0,
+      -0.0762
+    ],
+    "max": [
+      0.3302,
+      0.6604,
+      0.079248
+    ],
+    "center": [
+      0.0,
+      0.3302,
+      0.001524
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1580,
+    "vertex_count": 2448,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 72012,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "archw-nautical-bolted-porthole.glb",
+    "thumbnail": "archw-nautical-bolted-porthole.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "frame",
+      "node": "frame",
+      "parent_part": null
+    },
+    {
+      "id": "frame-trim-finish",
+      "node": "frame-trim-finish",
+      "parent_part": null
+    },
+    {
+      "id": "glass",
+      "node": "glass",
+      "parent_part": null
+    },
+    {
+      "id": "fasteners",
+      "node": "fasteners",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "frame-finish",
+      "material": "frame-finish",
+      "label": "Frame Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "glass",
+      "material": "glass",
+      "label": "Glass",
+      "properties": [
+        "base-color",
+        "opacity"
+      ]
+    },
+    {
+      "id": "hardware",
+      "material": "hardware",
+      "label": "Hardware",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "trim-finish",
+      "material": "trim-finish",
+      "label": "Trim Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "provenance": {
+    "creator": "ChatGPT",
+    "creation_method": "Procedural geometry authored and rendered with Blender"
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "architectural-window-library"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "extensions": {
+    "fit": {
+      "opening_shape": "circle",
+      "opening": {
+        "width_m": 0.6604,
+        "height_m": 0.6604,
+        "width_ticks": 104,
+        "height_ticks": 104,
+        "sill_m": 1.2192
+      },
+      "wall_thickness_m": 0.1524,
+      "exterior_face": "+Z",
+      "profile_status": "proposed",
+      "collision_note": "Render asset only. Preserve wall cutout and generate gameplay collision from the opening profile; bay seat support is not included.",
+      "moving_sashes": false,
+      "outline_m": [
+        [
+          0.3302,
+          0.3302
+        ],
+        [
+          0.327375,
+          0.3733
+        ],
+        [
+          0.318949,
+          0.415662
+        ],
+        [
+          0.305065,
+          0.456562
+        ],
+        [
+          0.285962,
+          0.4953
+        ],
+        [
+          0.261965,
+          0.531213
+        ],
+        [
+          0.233487,
+          0.563687
+        ],
+        [
+          0.201013,
+          0.592165
+        ],
+        [
+          0.1651,
+          0.616162
+        ],
+        [
+          0.126362,
+          0.635265
+        ],
+        [
+          0.085462,
+          0.649149
+        ],
+        [
+          0.0431,
+          0.657575
+        ],
+        [
+          0.0,
+          0.6604
+        ],
+        [
+          -0.0431,
+          0.657575
+        ],
+        [
+          -0.085462,
+          0.649149
+        ],
+        [
+          -0.126362,
+          0.635265
+        ],
+        [
+          -0.1651,
+          0.616162
+        ],
+        [
+          -0.201013,
+          0.592165
+        ],
+        [
+          -0.233487,
+          0.563687
+        ],
+        [
+          -0.261965,
+          0.531213
+        ],
+        [
+          -0.285962,
+          0.4953
+        ],
+        [
+          -0.305065,
+          0.456562
+        ],
+        [
+          -0.318949,
+          0.415662
+        ],
+        [
+          -0.327375,
+          0.3733
+        ],
+        [
+          -0.3302,
+          0.3302
+        ],
+        [
+          -0.327375,
+          0.2871
+        ],
+        [
+          -0.318949,
+          0.244738
+        ],
+        [
+          -0.305065,
+          0.203838
+        ],
+        [
+          -0.285962,
+          0.1651
+        ],
+        [
+          -0.261965,
+          0.129187
+        ],
+        [
+          -0.233487,
+          0.096713
+        ],
+        [
+          -0.201013,
+          0.068235
+        ],
+        [
+          -0.1651,
+          0.044238
+        ],
+        [
+          -0.126362,
+          0.025135
+        ],
+        [
+          -0.085462,
+          0.011251
+        ],
+        [
+          -0.0431,
+          0.002825
+        ],
+        [
+          -0.0,
+          0.0
+        ],
+        [
+          0.0431,
+          0.002825
+        ],
+        [
+          0.085462,
+          0.011251
+        ],
+        [
+          0.126362,
+          0.025135
+        ],
+        [
+          0.1651,
+          0.044238
+        ],
+        [
+          0.201013,
+          0.068235
+        ],
+        [
+          0.233487,
+          0.096713
+        ],
+        [
+          0.261965,
+          0.129187
+        ],
+        [
+          0.285962,
+          0.1651
+        ],
+        [
+          0.305065,
+          0.203838
+        ],
+        [
+          0.318949,
+          0.244738
+        ],
+        [
+          0.327375,
+          0.2871
+        ]
+      ]
+    }
+  }
+}

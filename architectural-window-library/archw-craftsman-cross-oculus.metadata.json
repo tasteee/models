@@ -1,0 +1,410 @@
+{
+  "date_added": "2026-12-16T19:12:25Z",
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "6bdb9c82-fc43-527b-b137-4a377ac61dba",
+  "name": "Craftsman cross oculus",
+  "slug": "archw-craftsman-cross-oculus",
+  "description": "Architectural window with four quadrants. Uses a proposed opening profile; the game editor must support that cutout before placement.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "window",
+    "architecture",
+    "low-poly",
+    "round-window",
+    "craftsman",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "round window",
+    "oculus window"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 0.9144,
+    "height": 0.9144,
+    "depth": 0.1524
+  },
+  "nominal_dimensions": {
+    "unit": "meters",
+    "width": 0.9144,
+    "height": 0.9144,
+    "depth": 0.1524
+  },
+  "bounds": {
+    "min": [
+      -0.4572,
+      0,
+      -0.0762
+    ],
+    "max": [
+      0.4572,
+      0.9144,
+      0.0762
+    ],
+    "center": [
+      0.0,
+      0.4572,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1364,
+    "vertex_count": 2064,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 61304,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "archw-craftsman-cross-oculus.glb",
+    "thumbnail": "archw-craftsman-cross-oculus.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "frame",
+      "node": "frame",
+      "parent_part": null
+    },
+    {
+      "id": "frame-trim-finish",
+      "node": "frame-trim-finish",
+      "parent_part": null
+    },
+    {
+      "id": "glass",
+      "node": "glass",
+      "parent_part": null
+    },
+    {
+      "id": "muntins",
+      "node": "muntins",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "frame-finish",
+      "material": "frame-finish",
+      "label": "Frame Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "glass",
+      "material": "glass",
+      "label": "Glass",
+      "properties": [
+        "base-color",
+        "opacity"
+      ]
+    },
+    {
+      "id": "trim-finish",
+      "material": "trim-finish",
+      "label": "Trim Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "provenance": {
+    "creator": "ChatGPT",
+    "creation_method": "Procedural geometry authored and rendered with Blender"
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "architectural-window-library"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "extensions": {
+    "fit": {
+      "opening_shape": "circle",
+      "opening": {
+        "width_m": 0.9144,
+        "height_m": 0.9144,
+        "width_ticks": 144,
+        "height_ticks": 144,
+        "sill_m": 1.2192
+      },
+      "wall_thickness_m": 0.1524,
+      "exterior_face": "+Z",
+      "profile_status": "proposed",
+      "collision_note": "Render asset only. Preserve wall cutout and generate gameplay collision from the opening profile; bay seat support is not included.",
+      "moving_sashes": false,
+      "outline_m": [
+        [
+          0.4572,
+          0.4572
+        ],
+        [
+          0.453289,
+          0.516877
+        ],
+        [
+          0.441621,
+          0.575532
+        ],
+        [
+          0.422398,
+          0.632163
+        ],
+        [
+          0.395947,
+          0.6858
+        ],
+        [
+          0.362721,
+          0.735526
+        ],
+        [
+          0.323289,
+          0.780489
+        ],
+        [
+          0.278326,
+          0.819921
+        ],
+        [
+          0.2286,
+          0.853147
+        ],
+        [
+          0.174963,
+          0.879598
+        ],
+        [
+          0.118332,
+          0.898821
+        ],
+        [
+          0.059677,
+          0.910489
+        ],
+        [
+          0.0,
+          0.9144
+        ],
+        [
+          -0.059677,
+          0.910489
+        ],
+        [
+          -0.118332,
+          0.898821
+        ],
+        [
+          -0.174963,
+          0.879598
+        ],
+        [
+          -0.2286,
+          0.853147
+        ],
+        [
+          -0.278326,
+          0.819921
+        ],
+        [
+          -0.323289,
+          0.780489
+        ],
+        [
+          -0.362721,
+          0.735526
+        ],
+        [
+          -0.395947,
+          0.6858
+        ],
+        [
+          -0.422398,
+          0.632163
+        ],
+        [
+          -0.441621,
+          0.575532
+        ],
+        [
+          -0.453289,
+          0.516877
+        ],
+        [
+          -0.4572,
+          0.4572
+        ],
+        [
+          -0.453289,
+          0.397523
+        ],
+        [
+          -0.441621,
+          0.338868
+        ],
+        [
+          -0.422398,
+          0.282237
+        ],
+        [
+          -0.395947,
+          0.2286
+        ],
+        [
+          -0.362721,
+          0.178874
+        ],
+        [
+          -0.323289,
+          0.133911
+        ],
+        [
+          -0.278326,
+          0.094479
+        ],
+        [
+          -0.2286,
+          0.061253
+        ],
+        [
+          -0.174963,
+          0.034802
+        ],
+        [
+          -0.118332,
+          0.015579
+        ],
+        [
+          -0.059677,
+          0.003911
+        ],
+        [
+          -0.0,
+          0.0
+        ],
+        [
+          0.059677,
+          0.003911
+        ],
+        [
+          0.118332,
+          0.015579
+        ],
+        [
+          0.174963,
+          0.034802
+        ],
+        [
+          0.2286,
+          0.061253
+        ],
+        [
+          0.278326,
+          0.094479
+        ],
+        [
+          0.323289,
+          0.133911
+        ],
+        [
+          0.362721,
+          0.178874
+        ],
+        [
+          0.395947,
+          0.2286
+        ],
+        [
+          0.422398,
+          0.282237
+        ],
+        [
+          0.441621,
+          0.338868
+        ],
+        [
+          0.453289,
+          0.397523
+        ]
+      ]
+    }
+  }
+}

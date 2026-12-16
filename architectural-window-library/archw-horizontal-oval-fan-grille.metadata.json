@@ -1,0 +1,410 @@
+{
+  "date_added": "2026-12-16T19:12:25Z",
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "88d8d980-3134-56fc-b3e6-e9db141e4cad",
+  "name": "Horizontal oval fan grille",
+  "slug": "archw-horizontal-oval-fan-grille",
+  "description": "Architectural window with wide oval and horizontal transom grille. Uses a proposed opening profile; the game editor must support that cutout before placement.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "window",
+    "architecture",
+    "low-poly",
+    "round-window",
+    "horizontal",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "round window",
+    "oculus window"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.1176,
+    "height": 0.7112,
+    "depth": 0.1524
+  },
+  "nominal_dimensions": {
+    "unit": "meters",
+    "width": 1.1176,
+    "height": 0.7112,
+    "depth": 0.1524
+  },
+  "bounds": {
+    "min": [
+      -0.5588,
+      0,
+      -0.0762
+    ],
+    "max": [
+      0.5588,
+      0.7112,
+      0.0762
+    ],
+    "center": [
+      0.0,
+      0.3556,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 1376,
+    "vertex_count": 2088,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 61940,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "archw-horizontal-oval-fan-grille.glb",
+    "thumbnail": "archw-horizontal-oval-fan-grille.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "frame",
+      "node": "frame",
+      "parent_part": null
+    },
+    {
+      "id": "frame-trim-finish",
+      "node": "frame-trim-finish",
+      "parent_part": null
+    },
+    {
+      "id": "glass",
+      "node": "glass",
+      "parent_part": null
+    },
+    {
+      "id": "muntins",
+      "node": "muntins",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "frame-finish",
+      "material": "frame-finish",
+      "label": "Frame Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "glass",
+      "material": "glass",
+      "label": "Glass",
+      "properties": [
+        "base-color",
+        "opacity"
+      ]
+    },
+    {
+      "id": "trim-finish",
+      "material": "trim-finish",
+      "label": "Trim Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "provenance": {
+    "creator": "ChatGPT",
+    "creation_method": "Procedural geometry authored and rendered with Blender"
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "architectural-window-library"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "extensions": {
+    "fit": {
+      "opening_shape": "oval",
+      "opening": {
+        "width_m": 1.1176,
+        "height_m": 0.7112,
+        "width_ticks": 176,
+        "height_ticks": 112,
+        "sill_m": 1.2192
+      },
+      "wall_thickness_m": 0.1524,
+      "exterior_face": "+Z",
+      "profile_status": "proposed",
+      "collision_note": "Render asset only. Preserve wall cutout and generate gameplay collision from the opening profile; bay seat support is not included.",
+      "moving_sashes": false,
+      "outline_m": [
+        [
+          0.5588,
+          0.3556
+        ],
+        [
+          0.554019,
+          0.402015
+        ],
+        [
+          0.539759,
+          0.447636
+        ],
+        [
+          0.516264,
+          0.491682
+        ],
+        [
+          0.483935,
+          0.5334
+        ],
+        [
+          0.443326,
+          0.572076
+        ],
+        [
+          0.395131,
+          0.607047
+        ],
+        [
+          0.340176,
+          0.637716
+        ],
+        [
+          0.2794,
+          0.663559
+        ],
+        [
+          0.213844,
+          0.684132
+        ],
+        [
+          0.144628,
+          0.699083
+        ],
+        [
+          0.072938,
+          0.708158
+        ],
+        [
+          0.0,
+          0.7112
+        ],
+        [
+          -0.072938,
+          0.708158
+        ],
+        [
+          -0.144628,
+          0.699083
+        ],
+        [
+          -0.213844,
+          0.684132
+        ],
+        [
+          -0.2794,
+          0.663559
+        ],
+        [
+          -0.340176,
+          0.637716
+        ],
+        [
+          -0.395131,
+          0.607047
+        ],
+        [
+          -0.443326,
+          0.572076
+        ],
+        [
+          -0.483935,
+          0.5334
+        ],
+        [
+          -0.516264,
+          0.491682
+        ],
+        [
+          -0.539759,
+          0.447636
+        ],
+        [
+          -0.554019,
+          0.402015
+        ],
+        [
+          -0.5588,
+          0.3556
+        ],
+        [
+          -0.554019,
+          0.309185
+        ],
+        [
+          -0.539759,
+          0.263564
+        ],
+        [
+          -0.516264,
+          0.219518
+        ],
+        [
+          -0.483935,
+          0.1778
+        ],
+        [
+          -0.443326,
+          0.139124
+        ],
+        [
+          -0.395131,
+          0.104153
+        ],
+        [
+          -0.340176,
+          0.073484
+        ],
+        [
+          -0.2794,
+          0.047641
+        ],
+        [
+          -0.213844,
+          0.027068
+        ],
+        [
+          -0.144628,
+          0.012117
+        ],
+        [
+          -0.072938,
+          0.003042
+        ],
+        [
+          -0.0,
+          0.0
+        ],
+        [
+          0.072938,
+          0.003042
+        ],
+        [
+          0.144628,
+          0.012117
+        ],
+        [
+          0.213844,
+          0.027068
+        ],
+        [
+          0.2794,
+          0.047641
+        ],
+        [
+          0.340176,
+          0.073484
+        ],
+        [
+          0.395131,
+          0.104153
+        ],
+        [
+          0.443326,
+          0.139124
+        ],
+        [
+          0.483935,
+          0.1778
+        ],
+        [
+          0.516264,
+          0.219518
+        ],
+        [
+          0.539759,
+          0.263564
+        ],
+        [
+          0.554019,
+          0.309185
+        ]
+      ]
+    }
+  }
+}

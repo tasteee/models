@@ -1,0 +1,216 @@
+{
+  "date_added": "2026-12-16T19:12:25Z",
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "f94cac41-2903-5ee5-b756-1967e215016c",
+  "name": "Tudor pointed double entry",
+  "slug": "archkit-tudor-pointed-double-entry",
+  "description": "Tudor pointed double entry. 74 × 96 in nominal opening in a 6 in wall; proposed opening profile; not integrated. Separate leaf nodes; runtime motion and collision are not wired.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "door",
+    "architectural-openings",
+    "double-door",
+    "exterior",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "residential door"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.8796,
+    "height": 2.4384,
+    "depth": 0.1524
+  },
+  "bounds": {
+    "min": [
+      -0.9398,
+      0.0,
+      -0.0762
+    ],
+    "max": [
+      0.9398,
+      2.4384,
+      0.0762
+    ],
+    "center": [
+      0.0,
+      1.2192,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 1,
+    "max_scale": 1
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 5404,
+    "vertex_count": 5860,
+    "mesh_count": 47,
+    "primitive_count": 47,
+    "material_count": 5,
+    "texture_count": 0,
+    "file_size_bytes": 188208,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": false,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "archkit-tudor-pointed-double-entry.glb",
+    "thumbnail": "archkit-tudor-pointed-double-entry.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "frame",
+      "material": "frame",
+      "label": "Frame",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "metal",
+      "material": "metal",
+      "label": "Metal",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "provenance": {
+    "creator": "ChatGPT for tasteee",
+    "creation_method": "Procedural geometry authored in Blender",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "extensions": {
+    "fit": {
+      "opening": {
+        "width_ticks": 296,
+        "height_ticks": 384,
+        "sill_ticks": 0,
+        "wall_thickness_ticks": 24
+      },
+      "profile_status": "proposed opening profile; not integrated",
+      "shape": "rectangle",
+      "exterior_face": "+Z"
+    },
+    "motion": {
+      "runtime_wired": false,
+      "leaves": [
+        {
+          "node": "leaf-1",
+          "kind": "swing",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "direction": 1
+        },
+        {
+          "node": "leaf-2",
+          "kind": "swing",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "direction": -1
+        }
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "leaf-1",
+      "node": "leaf-1",
+      "parent_part": null
+    },
+    {
+      "id": "leaf-2",
+      "node": "leaf-2",
+      "parent_part": null
+    }
+  ]
+}

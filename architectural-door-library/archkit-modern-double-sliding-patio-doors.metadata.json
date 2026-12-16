@@ -1,0 +1,217 @@
+{
+  "date_added": "2026-12-16T19:12:25Z",
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "f77cbbf0-e150-57a3-80b4-65ecd403c93e",
+  "name": "Modern double sliding patio doors",
+  "slug": "archkit-modern-double-sliding-patio-doors",
+  "description": "Modern double sliding patio doors. 74 × 84 in nominal opening in a 6 in wall; proposed opening profile; not integrated. Separate leaf nodes; runtime motion and collision are not wired.",
+  "category": "architecture",
+  "subcategories": [
+    "doors"
+  ],
+  "tags": [
+    "door",
+    "architectural-openings",
+    "specialty-door",
+    "residential",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "residential door"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.8796,
+    "height": 2.1336,
+    "depth": 0.1825
+  },
+  "bounds": {
+    "min": [
+      -0.9398,
+      0.0,
+      -0.09125
+    ],
+    "max": [
+      0.9398,
+      2.1336,
+      0.09125
+    ],
+    "center": [
+      0.0,
+      1.0668,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "wood",
+    "metal",
+    "glass"
+  ],
+  "colors": [
+    "brown",
+    "tan"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true,
+    "min_scale": 1,
+    "max_scale": 1
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2376,
+    "vertex_count": 2637,
+    "mesh_count": 22,
+    "primitive_count": 22,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 86508,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "archkit-modern-double-sliding-patio-doors.glb",
+    "thumbnail": "archkit-modern-double-sliding-patio-doors.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "material_slots": [
+    {
+      "id": "paint",
+      "material": "paint",
+      "label": "Paint",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "frame",
+      "material": "frame",
+      "label": "Frame",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "metal",
+      "material": "metal",
+      "label": "Metal",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": true
+  },
+  "provenance": {
+    "creator": "ChatGPT for tasteee",
+    "creation_method": "Procedural geometry authored in Blender",
+    "source_url": null,
+    "source_asset_id": null,
+    "references": []
+  },
+  "extensions": {
+    "fit": {
+      "opening": {
+        "width_ticks": 296,
+        "height_ticks": 336,
+        "sill_ticks": 0,
+        "wall_thickness_ticks": 24
+      },
+      "profile_status": "proposed opening profile; not integrated",
+      "shape": "rectangle",
+      "exterior_face": "+Z"
+    },
+    "motion": {
+      "runtime_wired": false,
+      "leaves": [
+        {
+          "node": "leaf-1",
+          "kind": "slide",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "direction": 1
+        },
+        {
+          "node": "leaf-2",
+          "kind": "slide",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "direction": -1
+        }
+      ]
+    }
+  },
+  "parts": [
+    {
+      "id": "leaf-1",
+      "node": "leaf-1",
+      "parent_part": null
+    },
+    {
+      "id": "leaf-2",
+      "node": "leaf-2",
+      "parent_part": null
+    }
+  ]
+}

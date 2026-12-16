@@ -1,0 +1,410 @@
+{
+  "date_added": "2026-12-16T19:12:25Z",
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "082198e6-d016-5615-aaa6-c3790f369803",
+  "name": "Cottage four-petal rose",
+  "slug": "archw-cottage-four-petal-rose",
+  "description": "Architectural window with curved four-petal rose grille. Uses a proposed opening profile; the game editor must support that cutout before placement.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "window",
+    "architecture",
+    "low-poly",
+    "round-window",
+    "cottage",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "round window",
+    "oculus window"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 1.0668,
+    "height": 1.0668,
+    "depth": 0.1524
+  },
+  "nominal_dimensions": {
+    "unit": "meters",
+    "width": 1.0668,
+    "height": 1.0668,
+    "depth": 0.1524
+  },
+  "bounds": {
+    "min": [
+      -0.5334,
+      0,
+      -0.0762
+    ],
+    "max": [
+      0.5334,
+      1.0668,
+      0.0762
+    ],
+    "center": [
+      0.0,
+      0.5334,
+      0.0
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 2108,
+    "vertex_count": 3552,
+    "mesh_count": 4,
+    "primitive_count": 4,
+    "material_count": 3,
+    "texture_count": 0,
+    "file_size_bytes": 101492,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "archw-cottage-four-petal-rose.glb",
+    "thumbnail": "archw-cottage-four-petal-rose.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "frame",
+      "node": "frame",
+      "parent_part": null
+    },
+    {
+      "id": "frame-trim-finish",
+      "node": "frame-trim-finish",
+      "parent_part": null
+    },
+    {
+      "id": "glass",
+      "node": "glass",
+      "parent_part": null
+    },
+    {
+      "id": "muntins",
+      "node": "muntins",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "frame-finish",
+      "material": "frame-finish",
+      "label": "Frame Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "glass",
+      "material": "glass",
+      "label": "Glass",
+      "properties": [
+        "base-color",
+        "opacity"
+      ]
+    },
+    {
+      "id": "trim-finish",
+      "material": "trim-finish",
+      "label": "Trim Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "provenance": {
+    "creator": "ChatGPT",
+    "creation_method": "Procedural geometry authored and rendered with Blender"
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "architectural-window-library"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "extensions": {
+    "fit": {
+      "opening_shape": "circle",
+      "opening": {
+        "width_m": 1.0668,
+        "height_m": 1.0668,
+        "width_ticks": 168,
+        "height_ticks": 168,
+        "sill_m": 1.2192
+      },
+      "wall_thickness_m": 0.1524,
+      "exterior_face": "+Z",
+      "profile_status": "proposed",
+      "collision_note": "Render asset only. Preserve wall cutout and generate gameplay collision from the opening profile; bay seat support is not included.",
+      "moving_sashes": false,
+      "outline_m": [
+        [
+          0.5334,
+          0.5334
+        ],
+        [
+          0.528837,
+          0.603023
+        ],
+        [
+          0.515225,
+          0.671454
+        ],
+        [
+          0.492797,
+          0.737523
+        ],
+        [
+          0.461938,
+          0.8001
+        ],
+        [
+          0.423175,
+          0.858113
+        ],
+        [
+          0.377171,
+          0.910571
+        ],
+        [
+          0.324713,
+          0.956575
+        ],
+        [
+          0.2667,
+          0.995338
+        ],
+        [
+          0.204123,
+          1.026197
+        ],
+        [
+          0.138054,
+          1.048625
+        ],
+        [
+          0.069623,
+          1.062237
+        ],
+        [
+          0.0,
+          1.0668
+        ],
+        [
+          -0.069623,
+          1.062237
+        ],
+        [
+          -0.138054,
+          1.048625
+        ],
+        [
+          -0.204123,
+          1.026197
+        ],
+        [
+          -0.2667,
+          0.995338
+        ],
+        [
+          -0.324713,
+          0.956575
+        ],
+        [
+          -0.377171,
+          0.910571
+        ],
+        [
+          -0.423175,
+          0.858113
+        ],
+        [
+          -0.461938,
+          0.8001
+        ],
+        [
+          -0.492797,
+          0.737523
+        ],
+        [
+          -0.515225,
+          0.671454
+        ],
+        [
+          -0.528837,
+          0.603023
+        ],
+        [
+          -0.5334,
+          0.5334
+        ],
+        [
+          -0.528837,
+          0.463777
+        ],
+        [
+          -0.515225,
+          0.395346
+        ],
+        [
+          -0.492797,
+          0.329277
+        ],
+        [
+          -0.461938,
+          0.2667
+        ],
+        [
+          -0.423175,
+          0.208687
+        ],
+        [
+          -0.377171,
+          0.156229
+        ],
+        [
+          -0.324713,
+          0.110225
+        ],
+        [
+          -0.2667,
+          0.071462
+        ],
+        [
+          -0.204123,
+          0.040603
+        ],
+        [
+          -0.138054,
+          0.018175
+        ],
+        [
+          -0.069623,
+          0.004563
+        ],
+        [
+          -0.0,
+          0.0
+        ],
+        [
+          0.069623,
+          0.004563
+        ],
+        [
+          0.138054,
+          0.018175
+        ],
+        [
+          0.204123,
+          0.040603
+        ],
+        [
+          0.2667,
+          0.071462
+        ],
+        [
+          0.324713,
+          0.110225
+        ],
+        [
+          0.377171,
+          0.156229
+        ],
+        [
+          0.423175,
+          0.208687
+        ],
+        [
+          0.461938,
+          0.2667
+        ],
+        [
+          0.492797,
+          0.329277
+        ],
+        [
+          0.515225,
+          0.395346
+        ],
+        [
+          0.528837,
+          0.463777
+        ]
+      ]
+    }
+  }
+}

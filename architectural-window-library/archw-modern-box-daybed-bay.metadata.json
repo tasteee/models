@@ -1,0 +1,243 @@
+{
+  "date_added": "2026-12-16T19:12:25Z",
+  "schema_version": 1,
+  "taxonomy_version": 2,
+  "version": 1,
+  "id": "d8928da6-08a8-5540-8bf2-2586c1957dfd",
+  "name": "Modern box daybed bay",
+  "slug": "archw-modern-box-daybed-bay",
+  "description": "Architectural window with square return glazing and deep seat deck. Uses a proposed opening profile; the game editor must support that cutout before placement.",
+  "category": "architecture",
+  "subcategories": [
+    "windows"
+  ],
+  "tags": [
+    "window",
+    "architecture",
+    "low-poly",
+    "bay-window",
+    "window-seat",
+    "daybed",
+    "projecting",
+    "modern",
+    "ChatGPT"
+  ],
+  "aliases": [
+    "bay window",
+    "window seat",
+    "daybed window"
+  ],
+  "style": {
+    "id": "stylized-mid-poly",
+    "version": 1
+  },
+  "dimensions": {
+    "unit": "meters",
+    "width": 2.359,
+    "height": 1.4224,
+    "depth": 0.852856
+  },
+  "nominal_dimensions": {
+    "unit": "meters",
+    "width": 2.286,
+    "height": 1.4224,
+    "depth": 0.1524
+  },
+  "bounds": {
+    "min": [
+      -1.1795,
+      0,
+      -0.105156
+    ],
+    "max": [
+      1.1795,
+      1.4224,
+      0.7477
+    ],
+    "center": [
+      0.0,
+      0.7112,
+      0.321272
+    ]
+  },
+  "coordinate_system": {
+    "handedness": "right",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meters"
+  },
+  "origin": {
+    "type": "opening-bottom-center",
+    "position": [
+      0,
+      0,
+      0
+    ]
+  },
+  "materials": [
+    "glass",
+    "metal",
+    "wood"
+  ],
+  "colors": [
+    "blue"
+  ],
+  "environment": [
+    "indoor",
+    "outdoor"
+  ],
+  "placement": {
+    "surfaces": [
+      "wall"
+    ],
+    "align_to_normal": true,
+    "allow_rotation": true,
+    "rotation_axes": [
+      "y"
+    ],
+    "allow_scaling": false,
+    "uniform_scaling_only": true,
+    "requires_support": true,
+    "stackable": false,
+    "allow_intersection": true
+  },
+  "collision": {
+    "type": "none",
+    "is_solid": false
+  },
+  "geometry": {
+    "triangle_count": 336,
+    "vertex_count": 604,
+    "mesh_count": 6,
+    "primitive_count": 6,
+    "material_count": 4,
+    "texture_count": 0,
+    "file_size_bytes": 21332,
+    "has_animations": false,
+    "has_skinning": false,
+    "uses_transparency": true,
+    "required_extensions": []
+  },
+  "files": {
+    "model": "archw-modern-box-daybed-bay.glb",
+    "thumbnail": "archw-modern-box-daybed-bay.webp"
+  },
+  "license": {
+    "identifier": null,
+    "commercial_use": null,
+    "modification": null,
+    "redistribution": null,
+    "attribution_required": null
+  },
+  "parts": [
+    {
+      "id": "frame",
+      "node": "frame",
+      "parent_part": null
+    },
+    {
+      "id": "frame-trim-finish",
+      "node": "frame-trim-finish",
+      "parent_part": null
+    },
+    {
+      "id": "base-deck",
+      "node": "base-deck",
+      "parent_part": null
+    },
+    {
+      "id": "head-cap",
+      "node": "head-cap",
+      "parent_part": null
+    },
+    {
+      "id": "daybed-deck",
+      "node": "daybed-deck",
+      "parent_part": null
+    },
+    {
+      "id": "glass",
+      "node": "glass",
+      "parent_part": null
+    }
+  ],
+  "material_slots": [
+    {
+      "id": "frame-finish",
+      "material": "frame-finish",
+      "label": "Frame Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "glass",
+      "material": "glass",
+      "label": "Glass",
+      "properties": [
+        "base-color",
+        "opacity"
+      ]
+    },
+    {
+      "id": "seat-finish",
+      "material": "seat-finish",
+      "label": "Seat Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    },
+    {
+      "id": "trim-finish",
+      "material": "trim-finish",
+      "label": "Trim Finish",
+      "properties": [
+        "base-color",
+        "roughness",
+        "metallic"
+      ]
+    }
+  ],
+  "customization": {
+    "supports_recoloring": true,
+    "supports_material_replacement": true,
+    "supports_texture_replacement": false
+  },
+  "provenance": {
+    "creator": "ChatGPT",
+    "creation_method": "Procedural geometry authored and rendered with Blender"
+  },
+  "relationships": {
+    "family_id": null,
+    "collection_ids": [
+      "architectural-window-library"
+    ],
+    "variant_group_id": null,
+    "parent_asset_id": null,
+    "related_asset_ids": []
+  },
+  "extensions": {
+    "fit": {
+      "opening_shape": "rectangular",
+      "opening": {
+        "width_m": 2.286,
+        "height_m": 1.4224,
+        "width_ticks": 360,
+        "height_ticks": 224,
+        "sill_m": 0.4572
+      },
+      "wall_thickness_m": 0.1524,
+      "exterior_face": "+Z",
+      "profile_status": "proposed",
+      "collision_note": "Render asset only. Preserve wall cutout and generate gameplay collision from the opening profile; bay seat support is not included.",
+      "moving_sashes": false,
+      "exterior_projection_m": 0.7112,
+      "bay_seat": true,
+      "seat_deck_height_m": 0.125
+    }
+  }
+}
